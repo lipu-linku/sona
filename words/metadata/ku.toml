@@ -8,7 +8,7 @@ creation_date = "2021-07-18"
 author = ["jan Sonja"]
 see_also = ["pu", "su"]
 source_language = "a priori"
-usage_category = "common"
+usage_category = "uncommon"
 word = "ku"
 deprecated = false
 glyph_ids = ["ku-1", "ku-3", "ku-4"]
@@ -36,6 +36,7 @@ sitelen_jelo = ["🔬"]
 2023-09 = 70
 2024-09 = 67
 2025-09 = 61
+2026-09 = 45
 
 [resources]
 sona_pona = "https://sona.pona.la/wiki/ku"
