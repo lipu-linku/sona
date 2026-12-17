@@ -1,3 +1,9 @@
+"""Shared NocoDB code for nocodb_push.py and nocodb_pull.py.
+
+Each collection has one table with a row per object and language:
+    object_id | language | usage_category | source_<field> | <field> | <field>_status | ...
+"""
+
 import json
 import os
 import sys
@@ -20,24 +26,20 @@ from utils import (
     get_field,
     get_path_values,
     get_unbound_param,
-    is_sandbox,
     load_languages,
 )
 
-# table name -> object type
-TABLES: dict[str, str] = {
-    config[table_key]: key
-    for key, config in DATA.items()
-    for table_key in ("nocodb_table", "nocodb_sandbox_table")
-    if table_key in config
-}
-KEY_COLUMNS = ("object_id", "field")
-
-# NocoDB's v3 data API accepts at most 10 records per write
-WRITE_BATCH = 10
+WRITE_BATCH = 100
 PAGE_SIZE = 1000
 
-Key = tuple[str, str, str]  # (collection, object_id, field)
+UNTRANSLATED = "untranslated"
+TRANSLATED = "translated"
+STALE = "stale"
+APPROVED = "approved"
+STATUSES = [UNTRANSLATED, TRANSLATED, STALE, APPROVED]
+USAGE_CATEGORIES = ["core", "common", "uncommon", "obscure", "sandbox"]
+
+Key = tuple[str, str, str]  # (collection, object_id, language)
 
 
 class NocoDB:
@@ -64,7 +66,8 @@ class NocoDB:
     def request(
         self, method: str, path: str, body=None, query: dict | None = None
     ) -> Any:
-        url = f"{self.url}/api/v3/{path}"
+        """path starts with the API version, e.g. v3/meta/..."""
+        url = f"{self.url}/api/{path}"
         if query:
             url += "?" + urllib.parse.urlencode(query)
         data = json.dumps(body).encode() if body is not None else None
@@ -86,27 +89,66 @@ class NocoDB:
     # schema
 
     def tables(self) -> dict[str, str]:
-        res = self.request("GET", f"meta/bases/{self.base_id}/tables")
+        res = self.request("GET", f"v3/meta/bases/{self.base_id}/tables")
         return {t["title"]: t["id"] for t in res["list"]}
 
     def create_table(self, title: str, fields: list[dict]) -> str:
         res = self.request(
             "POST",
-            f"meta/bases/{self.base_id}/tables",
+            f"v3/meta/bases/{self.base_id}/tables",
             {"title": title, "fields": fields},
         )
         return res["id"]
 
-    def fields(self, table_id: str) -> set[str]:
-        res = self.request("GET", f"meta/bases/{self.base_id}/tables/{table_id}")
-        return {f["title"] for f in res["fields"]}
+    def fields(self, table_id: str) -> dict[str, str]:
+        """Field title -> field id."""
+        res = self.request("GET", f"v3/meta/bases/{self.base_id}/tables/{table_id}")
+        return {f["title"]: f["id"] for f in res["fields"]}
 
-    def create_field(self, table_id: str, title: str, type: str):
+    def create_field(self, table_id: str, field: dict):
         self.request(
-            "POST",
-            f"meta/bases/{self.base_id}/tables/{table_id}/fields",
-            {"title": title, "type": type},
+            "POST", f"v3/meta/bases/{self.base_id}/tables/{table_id}/fields", field
         )
+
+    # views: the v3 views API needs an enterprise license, so these use v2
+
+    def views(self, table_id: str) -> set[str]:
+        res = self.request("GET", f"v2/meta/tables/{table_id}/views")
+        return {v["title"] for v in res["list"]}
+
+    def create_grid(
+        self,
+        table_id: str,
+        title: str,
+        filters: list[tuple[str, str, str]],
+        sorts: list[str],
+        hidden: list[str],
+    ):
+        """filters: (field id, comparison, value), e.g. "eq" or "neq"; sorts: field ids, ascending;
+        hidden: field ids."""
+        view = self.request(
+            "POST", f"v2/meta/tables/{table_id}/grids", {"title": title}
+        )
+        path = f"v2/meta/views/{view['id']}"
+        for field_id, comparison, value in filters:
+            self.request(
+                "POST",
+                f"{path}/filters",
+                {"fk_column_id": field_id, "comparison_op": comparison, "value": value},
+            )
+        for field_id in sorts:
+            self.request(
+                "POST",
+                f"{path}/sorts",
+                {"fk_column_id": field_id, "direction": "asc"},
+            )
+        if hidden:
+            columns = self.request("GET", f"{path}/columns")["list"]
+            for column in columns:
+                if column["fk_column_id"] in hidden:
+                    self.request(
+                        "PATCH", f"{path}/columns/{column['id']}", {"show": False}
+                    )
 
     # records
 
@@ -117,7 +159,7 @@ class NocoDB:
         while True:
             res = self.request(
                 "GET",
-                f"data/{self.base_id}/{table_id}/records",
+                f"v3/data/{self.base_id}/{table_id}/records",
                 query={"page": page, "pageSize": PAGE_SIZE},
             )
             out.extend(res["records"])
@@ -129,7 +171,7 @@ class NocoDB:
         for i in range(0, len(records), WRITE_BATCH):
             self.request(
                 method,
-                f"data/{self.base_id}/{table_id}/records",
+                f"v3/data/{self.base_id}/{table_id}/records",
                 records[i : i + WRITE_BATCH],
             )
 
@@ -167,85 +209,129 @@ def from_cell(field: str, cell: str | None):
 
 
 @dataclass
-class RepoString:
-    sandbox: bool
-    english: object
-    translations: dict[str, object] = field(default_factory=dict)
+class RepoObject:
+    usage_category: str | None
+    english: dict[str, object]  # field -> value
+    translations: dict[str, dict[str, object]] = field(
+        default_factory=dict
+    )  # lang -> field -> value
 
 
 @dataclass
 class RepoCollection:
     key: str
+    table: str
     translation_fields: list[str]
-    objects: dict[str, dict]  # object id -> parsed metadata
+    has_usage_category: bool
+    objects: dict[str, RepoObject]
     paths: dict[str, Path]  # object id -> metadata file
 
+    def columns(self) -> dict[str, str]:
+        """Translation field -> its column name in NocoDB."""
+        columns = {f: f.rsplit(".", 1)[-1] for f in self.translation_fields}
+        assert len(set(columns.values())) == len(columns), columns
+        return columns
 
-def translated_collections() -> list[RepoCollection]:
-    out = []
-    for key, config in DATA.items():
-        if not config.get("translation_fields"):
-            continue
-        input = config["input"]
-        param = get_unbound_param(input, config["output"])
-        paths = {
-            get_path_values(input, str(path))[param]: path for path in find_files(input)
-        }
-        objects = fetch_data(input, config["output"])
-        out.append(RepoCollection(key, config["translation_fields"], objects, paths))
-    return out
+    def schema(self) -> list[dict]:
+        """The table's fields in display order, for the v3 meta API."""
+        fields: list[dict] = [
+            {"title": "object_id", "type": "SingleLineText"},
+            {"title": "language", "type": "SingleLineText"},
+        ]
+        if self.has_usage_category:
+            fields.append(select("usage_category", USAGE_CATEGORIES))
+        for column in self.columns().values():
+            fields += [
+                {"title": f"source_{column}", "type": "LongText"},
+                {"title": column, "type": "LongText"},
+                select(f"{column}_status", STATUSES),
+            ]
+        return fields
+
+
+def select(title: str, choices: list[str]) -> dict:
+    return {
+        "title": title,
+        "type": "SingleSelect",
+        "options": {"choices": [{"title": c} for c in choices]},
+    }
 
 
 def translation_languages() -> list[str]:
     return sorted(set(load_languages()) - {SOURCE_LANG})
 
 
-def repo_strings(collections: list[RepoCollection]) -> dict[Key, RepoString]:
-    strings: dict[Key, RepoString] = {}
-    for coll in collections:
-        tr_config = DATA[DATA[coll.key]["translations"]]
+def row_languages() -> list[str]:
+    """The languages that have a row for each object: English, then the translations."""
+    return [SOURCE_LANG, *translation_languages()]
+
+
+def status_for(source: str, translation, current: str | None, source_changed: bool):
+    if not source:
+        return None
+    if not translation:
+        return UNTRANSLATED
+    if source_changed:
+        return STALE
+    if current in (None, UNTRANSLATED):
+        return TRANSLATED
+    return current
+
+
+def translated_collections() -> list[RepoCollection]:
+    out = []
+    for key, config in DATA.items():
+        fields = config.get("translation_fields")
+        if not fields:
+            continue
+        assert "nocodb_table" in config, f"{key} has no nocodb_table"
+        input = config["input"]
+        param = get_unbound_param(input, config["output"])
+        paths = {
+            get_path_values(input, str(path))[param]: path for path in find_files(input)
+        }
+        tr_config = DATA[config["translations"]]
         locales = fetch_locales(tr_config["input"], tr_config["output"])
-        for object_id, obj in coll.objects.items():
+
+        objects = {}
+        for object_id, obj in fetch_data(input, config["output"]).items():
             inline = obj.get("translations", {})
-            for field in coll.translation_fields:
-                english = get_field(inline, field)
-                s = RepoString(is_sandbox(obj), english)
-                for lang, objects in locales.items():
-                    if lang == SOURCE_LANG:
-                        continue
-                    value = get_field(objects.get(object_id, {}), field)
-                    if value and value != english:
-                        s.translations[lang] = value
-                strings[(coll.key, object_id, field)] = s
-    return strings
+            english = {f: get_field(inline, f) for f in fields}
+            repo_obj = RepoObject(obj.get("usage_category"), english)
+            for lang, lang_objects in locales.items():
+                if lang == SOURCE_LANG:
+                    continue
+                for f in fields:
+                    value = get_field(lang_objects.get(object_id, {}), f)
+                    if value and value != english[f]:
+                        repo_obj.translations.setdefault(lang, {})[f] = value
+            objects[object_id] = repo_obj
 
-
-def table_for(collection: str, s: RepoString) -> str:
-    config = DATA[collection]
-    if s.sandbox:
-        assert "nocodb_sandbox_table" in config
-        return config["nocodb_sandbox_table"]
-    return config["nocodb_table"]
-
-
-def record_key(collection: str, record: dict) -> Key:
-    f = record["fields"]
-    return (collection, f.get("object_id") or "", f.get("field") or "")
+        out.append(
+            RepoCollection(
+                key,
+                config["nocodb_table"],
+                fields,
+                "sandbox_output" in config,
+                objects,
+                paths,
+            )
+        )
+    return out
 
 
 def remote_records(
-    db: NocoDB, table_ids: dict[str, str]
-) -> dict[Key, tuple[str, dict]]:
-    """Key -> (table name, record)"""
-    out: dict[Key, tuple[str, dict]] = {}
-    for title, collection in TABLES.items():
-        for record in db.records(table_ids[title]):
-            key = record_key(collection, record)
+    db: NocoDB, collections: list[RepoCollection], table_ids: dict[str, str]
+) -> dict[Key, dict]:
+    out: dict[Key, dict] = {}
+    for coll in collections:
+        for record in db.records(table_ids[coll.table]):
+            f = record["fields"]
+            key = (coll.key, f.get("object_id") or "", f.get("language") or "")
             if key in out:
-                other = out[key]
                 sys.exit(
-                    f"Duplicate rows for {'/'.join(key)}: "
-                    f"{other[0]} #{other[1]['id']} and {title} #{record['id']}"
+                    f"Duplicate rows for {'/'.join(key)} in {coll.table}: "
+                    f"#{out[key]['id']} and #{record['id']}"
                 )
-            out[key] = (title, record)
+            out[key] = record
     return out

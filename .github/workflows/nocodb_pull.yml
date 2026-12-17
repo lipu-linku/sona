@@ -1,7 +1,7 @@
 name: Pull text from NocoDB
 
-# Writes English and translations from NocoDB into the repo and opens or updates
-# a pull request with the changes.
+# Writes English and translations from NocoDB into the repo, marks translations
+# of changed English stale in NocoDB, and merges the changes in a pull request.
 
 on:
   schedule:
@@ -48,7 +48,14 @@ jobs:
       - name: Generate raw data file
         run: python .github/workflows/package_data.py
 
+      - name: Validate generated file
+        run: |
+          npm i -g ajv-cli ajv-formats
+          ../.github/workflows/validate_generated_json.sh
+        working-directory: ./api
+
       - name: Open pull request
+        id: pr
         uses: peter-evans/create-pull-request@v7
         with:
           branch: nocodb-sync
@@ -56,3 +63,10 @@ jobs:
           title: Sync text from NocoDB
           body: Text edited in NocoDB, written into the repo by `nocodb_pull.py`.
           delete-branch: true
+
+      - name: Merge pull request
+        if: steps.pr.outputs.pull-request-number && steps.pr.outputs.pull-request-operation != 'closed'
+        run: gh pr merge "$PR" --squash --delete-branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ steps.pr.outputs.pull-request-number }}

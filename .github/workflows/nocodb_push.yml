@@ -1,7 +1,7 @@
-name: Push new strings to NocoDB
+name: Push new objects to NocoDB
 
-# Adds rows for new objects, moves rows when an object enters or leaves the
-# sandbox, and removes rows of deleted objects. Does NOT change text in NocoDB.
+# Adds rows for new objects and languages, keeps usage_category in line,
+# and removes rows of deleted objects. Does NOT change text in NocoDB.
 
 on:
   push:
