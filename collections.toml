@@ -1,0 +1,108 @@
+# Collections of TOML data and how they are packaged into the API's JSON.
+# Read by the API (api/build/packageData.ts) and scripts in .github/workflows.
+#
+# `input` must have exactly one param that `output` doesn't which becomes an output object's key.
+
+[words]
+input = "words/metadata/{id}.toml"
+output = "words.json"
+sandbox_output = "sandbox/words.json"
+type = "data"
+schema = "word.json"
+translations = "words_locale"
+translation_fields = ["definition", "etymology", "commentary"]
+nocodb_table = "words"
+refs = [
+  { key = "parent_id", to = ["words"], required = false, nonempty = true },
+  { key = "see_also", to = ["words"], required = true, nonempty = false },
+  # note: non-sandbox words must also have at least one glyph
+  { key = "glyph_ids", to = ["glyphs"], required = true, nonempty = false },
+  { key = "primary_glyph_id", to = ["glyphs"], required = false, nonempty = true },
+]
+
+[glyphs]
+input = "glyphs/metadata/{id}.toml"
+output = "glyphs.json"
+sandbox_output = "sandbox/glyphs.json"
+type = "data"
+schema = "glyph.json"
+translations = "glyphs_locale"
+translation_fields = ["names", "etymology", "commentary"]
+nocodb_table = "glyphs"
+refs = [
+  { key = "word_id", to = ["words"], required = true, nonempty = true },
+  { key = "parent_id", to = ["glyphs"], required = false, nonempty = true },
+  { key = "see_also", to = ["glyphs"], required = true, nonempty = false },
+]
+
+[lp_signs]
+input = "luka_pona/signs/metadata/{id}.toml"
+output = "luka_pona/signs.json"
+type = "data"
+schema = "sign.json"
+translations = "lp_signs_locale"
+translation_fields = [
+  "icons",
+  "parameters.handshape",
+  "parameters.movement",
+  "parameters.placement",
+  "parameters.orientation",
+]
+nocodb_table = "signs"
+refs = []
+
+[lp_fingerspelling]
+input = "luka_pona/fingerspelling/metadata/{id}.toml"
+output = "luka_pona/fingerspellings.json"
+type = "data"
+schema = "fingerspelling.json"
+translations = "lp_fingerspelling_locale"
+translation_fields = [
+  "parameters.handshape",
+  "parameters.movement",
+  "parameters.placement",
+  "parameters.orientation",
+]
+nocodb_table = "fingerspellings"
+refs = []
+
+# no translations, so the data is the same in the TOML, JSON and API
+[fonts]
+input = "fonts/metadata/{id}.toml"
+output = "fonts.json"
+type = "data"
+schema = "font.json"
+
+[languages]
+input = "languages/metadata/{id}.toml"
+output = "languages.json"
+type = "data"
+schema = "language.json"
+
+# Locales: `source` is the collection whose inline [translations] hold the English text.
+
+[words_locale]
+input = "words/translations/{langcode}/{id}.toml"
+output = "translations/{langcode}/words.json"
+sandbox_output = "sandbox/translations/{langcode}/words.json"
+type = "locales"
+source = "words"
+
+[glyphs_locale]
+input = "glyphs/translations/{langcode}/{id}.toml"
+output = "translations/{langcode}/glyphs.json"
+sandbox_output = "sandbox/translations/{langcode}/glyphs.json"
+type = "locales"
+source = "glyphs"
+
+[lp_signs_locale]
+input = "luka_pona/signs/translations/{langcode}/{id}.toml"
+output = "luka_pona/translations/{langcode}/signs.json"
+type = "locales"
+source = "lp_signs"
+
+[lp_fingerspelling_locale]
+input = "luka_pona/fingerspelling/translations/{langcode}/{id}.toml"
+output = "luka_pona/translations/{langcode}/fingerspellings.json"
+type = "locales"
+source = "lp_fingerspelling"

@@ -31,11 +31,11 @@ but steps for everyone, including pre-reqs of validation which will only produce
 1. in `./api`, `pnpm run generate` (makes json schemas from zod schemas)
 2. in `./`, `pnpm dlx @taplo/cli check` (type checks all toml files using aforementioned json schemas)
 3. in `./`, `python ./.github/workflows/validate_refs.py` (checks that references between types are valid)
-4. in `./`, `python ./.github/workflows/package_data.py` (copies all toml data to json)
-5. in `./api`, `bash ../.github/workflows/validate_generated_json.sh` (checks typing of all json files)
+4. in `./api`, `pnpm run package-data ../.packaged` (packages all toml data to json, as the api does when it builds)
+5. in `./api`, `bash ../.github/workflows/validate_generated_json.sh ../.packaged` (checks typing of all json files)
 
 ```
-cd api && pnpm run generate && cd .. && pnpm dlx @taplo/cli check && python ./.github/workflows/validate_refs.py && python ./.github/workflows/package_data.py && cd api && bash ../.github/workflows/validate_gene rated_json.sh
+cd api && pnpm run generate && cd .. && pnpm dlx @taplo/cli check && python ./.github/workflows/validate_refs.py && cd api && pnpm run package-data ../.packaged && bash ../.github/workflows/validate_generated_json.sh ../.packaged
 ```
 
 and separately there is
@@ -155,11 +155,11 @@ All text, English included, should be edited in NocoDB. English should only be w
 - `luka_pona/signs/metadata/[id].toml` and `luka_pona/fingerspelling/metadata/[id].toml`: Luka Pona signs
 - `fonts/metadata/[id].toml`, `languages/metadata/[id].toml`: fonts and languages (not translated)
 - `api/src/lib/v2`: Zod schemas for each type of data in this repo
+- `collections.toml`: Describes each type of object lives and how the API packages it into a JSON blob
 
 ### Automated
 
 - `*/translations/[langcode]/[field].toml`: Translations from NocoDB for every language **except** English, written by `nocodb_pull.py`. Only translated strings are listed; the rest fall back to English.
-- `api/src/raw/v2`: All data from all toml files assembled into a JSON blob.
 - `api/generated/v2`: Generated descriptions of the expected format of each TOML file in the repo.
 
 ## Contributing

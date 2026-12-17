@@ -79,7 +79,8 @@
     "generate": "tsx ./generateSchemas.ts",
     "generate:watch": "tsx ./generateSchemas.ts --watch-path=./**/*.ts",
     "format": "oxfmt .",
-    "lint": "oxlint"
+    "lint": "oxlint",
+    "package-data": "tsx ./build/writeData.ts"
   },
   "dependencies": {
     "@hono/zod-validator": "^0.9.0",
@@ -95,6 +96,7 @@
     "ajv": "^8.18.0",
     "ajv-cli": "^5.0.0",
     "ajv-formats": "^3.0.1",
+    "smol-toml": "^1.9.1",
     "tsdown": "^0.23.0",
     "tsx": "^4.21.0",
     "typescript": "^7.0.0",

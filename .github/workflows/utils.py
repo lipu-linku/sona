@@ -54,10 +54,6 @@ def glob_to_regex(glob_pattern: str) -> re.Pattern[str]:
     return re.compile("^" + regex + "$")
 
 
-def substitute_params(template: str, params: dict[str, str]) -> str:
-    return template.format(**params)
-
-
 def find_files(glob_pattern: str) -> Iterator[Path]:
     glob_path = re.sub(r"{\w+}", "*", glob_pattern)
     return Path().glob(glob_path)
@@ -74,18 +70,6 @@ def cached_toml_read(file: Path, force: bool = False):
         data = tomlkit.parse(f.read())
     TOML_CACHE[file] = data
     return data
-
-
-def write_json(path: Path, data):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    raw_data = json.dumps(
-        data,
-        separators=(",", ":"),
-        ensure_ascii=False,
-        sort_keys=True,
-        allow_nan=False,
-    )
-    return path.write_text(raw_data)
 
 
 def write_toml(path: Path, data):
@@ -186,17 +170,6 @@ def is_sandbox(obj) -> bool:
     return obj.get("usage_category") == "sandbox"
 
 
-def with_fallback(english: dict, translation: dict) -> dict:
-    """Falls back to the English value for any object."""
-    merged = dict(english)
-    for field, value in translation.items():
-        if isinstance(value, dict) and isinstance(english.get(field), dict):
-            merged[field] = {**english[field], **value}
-        else:
-            merged[field] = value
-    return merged
-
-
 def get_field(translations: dict, field: str):
     *parents, leaf = field.split(".")
     for parent in parents:
@@ -204,50 +177,4 @@ def get_field(translations: dict, field: str):
     return translations.get(leaf)
 
 
-def split_sandbox(data: dict, sandbox_ids: set[str]) -> tuple[dict, dict]:
-    main = {k: v for k, v in data.items() if k not in sandbox_ids}
-    sandbox = {k: v for k, v in data.items() if k in sandbox_ids}
-    return main, sandbox
-
-
-def package_data(root: str, config: DataToPackage):
-    data = fetch_data(config["input"], config["output"], log=True)
-    sandbox_output = config.get("sandbox_output")
-    if not sandbox_output:
-        write_json(Path(root) / config["output"], data)
-        return
-    sandbox_ids = {k for k, v in data.items() if is_sandbox(v)}
-    main, sandbox = split_sandbox(data, sandbox_ids)
-    write_json(Path(root) / config["output"], main)
-    write_json(Path(root) / sandbox_output, sandbox)
-
-
-def package_locales(root: str, config: DataToPackage):
-    input, output = config["input"], config["output"]
-    data = fetch_locales(input, output, log=True)
-
-    source_key = config["source"]
-    source = DATA[source_key]
-    source_data = fetch_data(source["input"], source["output"])
-    english = {k: v["translations"].unwrap() for k, v in source_data.items()}
-    data[SOURCE_LANG] = {}
-
-    sandbox_ids = {k for k, v in source_data.items() if is_sandbox(v)}
-    sandbox_output = config.get("sandbox_output")
-    param = get_bound_param(input, output)
-    for group, local_data in data.items():
-        local_data = {
-            k: with_fallback(v, local_data.get(k, {})) for k, v in english.items()
-        }
-        main, sandbox = split_sandbox(local_data, sandbox_ids)
-        write_json(Path(root) / substitute_params(output, {param: group}), main)
-        if sandbox_output:
-            write_json(
-                Path(root) / substitute_params(sandbox_output, {param: group}), sandbox
-            )
-        elif sandbox:
-            raise ValueError(f"{source_key} has sandbox data but no sandbox_output")
-
-
 FETCH_MAP = {"data": fetch_data, "locales": fetch_locales}
-PACKAGE_MAP = {"data": package_data, "locales": package_locales}

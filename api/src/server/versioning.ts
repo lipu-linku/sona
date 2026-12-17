@@ -5,16 +5,28 @@ import apiV2 from "./v2";
 import { config as v1config } from "./v1/index";
 import { config as v2config } from "./v2/index";
 import { mergeToKey, joinPath as join } from "./utils";
+import v2Data from "virtual:sona";
 
 export type ApiVersion = "v1" | "v2";
 
 const IMPORT_ROOT = "/src/raw/";
-const DATA = import.meta.glob<object>("@raw/**/*.json", {
-  import: "default",
-  eager: true,
-});
 
-export type Versions<V extends Record<ApiVersion, Record<string, EndpointConfig>>> = {
+const DATA: Record<string, object> = {
+  ...import.meta.glob<object>("@raw/v1/**/*.json", {
+    import: "default",
+    eager: true,
+  }),
+  ...Object.fromEntries(
+    Object.entries(v2Data).map(([file, data]) => [
+      "/" + join(IMPORT_ROOT, "v2", file),
+      data,
+    ]),
+  ),
+};
+
+export type Versions<
+  V extends Record<ApiVersion, Record<string, EndpointConfig>>,
+> = {
   [version in ApiVersion]: ApiConfig<V[version]>;
 };
 
@@ -60,7 +72,9 @@ const assertImport = async (
   path: string,
 ): Promise<void> => {
   if (!file) {
-    throw new Error(`Missing file: ${path}. Available: [${Object.keys(imports).slice(0, 10)}]`);
+    throw new Error(
+      `Missing file: ${path}. Available: [${Object.keys(imports).slice(0, 10)}]`,
+    );
   }
   if (typeof file !== "object") {
     console.error(`Unexpected file type for ${path}:`, typeof file, file);
@@ -80,8 +94,11 @@ export const fetchFile = async <Endpoint extends EndpointConfig>(
 
   // TODO: better way for caller to insert api specific behavior
   if (version === "v2" && translations === true) {
-    let translationPath =
-      "/" + join(IMPORT_ROOT, version, root, "translations", langcode, filename);
+    const pathFor = (lang: string) =>
+      "/" + join(IMPORT_ROOT, version, root, "translations", lang, filename);
+    // fall back to English
+    let translationPath = pathFor(langcode);
+    if (!(translationPath in DATA)) translationPath = pathFor("en");
     let translationFile = DATA[translationPath]!;
     await assertImport(DATA, translationFile, translationPath);
     file = mergeToKey(file, "translations", translationFile);
