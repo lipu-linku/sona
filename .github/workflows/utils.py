@@ -14,7 +14,7 @@ from tomlkit import TOMLDocument
 SCRIPT_DIR = os.path.dirname(os.path.realpath(__file__))
 sys.path.append(SCRIPT_DIR)
 
-from constants import DATA, LANG_DIR
+from constants import DATA, LANG_DIR, SOURCE_LANG, DataToPackage
 
 TOML_CACHE: dict[Path, TOMLDocument] = {}
 
@@ -202,13 +202,6 @@ def fetch_data(input: str, output: str, log: bool = False) -> dict[str, dict]:
     return dict(data)
 
 
-def package_data(root: str, input: str, output: str):
-    data = fetch_data(input, output, log=True)
-    output_path = Path(root) / Path(output)
-    # no top level key, so just write the data
-    write_json(output_path, data)
-
-
 def fetch_locales(input: str, output: str, log: bool = False) -> dict[str, dict]:
     key_param = get_unbound_param(input, output)  # should be id
     data = defaultdict(lambda: defaultdict(defaultdict))
@@ -232,12 +225,61 @@ def fetch_locales(input: str, output: str, log: bool = False) -> dict[str, dict]
     return dict(data)
 
 
-def package_locales(root: str, input: str, output: str):
+def is_sandbox(obj) -> bool:
+    return obj.get("usage_category") == "sandbox"
+
+
+def source_strings(source_key: str) -> dict[str, dict]:
+    """English strings for a data type, from each object's inline [translations].
+    Returns {field: {object_id: value}}, the same shape as one language's
+    translation files."""
+    config = DATA[source_key]
+    strings: dict[str, dict] = defaultdict(dict)
+    for object_id, obj in fetch_data(config["input"], config["output"]).items():
+        for field, value in obj.get("translations", {}).items():
+            strings[field][object_id] = value
+    return dict(strings)
+
+
+def split_sandbox(data: dict, sandbox_ids: set[str]) -> tuple[dict, dict]:
+    main = {k: v for k, v in data.items() if k not in sandbox_ids}
+    sandbox = {k: v for k, v in data.items() if k in sandbox_ids}
+    return main, sandbox
+
+
+def package_data(root: str, config: DataToPackage):
+    data = fetch_data(config["input"], config["output"], log=True)
+    sandbox_output = config.get("sandbox_output")
+    if not sandbox_output:
+        write_json(Path(root) / config["output"], data)
+        return
+    sandbox_ids = {k for k, v in data.items() if is_sandbox(v)}
+    main, sandbox = split_sandbox(data, sandbox_ids)
+    write_json(Path(root) / config["output"], main)
+    write_json(Path(root) / sandbox_output, sandbox)
+
+
+def package_locales(root: str, config: DataToPackage):
+    input, output = config["input"], config["output"]
     data = fetch_locales(input, output, log=True)
+
+    source_key = config["source"]
+    source = DATA[source_key]
+    source_data = fetch_data(source["input"], source["output"])
+    data[SOURCE_LANG] = {k: dict(v["translations"]) for k, v in source_data.items()}
+
+    sandbox_ids = {k for k, v in source_data.items() if is_sandbox(v)}
+    sandbox_output = config.get("sandbox_output")
     param = get_bound_param(input, output)
     for group, local_data in data.items():
-        output_path = Path(root) / substitute_params(output, {param: group})
-        write_json(output_path, local_data)
+        main, sandbox = split_sandbox(local_data, sandbox_ids)
+        write_json(Path(root) / substitute_params(output, {param: group}), main)
+        if sandbox_output:
+            write_json(
+                Path(root) / substitute_params(sandbox_output, {param: group}), sandbox
+            )
+        elif sandbox:
+            raise ValueError(f"{source_key} has sandbox data but no sandbox_output")
 
 
 FETCH_MAP = {"data": fetch_data, "locales": fetch_locales}

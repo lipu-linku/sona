@@ -21,5 +21,5 @@ mp4 = "https://raw.githubusercontent.com/lipu-linku/ijo/main/lukapona/mp4/linja.
 [translations]
 icons = "thin line"
 [translations.parameters]
-handshape = "9"
+handshape = "F"
 movement = "movement sideways"

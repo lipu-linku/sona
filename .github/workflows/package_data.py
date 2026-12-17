@@ -11,11 +11,8 @@ from utils import PACKAGE_MAP
 
 def main():
     for id, metadata in DATA.items():
-        input = metadata["input"]
-        output = metadata["output"]
-        typ = metadata["type"]
-        packager = PACKAGE_MAP[typ]
-        packager(f"api/src/raw/{CURRENT_API_VERSION}/", input, output)
+        packager = PACKAGE_MAP[metadata["type"]]
+        packager(f"api/src/raw/{CURRENT_API_VERSION}/", metadata)
 
     print("Done!")
 
