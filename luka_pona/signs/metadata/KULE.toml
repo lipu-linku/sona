@@ -33,5 +33,5 @@ mp4 = "https://raw.githubusercontent.com/lipu-linku/ijo/main/lukapona/mp4/kule.m
 [translations]
 icons = "picking colours out from a wheel"
 [translations.parameters]
-handshape = "9"
-movement = "verticle circle movement"
+handshape = "F"
+movement = "vertical circle movement"

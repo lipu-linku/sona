@@ -2,48 +2,36 @@ import os
 import sys
 from pathlib import Path
 
+import tomlkit
+
 SCRIPT_DIR = os.path.dirname(os.path.realpath(__file__))
 sys.path.append(SCRIPT_DIR)
 
-from constants import DATA
+from constants import DATA, SOURCE_LANG
 from utils import (
     cached_toml_read,
     deep_merge,
-    find_files,
-    get_path_values,
-    load_data,
     load_languages,
     remove_orphaned_keys,
+    source_strings,
     write_toml,
 )
 
 
 def main():
-    langs = load_languages()
+    langs = set(load_languages()) - {SOURCE_LANG}
 
-    for key, config in DATA.items():
+    for config in DATA.values():
         if config["type"] != "locales":
             continue
-        if not config.get("source"):
-            continue
 
-        input = config["input"]
-        source = config["source"]
-        for src_file in find_files(source):
-            values = get_path_values(source, str(src_file))
-            src_key = next(iter(values.values()))
-            source_data = cached_toml_read(src_file)
+        source = source_strings(config["source"])
+        for field, source_data in source.items():
+            for lang_id in sorted(langs):
+                tr_file = Path(config["input"].format(id=field, langcode=lang_id))
+                print(f"Syncing {config['source']}.{field} to {tr_file}")
 
-            for lang_id, _ in langs.items():
-                # TODO: these should be possible to derive, rather than hardcode
-                tr_file = Path(input.format(**{"id": src_key, "langcode": lang_id}))
-                if not tr_file.exists():
-                    raise FileNotFoundError(
-                        f"Translation file {lang_id}/{tr_file.parent} expected but not found. Not syncing!"
-                    )
-                print(f"Syncing {src_file} to {tr_file}")
-
-                translation = cached_toml_read(tr_file)
+                translation = cached_toml_read(tr_file) or tomlkit.document()
                 deep_merge(translation, source_data, overwrite_empty=True)
                 remove_orphaned_keys(translation, source_data)
                 write_toml(tr_file, translation)

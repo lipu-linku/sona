@@ -36,8 +36,7 @@ def get_depth_prefix(pattern: str) -> str:
 
 
 def update_schemas(entry: DataToPackage):
-    key = "input" if entry["type"] == "data" else "source"
-    input = entry[key]
+    input = entry["input"]
     output = entry["output"]
     schema_template = entry.get("schema")
     if not schema_template:

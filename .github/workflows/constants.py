@@ -6,6 +6,12 @@ TRANSLATIONS_FOLDER: Final[str] = "translations"
 CURRENT_API_VERSION = "v2"
 LANG_DIR = Path("languages/metadata")
 
+# English doesn't have a folder under translations and the
+# values are stored alongside their metadata
+# this makes it easier to add new words since only a single file
+# needs to be added
+SOURCE_LANG: Final[str] = "en"
+
 Packager = Callable[[str, str, str], None]
 
 
@@ -19,9 +25,11 @@ class Refs(TypedDict):
 class DataToPackage(TypedDict):
     input: str
     output: str
+    sandbox_output: NotRequired[str]
     type: Literal["data", "locales"]
     schema: NotRequired[str]
     translations: NotRequired[str]
+    # the data key whose inline [translations] hold the English source in a locale
     source: NotRequired[str]
     refs: NotRequired[list[Refs]]
 
@@ -30,17 +38,19 @@ DATA: dict[str, DataToPackage] = {
     "words": {
         "input": "words/metadata/{id}.toml",
         "output": "words.json",
+        "sandbox_output": "sandbox/words.json",
         "type": "data",
         "schema": "word.json",
         "translations": "words_locale",
         "refs": [
             {"key": "parent_id", "to": ["words"], "required": False, "nonempty": True},
             {"key": "see_also", "to": ["words"], "required": True, "nonempty": False},
-            {"key": "glyph_ids", "to": ["glyphs"], "required": True, "nonempty": True},
+            # note: non-sandbox words must also have at least one glyph
+            {"key": "glyph_ids", "to": ["glyphs"], "required": True, "nonempty": False},
             {
                 "key": "primary_glyph_id",
                 "to": ["glyphs"],
-                "required": True,
+                "required": False,
                 "nonempty": True,
             },
         ],
@@ -48,6 +58,7 @@ DATA: dict[str, DataToPackage] = {
     "glyphs": {
         "input": "glyphs/metadata/{id}.toml",
         "output": "glyphs.json",
+        "sandbox_output": "sandbox/glyphs.json",
         "type": "data",
         "schema": "glyph.json",
         "translations": "glyphs_locale",
@@ -55,67 +66,6 @@ DATA: dict[str, DataToPackage] = {
             {"key": "word_id", "to": ["words"], "required": True, "nonempty": True},
             {"key": "parent_id", "to": ["glyphs"], "required": False, "nonempty": True},
             {"key": "see_also", "to": ["glyphs"], "required": True, "nonempty": False},
-        ],
-    },
-    "sandbox_words": {
-        "input": "sandbox/words/metadata/{id}.toml",
-        "output": "sandbox/words.json",
-        "type": "data",
-        "schema": "word.json",
-        "translations": "sandbox_words_locale",
-        "refs": [
-            {
-                "key": "parent_id",
-                "to": ["words", "sandbox_words"],
-                "required": False,
-                "nonempty": True,
-            },
-            {
-                "key": "see_also",
-                "to": ["words", "sandbox_words"],
-                "required": True,
-                "nonempty": False,
-            },
-            {
-                # unlike words, sandbox words may lack a glyph
-                "key": "glyph_ids",
-                "to": ["sandbox_glyphs", "glyphs"],
-                "required": True,
-                "nonempty": False,
-            },
-            {
-                "key": "primary_glyph_id",
-                "to": ["sandbox_glyphs", "glyphs"],
-                "required": False,
-                "nonempty": True,
-            },
-        ],
-    },
-    "sandbox_glyphs": {
-        "input": "sandbox/glyphs/metadata/{id}.toml",
-        "output": "sandbox/glyphs.json",
-        "type": "data",
-        "schema": "glyph.json",
-        "translations": "sandbox_glyphs_locale",
-        "refs": [
-            {
-                "key": "word_id",
-                "to": ["words", "sandbox_words"],
-                "required": True,
-                "nonempty": True,
-            },
-            {
-                "key": "parent_id",
-                "to": ["glyphs", "sandbox_glyphs"],
-                "required": False,
-                "nonempty": True,
-            },
-            {
-                "key": "see_also",
-                "to": ["glyphs", "sandbox_glyphs"],
-                "required": True,
-                "nonempty": False,
-            },
         ],
     },
     "lp_signs": {
@@ -153,43 +103,27 @@ DATA: dict[str, DataToPackage] = {
     "words_locale": {
         "input": "words/translations/{langcode}/{id}.toml",
         "output": "translations/{langcode}/words.json",
+        "sandbox_output": "sandbox/translations/{langcode}/words.json",
         "type": "locales",
-        # "schema": "{id}.json",
-        "source": "words/source/{id}.toml",
+        "source": "words",
     },
     "glyphs_locale": {
         "input": "glyphs/translations/{langcode}/{id}.toml",
         "output": "translations/{langcode}/glyphs.json",
+        "sandbox_output": "sandbox/translations/{langcode}/glyphs.json",
         "type": "locales",
-        # "schema": "{id}.json",
-        "source": "glyphs/source/{id}.toml",
-    },
-    "sandbox_words_locale": {
-        "input": "sandbox/words/translations/{langcode}/{id}.toml",
-        "output": "sandbox/translations/{langcode}/words.json",
-        "type": "locales",
-        # "schema": "{id}.json",
-        "source": "sandbox/words/source/{id}.toml",
-    },
-    "sandbox_glyphs_locale": {
-        "input": "sandbox/glyphs/translations/{langcode}/{id}.toml",
-        "output": "sandbox/translations/{langcode}/glyphs.json",
-        "type": "locales",
-        # "schema": "{id}.json",
-        "source": "sandbox/glyphs/source/{id}.toml",
+        "source": "glyphs",
     },
     "lp_signs_locale": {
         "input": "luka_pona/signs/translations/{langcode}/{id}.toml",
         "output": "luka_pona/translations/{langcode}/signs.json",
         "type": "locales",
-        # "schema": "{id}.json",
-        "source": "luka_pona/signs/source/{id}.toml",
+        "source": "lp_signs",
     },
     "lp_fingerspelling_locale": {
         "input": "luka_pona/fingerspelling/translations/{langcode}/{id}.toml",
         "output": "luka_pona/translations/{langcode}/fingerspellings.json",
         "type": "locales",
-        # "schema": "{id}.json",
-        "source": "luka_pona/fingerspelling/source/{id}.toml",
+        "source": "lp_fingerspelling",
     },
 }

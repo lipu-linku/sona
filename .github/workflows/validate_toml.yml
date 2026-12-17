@@ -36,7 +36,7 @@ jobs:
     needs: skip_check
     if: needs.skip_check.outputs.should_skip != 'true'
     runs-on: ubuntu-latest
-    name: Sync translation data to translation files if not already done by Crowdin
+    name: Sync translation files with English keys
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -50,7 +50,6 @@ jobs:
           filters: |
             data:
               - '**/metadata/**.toml'
-              - '**/source/**.toml'
               - '**/translations/**.toml'
 
       - name: Setup Python
@@ -63,8 +62,7 @@ jobs:
         if: contains(steps.changes.outputs.changes, 'data')
         run: pip install tomlkit
 
-      - name: Check cross-data references
-        # DOES NOT type check; that is on taplo and ajv
+      - name: Sync English keys to translation files
         if: contains(steps.changes.outputs.changes, 'data')
         run: python .github/workflows/upsync_translations.py
 
