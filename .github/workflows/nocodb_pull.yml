@@ -45,13 +45,22 @@ jobs:
       - name: Validate toml data relationships to other toml data (refs)
         run: python .github/workflows/validate_refs.py
 
-      - name: Generate raw data file
-        run: python .github/workflows/package_data.py
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v6
+        with:
+          version: 12
+          run_install: |
+            - args: [--frozen-lockfile]
+              cwd: ./api
 
-      - name: Validate generated file
+      - name: Package data
+        run: pnpm run package-data "$RUNNER_TEMP/data"
+        working-directory: ./api
+
+      - name: Validate packaged data
         run: |
           npm i -g ajv-cli ajv-formats
-          ../.github/workflows/validate_generated_json.sh
+          ../.github/workflows/validate_generated_json.sh "$RUNNER_TEMP/data"
         working-directory: ./api
 
       - name: Open pull request

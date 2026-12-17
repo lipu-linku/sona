@@ -6,12 +6,14 @@ on:
     paths:
       - "**.toml"
       - "api/src/lib/v2/**"
+      - "api/build/**"
 
   pull_request:
     branches-ignore: ["l10n_*"]
     paths:
       - "**.toml"
       - "api/src/lib/v2/**"
+      - "api/build/**"
 
   workflow_dispatch:
 
@@ -53,6 +55,7 @@ jobs:
               - 'api/src/lib/v2/**'
             data:
               - '**.toml'
+              - 'api/build/**'
 
       - name: Setup pnpm
         uses: pnpm/action-setup@v6
@@ -92,18 +95,13 @@ jobs:
         if: contains(steps.changes.outputs.changes, 'data')
         run: python .github/workflows/validate_refs.py
 
-      - name: Generate raw data file
+      # the API packages the data itself at build time, but we can still validate it here
+      - name: Package data
         if: contains(steps.changes.outputs.changes, 'data')
-        run: python .github/workflows/package_data.py
-
-      - name: Validate generated file
-        if: contains(steps.changes.outputs.changes, 'data')
-        run: ../.github/workflows/validate_generated_json.sh
+        run: pnpm run package-data "$RUNNER_TEMP/data"
         working-directory: ./api
 
-      - name: Commit packaged files
-        uses: EndBug/add-and-commit@v11
-        if: contains(steps.changes.outputs.changes, 'data') && !github.event.pull_request.head.repo.fork
-        with:
-          message: Generated raw JSON files for ${{ github.sha }}
-          pull: --commit
+      - name: Validate packaged data
+        if: contains(steps.changes.outputs.changes, 'data')
+        run: ../.github/workflows/validate_generated_json.sh "$RUNNER_TEMP/data"
+        working-directory: ./api
