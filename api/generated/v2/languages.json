@@ -20,7 +20,7 @@
         "id": {
           "type": "string",
           "minLength": 2,
-          "description": "The language's code in Crowdin. Usually its 2 or 3 letter code.",
+          "description": "The language's code in Linku. Usually its 2 or 3 letter code.",
           "$ref": "#/$defs/__schema0"
         },
         "locale": {
