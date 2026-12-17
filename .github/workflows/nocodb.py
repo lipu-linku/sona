@@ -75,6 +75,8 @@ class NocoDB:
             req = urllib.request.Request(url, data=data, method=method)
             req.add_header("xc-token", self.token)
             req.add_header("Content-Type", "application/json")
+            # Cloudflare blocks Python's default User-Agent (error code 1010)
+            req.add_header("User-Agent", "sona-nocodb-sync")
             try:
                 with urllib.request.urlopen(req) as resp:
                     raw = resp.read()
