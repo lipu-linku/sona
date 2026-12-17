@@ -7,8 +7,8 @@ This dataset provides information on Toki Pona words, Sitelen Pona glyphs and fo
 This is a collaborative project brought to you by the Toki Pona community.
 
 <div align="center">
-  <a href="https://github.com/wasona/wasona/graphs/contributors">
-    <img src="https://contrib.rocks/image?columns=9&max=27&repo=wasona/wasona" />
+  <a href="https://github.com/lipu-linku/sona/graphs/contributors">
+    <img src="https://contrib.rocks/image?columns=9&max=27&repo=lipu-linku/sona" />
   </a>
 </div>
 
