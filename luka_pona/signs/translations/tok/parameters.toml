@@ -53,12 +53,10 @@ movement = "o ante e sinpin luka tawa sewi"
 
 [AWEN-AWEN]
 handshape = "nena"
-orientation = "palm placed inward"
 placement = "luka li lon nena pi poka sijelo"
 
 [AWEN-TAWA]
 handshape = "nena"
-orientation = "palm placed inward"
 movement = "luka li tawa jan"
 
 [EN-KIN-KAN]
@@ -111,7 +109,6 @@ movement = "luka li tawa anpa"
 orientation = "palisa luka li lon sewi"
 
 [JELO]
-handshape = "F"
 movement = "luka li lon poka lawa"
 
 [JO]
@@ -158,7 +155,6 @@ handshape = "tu"
 placement = "luka li lon oko"
 
 [KIKI]
-handshape = "F"
 movement = "luka li tawa sewi"
 orientation = "sinpin luka li lon sewi"
 
@@ -187,7 +183,6 @@ handshape = "telo"
 movement = "luka li tawa wawa"
 
 [KULE]
-handshape = "F"
 movement = "luka li tawa sike sewi"
 
 [KULUPU-JAN]
@@ -215,7 +210,6 @@ handshape = "supa"
 movement = "luka li lon poka lawa"
 
 [LASO]
-handshape = "F"
 placement = "luka li lon luka"
 
 [LAWA]
@@ -247,11 +241,9 @@ movement = "luka li tawa anpa"
 placement = "luka li lon nena pi poka sijelo"
 
 [LETE]
-handshape = "F"
 placement = "luka li lon luka"
 
 [LILI-PIPI]
-handshape = "F"
 orientation = "sinpin luka li lon weka"
 
 [LILI-SUPA]
@@ -271,11 +263,9 @@ handshape = "tu"
 orientation = "luka li tawa anpa"
 
 [LINJA-1]
-handshape = "F"
 movement = "luka li tawa poka"
 
 [LINJA-2]
-handshape = "F"
 movement = "luka li tawa poka"
 
 [LIPU]
@@ -283,7 +273,6 @@ handshape = "supa"
 placement = "luka li lon luka"
 
 [LOJE]
-handshape = "F"
 orientation = "sinpin luka li lon poka"
 placement = "luka li lon uta"
 
@@ -301,10 +290,7 @@ orientation = "sinpin luka li lon weka"
 
 [LUKIN-E]
 handshape = "tu"
-orientation = """
-palisa luka li lon weka,
-palisa luka li lon insa,
-palisa luka li lon poka"""
+orientation = "palisa luka li lon weka,\npalisa luka li lon insa,\npalisa luka li lon poka"
 
 [LUKIN-ISIPIN]
 handshape = "wan"
@@ -487,21 +473,15 @@ placement = "luka li lon uta"
 
 [PANA-LANPAN]
 handshape = "nena"
-movement = """
-luka li tawa weka,
-luka li tawa insa,
-luka li tawa poka,"""
+movement = "luka li tawa weka,\nluka li tawa insa,\nluka li tawa poka,"
 
 [PI]
-handshape = "F"
 movement = "o tawa sewi lili e luka"
 
 [PILIN]
-handshape = "F"
 placement = "luka li lon sijelo"
 
 [PIMEJA]
-handshape = "F"
 placement = "luka li lon nena pi poka sijelo"
 
 [PINI-1]
@@ -513,7 +493,6 @@ handshape = "supa"
 movement = "o ante e sinpin luka tawa anpa"
 
 [PIPI]
-handshape = "F"
 movement = "luka li tawa wawa"
 
 [POKA]
@@ -626,13 +605,11 @@ handshape = "supa"
 orientation = "sinpin luka li lon weka"
 
 [SITELEN]
-handshape = "F"
 movement = "luka li tawa sike sewi"
 
 [SOKO]
 handshape = "wan"
 orientation = "palisa luka li lon sewi"
-placement = "below other hand"
 
 [SONA-ISIPIN]
 handshape = "wan"
@@ -686,10 +663,7 @@ movement = "o tawa sewi lili e luka"
 
 [TAWA-KAMA]
 handshape = "tawa"
-movement = """
-luka li tawa weka,
-luka li tawa insa,
-luka li tawa poka,"""
+movement = "luka li tawa weka,\nluka li tawa insa,\nluka li tawa poka,"
 
 [TELO]
 handshape = "telo"
@@ -738,13 +712,9 @@ placement = "luka li lon uta"
 
 [UTALA]
 handshape = "kiwen"
-movement = """
-luka li tawa weka,
-luka li tawa insa,
-luka li tawa poka,"""
+movement = "luka li tawa weka,\nluka li tawa insa,\nluka li tawa poka,"
 
 [WALO]
-handshape = "F"
 placement = "luka li lon oko"
 
 [WAN]

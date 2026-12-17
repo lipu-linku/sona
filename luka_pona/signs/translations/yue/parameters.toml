@@ -1,178 +1,56 @@
-[AKESI]
-handshape = "V"
-orientation = "fingers pointing outwards"
-placement = "on mouth/chin"
-
 [ALA]
 handshape = "平B"
-placement = "shoulder"
-
-[ALASA-1]
-handshape = "1"
-movement = "movement outwards"
-
-[ALASA-2]
-handshape = "1"
-movement = "movement outwards"
-
-[ALE-1]
-handshape = "5"
-movement = "vertical circle movement"
-
-[ALE-2]
-handshape = "5"
-movement = "vertical circle movement"
-
-[ANPA-LON]
-handshape = "L"
-orientation = "finger pointing down"
 
 [ANPA-TAWA]
 handshape = "彎咗B"
-movement = "movement downward"
 
 [ANTE-KIWEN]
 handshape = "開放A"
-movement = "palm flip up"
 
 [ANTE-KIWEN-2]
 handshape = "開放A"
-movement = "palm flip up"
-
-[ANTE-WAN]
-handshape = "1"
-movement = "palm flip up"
-
-[ANTE-WAN-2]
-handshape = "1"
-movement = "palm flip up"
-
-[ANU]
-handshape = "L"
-movement = "palm flip up"
 
 [AWEN-AWEN]
 handshape = "彎咗B"
-orientation = "palm placed inward"
-placement = "placed on shoulder"
 
 [AWEN-TAWA]
 handshape = "彎咗B"
-orientation = "palm placed inward"
-movement = "movement inward"
-
-[EN-KIN-KAN]
-handshape = "L"
-movement = "palm flip down"
 
 [ESUN-1]
 handshape = "彎咗B"
-movement = "horizontal circle movement"
-orientation = "palm facing up"
 
 [ESUN-2]
 handshape = "彎咗B"
-movement = "horizontal circle movement"
-orientation = "palm facing up"
-
-[IJO-LUKA]
-handshape = "1"
-placement = "placed on opposite hand"
-
-[IJO-NENA]
-handshape = "1"
-placement = "placed on shoulder"
 
 [IKE]
 handshape = "開放A"
 orientation = "手掌向外"
 
-[ILO]
-handshape = "L"
-placement = "placed on opposite hand"
-
-[INSA]
-handshape = "L"
-placement = "placed on chest/stomach"
-
 [JAKI]
 handshape = "開放A"
 orientation = "手掌向外"
-placement = "placed on eyes"
-
-[JAN-LA]
-handshape = "L"
-movement = "movement downward"
-orientation = "palm facing down"
-
-[JAN-WAN]
-handshape = "V"
-movement = "movement downward"
-orientation = "fingers pointing up"
-
-[JELO]
-handshape = "F"
-movement = "placed beside head"
 
 [JO]
 handshape = "彎咗B"
-orientation = "palm facing up"
 
 [KALA]
 handshape = "平B"
-movement = "hand shaking/wiggling"
-orientation = "palm facing sideways"
-
-[KALAMA-KUTE]
-handshape = "5"
-orientation = "palm facing down"
-placement = "placed beside head"
-
-[KALAMA-MU]
-handshape = "5"
-orientation = "palm facing down"
-placement = "placed on mouth"
-
-[KASI]
-handshape = "5"
-orientation = "palm faced in"
 
 [KEN-1]
 handshape = "開放A"
-movement = "movement downward"
 
 [KEN-2]
 handshape = "開放A"
-movement = "movement downward"
 
 [KEPEKEN]
 handshape = "開放A"
 movement = "向上嘅圓圈運動"
 
-[KIJETESANTAKALU-1]
-handshape = "V"
-placement = "placed on eyes"
-
-[KIJETESANTAKALU-2]
-handshape = "V"
-placement = "placed on eyes"
-
-[KIKI]
-handshape = "F"
-movement = "movement upward"
-orientation = "palm facing up"
-
 [KILI]
 handshape = "開放A"
-placement = "placed on mouth/chin"
-
-[KIPISI]
-handshape = "V"
-movement = "movement downward"
 
 [KIWEN]
 handshape = "開放A"
-orientation = "palm facing down"
 
 [KO-1]
 handshape = "彎咗B"
@@ -182,49 +60,17 @@ movement = "向上嘅圓圈運動"
 handshape = "彎咗B"
 movement = "向上嘅圓圈運動"
 
-[KON]
-handshape = "5"
-movement = "hand shaking/wiggling"
-
 [KULE]
-handshape = "F"
 movement = "向上嘅圓圈運動"
-
-[KULUPU-JAN]
-handshape = "1"
-movement = "horizontal circle movement"
-
-[KULUPU-MUTE]
-handshape = "5"
-movement = "horizontal circle movement"
-
-[KULUPU-MUTE-2]
-handshape = "5"
-movement = "horizontal circle movement"
-
-[KUTE]
-handshape = "1"
-placement = "placed beside head"
-
-[LA]
-handshape = "L"
-movement = "fingers flick up"
 
 [LAPE]
 handshape = "平B"
-movement = "placed beside head"
-
-[LASO]
-handshape = "F"
-placement = "placed on opposite hand"
 
 [LAWA]
 handshape = "開放A"
-placement = "placed beside head"
 
 [LEKO]
 handshape = "彎咗B"
-orientation = "palms facing to the side"
 
 [LEN-INSA]
 handshape = "彎咗B"
@@ -243,469 +89,132 @@ handshape = "彎咗B"
 
 [LEN-POKA-TAWA-2]
 handshape = "彎咗B"
-movement = "movement downward"
-placement = "placed on shoulder"
-
-[LETE]
-handshape = "F"
-placement = "placed on opposite hand"
-
-[LILI-PIPI]
-handshape = "F"
-orientation = "palm facing out"
 
 [LILI-SUPA]
 handshape = "平B"
-orientation = "movement downward"
 
 [LILI-SUPA-2]
 handshape = "平B"
-orientation = "movement downward"
-
-[LILI-TU]
-handshape = "2"
-orientation = "movement downward"
-
-[LILI-TU-2]
-handshape = "2"
-orientation = "movement downward"
-
-[LINJA-1]
-handshape = "F"
-movement = "movement sideways"
-
-[LINJA-2]
-handshape = "F"
-movement = "movement sideways"
 
 [LIPU]
 handshape = "平B"
-placement = "placed on opposite hand"
-
-[LOJE]
-handshape = "F"
-orientation = "palm facing sideways"
-placement = "placed on mouth"
-
-[LON-IJO]
-handshape = "1"
-movement = "fingers flick down"
-
-[LON-LA]
-handshape = "L"
-movement = "fingers flick down"
-
-[LUKA]
-handshape = "5"
-orientation = "palm facing out"
-
-[LUKIN-E]
-handshape = "V"
-orientation = """
-fingers pointing out,
-fingers pointing in,
-fingers pointing sideways"""
-
-[LUKIN-ISIPIN]
-handshape = "1"
-placement = "placed on eye"
-
-[LUKIN-OKO]
-handshape = "V"
-placement = "placed on eye"
 
 [LUKIN-SIKE]
-handshape = "V"
 movement = "向上嘅圓圈運動"
-
-[LUPA]
-handshape = "O"
-orientation = "palm facing sideways"
 
 [MA]
 handshape = "平B"
-movement = "horizontal circle movement"
-
-[MAMA-INSA]
-handshape = "V"
-placement = "placed on chest/stomach"
-
-[MAMA-JO-KILI]
-handshape = "V, BentB"
-movement = "hand shaking/wiggling"
-placement = "placed on opposite hand"
-
-[MANI-1]
-handshape = "1"
-placement = "placed beside head"
-
-[MANI-2]
-handshape = "1"
-placement = "placed beside head"
-
-[MELI]
-handshape = "L"
-placement = "placed on mouth/chin"
-
-[MESO]
-handshape = "5"
-orientation = "palm facing down"
-
-[MI]
-handshape = "1"
-placement = "placed on chest/stomach"
-
-[MIJE]
-handshape = "L"
-placement = "placed on eye"
 
 [MISIKEKE-1]
 handshape = "開放A"
-movement = "horizontal circle movement"
 
 [MISIKEKE-2]
 handshape = "開放A"
-movement = "horizontal circle movement"
-
-[MOKU]
-handshape = "O"
-placement = "placed on mouth/chin"
 
 [MOLI]
 handshape = "平B"
-movement = "movement sideways"
-orientation = "palm facing down"
-placement = "placed on neck"
 
 [MONSI]
 handshape = "平B"
-orientation = "palm facing in"
-
-[MONSUTA-1]
-handshape = "5"
-movement = "movement inward"
-orientation = "palm facing down"
-
-[MONSUTA-2]
-handshape = "5"
-movement = "movement inward"
-orientation = "palm facing down"
 
 [MU-UTA]
 handshape = "彎咗B"
-placement = "placed on mouth/chin"
-
-[MUN]
-handshape = "O"
-placement = "placed beside head"
-
-[MUSI]
-handshape = "5"
-orientation = "palm facing sideways"
-
-[MUTE]
-handshape = "5"
-movement = "movement sideways"
-
-[NANPA]
-handshape = "5"
-placement = "placed on eye"
 
 [NASA]
-handshape = "1"
 movement = "向上嘅圓圈運動"
 
 [NASIN]
 handshape = "平B"
-movement = "movement outward"
 
 [NENA]
 handshape = "彎咗B"
-orientation = "palm facing down"
-
-[NI]
-handshape = "1"
-orientation = "finger pointing down"
 
 [NIMI]
 handshape = "平B"
-placement = "placed on eye"
-
-[NOKA]
-handshape = "V"
-orientation = "fingers pointing down"
 
 [O]
 handshape = "平B"
-movement = "fingers flick down"
-
-[OLIN]
-handshape = "5"
-placement = "placed on chest/stomach"
-
-[ONA]
-handshape = "1"
-orientation = "finger pointing sideways"
 
 [OPEN-1]
 handshape = "平B"
-movement = "palm flip up"
 
 [OPEN-2]
 handshape = "平B"
-movement = "palm flip up"
-
-[PAKALA]
-handshape = "5"
-movement = "palm flip down"
 
 [PALI-KON]
 handshape = "開放A"
-movement = "hand shaking/wiggling"
 
 [PALI-LUKA]
 handshape = "開放A"
-movement = "hand shaking/wiggling"
-placement = "placed on opposite hand"
 
 [PALI-NENA]
 handshape = "開放A"
-movement = "hand shaking/wiggling"
-placement = "placed on shoulder"
-
-[PALISA-1]
-handshape = "O"
-movement = "movement sideways"
-
-[PALISA-2]
-handshape = "O"
-movement = "movement sideways"
-
-[PAN]
-handshape = "5"
-placement = "placed on mouth/chin"
 
 [PANA-LANPAN]
 handshape = "彎咗B"
-movement = """
-movement outward,
-movement inward,
-movement sideways"""
-
-[PI]
-handshape = "F"
-movement = "fingers flick up"
-
-[PILIN]
-handshape = "F"
-placement = "placed on chest/stomach"
-
-[PIMEJA]
-handshape = "F"
-placement = "placed on shoulder"
 
 [PINI-1]
 handshape = "平B"
-movement = "palm flip down"
 
 [PINI-2]
 handshape = "平B"
-movement = "palm flip down"
-
-[PIPI]
-handshape = "F"
-movement = "hand shaking/wiggling"
-
-[POKA]
-handshape = "L"
-movement = "fingers pointing sideways"
-
-[POKI]
-handshape = "O"
-movement = "palm facing sideways"
 
 [PONA]
 handshape = "開放A"
-movement = "palm facing in"
 
 [SAMA-KIWEN]
 handshape = "開放A"
-movement = "palm flip down"
 
 [SAMA-KIWEN-2]
 handshape = "開放A"
-movement = "palm flip down"
-
-[SAMA-WAN]
-handshape = "1"
-movement = "palm flip down"
-
-[SAMA-WAN-2]
-handshape = "1"
-movement = "palm flip down"
-
-[SELI-1]
-handshape = "5"
-placement = "placed on shoulder"
-
-[SELI-2]
-handshape = "5"
-placement = "placed on shoulder"
-
-[SELO]
-handshape = "O"
-movement = "placed on opposite hand"
 
 [SEME-SUPA-1]
 handshape = "平B"
-orientation = "palm facing up"
 
 [SEME-SUPA-2]
 handshape = "平B"
-orientation = "palm facing up"
-
-[SEME-WAN-TAWA]
-handshape = "1"
-movement = "hand shaking/wiggling"
-
-[SEWI-LON]
-handshape = "L"
-orientation = "finger pointing up"
 
 [SEWI-TAWA]
 handshape = "彎咗B"
-movement = "movement downward"
 
 [SIJELO-AWEN]
 handshape = "平B"
-placement = "placed on chest/stomach"
 
 [SIJELO-AWEN-2]
 handshape = "平B"
-placement = "placed on chest/stomach"
 
 [SIJELO-TAWA]
 handshape = "平B"
-movement = "movement downward"
-placement = "placed on chest/stomach"
 
 [SIKE]
-handshape = "O"
 movement = "向上嘅圓圈運動"
 
 [SIN-JO-MONSI]
 handshape = "平B"
-movement = "movement upward"
-orientation = "palm facing in"
-placement = "placed on opposite hand"
 
 [SIN-JO-SINPIN]
 handshape = "平B"
-movement = "movement upward"
-orientation = "palm facing out"
-placement = "placed on opposite hand"
 
 [SIN-SUPA-MONSI]
 handshape = "平B"
-movement = "movement upward"
-orientation = "palm facing in"
-placement = "placed on opposite hand"
 
 [SIN-SUPA-SINPIN]
 handshape = "平B"
-movement = "movement upward"
-orientation = "palm facing out"
-placement = "placed on opposite hand"
-
-[SINA]
-handshape = "1"
-orientation = "finger pointing out"
 
 [SINPIN]
 handshape = "平B"
-orientation = "palm facing out"
-
-[SITELEN]
-handshape = "F"
-movement = "horizontal circle"
-
-[SOKO]
-handshape = "1"
-orientation = "finger pointing up"
-placement = "below other hand"
-
-[SONA-ISIPIN]
-handshape = "1"
-orientation = "finger pointing up"
-placement = "placed beside head"
 
 [SONA-JO]
 handshape = "彎咗B"
-placement = "placed beside head"
-
-[SOWELI]
-handshape = "V"
-orientation = "fingers pointing up"
 
 [SULI-SUPA]
 handshape = "平B"
-movement = "movement upward"
 
 [SULI-SUPA-2]
 handshape = "平B"
-movement = "movement upward"
-
-[SULI-TU]
-handshape = "V"
-movement = "movement upward"
-
-[SULI-TU-2]
-handshape = "V"
-movement = "movement upward"
-
-[SUNO]
-handshape = "5"
-placement = "placed beside head"
 
 [SUPA]
 handshape = "平B"
-movement = "movement sideways"
-orientation = "palm facing down"
-
-[SUWI]
-handshape = "V"
-placement = "placed on mouth/chin"
-
-[TAN]
-handshape = "5"
-movement = "palm flip down"
-
-[TASO]
-handshape = "1"
-movement = "fingers flick up"
-
-[TAWA-KAMA]
-handshape = "L"
-movement = """
-movement outward,
-movement inward,
-movement sideways"""
-
-[TELO]
-handshape = "5"
-movement = "movement outward"
-
-[TENPO-LUKA-MONSI]
-handshape = "V"
-placement = "placed on opposite hand"
-
-[TENPO-LUKA-SINPIN]
-handshape = "V"
-placement = "placed on opposite hand"
-
-[TENPO-PALISA-LAWA]
-handshape = "V"
-placement = "placed on neck"
 
 [TOKI-1]
 handshape = "平B"
@@ -717,65 +226,12 @@ movement = "向上嘅圓圈運動"
 
 [TOMO]
 handshape = "彎咗B"
-orientation = "palm facing sideways"
-
-[TONSI]
-handshape = "L"
-placement = "placed beside head"
-
-[TU]
-handshape = "V"
-orientation = "palm facing in"
-
-[UNPA]
-handshape = "V"
-movement = "fingers flick down"
-orientation = "finger pointing up"
-
-[UTA]
-handshape = "1"
-placement = "placed on mouth/chin"
 
 [UTALA]
 handshape = "開放A"
-movement = """
-movement outward,
-movement inward,
-movement sideways"""
-
-[WALO]
-handshape = "F"
-placement = "placed on eye"
-
-[WAN]
-handshape = "1"
-orientation = "palm facing in"
-
-[WASO-1]
-handshape = "5"
-movement = "fingers flick down"
-
-[WASO-2]
-handshape = "5"
-movement = "fingers flick down"
 
 [WAWA]
 handshape = "開放A"
-movement = "hand shaking/wiggling"
-placement = "placed on chest/stomach"
 
 [WEKA]
 handshape = "平B"
-movement = "fingers flick up"
-
-[WILE-LUKA-OPEN]
-handshape = "5"
-movement = "movement inward"
-
-[WILE-LUPA]
-handshape = "O"
-placement = "placed on chest/stomach"
-
-[WILE-OPEN-2]
-handshape = "5"
-movement = "movement inward"

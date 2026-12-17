@@ -1,5 +1,4 @@
 [AKESI]
-handshape = "V"
 orientation = "vingers wijzen naar buiten"
 placement = "op mond/kin"
 
@@ -8,114 +7,88 @@ handshape = "PlatteB"
 placement = "schouder"
 
 [ALASA-1]
-handshape = "1"
 movement = "beweging naar buiten"
 
 [ALASA-2]
-handshape = "1"
 movement = "beweging naar buiten"
 
 [ALE-1]
-handshape = "5"
 movement = "verticale cirkel beweging"
 
 [ALE-2]
-handshape = "5"
 movement = "verticale cirkel beweging"
 
 [ANPA-LON]
-handshape = "L"
 orientation = "vinger naar beneden wijzen"
 
 [ANPA-TAWA]
-handshape = "BentB"
 movement = "beweging omlaag"
 
 [ANTE-KIWEN]
-handshape = "OpenA"
 movement = "palm omhoog draaien"
 
 [ANTE-KIWEN-2]
-handshape = "OpenA"
 movement = "palm omhoog draaien"
 
 [ANTE-WAN]
-handshape = "1"
 movement = "palm omhoog draaien"
 
 [ANTE-WAN-2]
-handshape = "1"
 movement = "palm omhoog draaien"
 
 [ANU]
-handshape = "L"
 movement = "palm omhoog draaien"
 
 [AWEN-AWEN]
-handshape = "BentB"
 orientation = "palm naar binnen geplaatst"
 placement = "geplaatst op schouder"
 
 [AWEN-TAWA]
-handshape = "BentB"
-orientation = "palm naar binnen geplaatst"
 movement = "beweging naar binnen"
+orientation = "palm naar binnen geplaatst"
 
 [EN-KIN-KAN]
-handshape = "L"
 movement = "palm omlaag draaien"
 
 [ESUN-1]
-handshape = "BentB"
 movement = "horizontale cirkel beweging"
 orientation = "palm wijst omhoog"
 
 [ESUN-2]
-handshape = "BentB"
 movement = "horizontale cirkel beweging"
 orientation = "palm wijst omhoog"
 
 [IJO-LUKA]
-handshape = "1"
 placement = "geplaatst op tegenovergestelde hand"
 
 [IJO-NENA]
-handshape = "1"
 placement = "geplaatst op schouder"
 
 [IKE]
-handshape = "OpenA"
 orientation = "palm naar buiten"
 
 [ILO]
-handshape = "L"
 placement = "geplaatst op tegenovergestelde hand"
 
 [INSA]
-handshape = "L"
 placement = "geplaatst op borst/maag"
 
 [JAKI]
-handshape = "OpenA"
 orientation = "palm naar buiten"
 placement = "geplaatst op de ogen"
 
 [JAN-LA]
-handshape = "L"
 movement = "beweging omlaag"
 orientation = "palm wijst omlaag"
 
 [JAN-WAN]
-handshape = "V"
 movement = "beweging omlaag"
 orientation = "vinger naar boven wijzen"
 
 [JELO]
-handshape = "F"
 movement = "naast hoofd geplaatst"
 
 [JO]
-handshape = "BentB"
 orientation = "palm wijst omhoog"
 
 [KALA]
@@ -124,90 +97,69 @@ movement = "hand schudden/trillen"
 orientation = "palm wijst zijwaarts"
 
 [KALAMA-KUTE]
-handshape = "5"
 orientation = "palm wijst omlaag"
 placement = "naast hoofd geplaatst"
 
 [KALAMA-MU]
-handshape = "5"
 orientation = "palm wijst omlaag"
 placement = "geplaatst op de mond"
 
 [KASI]
-handshape = "5"
 orientation = "palm wijst naar binnen"
 
 [KEN-1]
-handshape = "OpenA"
 movement = "beweging omlaag"
 
 [KEN-2]
-handshape = "OpenA"
 movement = "beweging omlaag"
 
 [KEPEKEN]
-handshape = "OpenA"
 movement = "verticale cirkelvormige beweging"
 
 [KIJETESANTAKALU-1]
-handshape = "V"
 placement = "geplaatst op de ogen"
 
 [KIJETESANTAKALU-2]
-handshape = "V"
 placement = "geplaatst op de ogen"
 
 [KIKI]
-handshape = "F"
 movement = "beweging naar boven"
 orientation = "palm wijst omhoog"
 
 [KILI]
-handshape = "OpenA"
 placement = "geplaatst op mond/kin"
 
 [KIPISI]
-handshape = "V"
 movement = "beweging omlaag"
 
 [KIWEN]
-handshape = "OpenA"
 orientation = "palm wijst omlaag"
 
 [KO-1]
-handshape = "BentB"
 movement = "verticale cirkelvormige beweging"
 
 [KO-2]
-handshape = "BentB"
 movement = "verticale cirkelvormige beweging"
 
 [KON]
-handshape = "5"
 movement = "hand schudden/trillen"
 
 [KULE]
-handshape = "F"
 movement = "verticale cirkelvormige beweging"
 
 [KULUPU-JAN]
-handshape = "1"
 movement = "horizontale cirkel beweging"
 
 [KULUPU-MUTE]
-handshape = "5"
 movement = "horizontale cirkel beweging"
 
 [KULUPU-MUTE-2]
-handshape = "5"
 movement = "horizontale cirkel beweging"
 
 [KUTE]
-handshape = "1"
 placement = "naast hoofd geplaatst"
 
 [LA]
-handshape = "L"
 movement = "vingers springen omhoog"
 
 [LAPE]
@@ -215,43 +167,22 @@ handshape = "PlatteB"
 movement = "naast hoofd geplaatst"
 
 [LASO]
-handshape = "F"
 placement = "geplaatst op tegenovergestelde hand"
 
 [LAWA]
-handshape = "OpenA"
 placement = "naast hoofd geplaatst"
 
 [LEKO]
-handshape = "BentB"
 orientation = "de palmen richten zich naar de zijkant"
 
-[LEN-INSA]
-handshape = "BentB"
-
-[LEN-INSA-2]
-handshape = "BentB"
-
-[LEN-INSA-TAWA]
-handshape = "BentB"
-
-[LEN-POKA]
-handshape = "BentB"
-
-[LEN-POKA-TAWA]
-handshape = "BentB"
-
 [LEN-POKA-TAWA-2]
-handshape = "BentB"
 movement = "beweging omlaag"
 placement = "geplaatst op schouder"
 
 [LETE]
-handshape = "F"
 placement = "geplaatst op tegenovergestelde hand"
 
 [LILI-PIPI]
-handshape = "F"
 orientation = "de palm wijst naar buiten"
 
 [LILI-SUPA]
@@ -263,19 +194,15 @@ handshape = "PlatteB"
 orientation = "beweging omlaag"
 
 [LILI-TU]
-handshape = "2"
 orientation = "beweging omlaag"
 
 [LILI-TU-2]
-handshape = "2"
 orientation = "beweging omlaag"
 
 [LINJA-1]
-handshape = "F"
 movement = "zijdelingse beweging"
 
 [LINJA-2]
-handshape = "F"
 movement = "zijdelingse beweging"
 
 [LIPU]
@@ -283,43 +210,31 @@ handshape = "PlatteB"
 placement = "geplaatst op tegenovergestelde hand"
 
 [LOJE]
-handshape = "F"
 orientation = "palm wijst zijwaarts"
 placement = "geplaatst op de mond"
 
 [LON-IJO]
-handshape = "1"
 movement = "vingers die naar beneden knippen"
 
 [LON-LA]
-handshape = "L"
 movement = "vingers die naar beneden knippen"
 
 [LUKA]
-handshape = "5"
 orientation = "de palm wijst naar buiten"
 
 [LUKIN-E]
-handshape = "V"
-orientation = """
-vingers die naar buiten wijzen,
-vingers die naar binnen wijzen,
-vingers die zijwaarts wijzen"""
+orientation = "vingers die naar buiten wijzen,\nvingers die naar binnen wijzen,\nvingers die zijwaarts wijzen"
 
 [LUKIN-ISIPIN]
-handshape = "1"
 placement = "op een oog geplaatst"
 
 [LUKIN-OKO]
-handshape = "V"
 placement = "op een oog geplaatst"
 
 [LUKIN-SIKE]
-handshape = "V"
 movement = "verticale cirkelvormige beweging"
 
 [LUPA]
-handshape = "O"
 orientation = "palm wijst zijwaarts"
 
 [MA]
@@ -327,48 +242,37 @@ handshape = "PlatteB"
 movement = "horizontale cirkel beweging"
 
 [MAMA-INSA]
-handshape = "V"
 placement = "geplaatst op borst/maag"
 
 [MAMA-JO-KILI]
-handshape = "V, BentB"
 movement = "hand schudden/trillen"
 placement = "geplaatst op tegenovergestelde hand"
 
 [MANI-1]
-handshape = "1"
 placement = "naast hoofd geplaatst"
 
 [MANI-2]
-handshape = "1"
 placement = "naast hoofd geplaatst"
 
 [MELI]
-handshape = "L"
 placement = "geplaatst op mond/kin"
 
 [MESO]
-handshape = "5"
 orientation = "palm wijst omlaag"
 
 [MI]
-handshape = "1"
 placement = "geplaatst op borst/maag"
 
 [MIJE]
-handshape = "L"
 placement = "op een oog geplaatst"
 
 [MISIKEKE-1]
-handshape = "OpenA"
 movement = "horizontale cirkel beweging"
 
 [MISIKEKE-2]
-handshape = "OpenA"
 movement = "horizontale cirkel beweging"
 
 [MOKU]
-handshape = "O"
 placement = "geplaatst op mond/kin"
 
 [MOLI]
@@ -382,37 +286,29 @@ handshape = "PlatteB"
 orientation = "palm wijst naar binnen"
 
 [MONSUTA-1]
-handshape = "5"
 movement = "beweging naar binnen"
 orientation = "palm wijst omlaag"
 
 [MONSUTA-2]
-handshape = "5"
 movement = "beweging naar binnen"
 orientation = "palm wijst omlaag"
 
 [MU-UTA]
-handshape = "BentB"
 placement = "geplaatst op mond/kin"
 
 [MUN]
-handshape = "O"
 placement = "naast hoofd geplaatst"
 
 [MUSI]
-handshape = "5"
 orientation = "palm wijst zijwaarts"
 
 [MUTE]
-handshape = "5"
 movement = "zijdelingse beweging"
 
 [NANPA]
-handshape = "5"
 placement = "op een oog geplaatst"
 
 [NASA]
-handshape = "1"
 movement = "verticale cirkelvormige beweging"
 
 [NASIN]
@@ -420,11 +316,9 @@ handshape = "PlatteB"
 movement = "bewegingen naar buiten"
 
 [NENA]
-handshape = "BentB"
 orientation = "palm wijst omlaag"
 
 [NI]
-handshape = "1"
 orientation = "vinger naar beneden wijzen"
 
 [NIMI]
@@ -432,7 +326,6 @@ handshape = "PlatteB"
 placement = "op een oog geplaatst"
 
 [NOKA]
-handshape = "V"
 orientation = "vingers die naar beneden wijzen"
 
 [O]
@@ -440,11 +333,9 @@ handshape = "PlatteB"
 movement = "vingers die naar beneden knippen"
 
 [OLIN]
-handshape = "5"
 placement = "geplaatst op borst/maag"
 
 [ONA]
-handshape = "1"
 orientation = "vingers die zijwaarts wijzen"
 
 [OPEN-1]
@@ -456,52 +347,38 @@ handshape = "PlatteB"
 movement = "palm omhoog draaien"
 
 [PAKALA]
-handshape = "5"
 movement = "palm omlaag draaien"
 
 [PALI-KON]
-handshape = "OpenA"
 movement = "hand schudden/trillen"
 
 [PALI-LUKA]
-handshape = "OpenA"
 movement = "hand schudden/trillen"
 placement = "geplaatst op tegenovergestelde hand"
 
 [PALI-NENA]
-handshape = "OpenA"
 movement = "hand schudden/trillen"
 placement = "geplaatst op schouder"
 
 [PALISA-1]
-handshape = "O"
 movement = "zijdelingse beweging"
 
 [PALISA-2]
-handshape = "O"
 movement = "zijdelingse beweging"
 
 [PAN]
-handshape = "5"
 placement = "geplaatst op mond/kin"
 
 [PANA-LANPAN]
-handshape = "BentB"
-movement = """
-beweging naar buiten,
-beweging naar binnen,
-zijdelingse beweging"""
+movement = "beweging naar buiten,\nbeweging naar binnen,\nzijdelingse beweging"
 
 [PI]
-handshape = "F"
 movement = "vingers springen omhoog"
 
 [PILIN]
-handshape = "F"
 placement = "geplaatst op borst/maag"
 
 [PIMEJA]
-handshape = "F"
 placement = "geplaatst op schouder"
 
 [PINI-1]
@@ -513,47 +390,36 @@ handshape = "PlatteB"
 movement = "palm omlaag draaien"
 
 [PIPI]
-handshape = "F"
 movement = "hand schudden/trillen"
 
 [POKA]
-handshape = "L"
 movement = "vingers die zijdelings wijzen"
 
 [POKI]
-handshape = "O"
 movement = "palm wijst zijwaarts"
 
 [PONA]
-handshape = "OpenA"
 movement = "palm wijst naar binnen"
 
 [SAMA-KIWEN]
-handshape = "OpenA"
 movement = "palm omlaag draaien"
 
 [SAMA-KIWEN-2]
-handshape = "OpenA"
 movement = "palm omlaag draaien"
 
 [SAMA-WAN]
-handshape = "1"
 movement = "palm omlaag draaien"
 
 [SAMA-WAN-2]
-handshape = "1"
 movement = "palm omlaag draaien"
 
 [SELI-1]
-handshape = "5"
 placement = "geplaatst op schouder"
 
 [SELI-2]
-handshape = "5"
 placement = "geplaatst op schouder"
 
 [SELO]
-handshape = "O"
 movement = "geplaatst op tegenovergestelde hand"
 
 [SEME-SUPA-1]
@@ -565,15 +431,12 @@ handshape = "PlatteB"
 orientation = "palm wijst omhoog"
 
 [SEME-WAN-TAWA]
-handshape = "1"
 movement = "hand schudden/trillen"
 
 [SEWI-LON]
-handshape = "L"
 orientation = "vinger die naar boven wijst"
 
 [SEWI-TAWA]
-handshape = "BentB"
 movement = "beweging omlaag"
 
 [SIJELO-AWEN]
@@ -590,7 +453,6 @@ movement = "beweging omlaag"
 placement = "geplaatst op borst/maag"
 
 [SIKE]
-handshape = "O"
 movement = "verticale cirkelvormige beweging"
 
 [SIN-JO-MONSI]
@@ -618,7 +480,6 @@ orientation = "de palm wijst naar buiten"
 placement = "geplaatst op tegenovergestelde hand"
 
 [SINA]
-handshape = "1"
 orientation = "vinger die naar buiten wijst"
 
 [SINPIN]
@@ -626,25 +487,20 @@ handshape = "PlatteB"
 orientation = "de palm wijst naar buiten"
 
 [SITELEN]
-handshape = "F"
 movement = "horizontale cirkel"
 
 [SOKO]
-handshape = "1"
 orientation = "vinger die naar boven wijst"
 placement = "onder het andere hand"
 
 [SONA-ISIPIN]
-handshape = "1"
 orientation = "vinger die naar boven wijst"
 placement = "naast hoofd geplaatst"
 
 [SONA-JO]
-handshape = "BentB"
 placement = "naast hoofd geplaatst"
 
 [SOWELI]
-handshape = "V"
 orientation = "vinger naar boven wijzen"
 
 [SULI-SUPA]
@@ -656,15 +512,12 @@ handshape = "PlatteB"
 movement = "beweging naar boven"
 
 [SULI-TU]
-handshape = "V"
 movement = "beweging naar boven"
 
 [SULI-TU-2]
-handshape = "V"
 movement = "beweging naar boven"
 
 [SUNO]
-handshape = "5"
 placement = "naast hoofd geplaatst"
 
 [SUPA]
@@ -673,38 +526,27 @@ movement = "zijdelingse beweging"
 orientation = "palm wijst omlaag"
 
 [SUWI]
-handshape = "V"
 placement = "geplaatst op mond/kin"
 
 [TAN]
-handshape = "5"
 movement = "palm omlaag draaien"
 
 [TASO]
-handshape = "1"
 movement = "vingers springen omhoog"
 
 [TAWA-KAMA]
-handshape = "L"
-movement = """
-beweging naar buiten,
-beweging naar binnen,
-zijdelingse beweging"""
+movement = "beweging naar buiten,\nbeweging naar binnen,\nzijdelingse beweging"
 
 [TELO]
-handshape = "5"
 movement = "bewegingen naar buiten"
 
 [TENPO-LUKA-MONSI]
-handshape = "V"
 placement = "geplaatst op tegenovergestelde hand"
 
 [TENPO-LUKA-SINPIN]
-handshape = "V"
 placement = "geplaatst op tegenovergestelde hand"
 
 [TENPO-PALISA-LAWA]
-handshape = "V"
 placement = "op een nek geplaatst"
 
 [TOKI-1]
@@ -716,51 +558,37 @@ handshape = "PlatteB"
 movement = "verticale cirkelvormige beweging"
 
 [TOMO]
-handshape = "BentB"
 orientation = "palm wijst zijwaarts"
 
 [TONSI]
-handshape = "L"
 placement = "naast hoofd geplaatst"
 
 [TU]
-handshape = "V"
 orientation = "palm wijst naar binnen"
 
 [UNPA]
-handshape = "V"
 movement = "vingers die naar beneden knippen"
 orientation = "vinger die naar boven wijst"
 
 [UTA]
-handshape = "1"
 placement = "geplaatst op mond/kin"
 
 [UTALA]
-handshape = "OpenA"
-movement = """
-beweging naar buiten,
-beweging naar binnen,
-zijdelingse beweging"""
+movement = "beweging naar buiten,\nbeweging naar binnen,\nzijdelingse beweging"
 
 [WALO]
-handshape = "F"
 placement = "op een oog geplaatst"
 
 [WAN]
-handshape = "1"
 orientation = "palm wijst naar binnen"
 
 [WASO-1]
-handshape = "5"
 movement = "vingers die naar beneden knippen"
 
 [WASO-2]
-handshape = "5"
 movement = "vingers die naar beneden knippen"
 
 [WAWA]
-handshape = "OpenA"
 movement = "hand schudden/trillen"
 placement = "geplaatst op borst/maag"
 
@@ -769,13 +597,10 @@ handshape = "PlatteB"
 movement = "vingers springen omhoog"
 
 [WILE-LUKA-OPEN]
-handshape = "5"
 movement = "beweging naar binnen"
 
 [WILE-LUPA]
-handshape = "O"
 placement = "geplaatst op borst/maag"
 
 [WILE-OPEN-2]
-handshape = "5"
 movement = "beweging naar binnen"

@@ -12,6 +12,8 @@ LANG_DIR = Path("languages/metadata")
 # needs to be added
 SOURCE_LANG: Final[str] = "en"
 
+LIST_FIELDS: Final[set[str]] = {"names"}
+
 Packager = Callable[[str, str, str], None]
 
 
@@ -33,6 +35,10 @@ class DataToPackage(TypedDict):
     source: NotRequired[str]
     refs: NotRequired[list[Refs]]
 
+    translation_fields: NotRequired[list[str]]
+    nocodb_table: NotRequired[str]
+    nocodb_sandbox_table: NotRequired[str]
+
 
 DATA: dict[str, DataToPackage] = {
     "words": {
@@ -42,6 +48,9 @@ DATA: dict[str, DataToPackage] = {
         "type": "data",
         "schema": "word.json",
         "translations": "words_locale",
+        "translation_fields": ["definition", "etymology", "commentary"],
+        "nocodb_table": "words",
+        "nocodb_sandbox_table": "sandbox_words",
         "refs": [
             {"key": "parent_id", "to": ["words"], "required": False, "nonempty": True},
             {"key": "see_also", "to": ["words"], "required": True, "nonempty": False},
@@ -62,6 +71,9 @@ DATA: dict[str, DataToPackage] = {
         "type": "data",
         "schema": "glyph.json",
         "translations": "glyphs_locale",
+        "translation_fields": ["names", "etymology", "commentary"],
+        "nocodb_table": "glyphs",
+        "nocodb_sandbox_table": "sandbox_glyphs",
         "refs": [
             {"key": "word_id", "to": ["words"], "required": True, "nonempty": True},
             {"key": "parent_id", "to": ["glyphs"], "required": False, "nonempty": True},
@@ -74,6 +86,14 @@ DATA: dict[str, DataToPackage] = {
         "type": "data",
         "schema": "sign.json",
         "translations": "lp_signs_locale",
+        "translation_fields": [
+            "icons",
+            "parameters.handshape",
+            "parameters.movement",
+            "parameters.placement",
+            "parameters.orientation",
+        ],
+        "nocodb_table": "signs",
         "refs": [],
     },
     "lp_fingerspelling": {
@@ -82,6 +102,13 @@ DATA: dict[str, DataToPackage] = {
         "type": "data",
         "schema": "fingerspelling.json",
         "translations": "lp_fingerspelling_locale",
+        "translation_fields": [
+            "parameters.handshape",
+            "parameters.movement",
+            "parameters.placement",
+            "parameters.orientation",
+        ],
+        "nocodb_table": "fingerspellings",
         "refs": [],
     },
     "fonts": {

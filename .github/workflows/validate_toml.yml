@@ -32,51 +32,9 @@ jobs:
           cancel_others: true
           concurrent_skipping: "outdated_runs"
 
-  upsync:
-    needs: skip_check
-    if: needs.skip_check.outputs.should_skip != 'true'
-    runs-on: ubuntu-latest
-    name: Sync translation files with English keys
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7
-        with:
-          repository: ${{ github.event.pull_request.head.repo.full_name }}
-          ref: ${{ github.event.pull_request.head.ref }}
-
-      - uses: dorny/paths-filter@v4
-        id: changes
-        with:
-          filters: |
-            data:
-              - '**/metadata/**.toml'
-              - '**/translations/**.toml'
-
-      - name: Setup Python
-        if: contains(steps.changes.outputs.changes, 'data')
-        uses: actions/setup-python@v7
-        with:
-          python-version: 3.14.8
-
-      - name: Install dependencies
-        if: contains(steps.changes.outputs.changes, 'data')
-        run: pip install tomlkit
-
-      - name: Sync English keys to translation files
-        if: contains(steps.changes.outputs.changes, 'data')
-        run: python .github/workflows/upsync_translations.py
-
-      - name: Commit packaged files
-        uses: EndBug/add-and-commit@v11
-        if: contains(steps.changes.outputs.changes, 'data') && !github.event.pull_request.head.repo.fork
-        with:
-          message: Synced translation files for ${{ github.sha }}
-          pull: --commit
-
   validate:
     needs:
       - skip_check
-      - upsync
     if: needs.skip_check.outputs.should_skip != 'true'
     runs-on: ubuntu-latest
     name: Generate schemas, validate and package TOMLs

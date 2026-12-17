@@ -1,34 +1,26 @@
 [A-1]
-handshape = "OpenA"
 orientation = "palm naar buiten"
 
 [A-2]
-handshape = "1 + 5"
 placement = "raak de duim aan"
 
 [E-1]
-handshape = "BentB"
 orientation = "palm naar buiten"
 
 [E-2]
-handshape = "1 + 5"
 placement = "raak je wijsvinger aan"
 
 [I-1]
-handshape = "1"
 orientation = "palm naar buiten"
 
 [I-2]
-handshape = "1 + 5"
 placement = "raak je middelvinger aan"
 
 [J-1]
-handshape = "1"
 movement = "vingers draaien naar binnen"
 orientation = "palm naar buiten"
 
 [J-2]
-handshape = "1 + 5"
 movement = "teken een J-vorm op je hand"
 placement = "raak je handpalm aan"
 
@@ -38,15 +30,12 @@ orientation = "handpalm naar beneden + handpalm naar beneden"
 placement = "raak de onderkant van je duim aan"
 
 [K-1]
-handshape = "2"
 orientation = "palm naar binnen"
 
 [K-2]
-handshape = "9 + 1"
 placement = "raak de onderkant van de vinger aan"
 
 [L-1]
-handshape = "L"
 orientation = "palm naar buiten"
 
 [L-2]
@@ -55,7 +44,6 @@ orientation = "handpalm naar bioven + handpalm naar beneden"
 placement = "raak je handpalm aan"
 
 [M-1]
-handshape = "BentB"
 orientation = "palm naar beneden"
 
 [M-2]
@@ -64,7 +52,6 @@ orientation = "handpalm naar bioven + handpalm naar beneden"
 placement = "raak je handpalm aan"
 
 [N-1]
-handshape = "2"
 orientation = "palm naar beneden"
 
 [N-2]
@@ -73,11 +60,9 @@ orientation = "handpalm naar bioven + handpalm naar beneden"
 placement = "raak je handpalm aan"
 
 [O-1]
-handshape = "O"
 orientation = "palm naar buiten"
 
 [O-2]
-handshape = "1 + 5"
 placement = "raak je ringvinger aan"
 
 [P-1]
@@ -85,11 +70,9 @@ handshape = "PlatteB"
 orientation = "palm naar buiten"
 
 [P-2]
-handshape = "9 + 1"
 placement = "raak de top van de vinger aan"
 
 [S-1]
-handshape = "5"
 orientation = "palm naar buiten"
 
 [S-2]
@@ -98,7 +81,6 @@ orientation = "handpalm naar beneden + handpalm zijwaarts"
 placement = "raak je handpalm aan"
 
 [T-1]
-handshape = "L"
 orientation = "palm naar beneden"
 
 [T-2]
@@ -106,20 +88,16 @@ handshape = "1 + PlatteB"
 placement = "raak de rand van de hand aan"
 
 [U-1]
-handshape = "2"
 orientation = "palm naar buiten"
 
 [U-2]
-handshape = "1 + 5"
 placement = "raak je pink aan"
 
 [W-1]
-handshape = "2"
 movement = "verticale cirkelvormige beweging"
 orientation = "palm naar buiten"
 
 [W-2]
-handshape = "5 + 5"
 placement = "ingeweven vingers"
 
 [W-2-ANTE]
