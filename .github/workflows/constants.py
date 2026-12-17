@@ -37,7 +37,6 @@ class DataToPackage(TypedDict):
 
     translation_fields: NotRequired[list[str]]
     nocodb_table: NotRequired[str]
-    nocodb_sandbox_table: NotRequired[str]
 
 
 DATA: dict[str, DataToPackage] = {
@@ -50,7 +49,6 @@ DATA: dict[str, DataToPackage] = {
         "translations": "words_locale",
         "translation_fields": ["definition", "etymology", "commentary"],
         "nocodb_table": "words",
-        "nocodb_sandbox_table": "sandbox_words",
         "refs": [
             {"key": "parent_id", "to": ["words"], "required": False, "nonempty": True},
             {"key": "see_also", "to": ["words"], "required": True, "nonempty": False},
@@ -73,7 +71,6 @@ DATA: dict[str, DataToPackage] = {
         "translations": "glyphs_locale",
         "translation_fields": ["names", "etymology", "commentary"],
         "nocodb_table": "glyphs",
-        "nocodb_sandbox_table": "sandbox_glyphs",
         "refs": [
             {"key": "word_id", "to": ["words"], "required": True, "nonempty": True},
             {"key": "parent_id", "to": ["glyphs"], "required": False, "nonempty": True},

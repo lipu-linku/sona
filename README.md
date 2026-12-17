@@ -40,8 +40,11 @@ cd api && pnpm run generate && cd .. && pnpm dlx @taplo/cli check && python ./.g
 
 and separately there is
 
-- in `./`, `python ./.github/workflows/nocodb_push.py` (add rows to NocoDB for new objects, move rows between the main and sandbox tables, remove rows of deleted objects; never changes text in NocoDB)
-- in `./`, `python ./.github/workflows/nocodb_pull.py` (write English and translations from NocoDB into the repo)
+- in `./`, `python ./.github/workflows/nocodb_push.py` (add rows to NocoDB for new objects, seeded with their English and translations, keep `usage_category` in line, remove rows of deleted objects; never changes text in NocoDB)
+- in `./`, `python ./.github/workflows/nocodb_pull.py` (write English and translations from NocoDB into the repo, and mark translations of changed English stale in NocoDB)
+- in `./`, `python ./.github/workflows/validate_english.py <base commit>` (fail if English of existing objects changed since the base commit)
+
+All text should be edited in NocoDB, including English text! A PR will fail if it tries to edit English text and isn't from a NocoDB pull.
 
 The NocoDB scripts need `NOCODB_URL`, `NOCODB_TOKEN` and `NOCODB_BASE_ID`.
 
@@ -145,7 +148,7 @@ If you are looking for the data from jasima, [see here](https://linku.la/jasima/
 
 Each object corresponds to a single metadata file. The metadata file contains data that does not require translation, like creation time, author, ku data, etc., **as well as** the English under the `[translations]` key.
 
-All text, English included, should be edited in NocoDB. English should only be written in git when a object is added. Otherwise, the text should be edited in NocoDB.
+All text, English included, should be edited in NocoDB. English should only be written in git when an object is added. Otherwise, the text should be edited in NocoDB.
 
 - `words/metadata/[id].toml`: Words
 - `glyphs/metadata/[id].toml`: sitelen pona glyphs
