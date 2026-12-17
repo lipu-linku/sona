@@ -85,7 +85,6 @@ movement = "movimento para baixo"
 orientation = "dedo apontando para cima"
 
 [JELO]
-handshape = "9"
 movement = "colocado ao lado da cabeça"
 
 [JO]
@@ -122,7 +121,6 @@ placement = "colocado nos olhos"
 placement = "colocado nos olhos"
 
 [KIKI]
-handshape = "9"
 movement = "movimento para cima"
 orientation = "palma voltada para cima"
 
@@ -145,7 +143,6 @@ movement = "movimento circular vertical"
 movement = "tremer/mexer da mão"
 
 [KULE]
-handshape = "9"
 movement = "movimento circular vertical"
 
 [KULUPU-JAN]
@@ -167,7 +164,6 @@ movement = "dedos para cima"
 movement = "colocado ao lado da cabeça"
 
 [LASO]
-handshape = "9"
 placement = "colocado na mão oposta"
 
 [LAWA]
@@ -181,11 +177,9 @@ movement = "movimento para baixo"
 placement = "colocado no ombro"
 
 [LETE]
-handshape = "9"
 placement = "colocado na mão oposta"
 
 [LILI-PIPI]
-handshape = "9"
 orientation = "palma voltada para fora"
 
 [LILI-SUPA]
@@ -201,18 +195,15 @@ orientation = "movimento para baixo"
 orientation = "movimento para baixo"
 
 [LINJA-1]
-handshape = "9"
 movement = "movimento para o lado"
 
 [LINJA-2]
-handshape = "9"
 movement = "movimento para o lado"
 
 [LIPU]
 placement = "colocado na mão oposta"
 
 [LOJE]
-handshape = "9"
 orientation = "palma virada de lado"
 placement = "colocado na boca"
 
@@ -368,15 +359,12 @@ placement = "colocado na boca/queixo"
 movement = "movimento para fora, movimento para dentro, movimento lateral"
 
 [PI]
-handshape = "9"
 movement = "dedos para cima"
 
 [PILIN]
-handshape = "9"
 placement = "colocado no peito/estômago"
 
 [PIMEJA]
-handshape = "9"
 placement = "colocado no ombro"
 
 [PINI-1]
@@ -386,7 +374,6 @@ movement = "virar a palma da mão para baixo"
 movement = "virar a palma da mão para baixo"
 
 [PIPI]
-handshape = "9"
 movement = "tremer/mexer da mão"
 
 [POKA]
@@ -474,7 +461,6 @@ orientation = "dedos apontando para fora"
 orientation = "palma voltada para fora"
 
 [SITELEN]
-handshape = "9"
 movement = "círculo horizontal"
 
 [SOKO]
@@ -560,7 +546,6 @@ placement = "colocado na boca/queixo"
 movement = "movimento para fora, movimento para dentro, movimento lateral"
 
 [WALO]
-handshape = "9"
 placement = "colocado no olho"
 
 [WAN]

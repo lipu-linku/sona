@@ -90,9 +90,6 @@ movement = "pohyb dolů"
 [KEN-2]
 movement = "pohyb dolů"
 
-[KEPEKEN]
-movement = "verticle circle movement"
-
 [KIJETESANTAKALU-1]
 placement = "na očích"
 
@@ -112,17 +109,8 @@ movement = "pohyb dolů"
 [KIWEN]
 orientation = "dlaň směřující dolů"
 
-[KO-1]
-movement = "verticle circle movement"
-
-[KO-2]
-movement = "verticle circle movement"
-
 [KON]
 movement = "třes/kroucení ruky"
-
-[KULE]
-movement = "verticle circle movement"
 
 [KULUPU-JAN]
 movement = "vodorovný krouživý pohyb"
@@ -204,9 +192,6 @@ placement = "na oku"
 [LUKIN-OKO]
 placement = "na oku"
 
-[LUKIN-SIKE]
-movement = "verticle circle movement"
-
 [LUPA]
 orientation = "dlaň směřující do strany"
 
@@ -277,9 +262,6 @@ movement = "pohyby do strany"
 
 [NANPA]
 placement = "na oku"
-
-[NASA]
-movement = "verticle circle movement"
 
 [NASIN]
 movement = "pohyb od sebe"
@@ -404,9 +386,6 @@ placement = "na hrudi/břiše"
 movement = "pohyb dolů"
 placement = "na hrudi/břiše"
 
-[SIKE]
-movement = "verticle circle movement"
-
 [SIN-JO-MONSI]
 movement = "pohyb nahoru"
 orientation = "dlaň směřující k sobě"
@@ -492,12 +471,6 @@ placement = "na protilehlé ruce"
 
 [TENPO-PALISA-LAWA]
 placement = "na krku"
-
-[TOKI-1]
-movement = "verticle circle movement"
-
-[TOKI-2]
-movement = "verticle circle movement"
 
 [TOMO]
 orientation = "dlaň směřující do strany"
