@@ -14,7 +14,7 @@ from tomlkit import TOMLDocument
 SCRIPT_DIR = os.path.dirname(os.path.realpath(__file__))
 sys.path.append(SCRIPT_DIR)
 
-from constants import DATA, LANG_DIR
+from constants import DATA, LANG_DIR, SOURCE_LANG, DataToPackage
 
 TOML_CACHE: dict[Path, TOMLDocument] = {}
 
@@ -54,10 +54,6 @@ def glob_to_regex(glob_pattern: str) -> re.Pattern[str]:
     return re.compile("^" + regex + "$")
 
 
-def substitute_params(template: str, params: dict[str, str]) -> str:
-    return template.format(**params)
-
-
 def find_files(glob_pattern: str) -> Iterator[Path]:
     glob_path = re.sub(r"{\w+}", "*", glob_pattern)
     return Path().glob(glob_path)
@@ -74,18 +70,6 @@ def cached_toml_read(file: Path, force: bool = False):
         data = tomlkit.parse(f.read())
     TOML_CACHE[file] = data
     return data
-
-
-def write_json(path: Path, data):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    raw_data = json.dumps(
-        data,
-        separators=(",", ":"),
-        ensure_ascii=False,
-        sort_keys=True,
-        allow_nan=False,
-    )
-    return path.write_text(raw_data)
 
 
 def write_toml(path: Path, data):
@@ -141,49 +125,6 @@ def get_path_values(input: str, path: str):
     return m.groupdict()
 
 
-def deep_merge(parent: dict, child: dict, overwrite_empty: bool = False):
-    """Merge the keys of a child dictionary into a parent dictionary.
-    Does not overwrite existing keys on the parent."""
-    for key in child:
-        if key not in parent:
-            parent[key] = child[key]
-            continue
-        if overwrite_empty and not parent[key]:
-            parent[key] = child[key]
-            continue
-        if isinstance(parent[key], dict) and isinstance(child[key], dict):
-            deep_merge(parent[key], child[key])
-
-
-def has_same_keys(d1: dict, d2: dict):
-    d1keys = set(d1.keys())
-    d2keys = set(d2.keys())
-
-    return d1keys == d2keys
-
-
-def remove_orphaned_keys(translation: dict, source: dict, path=""):
-    warnings = []
-    keys_to_remove = [key for key in translation if key not in source]
-
-    for key in keys_to_remove:
-        print(f"Key '{path + key}' in translation but not source; removing.")
-        del translation[key]
-
-    for key in list(translation.keys()):
-        if (
-            key in source
-            and isinstance(translation[key], dict)
-            and isinstance(source[key], dict)
-        ):
-            sub_warnings = remove_orphaned_keys(
-                translation[key], source[key], path + key + "."
-            )
-            warnings.extend(sub_warnings)
-
-    return warnings
-
-
 def fetch_data(input: str, output: str, log: bool = False) -> dict[str, dict]:
     key_param = get_unbound_param(input, output)
     data = defaultdict(lambda: defaultdict(defaultdict))
@@ -200,13 +141,6 @@ def fetch_data(input: str, output: str, log: bool = False) -> dict[str, dict]:
         data[label] = local_data
 
     return dict(data)
-
-
-def package_data(root: str, input: str, output: str):
-    data = fetch_data(input, output, log=True)
-    output_path = Path(root) / Path(output)
-    # no top level key, so just write the data
-    write_json(output_path, data)
 
 
 def fetch_locales(input: str, output: str, log: bool = False) -> dict[str, dict]:
@@ -232,13 +166,15 @@ def fetch_locales(input: str, output: str, log: bool = False) -> dict[str, dict]
     return dict(data)
 
 
-def package_locales(root: str, input: str, output: str):
-    data = fetch_locales(input, output, log=True)
-    param = get_bound_param(input, output)
-    for group, local_data in data.items():
-        output_path = Path(root) / substitute_params(output, {param: group})
-        write_json(output_path, local_data)
+def is_sandbox(obj) -> bool:
+    return obj.get("usage_category") == "sandbox"
+
+
+def get_field(translations: dict, field: str):
+    *parents, leaf = field.split(".")
+    for parent in parents:
+        translations = translations.get(parent) or {}
+    return translations.get(leaf)
 
 
 FETCH_MAP = {"data": fetch_data, "locales": fetch_locales}
-PACKAGE_MAP = {"data": package_data, "locales": package_locales}

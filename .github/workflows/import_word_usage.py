@@ -8,7 +8,6 @@ from pathlib import Path
 
 
 DEFAULT_METADATA_DIR = Path(__file__).resolve().parents[2] / "words/metadata"
-DEFAULT_SANDBOX_DIR = Path(__file__).resolve().parents[2] / "sandbox/words/metadata"
 
 
 def updated_usage(source: str, period: str, value: int) -> str:
@@ -41,7 +40,6 @@ def main() -> None:
     parser.add_argument("csv_file", type=Path)
     parser.add_argument("period", help="Survey date, for example 2026-09")
     parser.add_argument("--metadata-dir", type=Path, default=DEFAULT_METADATA_DIR)
-    parser.add_argument("--sandbox-dir", type=Path, default=DEFAULT_SANDBOX_DIR)
     parser.add_argument("--skip", action="append", default=[], help="Word to omit")
     args = parser.parse_args()
     if not re.fullmatch(r"\d{4}-\d{2}", args.period):
@@ -68,10 +66,8 @@ def main() -> None:
                 continue
             path = args.metadata_dir / f"{word}.toml"
             if not path.is_file():
-                path = args.sandbox_dir / f"{word}.toml"
-                if not path.is_file():
-                    missing.append(word)
-                    continue
+                missing.append(word)
+                continue
             source = path.read_text(encoding="utf-8")
             metadata = tomllib.loads(source)
             if metadata.get("id") != word:

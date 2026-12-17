@@ -21,5 +21,5 @@ mp4 = "https://raw.githubusercontent.com/lipu-linku/ijo/main/lukapona/mp4/pipi.m
 [translations]
 icons = "insect flying around"
 [translations.parameters]
-handshape = "9"
+handshape = "F"
 movement = "hand shaking/wiggling"

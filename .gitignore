@@ -3,3 +3,8 @@ node_modules
 .idea
 
 **/__pycache__/
+
+# macOS
+.DS_Store
+
+.packaged/

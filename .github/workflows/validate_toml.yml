@@ -6,12 +6,14 @@ on:
     paths:
       - "**.toml"
       - "api/src/lib/v2/**"
+      - "api/build/**"
 
   pull_request:
     branches-ignore: ["l10n_*"]
     paths:
       - "**.toml"
       - "api/src/lib/v2/**"
+      - "api/build/**"
 
   workflow_dispatch:
 
@@ -32,53 +34,9 @@ jobs:
           cancel_others: true
           concurrent_skipping: "outdated_runs"
 
-  upsync:
-    needs: skip_check
-    if: needs.skip_check.outputs.should_skip != 'true'
-    runs-on: ubuntu-latest
-    name: Sync translation data to translation files if not already done by Crowdin
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7
-        with:
-          repository: ${{ github.event.pull_request.head.repo.full_name }}
-          ref: ${{ github.event.pull_request.head.ref }}
-
-      - uses: dorny/paths-filter@v4
-        id: changes
-        with:
-          filters: |
-            data:
-              - '**/metadata/**.toml'
-              - '**/source/**.toml'
-              - '**/translations/**.toml'
-
-      - name: Setup Python
-        if: contains(steps.changes.outputs.changes, 'data')
-        uses: actions/setup-python@v7
-        with:
-          python-version: 3.14.8
-
-      - name: Install dependencies
-        if: contains(steps.changes.outputs.changes, 'data')
-        run: pip install tomlkit
-
-      - name: Check cross-data references
-        # DOES NOT type check; that is on taplo and ajv
-        if: contains(steps.changes.outputs.changes, 'data')
-        run: python .github/workflows/upsync_translations.py
-
-      - name: Commit packaged files
-        uses: EndBug/add-and-commit@v11
-        if: contains(steps.changes.outputs.changes, 'data') && !github.event.pull_request.head.repo.fork
-        with:
-          message: Synced translation files for ${{ github.sha }}
-          pull: --commit
-
   validate:
     needs:
       - skip_check
-      - upsync
     if: needs.skip_check.outputs.should_skip != 'true'
     runs-on: ubuntu-latest
     name: Generate schemas, validate and package TOMLs
@@ -97,6 +55,7 @@ jobs:
               - 'api/src/lib/v2/**'
             data:
               - '**.toml'
+              - 'api/build/**'
 
       - name: Setup pnpm
         uses: pnpm/action-setup@v6
@@ -136,17 +95,13 @@ jobs:
         if: contains(steps.changes.outputs.changes, 'data')
         run: python .github/workflows/validate_refs.py
 
-      - name: Generate raw data file
+      # the API packages the data itself at build time, but we can still validate it here
+      - name: Package data
         if: contains(steps.changes.outputs.changes, 'data')
-        run: python .github/workflows/package_data.py
+        run: pnpm run package-data "$RUNNER_TEMP/data"
+        working-directory: ./api
 
-      - name: Validate generated file
+      - name: Validate packaged data
         if: contains(steps.changes.outputs.changes, 'data')
-        run: .github/workflows/validate_generated_json.sh
-
-      - name: Commit packaged files
-        uses: EndBug/add-and-commit@v11
-        if: contains(steps.changes.outputs.changes, 'data') && !github.event.pull_request.head.repo.fork
-        with:
-          message: Generated raw JSON files for ${{ github.sha }}
-          pull: --commit
+        run: ../.github/workflows/validate_generated_json.sh "$RUNNER_TEMP/data"
+        working-directory: ./api

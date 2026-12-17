@@ -400,7 +400,7 @@ export const Font = z
   .describe("Info on a font for Toki Pona");
 
 export const Language = z.object({
-  id: Id.min(2).describe("The language's code in Crowdin. Usually its 2 or 3 letter code."),
+  id: Id.min(2).describe("The language's code in Linku. Usually its 2 or 3 letter code."),
   locale: Id.min(2).describe("The locale code corresponding to the language."),
   direction: z
     .union([z.literal("ltr"), z.literal("rtl")])

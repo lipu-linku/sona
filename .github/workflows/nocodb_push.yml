@@ -1,0 +1,40 @@
+name: Push new objects to NocoDB
+
+# Adds rows for new objects and languages, keeps usage_category in line,
+# and removes rows of deleted objects. Does NOT change text in NocoDB.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**/metadata/**.toml"
+  workflow_dispatch:
+
+concurrency:
+  group: nocodb
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  push:
+    if: github.repository_id == 725204941 # lipu-linku/sona
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: 3.14.8
+
+      - name: Install dependencies
+        run: pip install tomlkit==0.15.2
+
+      - name: Push to NocoDB
+        run: python .github/workflows/nocodb_push.py
+        env:
+          NOCODB_URL: ${{ vars.NOCODB_URL }}
+          NOCODB_BASE_ID: ${{ vars.NOCODB_BASE_ID }}
+          NOCODB_TOKEN: ${{ secrets.NOCODB_TOKEN }}

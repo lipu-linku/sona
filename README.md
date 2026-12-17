@@ -7,8 +7,8 @@ This dataset provides information on Toki Pona words, Sitelen Pona glyphs and fo
 This is a collaborative project brought to you by the Toki Pona community.
 
 <div align="center">
-  <a href="https://github.com/wasona/wasona/graphs/contributors">
-    <img src="https://contrib.rocks/image?columns=9&max=27&repo=wasona/wasona" />
+  <a href="https://github.com/lipu-linku/sona/graphs/contributors">
+    <img src="https://contrib.rocks/image?columns=9&max=27&repo=lipu-linku/sona" />
   </a>
 </div>
 
@@ -31,16 +31,22 @@ but steps for everyone, including pre-reqs of validation which will only produce
 1. in `./api`, `pnpm run generate` (makes json schemas from zod schemas)
 2. in `./`, `pnpm dlx @taplo/cli check` (type checks all toml files using aforementioned json schemas)
 3. in `./`, `python ./.github/workflows/validate_refs.py` (checks that references between types are valid)
-4. in `./`, `python ./.github/workflows/package_data.py` (copies all toml data to json)
-5. in `./api`, `bash ../.github/workflows/validate_generated_json.sh` (checks typing of all json files)
+4. in `./api`, `pnpm run package-data ../.packaged` (packages all toml data to json, as the api does when it builds)
+5. in `./api`, `bash ../.github/workflows/validate_generated_json.sh ../.packaged` (checks typing of all json files)
 
 ```
-cd api && pnpm run generate && cd .. && pnpm dlx @taplo/cli check && python ./.github/workflows/validate_refs.py && python ./.github/workflows/package_data.py && cd api && bash ../.github/workflows/validate_gene rated_json.sh
+cd api && pnpm run generate && cd .. && pnpm dlx @taplo/cli check && python ./.github/workflows/validate_refs.py && cd api && pnpm run package-data ../.packaged && bash ../.github/workflows/validate_generated_json.sh ../.packaged
 ```
 
 and separately there is
 
-- in `./`, `python ./.github/workflows/upsync_translations.py` (synchronize translation files of all types with their source; adds missing keys, overwrites empty keys, deletes spare keys in the translation)
+- in `./`, `python ./.github/workflows/nocodb_push.py` (add rows to NocoDB for new objects, seeded with their English and translations, keep `usage_category` in line, remove rows of deleted objects; never changes text in NocoDB)
+- in `./`, `python ./.github/workflows/nocodb_pull.py` (write English and translations from NocoDB into the repo, and mark translations of changed English stale in NocoDB)
+- in `./`, `python ./.github/workflows/validate_english.py <base commit>` (fail if English of existing objects changed since the base commit)
+
+All text should be edited in NocoDB, including English text! A PR will fail if it tries to edit English text and isn't from a NocoDB pull.
+
+The NocoDB scripts need `NOCODB_URL`, `NOCODB_TOKEN` and `NOCODB_BASE_ID`.
 
 and then helpers:
 
@@ -140,35 +146,27 @@ If you are looking for the data from jasima, [see here](https://linku.la/jasima/
 
 ### Editable
 
-- `words` is word data that does not require translation, such as year of creation, author, and ku data.
-  - `[word].toml`: Each specific word file, identified by name and an optional number for later coinings of the same name.
-- `lukapona` is sign data that does not require translation, such as glosses, signwriting, and reference videos.
-  - `[gloss].toml`: Each specific sign file, identified by its gloss.
-- `source`: The original English for all translatable data.
-  - `definitions.toml`: Word definitions.
-  - `commentary.toml`: Relevant context and nuance about a word.
-  - `etymology.toml`: The source word or words, their languages, and their definitions for a given toki pona word.
-  - `sp_etymology.toml`: The source symbol or symbols for a given sitelen pona glyph.
-  - `lukapona_icons.toml`: A description of a given sign by what it represents.
-  - `lukapona_parameters.toml`: A set of descriptions for how to form a given sign. Note: `handshape` is here but does not translate.
-- `schemas`
-  - `src`
-    - `index.ts`: Static descriptions and validators for each type of data in this repo.
-    - `utils.ts`: Commonly used functions in `index.ts`.
+Each object corresponds to a single metadata file. The metadata file contains data that does not require translation, like creation time, author, ku data, etc., **as well as** the English under the `[translations]` key.
+
+All text, English included, should be edited in NocoDB. English should only be written in git when an object is added. Otherwise, the text should be edited in NocoDB.
+
+- `words/metadata/[id].toml`: Words
+- `glyphs/metadata/[id].toml`: sitelen pona glyphs
+- `luka_pona/signs/metadata/[id].toml` and `luka_pona/fingerspelling/metadata/[id].toml`: Luka Pona signs
+- `fonts/metadata/[id].toml`, `languages/metadata/[id].toml`: fonts and languages (not translated)
+- `api/src/lib/v2`: Zod schemas for each type of data in this repo
+- `collections.toml`: Describes where each type of object lives and how the API packages it into a JSON blob
 
 ### Automated
 
-- `translations`: Translated fields from `source`, automatically sent from Crowdin.
-  - `[langcode]`: Each langcode directory has the same files as `source`.
-- `raw`: All data from all toml files assembled into a JSON blob.
-- `schemas`
-  - `generated`: Generated descriptions of the expected format of each TOML file in the repo.
+- `*/translations/[langcode]/[field].toml`: Translations from NocoDB for every language **except** English, written by `nocodb_pull.py`. Only translated strings are listed; the rest fall back to English.
+- `api/generated/v2`: Generated descriptions of the expected format of each TOML file in the repo.
 
 ## Contributing
 
 ## Translating
 
-Please visit our [Crowdin project](https://linku.crowdin.com) to contribute translations.
+We use NocoDB to edit translations. Ask a maintainer in the [Discord server](https://discord.gg/A3ZPqnHHsy) for access.
 
 ## Dictionary Data and Fonts
 

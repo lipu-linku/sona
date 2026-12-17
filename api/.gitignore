@@ -4,3 +4,4 @@ dist
 vite.config.ts.timestamp-*
 .wrangler/
 .npmrc
+src/raw/v2/

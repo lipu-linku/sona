@@ -1,0 +1,34 @@
+name: Check English is edited in NocoDB
+
+# All text should be edited in NocoDB! A pull request may add English
+# for new objects but not change the English of existing ones.
+
+on:
+  pull_request:
+    paths:
+      - "**/metadata/**.toml"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.head_ref != 'nocodb-sync'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: 3.14.8
+
+      - name: Install dependencies
+        run: pip install tomlkit==0.15.2
+
+      - name: Check English
+        run: python .github/workflows/validate_english.py "$BASE"
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
