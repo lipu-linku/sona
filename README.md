@@ -40,7 +40,10 @@ cd api && pnpm run generate && cd .. && pnpm dlx @taplo/cli check && python ./.g
 
 and separately there is
 
-- in `./`, `python ./.github/workflows/upsync_translations.py` (synchronize translation files of all types with the inline English; adds missing keys and files, overwrites empty keys, deletes spare keys in the translation)
+- in `./`, `python ./.github/workflows/nocodb_push.py` (add rows to NocoDB for new objects, move rows between the main and sandbox tables, remove rows of deleted objects; never changes text in NocoDB)
+- in `./`, `python ./.github/workflows/nocodb_pull.py` (write English and translations from NocoDB into the repo)
+
+The NocoDB scripts need `NOCODB_URL`, `NOCODB_TOKEN` and `NOCODB_BASE_ID`.
 
 and then helpers:
 
@@ -140,7 +143,9 @@ If you are looking for the data from jasima, [see here](https://linku.la/jasima/
 
 ### Editable
 
-Each object corresponds to a single metadata file. The metadata file contains data that does not require translation, like creation time, author, ku data, etc., **as well as** the sole copy of the English under the `[translations]` key.
+Each object corresponds to a single metadata file. The metadata file contains data that does not require translation, like creation time, author, ku data, etc., **as well as** the English under the `[translations]` key.
+
+All text, English included, should be edited in NocoDB. English should only be written in git when a object is added. Otherwise, the text should be edited in NocoDB.
 
 - `words/metadata/[id].toml`: Words
 - `glyphs/metadata/[id].toml`: sitelen pona glyphs
@@ -150,7 +155,7 @@ Each object corresponds to a single metadata file. The metadata file contains da
 
 ### Automated
 
-- `*/translations/[langcode]/[field].toml`: Translated fields for every language **except** English. `upsync_translations.py` keeps their keys in step with the English.
+- `*/translations/[langcode]/[field].toml`: Translations from NocoDB for every language **except** English, written by `nocodb_pull.py`. Only translated strings are listed; the rest fall back to English.
 - `api/src/raw/v2`: All data from all toml files assembled into a JSON blob.
 - `api/generated/v2`: Generated descriptions of the expected format of each TOML file in the repo.
 
@@ -158,7 +163,7 @@ Each object corresponds to a single metadata file. The metadata file contains da
 
 ## Translating
 
-Please visit our [Crowdin project](https://linku.crowdin.com) to contribute translations.
+We use NocoDB to edit translations. Ask a maintainer in the [Discord server](https://discord.gg/A3ZPqnHHsy) for access.
 
 ## Dictionary Data and Fonts
 

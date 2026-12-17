@@ -13,31 +13,13 @@ from utils import (
     get_unbound_param,
     is_sandbox,
     load_data,
-    source_strings,
 )
-
-
-def report_set_diff(name: str, expected: set, actual: set) -> list[str]:
-    missing = expected - actual
-    extra = actual - expected
-
-    results = list()
-
-    if missing:
-        results.append(f"{name} missing keys {missing}")
-
-    if extra:
-        results.append(f"{name} has extra keys {extra}")
-
-    return results
 
 
 def main():
     """
-    - Fetch langs
-    - Confirm all langs exist in all types with translations
-    - Fetch each type
-    - Confirm each id of each type exists in all translations
+    - Confirm each object has exactly its type's text fields inline (English)
+    - Confirm translation files only hold known languages, fields and objects
 
     - Make sure no non-sandbox entry points to a sandbox entry
     """
@@ -53,18 +35,19 @@ def main():
     for key, config in DATA.items():
         tr_key = config.get("translations")
         if tr_key:
-            translations = data.get(tr_key)
-            if not translations:
-                error(f"{key} missing translation data")
-                continue
+            translation_fields = config["translation_fields"]
+            top_fields = {f.split(".")[0] for f in translation_fields}
 
-            # confirm all listed langs are in translation data
-            for err in report_set_diff(tr_key, langs, set(translations)):
-                error(err)
+            # English lives inline; every object must have every text field
+            for obj_id, obj_data in data[key].items():
+                inline = obj_data.get("translations", {})
+                for field in sorted(top_fields - set(inline)):
+                    error(f"{key} ({obj_id}): missing translations.{field}")
+                for field in sorted(set(inline) - top_fields):
+                    error(f"{key} ({obj_id}): unknown field translations.{field}")
 
-            source = source_strings(key)
-
-            # confirm all data have corresponding keys in translations
+            # translation files are written by nocodb_pull.py; a language may
+            # translate any subset of strings, and the rest fall back to English
             tr_config = DATA[tr_key]
             input = tr_config["input"]
             output = tr_config["output"]
@@ -77,22 +60,22 @@ def main():
                 field = values[filename_param]
                 where = f"{key} -> {langcode} -> {field}"
 
+                if langcode not in langs:
+                    error(f"{where}: {langcode} is not a known non-English language")
+                if field not in top_fields:
+                    error(f"{where}: {field} is not a text field of {key}")
+                    continue
+
                 translation = cached_toml_read(tr_file)
                 if translation is None:
                     error(f"{where} could not read translation file {tr_file}")
                     continue
 
-                field_source = source.get(field)
-                if field_source is None:
-                    error(f"{where}: no object in {key} has translations.{field}")
-                    continue
-
-                for err in report_set_diff(where, set(field_source), set(translation)):
-                    error(err)
-
-                for object_id, english in field_source.items():
-                    if english and not translation.get(object_id, english):
-                        error(f"{where} has empty key {object_id}")
+                for object_id, value in translation.items():
+                    if object_id not in data[key]:
+                        error(f"{where}: unknown object {object_id}")
+                    elif not value:
+                        error(f"{where}: empty translation for {object_id}")
 
         if config.get("schema") == "word.json":
             for obj_id, obj_data in data[key].items():

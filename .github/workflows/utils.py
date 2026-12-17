@@ -141,49 +141,6 @@ def get_path_values(input: str, path: str):
     return m.groupdict()
 
 
-def deep_merge(parent: dict, child: dict, overwrite_empty: bool = False):
-    """Merge the keys of a child dictionary into a parent dictionary.
-    Does not overwrite existing keys on the parent."""
-    for key in child:
-        if key not in parent:
-            parent[key] = child[key]
-            continue
-        if overwrite_empty and not parent[key]:
-            parent[key] = child[key]
-            continue
-        if isinstance(parent[key], dict) and isinstance(child[key], dict):
-            deep_merge(parent[key], child[key])
-
-
-def has_same_keys(d1: dict, d2: dict):
-    d1keys = set(d1.keys())
-    d2keys = set(d2.keys())
-
-    return d1keys == d2keys
-
-
-def remove_orphaned_keys(translation: dict, source: dict, path=""):
-    warnings = []
-    keys_to_remove = [key for key in translation if key not in source]
-
-    for key in keys_to_remove:
-        print(f"Key '{path + key}' in translation but not source; removing.")
-        del translation[key]
-
-    for key in list(translation.keys()):
-        if (
-            key in source
-            and isinstance(translation[key], dict)
-            and isinstance(source[key], dict)
-        ):
-            sub_warnings = remove_orphaned_keys(
-                translation[key], source[key], path + key + "."
-            )
-            warnings.extend(sub_warnings)
-
-    return warnings
-
-
 def fetch_data(input: str, output: str, log: bool = False) -> dict[str, dict]:
     key_param = get_unbound_param(input, output)
     data = defaultdict(lambda: defaultdict(defaultdict))
@@ -229,16 +186,22 @@ def is_sandbox(obj) -> bool:
     return obj.get("usage_category") == "sandbox"
 
 
-def source_strings(source_key: str) -> dict[str, dict]:
-    """English strings for a data type, from each object's inline [translations].
-    Returns {field: {object_id: value}}, the same shape as one language's
-    translation files."""
-    config = DATA[source_key]
-    strings: dict[str, dict] = defaultdict(dict)
-    for object_id, obj in fetch_data(config["input"], config["output"]).items():
-        for field, value in obj.get("translations", {}).items():
-            strings[field][object_id] = value
-    return dict(strings)
+def with_fallback(english: dict, translation: dict) -> dict:
+    """Falls back to the English value for any object."""
+    merged = dict(english)
+    for field, value in translation.items():
+        if isinstance(value, dict) and isinstance(english.get(field), dict):
+            merged[field] = {**english[field], **value}
+        else:
+            merged[field] = value
+    return merged
+
+
+def get_field(translations: dict, field: str):
+    *parents, leaf = field.split(".")
+    for parent in parents:
+        translations = translations.get(parent) or {}
+    return translations.get(leaf)
 
 
 def split_sandbox(data: dict, sandbox_ids: set[str]) -> tuple[dict, dict]:
@@ -266,12 +229,16 @@ def package_locales(root: str, config: DataToPackage):
     source_key = config["source"]
     source = DATA[source_key]
     source_data = fetch_data(source["input"], source["output"])
-    data[SOURCE_LANG] = {k: dict(v["translations"]) for k, v in source_data.items()}
+    english = {k: v["translations"].unwrap() for k, v in source_data.items()}
+    data[SOURCE_LANG] = {}
 
     sandbox_ids = {k for k, v in source_data.items() if is_sandbox(v)}
     sandbox_output = config.get("sandbox_output")
     param = get_bound_param(input, output)
     for group, local_data in data.items():
+        local_data = {
+            k: with_fallback(v, local_data.get(k, {})) for k, v in english.items()
+        }
         main, sandbox = split_sandbox(local_data, sandbox_ids)
         write_json(Path(root) / substitute_params(output, {param: group}), main)
         if sandbox_output:
