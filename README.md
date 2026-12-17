@@ -155,7 +155,7 @@ All text, English included, should be edited in NocoDB. English should only be w
 - `luka_pona/signs/metadata/[id].toml` and `luka_pona/fingerspelling/metadata/[id].toml`: Luka Pona signs
 - `fonts/metadata/[id].toml`, `languages/metadata/[id].toml`: fonts and languages (not translated)
 - `api/src/lib/v2`: Zod schemas for each type of data in this repo
-- `collections.toml`: Describes each type of object lives and how the API packages it into a JSON blob
+- `collections.toml`: Describes where each type of object lives and how the API packages it into a JSON blob
 
 ### Automated
 
