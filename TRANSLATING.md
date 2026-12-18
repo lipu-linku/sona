@@ -12,7 +12,7 @@ Select the _sona_ base.
 
 ![selecting the sona base](docs/nocodb-sona-base.png)
 
-Under a collection (most likely `words`), select the language you are translating, and fill out the column you want to translate! (Most likely `definition`, but you can translate `etymology` and `commentary` as well!)
+Under a collection (most likely `words`), select the language you are translating, and fill out the column you want to translate! (Most likely `definition`, but you can translate `etymology` and `commentary` as well.)
 
 ![editing the values in a translation](docs/nocodb-edit.png)
 
@@ -23,3 +23,5 @@ If you are reviewing translations, you can change instances of `translated` to `
 ## 3. That's it!
 
 Your changes will automatically be synchronized with sona Linku within 24 hours.
+
+Note: A translation doesn't need to get `approved` to show up in sona Linku. It's just an additional piece of information you can use when looking at translations.
