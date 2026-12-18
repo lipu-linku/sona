@@ -1,0 +1,64 @@
+id = "noka"
+author_verbatim = ""
+author_source = ""
+book = "pu"
+coined_era = "pre-pu"
+creation_date = ""
+author = ["jan Sonja"]
+see_also = ["luka"]
+source_language = "Serbo-Croatian"
+usage_category = "core"
+word = "noka"
+deprecated = false
+glyph_ids = ["noka-1"]
+primary_glyph_id = "noka-1"
+# teachability = 1
+image = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/noka.png"
+svg = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/noka.svg"
+
+[[audio]]
+author = "kala Asi"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/kalaasi2023/noka.mp3"
+
+[[audio]]
+author = "jan Lakuse"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/jlakuse/noka.mp3"
+
+[ku_data]
+ankle = 50
+base = 31
+foot = 67
+heel = 38
+kick = 43
+knee = 33
+lap = 55
+leg = 93
+
+[pu_verbatim]
+de = "NOMEN Fuß, Bein, Fortbewegungsorgan; Unterseite, Unterteil"
+en = "NOUN foot, leg, organ of locomotion; bottom, lower part"
+eo = "SUBSTANTIVO piedo, kruro, moviĝa organo; malsupro, malsupra"
+fr = "NOM pied, jambe, organe de locomotion ; bas, dessous"
+
+[representations]
+ligatures = ["noka"]
+ucsur = "U+F1943"
+sitelen_emosi = "🦵"
+sitelen_sitelen = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelensitelen/jonathangabel/noka.jpg"
+sitelen_jelo = ["🦵"]
+
+[usage]
+2022-08 = 98
+2023-09 = 99
+2024-09 = 99
+2025-09 = 99
+2026-09 = 93
+
+[resources]
+sona_pona = "https://sona.pona.la/wiki/noka"
+lipamanka_semantic = "https://lipamanka.gay/essays/dictionary#noka"
+
+[translations]
+commentary = "noka can also mean any action involving the foot or leg, e.g. to kick, to step on, to touch with the leg."
+definition = "foot, leg, organ of locomotion, roots"
+etymology = "нога (noga): Serbo-Croatian, foot, leg"

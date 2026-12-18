@@ -1,0 +1,14 @@
+id = "K-1"
+is_two_handed = false
+
+[[etymology]]
+language = "LSF"
+sign = "K"
+
+[signwriting]
+fsw = "M515x508S10e02485x493"
+swu = "𝠃𝤕𝤎񀕃𝣷𝣿"
+
+[translations.parameters]
+handshape = "2"
+orientation = "palm inwards"

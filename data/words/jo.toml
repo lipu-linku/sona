@@ -1,0 +1,71 @@
+id = "jo"
+author_verbatim = ""
+author_source = ""
+book = "pu"
+coined_era = "pre-pu"
+creation_date = ""
+author = ["jan Sonja"]
+see_also = ["lon", "poki", "lanpan"]
+source_language = "Mandarin"
+usage_category = "core"
+word = "jo"
+deprecated = false
+glyph_ids = ["jo-1"]
+primary_glyph_id = "jo-1"
+# teachability = 1
+image = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/jo.png"
+svg = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/jo.svg"
+
+[[audio]]
+author = "kala Asi"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/kalaasi2023/jo.mp3"
+
+[[audio]]
+author = "jan Lakuse"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/jlakuse/jo.mp3"
+
+[ku_data]
+bring = 29
+carry = 90
+comprise = 41
+consist = 42
+contain = 75
+equip = 31
+grasp = 33
+grip = 27
+have = 100
+hold = 71
+include = 42
+own = 73
+ownership = 67
+possess = 95
+possession = 68
+
+[pu_verbatim]
+de = "VERB haben, tragen, beinhalten, halten"
+en = "VERB to have, carry, contain, hold"
+eo = "VERBO havi, porti, enhavi, teni"
+fr = "VERBE avoir, porter, contenir, tenir"
+
+[representations]
+ligatures = ["jo"]
+ucsur = "U+F1913"
+sitelen_emosi = "👜"
+sitelen_sitelen = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelensitelen/jonathangabel/jo.jpg"
+sitelen_jelo = ["👜"]
+
+[usage]
+2022-08 = 98
+2023-09 = 99
+2024-09 = 99
+2025-09 = 99
+2026-09 = 97
+
+[resources]
+sona_pona = "https://sona.pona.la/wiki/jo"
+lipamanka_semantic = "https://lipamanka.gay/essays/dictionary#jo"
+
+[translations]
+commentary = ""
+definition = "hold, carry, possess, contain, own"
+etymology = "有 (yǒu): Mandarin, have"

@@ -1,0 +1,93 @@
+id = "pakala"
+author_verbatim = ""
+author_source = ""
+book = "pu"
+coined_era = "pre-pu"
+creation_date = ""
+author = ["jan Sonja"]
+see_also = ["pini", "kipisi"]
+source_language = "Tok Pisin"
+usage_category = "core"
+word = "pakala"
+deprecated = false
+glyph_ids = ["pakala-1"]
+primary_glyph_id = "pakala-1"
+# teachability = 1
+image = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/pakala.png"
+svg = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/pakala.svg"
+
+[[audio]]
+author = "kala Asi"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/kalaasi2023/pakala.mp3"
+
+[[audio]]
+author = "jan Lakuse"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/jlakuse/pakala.mp3"
+
+[ku_data]
+accident = 73
+boom = 27
+break = 63
+broken = 100
+burst = 75
+collapse = 50
+crack = 52
+crap = 27
+crash = 65
+crush = 33
+damage = 81
+damn = 79
+destroy = 71
+destruction = 100
+error = 67
+explode = 33
+fail = 64
+failure = 57
+fault = 57
+flaw = 53
+fuck = 47
+fucking = 42
+goddamn = 75
+harm = 64
+heck = 67
+hurt = 67
+injure = 65
+injury = 55
+mistake = 82
+offense = 29
+rip = 38
+ruin = 75
+snap = 48
+strike = 29
+trouble = 40
+violate = 30
+wound = 33
+
+[pu_verbatim]
+de = "ADJEKTIV kaputt, beschädigt, verletzt"
+en = "ADJECTIVE botched, broken, damaged, harmed, messed up"
+eo = "ADJEKTIVO fuŝita, rompita, damaĝita, difektita"
+fr = "ADJECTIF brisé, cassé, abîmé, bâclé, gâché"
+
+[representations]
+ligatures = ["pakala"]
+ucsur = "U+F1948"
+sitelen_emosi = "💥"
+sitelen_sitelen = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelensitelen/jonathangabel/pakala.jpg"
+sitelen_jelo = ["💥"]
+
+[usage]
+2022-08 = 100
+2023-09 = 100
+2024-09 = 100
+2025-09 = 100
+2026-09 = 99
+
+[resources]
+sona_pona = "https://sona.pona.la/wiki/pakala"
+lipamanka_semantic = "https://lipamanka.gay/essays/dictionary#pakala"
+
+[translations]
+commentary = ""
+definition = "damaged, broken, botched, harmed, messed up; mistake"
+etymology = "bagarap: Tok Pisin, accident; bugger up: English, bugger up"

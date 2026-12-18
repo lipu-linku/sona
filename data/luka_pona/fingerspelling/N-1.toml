@@ -1,0 +1,14 @@
+id = "N-1"
+is_two_handed = false
+
+[[etymology]]
+language = "LSF"
+sign = "N"
+
+[signwriting]
+fsw = "M511x513S11950489x487"
+swu = "𝠃𝤑𝤓񀦱𝣻𝣹"
+
+[translations.parameters]
+handshape = "2"
+orientation = "palm downwards"

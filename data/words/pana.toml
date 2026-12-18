@@ -1,0 +1,115 @@
+id = "pana"
+author_verbatim = ""
+author_source = ""
+book = "pu"
+coined_era = "pre-pu"
+creation_date = ""
+author = ["jan Sonja"]
+see_also = []
+source_language = "multiple possibilities"
+usage_category = "core"
+word = "pana"
+deprecated = false
+glyph_ids = ["pana-1"]
+primary_glyph_id = "pana-1"
+# teachability = 1
+image = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/pana.png"
+svg = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/pana.svg"
+
+[[audio]]
+author = "kala Asi"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/kalaasi2023/pana.mp3"
+
+[[audio]]
+author = "jan Lakuse"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/jlakuse/pana.mp3"
+
+[ku_data]
+add = 29
+added = 31
+administer = 33
+apply = 30
+appoint = 55
+assign = 47
+attach = 33
+bring = 29
+contribute = 53
+contribution = 31
+convey = 44
+dedicate = 25
+deliver = 90
+delivery = 82
+deploy = 47
+deposit = 45
+devote = 33
+distribute = 65
+distribution = 58
+donate = 57
+donation = 33
+emission = 40
+exhibit = 25
+export = 36
+gift = 36
+give = 100
+given = 50
+grant = 85
+input = 40
+insert = 25
+install = 28
+introduce = 26
+lend = 40
+offer = 40
+offering = 47
+output = 52
+post = 31
+pour = 37
+present = 29
+provide = 73
+provision = 36
+publish = 37
+publishing = 50
+put = 93
+release = 37
+send = 80
+serve = 35
+serving = 33
+share = 50
+shared = 36
+show = 26
+spend = 35
+spread = 33
+submit = 78
+supply = 40
+toss = 30
+transfer = 71
+transmission = 30
+yield = 50
+
+[pu_verbatim]
+de = "VERB geben, senden, ausstrahlen, emittieren, liefern, setzen, stellen, legen, freilassen"
+en = "VERB to give, send, emit, provide, put, release"
+eo = "VERBO doni, sendi, eligi, ellasi, provizi, meti"
+fr = "VERBE donner, envoyer, mettre, fournir, émettre, lâcher"
+
+[representations]
+ligatures = ["pana"]
+ucsur = "U+F194C"
+sitelen_emosi = "📤"
+sitelen_sitelen = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelensitelen/jonathangabel/pana.jpg"
+sitelen_jelo = ["🙌"]
+
+[usage]
+2022-08 = 99
+2023-09 = 100
+2024-09 = 100
+2025-09 = 99
+2026-09 = 98
+
+[resources]
+sona_pona = "https://sona.pona.la/wiki/pana"
+lipamanka_semantic = "https://lipamanka.gay/essays/dictionary#pana"
+
+[translations]
+commentary = ""
+definition = "give, send, emit, provide, put, release"
+etymology = "panna: Finnish, put, set, place; pana: Swahili, give to each other"

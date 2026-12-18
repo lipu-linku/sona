@@ -53,29 +53,3 @@ export const langValidator = zValidator(
       .optional(),
   }),
 );
-
-export function joinPath(...segments: string[]) {
-  return segments
-    .filter(Boolean)
-    .join("/")
-    .replace(/\/{2,}/g, "/")
-    .replace(/^\/+/, "")
-    .replace(/\/+$/, "");
-}
-
-export function mergeToKey<
-  T extends Record<PropertyKey, any>,
-  K extends PropertyKey,
-  S extends Record<PropertyKey, any>[],
->(target: T, tkey: K, ...sources: S) {
-  if (!sources.length) {
-    return target;
-  }
-  const source = sources.shift();
-  for (const key in source) {
-    // no safety check for whether the key is on the target
-    // zod will catch
-    target[key][tkey] = source[key];
-  }
-  return target;
-}

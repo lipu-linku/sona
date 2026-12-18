@@ -7,7 +7,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "**/metadata/**.toml"
+      - "data/**.toml"
   workflow_dispatch:
 
 concurrency:
@@ -29,11 +29,9 @@ jobs:
         with:
           python-version: 3.14.8
 
-      - name: Install dependencies
-        run: pip install tomlkit==0.15.2
 
       - name: Push to NocoDB
-        run: python .github/workflows/nocodb_push.py
+        run: python scripts/nocodb_push.py
         env:
           NOCODB_URL: ${{ vars.NOCODB_URL }}
           NOCODB_BASE_ID: ${{ vars.NOCODB_BASE_ID }}

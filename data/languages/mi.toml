@@ -1,0 +1,8 @@
+direction = "ltr"
+id = "mi"
+locale = "mi-NZ"
+
+[name]
+en = "Māori"
+endonym = "Te Reo Māori"
+tok = "toki Mali"

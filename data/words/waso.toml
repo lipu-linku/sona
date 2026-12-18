@@ -1,0 +1,62 @@
+id = "waso"
+author_verbatim = ""
+author_source = ""
+book = "pu"
+coined_era = "pre-pu"
+creation_date = ""
+author = ["jan Sonja"]
+see_also = []
+source_language = "Acadian French"
+usage_category = "core"
+word = "waso"
+deprecated = false
+glyph_ids = ["waso-1"]
+primary_glyph_id = "waso-1"
+# teachability = 1
+image = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/waso.png"
+svg = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/waso.svg"
+
+[[audio]]
+author = "kala Asi"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/kalaasi2023/waso.mp3"
+
+[[audio]]
+author = "jan Lakuse"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/jlakuse/waso.mp3"
+
+[ku_data]
+bat = 23
+bird = 100
+chicken = 44
+duck = 40
+eagle = 30
+turkey = 33
+
+[pu_verbatim]
+de = "NOMEN Vogel, fliegende Kreatur, geflügeltes Tier"
+en = "NOUN bird, flying creature, winged animal"
+eo = "SUBSTANTIVO birdo, fluganta vivaĵo, besto kun flugiloj"
+fr = "NOM oiseau, créature volante, animal ailé"
+
+[representations]
+ligatures = ["waso"]
+ucsur = "U+F1974"
+sitelen_emosi = "🦅"
+sitelen_sitelen = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelensitelen/jonathangabel/waso.jpg"
+sitelen_jelo = ["🐦"]
+
+[usage]
+2022-08 = 99
+2023-09 = 99
+2024-09 = 100
+2025-09 = 99
+2026-09 = 97
+
+[resources]
+sona_pona = "https://sona.pona.la/wiki/waso"
+lipamanka_semantic = "https://lipamanka.gay/essays/dictionary#waso"
+
+[translations]
+commentary = ""
+definition = "bird, flying creature, winged animal"
+etymology = "oiseau: Acadian French, bird"

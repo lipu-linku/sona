@@ -8,3 +8,28 @@ formatting.align_signle_comments = true
 formatting.trailing_newline = true
 formatting.compact_entries = false
 formatting.align_single_comments = true
+
+# Schemas are generated from api/src/lib/v2 by `pnpm run generate`
+[[rule]]
+include = ["data/words/*.toml"]
+schema.path = "api/generated/v2/word.json"
+
+[[rule]]
+include = ["data/glyphs/*.toml"]
+schema.path = "api/generated/v2/glyph.json"
+
+[[rule]]
+include = ["data/luka_pona/signs/*.toml"]
+schema.path = "api/generated/v2/sign.json"
+
+[[rule]]
+include = ["data/luka_pona/fingerspelling/*.toml"]
+schema.path = "api/generated/v2/fingerspelling.json"
+
+[[rule]]
+include = ["data/fonts/*.toml"]
+schema.path = "api/generated/v2/font.json"
+
+[[rule]]
+include = ["data/languages/*.toml"]
+schema.path = "api/generated/v2/language.json"

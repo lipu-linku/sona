@@ -1,15 +1,9 @@
-# Collections of TOML data and how they are packaged into the API's JSON.
-# Read by the API (api/build/packageData.ts) and scripts in .github/workflows.
-#
-# `input` must have exactly one param that `output` doesn't which becomes an output object's key.
+# Collections of TOML data.
+# Read by the API (api/build/packageData.ts) and the scripts in scripts/.
 
 [words]
-input = "words/metadata/{id}.toml"
-output = "words.json"
-sandbox_output = "sandbox/words.json"
-type = "data"
-schema = "word.json"
-translations = "words_locale"
+input = "data/words"
+translations = "data/translations/words.csv"
 translation_fields = ["definition", "etymology", "commentary"]
 nocodb_table = "words"
 refs = [
@@ -21,12 +15,8 @@ refs = [
 ]
 
 [glyphs]
-input = "glyphs/metadata/{id}.toml"
-output = "glyphs.json"
-sandbox_output = "sandbox/glyphs.json"
-type = "data"
-schema = "glyph.json"
-translations = "glyphs_locale"
+input = "data/glyphs"
+translations = "data/translations/glyphs.csv"
 translation_fields = ["names", "etymology", "commentary"]
 nocodb_table = "glyphs"
 refs = [
@@ -36,11 +26,8 @@ refs = [
 ]
 
 [lp_signs]
-input = "luka_pona/signs/metadata/{id}.toml"
-output = "luka_pona/signs.json"
-type = "data"
-schema = "sign.json"
-translations = "lp_signs_locale"
+input = "data/luka_pona/signs"
+translations = "data/translations/signs.csv"
 translation_fields = [
   "icons",
   "parameters.handshape",
@@ -52,11 +39,8 @@ nocodb_table = "signs"
 refs = []
 
 [lp_fingerspelling]
-input = "luka_pona/fingerspelling/metadata/{id}.toml"
-output = "luka_pona/fingerspellings.json"
-type = "data"
-schema = "fingerspelling.json"
-translations = "lp_fingerspelling_locale"
+input = "data/luka_pona/fingerspelling"
+translations = "data/translations/fingerspelling.csv"
 translation_fields = [
   "parameters.handshape",
   "parameters.movement",
@@ -66,43 +50,9 @@ translation_fields = [
 nocodb_table = "fingerspellings"
 refs = []
 
-# no translations, so the data is the same in the TOML, JSON and API
+# not translated
 [fonts]
-input = "fonts/metadata/{id}.toml"
-output = "fonts.json"
-type = "data"
-schema = "font.json"
+input = "data/fonts"
 
 [languages]
-input = "languages/metadata/{id}.toml"
-output = "languages.json"
-type = "data"
-schema = "language.json"
-
-# Locales: `source` is the collection whose inline [translations] hold the English text.
-
-[words_locale]
-input = "words/translations/{langcode}/{id}.toml"
-output = "translations/{langcode}/words.json"
-sandbox_output = "sandbox/translations/{langcode}/words.json"
-type = "locales"
-source = "words"
-
-[glyphs_locale]
-input = "glyphs/translations/{langcode}/{id}.toml"
-output = "translations/{langcode}/glyphs.json"
-sandbox_output = "sandbox/translations/{langcode}/glyphs.json"
-type = "locales"
-source = "glyphs"
-
-[lp_signs_locale]
-input = "luka_pona/signs/translations/{langcode}/{id}.toml"
-output = "luka_pona/translations/{langcode}/signs.json"
-type = "locales"
-source = "lp_signs"
-
-[lp_fingerspelling_locale]
-input = "luka_pona/fingerspelling/translations/{langcode}/{id}.toml"
-output = "luka_pona/translations/{langcode}/fingerspellings.json"
-type = "locales"
-source = "lp_fingerspelling"
+input = "data/languages"

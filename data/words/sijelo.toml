@@ -1,0 +1,64 @@
+id = "sijelo"
+author_verbatim = ""
+author_source = ""
+book = "pu"
+coined_era = "pre-pu"
+creation_date = ""
+author = ["jan Sonja"]
+see_also = []
+source_language = "Serbo-Croatian"
+usage_category = "core"
+word = "sijelo"
+deprecated = false
+glyph_ids = ["sijelo-1"]
+primary_glyph_id = "sijelo-1"
+# teachability = 1
+image = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/sijelo.png"
+svg = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/sijelo.svg"
+
+[[audio]]
+author = "kala Asi"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/kalaasi2023/sijelo.mp3"
+
+[[audio]]
+author = "jan Lakuse"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/jlakuse/sijelo.mp3"
+
+[ku_data]
+body = 100
+figure = 32
+flesh = 50
+form = 35
+physical = 23
+physically = 40
+self = 23
+torso = 64
+
+[pu_verbatim]
+de = "NOMEN Körper (einer Person oder eines Tieres), physische Form, Torso"
+en = "NOUN body (of person or animal), physical state, torso"
+eo = "SUBSTANTIVO korpo (de homo aŭ besto), fizika stato, torso"
+fr = "NOM corps, état physique, torse"
+
+[representations]
+ligatures = ["sijelo"]
+ucsur = "U+F195B"
+sitelen_emosi = "🏋️"
+sitelen_sitelen = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelensitelen/jonathangabel/sijelo.jpg"
+sitelen_jelo = ["🧍"]
+
+[usage]
+2022-08 = 99
+2023-09 = 99
+2024-09 = 99
+2025-09 = 99
+2026-09 = 93
+
+[resources]
+sona_pona = "https://sona.pona.la/wiki/sijelo"
+lipamanka_semantic = "https://lipamanka.gay/essays/dictionary#sijelo"
+
+[translations]
+commentary = ""
+definition = "body, shape, physical state, torso, substance, form"
+etymology = "тијело (tijelo): Serbo-Croatian, body"

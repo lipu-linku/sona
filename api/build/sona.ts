@@ -1,6 +1,6 @@
 import path from "node:path";
 import type { Plugin } from "vite";
-import { DataPackager, sortKeys } from "./packageData.ts";
+import { DataPackager } from "./packageData.ts";
 
 const MODULE_ID = "virtual:sona";
 const RESOLVED_ID = "\0" + MODULE_ID;
@@ -17,16 +17,16 @@ export function sona(): Plugin {
 
     load(id) {
       if (id !== RESOLVED_ID) return;
-      const json = JSON.stringify(sortKeys(packager.package()));
+      const json = JSON.stringify(packager.package());
       return `export default JSON.parse(${JSON.stringify(json)});`;
     },
 
     configureServer(server) {
-      server.watcher.add([packager.collectionsFile, ...packager.inputDirs()]);
+      server.watcher.add([packager.collectionsFile, ...packager.inputs()]);
 
       const onChange = (file: string) => {
         if (
-          !file.endsWith(".toml") ||
+          !/\.(toml|csv)$/.test(file) ||
           !file.startsWith(packager.root + path.sep)
         )
           return;

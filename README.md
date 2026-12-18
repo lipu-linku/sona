@@ -32,8 +32,8 @@ More information on translating is in [TRANSLATING.md](TRANSLATING.md).
 
 Everything other than text is edited on GitHub. Fork the repo, edit or add a file in the right [directory](#directories), and [submit a pull request](https://github.com/lipu-linku/sona/compare). For example:
 
-- To add a font, add a file to [`fonts/metadata/`](fonts/metadata/). Existing fonts there show the format.
-- To edit a word's metadata, edit its file in [`words/metadata/`](words/metadata/).
+- To add a font, add a file to [`data/fonts/`](data/fonts/). Existing fonts there show the format.
+- To edit a word's metadata, edit its file in [`data/words/`](data/words/).
 
 New to GitHub? [We can help!](https://github.com/pona-la/.github/blob/main/help/README.md)
 
@@ -43,16 +43,17 @@ New to GitHub? [We can help!](https://github.com/pona-la/.github/blob/main/help/
 
 Each object (words, glyphs, fonts, etc.) has a single metadata file. It holds data that doesn't need translation, like creation date, author, and ku data, **as well as** the English text under the `[translations]` key. The English text should only be edited in Git when a new object is added.
 
-- `collections.toml`: where each type of object lives and how the API packages it into JSON
-- `words/metadata/[id].toml`: words
-- `glyphs/metadata/[id].toml`: sitelen pona glyphs
-- `luka_pona/signs/metadata/[id].toml` and `luka_pona/fingerspelling/metadata/[id].toml`: Luka Pona signs
-- `fonts/metadata/[id].toml` and `languages/metadata/[id].toml`: fonts and languages (not translated)
+- `collections.toml`: where each type of object and its translations live
+- `data/`: the data itself
+  - `words/[id].toml`: words
+  - `glyphs/[id].toml`: sitelen pona glyphs
+  - `luka_pona/signs/[id].toml` and `luka_pona/fingerspelling/[id].toml`: Luka Pona signs
+  - `fonts/[id].toml` and `data/languages/[id].toml`: fonts and languages (not translated)
 - `api/src/lib/v2`: Zod schemas for each type of data in this repo
 
 ### Automated
 
-- `*/translations/[langcode]/[field].toml`: translations from NocoDB for every language **except** English, written by `nocodb_pull.py`. Only translated strings are listed; the rest fall back to English.
+- `data/translations/*.csv`: Translations from NocoDB for every language **except** English.
 - `api/generated/v2`: Generated JSON schemas for each TOML file in the repo.
 
 ## Development
@@ -63,27 +64,22 @@ These are the checks CI runs. Each one will only produce changes if its inputs a
 
 1. In `./api`, `pnpm run generate` makes JSON schemas from the Zod schemas.
 2. In `./`, `pnpm dlx @taplo/cli check` type checks all TOML files using aforementioned JSON schemas.
-3. In `./`, `python ./.github/workflows/validate_refs.py` checks that references between types are valid.
-4. In `./api`, `pnpm run package-data ../.packaged` packages all TOML data to JSON, as the API does when it builds.
-5. In `./api`, `bash ../.github/workflows/validate_generated_json.sh ../.packaged` checks the types of all JSON files.
+3. In `./`, `python ./scripts/validate_refs.py` checks that references between types are valid.
+4. In `./api`, `pnpm run check-data` checks what each endpoint serves, in every language, against its schema.
 
 You can run them all at once like so:
 
 ```sh
-cd api && pnpm run generate && cd .. && pnpm dlx @taplo/cli check && python ./.github/workflows/validate_refs.py && cd api && pnpm run package-data ../.packaged && bash ../.github/workflows/validate_generated_json.sh ../.packaged
+cd api && pnpm run generate && cd .. && pnpm dlx @taplo/cli check && python ./scripts/validate_refs.py && cd api && pnpm run check-data
 ```
 
 ### NocoDB sync
 
 These scripts need `NOCODB_URL`, `NOCODB_TOKEN` and `NOCODB_BASE_ID` environment variables and should be run in `./`.
 
-- `python ./.github/workflows/nocodb_push.py` adds rows to NocoDB for new objects, seeded with their English and translations. It also keeps `usage_category` in line and removes rows of deleted objects. It never changes text in NocoDB.
-- `python ./.github/workflows/nocodb_pull.py` writes English and translations from NocoDB into the repo. If any English text changed, it also marks translations as stale in NocoDB.
-- `python ./.github/workflows/validate_english.py <base commit>` fails if the English of existing objects changed since the base commit.
-
-### Helpers
-
-- `python ./.github/workflows/update_schemas.py` corrects the schema line of any type checked TOML file.
+- `python ./scripts/nocodb_push.py` adds rows to NocoDB for new objects, seeded with their English and translations. It also keeps `usage_category` in line and removes rows of deleted objects. It never changes text in NocoDB.
+- `python ./scripts/nocodb_pull.py` writes English and translations from NocoDB into the repo. If any English text changed, it also marks translations as stale in NocoDB.
+- `python ./scripts/validate_english.py <base commit>` fails if the English of existing objects changed since the base commit.
 
 ## Changes
 

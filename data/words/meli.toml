@@ -1,0 +1,64 @@
+id = "meli"
+author_verbatim = ""
+author_source = ""
+book = "pu"
+coined_era = "pre-pu"
+creation_date = ""
+author = ["jan Sonja"]
+see_also = ["mije", "tonsi"]
+source_language = "Tok Pisin"
+usage_category = "common"
+word = "meli"
+deprecated = false
+glyph_ids = ["meli-1", "meli-2"]
+primary_glyph_id = "meli-1"
+# teachability = 1
+image = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/meli.png"
+svg = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/meli.svg"
+
+[[audio]]
+author = "kala Asi"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/kalaasi2023/meli.mp3"
+
+[[audio]]
+author = "jan Lakuse"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/jlakuse/meli.mp3"
+
+[ku_data]
+"cisgender woman" = 31
+female = 100
+girl = 50
+lady = 79
+"ma’am" = 27
+"transgender woman" = 29
+wife = 40
+woman = 77
+
+[pu_verbatim]
+de = "NOMEN Frau, Weibchen, feminine Person; Ehefrau"
+en = "NOUN woman, female, feminine person; wife"
+eo = "SUBSTANTIVO virino, ino; edzino"
+fr = "NOM femme, femelle ; épouse"
+
+[representations]
+ligatures = ["meli01", "meli02"]
+ucsur = "U+F1933"
+sitelen_emosi = "👧"
+sitelen_sitelen = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelensitelen/jonathangabel/meli.jpg"
+sitelen_jelo = ["👩"]
+
+[usage]
+2022-08 = 89
+2023-09 = 82
+2024-09 = 82
+2025-09 = 82
+2026-09 = 79
+
+[resources]
+sona_pona = "https://sona.pona.la/wiki/meli"
+lipamanka_semantic = "https://lipamanka.gay/essays/dictionary#mije-and-meli"
+
+[translations]
+commentary = ""
+definition = "woman, female, feminine person, wife, girlfriend"
+etymology = "meri: Tok Pisin, woman, wife, feminine; mari: Tolai, pretty; Mary: English, Mary"

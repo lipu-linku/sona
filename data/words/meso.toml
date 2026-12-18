@@ -1,0 +1,54 @@
+id = "meso"
+author_verbatim = ""
+author_source = ""
+book = "ku suli"
+coined_era = "post-pu"
+creation_date = "2020"
+author = ["jan Olipija"]
+see_also = ["insa"]
+source_language = "Greek"
+usage_category = "uncommon"
+word = "meso"
+deprecated = false
+glyph_ids = ["meso-1"]
+primary_glyph_id = "meso-1"
+# teachability = 3
+image = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/meso.png"
+svg = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/meso.svg"
+
+[[audio]]
+author = "kala Asi"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/kalaasi2023/meso.mp3"
+
+[[audio]]
+author = "jan Lakuse"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/jlakuse/meso.mp3"
+
+[ku_data]
+average = 53
+intermediate = 29
+medium = 47
+moderate = 50
+ordinary = 29
+
+[representations]
+ligatures = ["meso"]
+ucsur = "U+F1982"
+sitelen_sitelen = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelensitelen/jonathangabel/meso.jpg"
+sitelen_jelo = ["😑"]
+
+[usage]
+2021-10 = 71
+2022-08 = 52
+2023-09 = 52
+2024-09 = 52
+2025-09 = 46
+2026-09 = 47
+
+[resources]
+sona_pona = "https://sona.pona.la/wiki/meso"
+
+[translations]
+commentary = ""
+definition = "midpoint, medium, mediocre; neither one not the other, neither fully is nor isn't"
+etymology = "μέσος (mésos): Greek, middle"

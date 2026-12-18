@@ -1,0 +1,81 @@
+id = "len"
+author_verbatim = ""
+author_source = ""
+book = "pu"
+coined_era = "pre-pu"
+creation_date = ""
+author = ["jan Sonja"]
+see_also = []
+source_language = "Acadian French"
+usage_category = "core"
+word = "len"
+deprecated = false
+glyph_ids = ["len-1"]
+primary_glyph_id = "len-1"
+# teachability = 1
+image = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/len.png"
+svg = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/len.svg"
+
+[[audio]]
+author = "kala Asi"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/kalaasi2023/len.mp3"
+
+[[audio]]
+author = "jan Lakuse"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/jlakuse/len.mp3"
+
+[ku_data]
+blanket = 36
+canvas = 25
+cloth = 100
+clothes = 93
+clothing = 100
+costume = 30
+cotton = 33
+cover = 64
+coverage = 25
+dress = 58
+fabric = 92
+flag = 25
+hidden = 25
+hide = 37
+jacket = 47
+outfit = 74
+privacy = 67
+private = 32
+shirt = 42
+silk = 27
+"suit (n)" = 26
+t-shirt = 40
+underwear = 25
+wear = 45
+wrap = 31
+
+[pu_verbatim]
+de = "NOMEN Stoff, Kleidung, Gewebe, Textil; Abdeckung, Privatsphäre"
+en = "NOUN cloth, clothing, fabric, textile; cover, layer of privacy"
+eo = "SUBSTANTIVO ŝtofo, vestaĵo, teksaĵo; kovraĵo, tavolo de privateco"
+fr = "NOM tissu, vêtement, textile ; couverture, rideau d'intimité"
+
+[representations]
+ligatures = ["len"]
+ucsur = "U+F1925"
+sitelen_emosi = "👕"
+sitelen_sitelen = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelensitelen/jonathangabel/len.jpg"
+sitelen_jelo = ["🧣"]
+
+[usage]
+2022-08 = 99
+2023-09 = 99
+2024-09 = 100
+2025-09 = 99
+2026-09 = 95
+
+[resources]
+sona_pona = "https://sona.pona.la/wiki/len"
+lipamanka_semantic = "https://lipamanka.gay/essays/dictionary#len"
+
+[translations]
+commentary = ""
+definition = "cloth, clothing, fabric, textile; covered, hidden, secret, private"
+etymology = "linge: Acadian French, clothing"

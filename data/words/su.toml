@@ -1,0 +1,45 @@
+id = "su"
+author_verbatim = "**su**: interacting with a book from the illustrated story book series that began with The Wonderful Wizard of Oz, produced by Sonja Lang"
+author_source = "https://discord.com/channels/972470770443886662/999566769943490600/1203577255096483880"
+book = "ku lili"
+coined_era = "post-pu"
+creation_date = "2021"
+author = ["jan Sonja"]
+see_also = ["pu", "ku"]
+source_language = "a priori"
+usage_category = "uncommon"
+word = "su"
+deprecated = false
+glyph_ids = ["su-1", "su-2", "su-3"]
+primary_glyph_id = "su-1"
+# teachability = 3
+image = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/su.png"
+svg = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/su.svg"
+
+[[audio]]
+author = "kala Asi"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/kalaasi2023/su.mp3"
+
+[representations]
+ligatures = ["su01", "su02", "su03"]
+ucsur = "U+F19A6"
+sitelen_jelo = ["🧙", "🧵"]
+
+[usage]
+# Though su does appear in the 2020 survey at 14%,
+# it is actually the su question particle
+2021-10 = 28
+2022-08 = 1
+2023-09 = 0
+# Release of lipu su
+2024-09 = 50
+2025-09 = 48
+2026-09 = 30
+
+[resources]
+sona_pona = "https://sona.pona.la/wiki/su"
+
+[translations]
+commentary = "This word was originally coined in ku as a reserved word for jan Sonja's future use. It was redefined upon the release of the first su book, making its status as a ku word debatable."
+definition = "interacting with a book from the illustrated story book series that began with The Wonderful Wizard of Oz, produced by Sonja Lang"
+etymology = "a priori"

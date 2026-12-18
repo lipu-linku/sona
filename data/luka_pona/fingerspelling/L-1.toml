@@ -1,0 +1,14 @@
+id = "L-1"
+is_two_handed = false
+
+[[etymology]]
+language = "LSF"
+sign = "L"
+
+[signwriting]
+fsw = "M512x515S1dc20488x485"
+swu = "𝠃𝤒𝤕񅊡𝣺𝣷"
+
+[translations.parameters]
+handshape = "L"
+orientation = "palm outwards"

@@ -1,0 +1,80 @@
+id = "poki"
+author_verbatim = ""
+author_source = ""
+book = "pu"
+coined_era = "pre-pu"
+creation_date = ""
+author = ["jan Sonja"]
+see_also = []
+source_language = "Tok Pisin"
+usage_category = "core"
+word = "poki"
+deprecated = false
+glyph_ids = ["poki-1"]
+primary_glyph_id = "poki-1"
+# teachability = 1
+image = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/poki.png"
+svg = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/poki.svg"
+
+[[audio]]
+author = "kala Asi"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/kalaasi2023/poki.mp3"
+
+[[audio]]
+author = "jan Lakuse"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/jlakuse/poki.mp3"
+
+[ku_data]
+bag = 87
+basket = 71
+bottle = 65
+bowl = 42
+box = 90
+bucket = 67
+cabinet = 61
+cage = 33
+case = 45
+cell = 26
+classify = 55
+container = 100
+cup = 36
+drawer = 50
+jar = 92
+locker = 50
+pack = 33
+package = 89
+pitcher = 27
+pot = 64
+purse = 31
+sack = 40
+storage = 50
+trunk = 29
+
+[pu_verbatim]
+de = "NOMEN Behältnis, Beutel, Schale, Kiste, Tasse, Karton, Schublade, Gefäß"
+en = "NOUN container, bag, bowl, box, cup, cupboard, drawer, vessel"
+eo = "SUBSTANTIVO ujo, sako, bovlo, skatolo, taso, ŝranko, tirkesto"
+fr = "NOM sac, bol, récipient, tasse, placard, tiroir, vase"
+
+[representations]
+ligatures = ["poki"]
+ucsur = "U+F1953"
+sitelen_emosi = "📦"
+sitelen_sitelen = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelensitelen/jonathangabel/poki.jpg"
+sitelen_jelo = ["📦"]
+
+[usage]
+2022-08 = 99
+2023-09 = 99
+2024-09 = 99
+2025-09 = 99
+2026-09 = 95
+
+[resources]
+sona_pona = "https://sona.pona.la/wiki/poki"
+lipamanka_semantic = "https://lipamanka.gay/essays/dictionary#poki"
+
+[translations]
+commentary = 'poki is sometimes used as "category" or to express types of things. One example is roles or groups, in discord chat contexts'
+definition = "container e.g. bag, bowl, box, cup, cupboard, drawer, folder"
+etymology = "bokis: Tok Pisin, box, female genitalia (vulgar); box: English, box"

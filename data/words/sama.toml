@@ -1,0 +1,79 @@
+id = "sama"
+author_verbatim = ""
+author_source = ""
+book = "pu"
+coined_era = "pre-pu"
+creation_date = ""
+author = ["jan Sonja"]
+see_also = ["ante"]
+source_language = "multiple"
+usage_category = "core"
+word = "sama"
+deprecated = false
+glyph_ids = ["sama-1"]
+primary_glyph_id = "sama-1"
+# teachability = 1
+image = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/sama.png"
+svg = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/sama.svg"
+
+[[audio]]
+author = "kala Asi"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/kalaasi2023/sama.mp3"
+
+[[audio]]
+author = "jan Lakuse"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/jlakuse/sama.mp3"
+
+[ku_data]
+alike = 100
+as = 80
+associated = 36
+constant = 36
+copy = 31
+equal = 100
+equality = 55
+equally = 54
+equity = 29
+equivalent = 87
+even = 33
+fellow = 25
+identical = 45
+like = 47
+likewise = 40
+mutual = 29
+relate = 35
+related = 40
+relation = 36
+resemble = 27
+seem = 33
+similar = 90
+similarly = 62
+
+[pu_verbatim]
+de = "ADJEKTIV gleich, ähnlich; einander; geschwisterlich, gleichgesellt\nPRÄPOSITION wie, genau wie, ähnlich wie"
+en = "ADJECTIVE same, similar; each other; sibling, peer, fellow\nPREPOSITION as, like"
+eo = "ADJEKTIVO sama, simila; unu la alia; gefrata, kamarada, kunula\nPREPOZICIO kiel, simile al"
+fr = "ADJECTIF même, semblable; l'un l'autre ; fraternel, homologue\nPRÉPOSITION comme"
+
+[representations]
+ligatures = ["sama"]
+ucsur = "U+F1956"
+sitelen_emosi = "⚖️"
+sitelen_sitelen = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelensitelen/jonathangabel/sama.jpg"
+sitelen_jelo = ["⚖️"]
+
+[usage]
+2022-08 = 99
+2023-09 = 99
+2024-09 = 100
+2025-09 = 99
+2026-09 = 97
+
+[resources]
+sona_pona = "https://sona.pona.la/wiki/sama"
+lipamanka_semantic = "https://lipamanka.gay/essays/dictionary#sama"
+
+[translations]
+commentary = ""
+definition = "same, similar, alike; peer, fellow, each other; (preposition) similar to, same as"
+etymology = "sama: Finnish, same; *samaz: Proto-Germanic, same, alike; sama: Esperanto, same; same: English, same"

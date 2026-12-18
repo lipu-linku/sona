@@ -1,0 +1,93 @@
+id = "ante"
+author_verbatim = ""
+author_source = ""
+book = "pu"
+coined_era = "pre-pu"
+creation_date = ""
+author = ["jan Sonja"]
+see_also = ["sama"]
+source_language = "Dutch"
+usage_category = "core"
+word = "ante"
+deprecated = false
+glyph_ids = ["ante-1", "ante-2"]
+primary_glyph_id = "ante-1"
+# teachability = 1
+image = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/ante.png"
+svg = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/ante.svg"
+
+[[audio]]
+author = "kala Asi"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/kalaasi2023/ante.mp3"
+
+[[audio]]
+author = "jan Lakuse"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/jlakuse/ante.mp3"
+
+[ku_data]
+adapt = 40
+adaptation = 25
+adjust = 37
+adjustment = 42
+affect = 40
+alter = 94
+alternative = 76
+amendment = 36
+another = 47
+change = 75
+changing = 100
+contrast = 55
+conversion = 46
+convert = 75
+counterpart = 29
+difference = 71
+different = 100
+differently = 69
+distinct = 69
+distinction = 55
+distinguish = 37
+diversity = 26
+edit = 73
+else = 47
+modify = 90
+opposed = 33
+other = 100
+replace = 50
+separate = 30
+shift = 25
+switch = 50
+transform = 60
+transformation = 70
+transition = 33
+unlike = 33
+variation = 60
+vary = 67
+
+[pu_verbatim]
+de = "ADJEKTIV unterschiedlich, verändert, modifiziert, anders"
+en = "ADJECTIVE different, altered, changed, other"
+eo = "ADJEKTIVO malsama, ŝanĝita, alia"
+fr = "ADJECTIF différent, changé, autre"
+
+[representations]
+ligatures = ["ante01", "ante02"]
+ucsur = "U+F1906"
+sitelen_emosi = "🔀"
+sitelen_sitelen = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelensitelen/jonathangabel/ante.jpg"
+sitelen_jelo = ["🔀"]
+
+[usage]
+2022-08 = 99
+2023-09 = 99
+2024-09 = 100
+2025-09 = 100
+2026-09 = 98
+
+[resources]
+sona_pona = "https://sona.pona.la/wiki/ante"
+lipamanka_semantic = "https://lipamanka.gay/essays/dictionary#ante"
+
+[translations]
+commentary = ""
+definition = "different, altered; modify, change; other; difference"
+etymology = "ander: Dutch, other, different"

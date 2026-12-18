@@ -1,0 +1,14 @@
+id = "E-2"
+is_two_handed = true
+
+[[etymology]]
+language = "BSL"
+sign = "E"
+
+[signwriting]
+fsw = "M526x523S1db18475x478S20500507x479S10011505x493"
+swu = "𝠃𝤠𝤝񅈹𝣭𝣰񆇡𝤍𝣱񀀒𝤋𝣿"
+
+[translations.parameters]
+handshape = "1 + 5"
+placement = "touch the index finger"

@@ -1,0 +1,105 @@
+id = "awen"
+author_verbatim = ""
+author_source = ""
+book = "pu"
+coined_era = "pre-pu"
+creation_date = ""
+author = ["jan Sonja"]
+see_also = []
+source_language = "Dutch"
+usage_category = "core"
+word = "awen"
+deprecated = false
+glyph_ids = ["awen-1"]
+primary_glyph_id = "awen-1"
+# teachability = 1
+image = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/awen.png"
+svg = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/awen.svg"
+
+[[audio]]
+author = "kala Asi"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/kalaasi2023/awen.mp3"
+
+[[audio]]
+author = "jan Lakuse"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/jlakuse/awen.mp3"
+
+[ku_data]
+await = 100
+conservation = 25
+constant = 45
+continue = 73
+continued = 74
+continuing = 71
+continuous = 55
+custody = 33
+defence = 44
+defend = 76
+defensive = 40
+delay = 25
+endure = 75
+guard = 30
+hang = 27
+hesitate = 27
+keep = 61
+"left (remaining)" = 42
+maintain = 54
+maintenance = 40
+ongoing = 27
+pause = 33
+preserve = 90
+protect = 67
+protection = 56
+protective = 45
+remain = 84
+remaining = 56
+rescue = 40
+reservation = 30
+reserve = 58
+retain = 79
+safe = 53
+safely = 31
+safety = 27
+save = 70
+saving = 30
+secure = 72
+security = 50
+stability = 55
+stable = 50
+stand = 37
+standing = 36
+stay = 100
+steady = 35
+still = 60
+suspend = 29
+sustain = 83
+wait = 100
+
+[pu_verbatim]
+de = "ADJEKTIV beständig, behalten, geschützt, sicher, wartend, bleibend\nHILFSVERB fortfahren, andauern"
+en = "ADJECTIVE enduring, kept, protected, safe, waiting, staying\nPRE-VERB to continue to"
+eo = "ADJEKTIVO daŭranta, tenata, gardata, protektita, sekura, atendanta, restanta\nANTAŬVERBO daŭre …i, konstante …i, plue"
+fr = "ADJECTIF resté, protégé, gardé, qui attend, qui persiste, conservé\nAUXILIAIRE continuer à"
+
+[representations]
+ligatures = ["awen"]
+ucsur = "U+F1908"
+sitelen_emosi = "⚓"
+sitelen_sitelen = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelensitelen/jonathangabel/awen.jpg"
+sitelen_jelo = ["⚓"]
+
+[usage]
+2022-08 = 98
+2023-09 = 99
+2024-09 = 100
+2025-09 = 100
+2026-09 = 97
+
+[resources]
+sona_pona = "https://sona.pona.la/wiki/awen"
+lipamanka_semantic = "https://lipamanka.gay/essays/dictionary#awen"
+
+[translations]
+commentary = ""
+definition = "stay, remain, wait, pause; protect, keep safe; continue; (preverb) continue to"
+etymology = "houden: Dutch, keep, care for, hold (in a particular state)"

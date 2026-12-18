@@ -1,0 +1,350 @@
+language,id,field,text
+nl,A-1,parameters.orientation,palm naar buiten
+nl,A-2,parameters.placement,raak de duim aan
+nl,E-1,parameters.orientation,palm naar buiten
+nl,E-2,parameters.placement,raak je wijsvinger aan
+nl,I-1,parameters.orientation,palm naar buiten
+nl,I-2,parameters.placement,raak je middelvinger aan
+nl,J-1,parameters.movement,vingers draaien naar binnen
+nl,J-1,parameters.orientation,palm naar buiten
+nl,J-2,parameters.movement,teken een J-vorm op je hand
+nl,J-2,parameters.placement,raak je handpalm aan
+nl,J-2-ANTE,parameters.handshape,1 + PlatteB
+nl,J-2-ANTE,parameters.placement,raak de onderkant van je duim aan
+nl,J-2-ANTE,parameters.orientation,handpalm naar beneden + handpalm naar beneden
+nl,K-1,parameters.orientation,palm naar binnen
+nl,K-2,parameters.placement,raak de onderkant van de vinger aan
+nl,L-1,parameters.orientation,palm naar buiten
+nl,L-2,parameters.handshape,1 + PlatteB
+nl,L-2,parameters.placement,raak je handpalm aan
+nl,L-2,parameters.orientation,handpalm naar bioven + handpalm naar beneden
+nl,M-1,parameters.orientation,palm naar beneden
+nl,M-2,parameters.handshape,PlatteB + PlatteB
+nl,M-2,parameters.placement,raak je handpalm aan
+nl,M-2,parameters.orientation,handpalm naar bioven + handpalm naar beneden
+nl,N-1,parameters.orientation,palm naar beneden
+nl,N-2,parameters.handshape,2 + PlatteB
+nl,N-2,parameters.placement,raak je handpalm aan
+nl,N-2,parameters.orientation,handpalm naar bioven + handpalm naar beneden
+nl,O-1,parameters.orientation,palm naar buiten
+nl,O-2,parameters.placement,raak je ringvinger aan
+nl,P-1,parameters.handshape,PlatteB
+nl,P-1,parameters.orientation,palm naar buiten
+nl,P-2,parameters.placement,raak de top van de vinger aan
+nl,S-1,parameters.orientation,palm naar buiten
+nl,S-2,parameters.handshape,PlatteB + PlatteB
+nl,S-2,parameters.placement,raak je handpalm aan
+nl,S-2,parameters.orientation,handpalm naar beneden + handpalm zijwaarts
+nl,T-1,parameters.orientation,palm naar beneden
+nl,T-2,parameters.handshape,1 + PlatteB
+nl,T-2,parameters.placement,raak de rand van de hand aan
+nl,U-1,parameters.orientation,palm naar buiten
+nl,U-2,parameters.placement,raak je pink aan
+nl,W-1,parameters.movement,verticale cirkelvormige beweging
+nl,W-1,parameters.orientation,palm naar buiten
+nl,W-2,parameters.placement,ingeweven vingers
+nl,W-2-ANTE,parameters.handshape,2 + PlatteB
+nl,W-2-ANTE,parameters.placement,raak je handpalm aan
+nl,W-2-ANTE,parameters.orientation,handpalm naar bioven + handpalm naar beneden
+pt,A-1,parameters.orientation,palma para fora
+pt,A-2,parameters.placement,toque o polegar
+pt,E-1,parameters.orientation,palma para fora
+pt,E-2,parameters.placement,toque o dedo indicador
+pt,I-1,parameters.orientation,palma para fora
+pt,I-2,parameters.placement,toque o dedo do meio
+pt,J-1,parameters.movement,dedos viram para dentro
+pt,J-1,parameters.orientation,palma para fora
+pt,J-2,parameters.movement,desenhe um J na mão
+pt,J-2,parameters.placement,toque a palma
+pt,J-2-ANTE,parameters.placement,toque a base do polegar
+pt,J-2-ANTE,parameters.orientation,palma para baixo + palma para baixo
+pt,K-1,parameters.orientation,palma para dentro
+pt,K-2,parameters.placement,toque a base dos dedos
+pt,L-1,parameters.orientation,palma para fora
+pt,L-2,parameters.placement,toque a palma
+pt,L-2,parameters.orientation,palma para cima + palma para baixo
+pt,M-1,parameters.orientation,palma para baixo
+pt,M-2,parameters.placement,toque a palma
+pt,M-2,parameters.orientation,palma para cima + palma para baixo
+pt,N-1,parameters.orientation,palma para baixo
+pt,N-2,parameters.placement,toque a palma
+pt,N-2,parameters.orientation,palma para cima + palma para baixo
+pt,O-1,parameters.orientation,palma para fora
+pt,O-2,parameters.placement,toque o dedo anelar
+pt,P-1,parameters.orientation,palma para fora
+pt,P-2,parameters.placement,toque a ponta do dedo
+pt,S-1,parameters.orientation,palma para fora
+pt,S-2,parameters.placement,toque a palma
+pt,S-2,parameters.orientation,palma para baixo + palma de lado
+pt,T-1,parameters.orientation,palma para baixo
+pt,T-2,parameters.placement,toque a borda da mão
+pt,U-1,parameters.orientation,palma para fora
+pt,U-2,parameters.placement,toque o dedo mindinho
+pt,W-1,parameters.movement,movimento circular vertical
+pt,W-1,parameters.orientation,palma para fora
+pt,W-2,parameters.placement,dedos em malha
+pt,W-2-ANTE,parameters.placement,toque a palma
+pt,W-2-ANTE,parameters.orientation,palma para cima + palma para baixo
+sv,U-2,parameters.placement,rör lillfingret
+sv,W-1,parameters.movement,vertikal cirkelrörelse
+tok,A-1,parameters.handshape,kiwen
+tok,A-1,parameters.orientation,sinpin luka li lon weka
+tok,A-2,parameters.handshape,wan + telo
+tok,A-2,parameters.placement,o pilin e palisa suli
+tok,E-1,parameters.handshape,nena
+tok,E-1,parameters.orientation,sinpin luka li lon weka
+tok,E-2,parameters.handshape,wan + telo
+tok,E-2,parameters.placement,o pilin e palisa lon poka pi palisa suli
+tok,I-1,parameters.handshape,wan
+tok,I-1,parameters.orientation,sinpin luka li lon weka
+tok,I-2,parameters.handshape,wan + telo
+tok,I-2,parameters.placement,o pilin e palisa insa
+tok,J-1,parameters.handshape,wan
+tok,J-1,parameters.movement,o tawa insa lili e luka
+tok,J-1,parameters.orientation,sinpin luka li lon weka
+tok,J-2,parameters.handshape,wan + telo
+tok,J-2,parameters.movement,o sitelen e sitelen J lon luka
+tok,J-2,parameters.placement,o pilin e sinpin luka
+tok,J-2-ANTE,parameters.handshape,wan + supa
+tok,J-2-ANTE,parameters.placement,o pilin e noka pi palisa suli
+tok,J-2-ANTE,parameters.orientation,sinpin luka li lon anpa + sinpin luka li lon anpa
+tok,K-1,parameters.handshape,tu
+tok,K-1,parameters.orientation,sinpin luka li lon insa
+tok,K-2,parameters.handshape,lili + wan
+tok,K-2,parameters.placement,o pilin e pini palisa
+tok,L-1,parameters.handshape,tawa
+tok,L-1,parameters.orientation,sinpin luka li lon weka
+tok,L-2,parameters.handshape,wan + supa
+tok,L-2,parameters.placement,o pilin e sinpin luka
+tok,L-2,parameters.orientation,sinpin luka li lon anpa + sinpin luka li lon sewi
+tok,M-1,parameters.handshape,nena
+tok,M-1,parameters.orientation,sinpin luka li lon anpa
+tok,M-2,parameters.handshape,supa + supa
+tok,M-2,parameters.placement,o pilin e sinpin luka
+tok,M-2,parameters.orientation,sinpin luka li lon anpa + sinpin luka li lon sewi
+tok,N-1,parameters.handshape,tu
+tok,N-1,parameters.orientation,sinpin luka li lon anpa
+tok,N-2,parameters.handshape,tu + supa
+tok,N-2,parameters.placement,o pilin e sinpin luka
+tok,N-2,parameters.orientation,sinpin luka li lon anpa + sinpin luka li lon sewi
+tok,O-1,parameters.handshape,sike
+tok,O-1,parameters.orientation,sinpin luka li lon weka
+tok,O-2,parameters.handshape,wan + telo
+tok,O-2,parameters.placement,o pilin e palisa lon poka pi palisa suli
+tok,P-1,parameters.handshape,supa
+tok,P-1,parameters.orientation,sinpin luka li lon weka
+tok,P-2,parameters.handshape,lili + wan
+tok,P-2,parameters.placement,o pilin e noka palisa
+tok,S-1,parameters.handshape,telo
+tok,S-1,parameters.orientation,sinpin luka li lon weka
+tok,S-2,parameters.handshape,supa + supa
+tok,S-2,parameters.placement,o pilin e sinpin luka
+tok,S-2,parameters.orientation,sinpin luka li lon anpa + sinpin luka li lon poka
+tok,T-1,parameters.handshape,tawa
+tok,T-1,parameters.orientation,sinpin luka li lon anpa
+tok,T-2,parameters.handshape,wan + supa
+tok,T-2,parameters.placement,o pilin e poka luka
+tok,U-1,parameters.handshape,tu
+tok,U-1,parameters.orientation,sinpin luka li lon weka
+tok,U-2,parameters.handshape,wan + telo
+tok,U-2,parameters.placement,o pilin e palisa lon poka pi palisa lili
+tok,W-1,parameters.handshape,tu
+tok,W-1,parameters.movement,luka li tawa sike sewi
+tok,W-1,parameters.orientation,sinpin luka li lon weka
+tok,W-2,parameters.handshape,telo + telo
+tok,W-2,parameters.placement,luka li lon insa luka ante
+tok,W-2-ANTE,parameters.handshape,tu + supa
+tok,W-2-ANTE,parameters.placement,o pilin e sinpin luka
+tok,W-2-ANTE,parameters.orientation,sinpin luka li lon anpa + sinpin luka li lon sewi
+tr,A-1,parameters.handshape,Açık A
+tr,A-1,parameters.orientation,avuç içi dışa doğru
+tr,A-2,parameters.placement,başparmağa dokun
+tr,E-1,parameters.handshape,Bükülmüş B
+tr,E-1,parameters.orientation,avuç içi dışa doğru
+tr,E-2,parameters.placement,işaret parmağına dokun
+tr,I-1,parameters.orientation,avuç içi dışa doğru
+tr,I-2,parameters.placement,orta parmağa dokun
+tr,J-1,parameters.movement,parmakları içeriye doğru çevir
+tr,J-1,parameters.orientation,avuç içi dışa doğru
+tr,J-2,parameters.movement,eline J şekli çiz
+tr,J-2,parameters.placement,avuç içine dokun
+tr,J-2-ANTE,parameters.handshape,1 + Düz B
+tr,J-2-ANTE,parameters.placement,başparmağın tabanına dokun
+tr,J-2-ANTE,parameters.orientation,avuç içi aşağı + avuç içi aşağı
+tr,K-1,parameters.orientation,avuç içi içe doğru
+tr,K-2,parameters.placement,parmağın tabanına dokun
+tr,L-1,parameters.orientation,avuç içi dışa doğru
+tr,L-2,parameters.handshape,1 + Düz B
+tr,L-2,parameters.placement,avuç içine dokun
+tr,L-2,parameters.orientation,avuç içi yukarı + avuç içi aşağı
+tr,M-1,parameters.handshape,Bükülmüş B
+tr,M-1,parameters.orientation,avuç içi aşağı doğru
+tr,M-2,parameters.handshape,Düz B + Düz B
+tr,M-2,parameters.placement,avuç içine dokun
+tr,M-2,parameters.orientation,avuç içi yukarı + avuç içi aşağı
+tr,N-1,parameters.orientation,avuç içi aşağı doğru
+tr,N-2,parameters.handshape,2 + Düz B
+tr,N-2,parameters.placement,avuç içine dokun
+tr,N-2,parameters.orientation,avuç içi yukarı + avuç içi aşağı
+tr,O-1,parameters.orientation,avuç içi dışa doğru
+tr,O-2,parameters.placement,yüzük parmağına dokun
+tr,P-1,parameters.handshape,Düz B
+tr,P-1,parameters.orientation,avuç içi dışa doğru
+tr,P-2,parameters.placement,parmağın ucuna dokun
+tr,S-1,parameters.orientation,avuç içi dışa doğru
+tr,S-2,parameters.handshape,Düz B + Düz B
+tr,S-2,parameters.placement,avuç içine dokun
+tr,S-2,parameters.orientation,avuç içi aşağı + avuç içi yana
+tr,T-1,parameters.orientation,avuç içi aşağı doğru
+tr,T-2,parameters.handshape,1 + Düz B
+tr,T-2,parameters.placement,elin kenarına dokun
+tr,U-1,parameters.orientation,avuç içi dışa doğru
+tr,U-2,parameters.placement,serçe parmağına dokun
+tr,W-1,parameters.movement,dikey daire hareketi
+tr,W-1,parameters.orientation,avuç içi dışa doğru
+tr,W-2,parameters.placement,parmakları birbirine geçir
+tr,W-2-ANTE,parameters.handshape,2 + Düz B
+tr,W-2-ANTE,parameters.placement,avuç içine dokun
+tr,W-2-ANTE,parameters.orientation,avuç içi yukarı + avuç içi aşağı
+yue,A-1,parameters.handshape,開放A
+yue,A-1,parameters.orientation,手掌向外
+yue,A-2,parameters.placement,摸拇指
+yue,E-1,parameters.handshape,彎咗B
+yue,E-1,parameters.orientation,手掌向外
+yue,E-2,parameters.placement,摸食指
+yue,I-1,parameters.orientation,手掌向外
+yue,I-2,parameters.placement,摸中指
+yue,J-1,parameters.movement,手指向內翻轉
+yue,J-1,parameters.orientation,手掌向外
+yue,J-2,parameters.movement,喺手上畫個 J 形
+yue,J-2,parameters.placement,摸手掌
+yue,J-2-ANTE,parameters.handshape,1 + 平B
+yue,J-2-ANTE,parameters.placement,摸拇指嘅底部
+yue,J-2-ANTE,parameters.orientation,手掌向下 + 手掌向下
+yue,K-1,parameters.orientation,手掌向內
+yue,K-2,parameters.placement,摸手指底部
+yue,L-1,parameters.orientation,手掌向外
+yue,L-2,parameters.handshape,1 + 平B
+yue,L-2,parameters.placement,摸手掌
+yue,L-2,parameters.orientation,手掌向上 + 手掌向下
+yue,M-1,parameters.handshape,彎咗B
+yue,M-1,parameters.orientation,手掌向下
+yue,M-2,parameters.handshape,平B + 平B
+yue,M-2,parameters.placement,摸手掌
+yue,M-2,parameters.orientation,手掌向上 + 手掌向下
+yue,N-1,parameters.orientation,手掌向下
+yue,N-2,parameters.handshape,2 + 平B
+yue,N-2,parameters.placement,摸手掌
+yue,N-2,parameters.orientation,手掌向上 + 手掌向下
+yue,O-1,parameters.orientation,手掌向外
+yue,O-2,parameters.placement,摸無名指
+yue,P-1,parameters.handshape,平B
+yue,P-1,parameters.orientation,手掌向外
+yue,P-2,parameters.placement,摸手指尖
+yue,S-1,parameters.orientation,手掌向外
+yue,S-2,parameters.handshape,平B + 平B
+yue,S-2,parameters.placement,摸手掌
+yue,S-2,parameters.orientation,手掌向下 + 手掌向側邊
+yue,T-1,parameters.orientation,手掌向下
+yue,T-2,parameters.handshape,1 + 平B
+yue,T-2,parameters.placement,摸手邊
+yue,U-1,parameters.orientation,手掌向外
+yue,U-2,parameters.placement,摸小手指
+yue,W-1,parameters.movement,向上嘅圓圈運動
+yue,W-1,parameters.orientation,手掌向外
+yue,W-2,parameters.placement,手指交錯
+yue,W-2-ANTE,parameters.handshape,2 + 平B
+yue,W-2-ANTE,parameters.placement,摸手掌
+yue,W-2-ANTE,parameters.orientation,手掌向上 + 手掌向下
+zh_hans,A-1,parameters.handshape,OpenA（拇指伸出，四指向内）
+zh_hans,A-1,parameters.orientation,手掌向外
+zh_hans,A-2,parameters.placement,触摸拇指
+zh_hans,E-1,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,E-1,parameters.orientation,手掌向外
+zh_hans,E-2,parameters.placement,触摸食指
+zh_hans,I-1,parameters.orientation,手掌向外
+zh_hans,I-2,parameters.placement,触摸中指
+zh_hans,J-1,parameters.movement,手指向内翻
+zh_hans,J-1,parameters.orientation,手掌向外
+zh_hans,J-2,parameters.movement,用手比划 J 形
+zh_hans,J-2,parameters.placement,触摸手掌
+zh_hans,J-2-ANTE,parameters.placement,触摸拇指底部
+zh_hans,J-2-ANTE,parameters.orientation,手掌向下 + 手掌向下
+zh_hans,K-1,parameters.orientation,手掌向内
+zh_hans,K-2,parameters.placement,触摸手指底部
+zh_hans,L-1,parameters.handshape,L 形
+zh_hans,L-1,parameters.orientation,手掌向外
+zh_hans,L-2,parameters.placement,触摸手掌
+zh_hans,L-2,parameters.orientation,手掌向上 + 手掌向下
+zh_hans,M-1,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,M-1,parameters.orientation,手掌向下
+zh_hans,M-2,parameters.placement,触摸手掌
+zh_hans,M-2,parameters.orientation,手掌向上 + 手掌向下
+zh_hans,N-1,parameters.orientation,手掌向下
+zh_hans,N-2,parameters.placement,触摸手掌
+zh_hans,N-2,parameters.orientation,手掌向上 + 手掌向下
+zh_hans,O-1,parameters.handshape,O 形
+zh_hans,O-1,parameters.orientation,手掌向外
+zh_hans,O-2,parameters.placement,触摸无名指
+zh_hans,P-1,parameters.handshape,FlatB（五指平放向上）
+zh_hans,P-1,parameters.orientation,手掌向外
+zh_hans,P-2,parameters.placement,触摸指尖
+zh_hans,S-1,parameters.orientation,手掌向外
+zh_hans,S-2,parameters.placement,触摸手掌
+zh_hans,S-2,parameters.orientation,手掌向下 + 手掌侧转
+zh_hans,T-1,parameters.handshape,L 形
+zh_hans,T-1,parameters.orientation,手掌向下
+zh_hans,T-2,parameters.placement,触摸手边缘
+zh_hans,U-1,parameters.orientation,手掌向外
+zh_hans,U-2,parameters.placement,触摸小指
+zh_hans,W-1,parameters.movement,垂直比划圆形
+zh_hans,W-1,parameters.orientation,手掌向外
+zh_hans,W-2,parameters.placement,手指互扣
+zh_hans,W-2-ANTE,parameters.placement,触摸手掌
+zh_hans,W-2-ANTE,parameters.orientation,手掌向上 + 手掌向下
+zh_hant,A-1,parameters.handshape,OpenA（拇指伸出，四指向內）
+zh_hant,A-1,parameters.orientation,手掌向外
+zh_hant,A-2,parameters.placement,觸摸拇指
+zh_hant,E-1,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,E-1,parameters.orientation,手掌向外
+zh_hant,E-2,parameters.placement,觸摸食指
+zh_hant,I-1,parameters.orientation,手掌向外
+zh_hant,I-2,parameters.placement,觸摸中指
+zh_hant,J-1,parameters.movement,手指向內翻
+zh_hant,J-1,parameters.orientation,手掌向外
+zh_hant,J-2,parameters.movement,用手比劃 J 形
+zh_hant,J-2,parameters.placement,觸摸手掌
+zh_hant,J-2-ANTE,parameters.placement,觸摸拇指底部
+zh_hant,J-2-ANTE,parameters.orientation,手掌向下 + 手掌向下
+zh_hant,K-1,parameters.orientation,手掌向內
+zh_hant,K-2,parameters.placement,觸摸手指底部
+zh_hant,L-1,parameters.handshape,L 形
+zh_hant,L-1,parameters.orientation,手掌向外
+zh_hant,L-2,parameters.placement,觸摸手掌
+zh_hant,L-2,parameters.orientation,手掌向上 + 手掌向下
+zh_hant,M-1,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,M-1,parameters.orientation,手掌向下
+zh_hant,M-2,parameters.placement,觸摸手掌
+zh_hant,M-2,parameters.orientation,手掌向上 + 手掌向下
+zh_hant,N-1,parameters.orientation,手掌向下
+zh_hant,N-2,parameters.placement,觸摸手掌
+zh_hant,N-2,parameters.orientation,手掌向上 + 手掌向下
+zh_hant,O-1,parameters.handshape,O 形
+zh_hant,O-1,parameters.orientation,手掌向外
+zh_hant,O-2,parameters.placement,觸摸無名指
+zh_hant,P-1,parameters.handshape,FlatB（五指平放向上）
+zh_hant,P-1,parameters.orientation,手掌向外
+zh_hant,P-2,parameters.placement,觸摸指尖
+zh_hant,S-1,parameters.orientation,手掌向外
+zh_hant,S-2,parameters.placement,觸摸手掌
+zh_hant,S-2,parameters.orientation,手掌向下 + 手掌側轉
+zh_hant,T-1,parameters.handshape,L 形
+zh_hant,T-1,parameters.orientation,手掌向下
+zh_hant,T-2,parameters.placement,觸摸手邊緣
+zh_hant,U-1,parameters.orientation,手掌向外
+zh_hant,U-2,parameters.placement,觸摸小指
+zh_hant,W-1,parameters.movement,垂直比劃圓形
+zh_hant,W-1,parameters.orientation,手掌向外
+zh_hant,W-2,parameters.placement,手指互扣
+zh_hant,W-2-ANTE,parameters.placement,觸摸手掌
+zh_hant,W-2-ANTE,parameters.orientation,手掌向上 + 手掌向下

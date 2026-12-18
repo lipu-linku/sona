@@ -1,0 +1,8 @@
+direction = "ltr"
+id = "isv_l"
+locale = "isv-Latn"
+
+[name]
+en = "Interslavic (Latin)"
+endonym = "Medžuslovjansky (latinica)"
+tok = "toki Mesulojanki (sitelen Lasina)"

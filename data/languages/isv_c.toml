@@ -1,0 +1,8 @@
+direction = "ltr"
+id = "isv_c"
+locale = "isv-Cyrl"
+
+[name]
+en = "Interslavic (Cyrillic)"
+endonym = "Меджусловјанскы (кирилица)"
+tok = "toki Mesulojanki (sitelen Kililisa)"

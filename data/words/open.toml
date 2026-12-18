@@ -1,0 +1,71 @@
+id = "open"
+author_verbatim = ""
+author_source = ""
+book = "pu"
+coined_era = "pre-pu"
+creation_date = ""
+author = ["jan Sonja"]
+see_also = ["kama"]
+source_language = "English"
+usage_category = "core"
+word = "open"
+deprecated = false
+glyph_ids = ["open-1"]
+primary_glyph_id = "open-1"
+# teachability = 1
+image = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/open.png"
+svg = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/open.svg"
+
+[[audio]]
+author = "kala Asi"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/kalaasi2023/open.mp3"
+
+[[audio]]
+author = "jan Lakuse"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/jlakuse/open.mp3"
+
+[ku_data]
+access = 36
+begin = 100
+beginning = 82
+engage = 33
+entry = 36
+initial = 40
+initiate = 73
+introduction = 25
+launch = 33
+open = 100
+opening = 60
+origin = 25
+start = 91
+starter = 32
+starting = 69
+
+[pu_verbatim]
+de = "VERB beginnen, starten; öffnen; anschalten"
+en = "VERB to begin, start; open; turn on"
+eo = "VERBO komenci; malfermi; ŝalti"
+fr = "VERBE commencer, ouvrir, allumer"
+
+[representations]
+ligatures = ["open"]
+ucsur = "U+F1947"
+sitelen_emosi = "🔓"
+sitelen_sitelen = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelensitelen/jonathangabel/open.jpg"
+sitelen_jelo = ["🎬"]
+
+[usage]
+2022-08 = 99
+2023-09 = 100
+2024-09 = 100
+2025-09 = 99
+2026-09 = 97
+
+[resources]
+sona_pona = "https://sona.pona.la/wiki/open"
+lipamanka_semantic = "https://lipamanka.gay/essays/dictionary#open"
+
+[translations]
+commentary = 'Some proficient speakers use open as a preverb that means "start to," that goes along with the complimentary pini preverb "to stop"'
+definition = "begin, start, open, turn on; beginning"
+etymology = "open: English, open"

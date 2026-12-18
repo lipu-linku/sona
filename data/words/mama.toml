@@ -1,0 +1,69 @@
+id = "mama"
+author_verbatim = ""
+author_source = ""
+book = "pu"
+coined_era = "pre-pu"
+creation_date = ""
+author = ["jan Sonja"]
+see_also = []
+source_language = "Georgian"
+usage_category = "core"
+word = "mama"
+deprecated = false
+glyph_ids = ["mama-1"]
+primary_glyph_id = "mama-1"
+# teachability = 1
+image = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/mama.png"
+svg = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/mama.svg"
+
+[[audio]]
+author = "kala Asi"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/kalaasi2023/mama.mp3"
+
+[[audio]]
+author = "jan Lakuse"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/jlakuse/mama.mp3"
+
+[ku_data]
+creator = 53
+dad = 25
+daddy = 38
+father = 40
+foster = 44
+founder = 30
+mama = 88
+mom = 75
+mommy = 80
+mother = 50
+originator = 43
+parent = 100
+parental = 90
+
+[pu_verbatim]
+de = "NOMEN Eltern, Elternteil, Vorfahr; Schöpfer, Urheber; Betreuer, Erhalter"
+en = "NOUN parent, ancestor; creator, originator; caretaker, sustainer"
+eo = "SUBSTANTIVO patro, patrino, gepatroj, praulo; kreinto, iniciatinto, fondinto; prizorganto, bontenanto"
+fr = "NOM parent, ancêtre ; créateur ; celui ou celle qui prend soin"
+
+[representations]
+ligatures = ["mama"]
+ucsur = "U+F1931"
+sitelen_emosi = "👪"
+sitelen_sitelen = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelensitelen/jonathangabel/mama.jpg"
+sitelen_jelo = ["🍼"]
+
+[usage]
+2022-08 = 99
+2023-09 = 100
+2024-09 = 100
+2025-09 = 99
+2026-09 = 96
+
+[resources]
+sona_pona = "https://sona.pona.la/wiki/mama"
+lipamanka_semantic = "https://lipamanka.gay/essays/dictionary#mama"
+
+[translations]
+commentary = ""
+definition = "parent, ancestor; creator, originator; caretaker, sustainer, guardian"
+etymology = "მამა (mama): Georgian, father"

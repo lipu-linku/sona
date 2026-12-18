@@ -1,0 +1,76 @@
+id = "taso"
+author_verbatim = ""
+author_source = ""
+book = "pu"
+coined_era = "pre-pu"
+creation_date = ""
+author = ["jan Sonja"]
+see_also = []
+source_language = "Tok Pisin"
+usage_category = "core"
+word = "taso"
+deprecated = false
+glyph_ids = ["taso-1"]
+primary_glyph_id = "taso-1"
+# teachability = 1
+image = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/taso.png"
+svg = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelenpona/static/taso.svg"
+
+[[audio]]
+author = "kala Asi"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/kalaasi2023/taso.mp3"
+
+[[audio]]
+author = "jan Lakuse"
+link = "https://raw.githubusercontent.com/lipu-linku/ijo/main/kalama/jlakuse/taso.mp3"
+
+[ku_data]
+although = 80
+but = 100
+despite = 69
+except = 53
+exception = 27
+exclusive = 70
+exclusively = 80
+however = 82
+just = 71
+mere = 64
+merely = 58
+nevertheless = 50
+nonetheless = 67
+only = 100
+regardless = 33
+sole = 50
+solely = 82
+though = 79
+whereas = 45
+yet = 50
+
+[pu_verbatim]
+de = "PARTIKEL aber, jedoch\nADJEKTIV nur, lediglich, alleinig"
+en = "PARTICLE but, however\nADJECTIVE only"
+eo = "PARTIKULO sed, tamen\nADJEKTIVO nur"
+fr = "PARTICULE mais, cependant\nADJECTIF seulement"
+
+[representations]
+ligatures = ["taso"]
+ucsur = "U+F1968"
+sitelen_emosi = "🤔"
+sitelen_sitelen = "https://raw.githubusercontent.com/lipu-linku/ijo/main/sitelensitelen/jonathangabel/taso.jpg"
+sitelen_jelo = ["🚦", "🚥"]
+
+[usage]
+2022-08 = 99
+2023-09 = 99
+2024-09 = 100
+2025-09 = 100
+2026-09 = 97
+
+[resources]
+sona_pona = "https://sona.pona.la/wiki/taso"
+lipamanka_semantic = "https://lipamanka.gay/essays/dictionary#taso"
+
+[translations]
+commentary = 'Some proficient speakers use taso as a connector between sentences (X taso Y), similar to "X, but Y," as though taso behaved like la grammatically.'
+definition = "only, exclusively; (particle) [marks a sentence as qualifying or contradictory], but, however"
+etymology = "tasol: Tok Pisin, just, only, but, however; that’s all: English, that’s all"

@@ -6,7 +6,7 @@ name: Check English is edited in NocoDB
 on:
   pull_request:
     paths:
-      - "**/metadata/**.toml"
+      - "data/**.toml"
 
 permissions:
   contents: read
@@ -25,10 +25,8 @@ jobs:
         with:
           python-version: 3.14.8
 
-      - name: Install dependencies
-        run: pip install tomlkit==0.15.2
 
       - name: Check English
-        run: python .github/workflows/validate_english.py "$BASE"
+        run: python scripts/validate_english.py "$BASE"
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
