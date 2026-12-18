@@ -21,12 +21,10 @@ sys.path.append(SCRIPT_DIR)
 from constants import DATA, LIST_FIELDS, SOURCE_LANG
 from utils import (
     fetch_data,
-    fetch_locales,
-    find_files,
     get_field,
-    get_path_values,
-    get_unbound_param,
     load_languages,
+    object_files,
+    read_translations,
 )
 
 WRITE_BATCH = 100
@@ -295,36 +293,26 @@ def translated_collections() -> list[RepoCollection]:
         if not fields:
             continue
         assert "nocodb_table" in config, f"{key} has no nocodb_table"
-        input = config["input"]
-        param = get_unbound_param(input, config["output"])
-        paths = {
-            get_path_values(input, str(path))[param]: path for path in find_files(input)
-        }
-        tr_config = DATA[config["translations"]]
-        locales = fetch_locales(tr_config["input"], tr_config["output"])
+        data = fetch_data(config)
 
         objects = {}
-        for object_id, obj in fetch_data(input, config["output"]).items():
+        for object_id, obj in data.items():
             inline = obj.get("translations", {})
             english = {f: get_field(inline, f) for f in fields}
-            repo_obj = RepoObject(obj.get("usage_category"), english)
-            for lang, lang_objects in locales.items():
-                if lang == SOURCE_LANG:
-                    continue
-                for f in fields:
-                    value = get_field(lang_objects.get(object_id, {}), f)
-                    if value and value != english[f]:
-                        repo_obj.translations.setdefault(lang, {})[f] = value
-            objects[object_id] = repo_obj
+            objects[object_id] = RepoObject(obj.get("usage_category"), english)
+        for lang, object_id, f, text in read_translations(config):
+            value = from_cell(f, text)
+            if value and value != objects[object_id].english[f]:
+                objects[object_id].translations.setdefault(lang, {})[f] = value
 
         out.append(
             RepoCollection(
                 key,
                 config["nocodb_table"],
                 fields,
-                "sandbox_output" in config,
+                any("usage_category" in obj for obj in data.values()),
                 objects,
-                paths,
+                object_files(config),
             )
         )
     return out

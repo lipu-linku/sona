@@ -5,14 +5,18 @@ on:
     branches-ignore: ["l10n_*"]
     paths:
       - "**.toml"
+      - "**.csv"
       - "api/src/lib/v2/**"
+      - "api/src/server/v2/data.ts"
       - "api/build/**"
 
   pull_request:
     branches-ignore: ["l10n_*"]
     paths:
       - "**.toml"
+      - "**.csv"
       - "api/src/lib/v2/**"
+      - "api/src/server/v2/data.ts"
       - "api/build/**"
 
   workflow_dispatch:
@@ -55,6 +59,8 @@ jobs:
               - 'api/src/lib/v2/**'
             data:
               - '**.toml'
+              - '**.csv'
+              - 'api/src/server/v2/data.ts'
               - 'api/build/**'
 
       - name: Setup pnpm
@@ -86,22 +92,13 @@ jobs:
         with:
           python-version: 3.14.8
 
-      - name: Install dependencies
-        if: contains(steps.changes.outputs.changes, 'data')
-        run: pip install tomlkit langcodes language_data && npm i -g ajv-cli ajv-formats
 
       - name: Validate toml data relationships to other toml data (refs)
-        # DOES NOT type check; that is on taplo and ajv
+        # DOES NOT type check; that is on taplo and check-data
         if: contains(steps.changes.outputs.changes, 'data')
         run: python .github/workflows/validate_refs.py
 
-      # the API packages the data itself at build time, but we can still validate it here
-      - name: Package data
+      - name: Validate what the API serves against its schemas
         if: contains(steps.changes.outputs.changes, 'data')
-        run: pnpm run package-data "$RUNNER_TEMP/data"
-        working-directory: ./api
-
-      - name: Validate packaged data
-        if: contains(steps.changes.outputs.changes, 'data')
-        run: ../.github/workflows/validate_generated_json.sh "$RUNNER_TEMP/data"
+        run: pnpm run check-data
         working-directory: ./api

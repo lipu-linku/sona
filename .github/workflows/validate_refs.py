@@ -5,21 +5,13 @@ SCRIPT_DIR = os.path.dirname(os.path.realpath(__file__))
 sys.path.append(SCRIPT_DIR)
 
 from constants import DATA, SOURCE_LANG
-from utils import (
-    cached_toml_read,
-    find_files,
-    get_bound_param,
-    get_path_values,
-    get_unbound_param,
-    is_sandbox,
-    load_data,
-)
+from utils import is_sandbox, load_data, read_translations
 
 
 def main():
     """
     - Confirm each object has exactly its type's text fields inline (English)
-    - Confirm translation files only hold known languages, fields and objects
+    - Confirm translations are of known languages, fields and objects, once each
 
     - Make sure no non-sandbox entry points to a sandbox entry
     """
@@ -33,8 +25,7 @@ def main():
         found_errs = True
 
     for key, config in DATA.items():
-        tr_key = config.get("translations")
-        if tr_key:
+        if "translations" in config:
             translation_fields = config["translation_fields"]
             top_fields = {f.split(".")[0] for f in translation_fields}
 
@@ -46,36 +37,25 @@ def main():
                 for field in sorted(set(inline) - top_fields):
                     error(f"{key} ({obj_id}): unknown field translations.{field}")
 
-            # translation files are written by nocodb_pull.py; a language may
-            # translate any subset of strings, and the rest fall back to English
-            tr_config = DATA[tr_key]
-            input = tr_config["input"]
-            output = tr_config["output"]
-
-            filename_param = get_unbound_param(input, output)
-            langcode_param = get_bound_param(input, output)
-            for tr_file in find_files(input):
-                values = get_path_values(input, str(tr_file))
-                langcode = values[langcode_param]
-                field = values[filename_param]
-                where = f"{key} -> {langcode} -> {field}"
-
-                if langcode not in langs:
-                    error(f"{where}: {langcode} is not a known non-English language")
-                if field not in top_fields:
+            # written by nocodb_pull.py
+            seen = set()
+            for row in read_translations(config):
+                where = f"{config['translations']} ({','.join(row[:3])})"
+                if len(row) != 4:
+                    error(f"{where}: expected 4 columns, got {len(row)}")
+                    continue
+                lang, obj_id, field, text = row
+                if lang not in langs:
+                    error(f"{where}: {lang} is not a known non-English language")
+                if obj_id not in data[key]:
+                    error(f"{where}: unknown object")
+                if field not in translation_fields:
                     error(f"{where}: {field} is not a text field of {key}")
-                    continue
-
-                translation = cached_toml_read(tr_file)
-                if translation is None:
-                    error(f"{where} could not read translation file {tr_file}")
-                    continue
-
-                for object_id, value in translation.items():
-                    if object_id not in data[key]:
-                        error(f"{where}: unknown object {object_id}")
-                    elif not value:
-                        error(f"{where}: empty translation for {object_id}")
+                if not text.strip():
+                    error(f"{where}: empty translation")
+                if (lang, obj_id, field) in seen:
+                    error(f"{where}: duplicate translation")
+                seen.add((lang, obj_id, field))
 
         if config.get("schema") == "word.json":
             for obj_id, obj_data in data[key].items():

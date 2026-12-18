@@ -1,14 +1,17 @@
 import { Fingerspelling, Fonts, Languages, Signs, Words } from "../../lib/v1/";
 import { filterObject, keys, langIdCoalesce, langValidator } from "../utils";
-import { fetchFile, type FilesToVariables, type ApiVersion, type ApiConfig } from "../versioning";
 import { zValidator } from "@hono/zod-validator";
 import { Hono, type MiddlewareHandler } from "hono";
 import { HTTPException } from "hono/http-exception";
 import PLazy from "p-lazy";
 import { z } from "zod/v4";
 
-const API_VERSION: ApiVersion = "v1";
-export const config = {
+const files = import.meta.glob<unknown>("@raw/v1/*.json", {
+  import: "default",
+  eager: true,
+});
+
+const config = {
   words: {
     filename: "words.json",
     schema: Words,
@@ -39,13 +42,14 @@ const rawData = PLazy.from(async () => {
   const res: Record<string, unknown> = {};
 
   for (const key of keys(config)) {
-    const file = await fetchFile(API_VERSION, config[key]);
+    const { filename, schema } = config[key];
+    const file = await schema.safeParseAsync(files[`/src/raw/v1/${filename}`]);
     if (!file.success) throw new HTTPException(500, { message: z.prettifyError(file.error) });
 
     res[key] = file.data;
   }
 
-  return res as FilesToVariables<"v1">;
+  return res as { [K in keyof typeof config]: z.output<(typeof config)[K]["schema"]> };
 });
 
 // this would be a util but is very tied to the behavior of v1

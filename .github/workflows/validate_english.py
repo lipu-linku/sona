@@ -37,7 +37,7 @@ def main():
         fields = config.get("translation_fields")
         if not fields:
             continue
-        pathspec = ":(glob)" + config["input"].format(id="*")
+        pathspec = f":(glob){config['input']}/*.toml"
         diff = git(
             "diff", "--name-status", "--find-renames", base, "HEAD", "--", pathspec
         )

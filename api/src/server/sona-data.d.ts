@@ -1,4 +1,4 @@
 declare module "virtual:sona" {
-  const data: Record<string, object>;
+  const data: import("./v2/data").Packaged;
   export default data;
 }

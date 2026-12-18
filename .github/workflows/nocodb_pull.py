@@ -1,17 +1,17 @@
 """Pull text from NocoDB into this repo.
 
 - English goes inline under each object's [translations] in its metadata
-- other languages are rewritten into the translation files
+- other languages are rewritten into each collection's translations CSV
 - in NocoDB, copies changed English into each translation's source_<field> column and
   marks the translation stale, and marks translations translated once they're filled in
   or edited after going stale or being approved
 """
 
 import argparse
+import csv
 import os
 import sys
 from collections import defaultdict
-from pathlib import Path
 
 import tomlkit
 
@@ -30,7 +30,7 @@ from nocodb import (
     to_cell,
     translated_collections,
 )
-from utils import find_files, write_toml
+from utils import CSV_HEADER
 
 
 def set_inline(doc, field: str, value) -> bool:
@@ -69,29 +69,14 @@ def write_english(coll: RepoCollection, english: dict[str, dict[str, object]]) -
     return changed
 
 
-def write_translations(coll: RepoCollection, translations: dict) -> int:
-    """translations: {lang: {file field: {object_id: value}}}."""
-    input = DATA[DATA[coll.key]["translations"]]["input"]
-    for old in find_files(input):
-        old.unlink()
-    written = 0
-    for lang, files in translations.items():
-        for file_field, entries in files.items():
-            doc = tomlkit.document()
-            for object_id, value in entries.items():
-                if isinstance(value, dict):
-                    table = tomlkit.table()
-                    for k in sorted(value):
-                        table[k] = value[k]
-                    value = table
-                doc[object_id] = value
-            write_toml(Path(input.format(langcode=lang, id=file_field)), doc)
-            written += 1
-    # empty language folders
-    for folder in Path(input.split("{langcode}")[0]).glob("*"):
-        if folder.is_dir() and not any(folder.iterdir()):
-            folder.rmdir()
-    return written
+def write_translations(coll: RepoCollection, rows: list[list[str]]):
+    """rows: [language, id, field, text]."""
+    order = coll.translation_fields
+    rows.sort(key=lambda r: (r[0], r[1], order.index(r[2])))
+    with open(DATA[coll.key]["translations"], "w", newline="", encoding="utf-8") as f:
+        writer = csv.writer(f, lineterminator="\n")
+        writer.writerow(CSV_HEADER)
+        writer.writerows(rows)
 
 
 def main():
@@ -115,9 +100,7 @@ def main():
 
     by_collection = {c.key: c for c in collections}
     english: dict[str, dict] = defaultdict(dict)  # collection -> object id -> fields
-    translations: dict[str, dict] = defaultdict(
-        lambda: defaultdict(lambda: defaultdict(dict))
-    )
+    translations: dict[str, list] = defaultdict(list)  # collection -> rows
     updates: dict[str, dict[int, dict]] = {c.table: {} for c in collections}
     orphans = []
     marked_stale = 0
@@ -144,12 +127,9 @@ def main():
         for field, column in coll.columns().items():
             value = from_cell(field, cells.get(column))
             if value:
-                file_field, _, sub = field.partition(".")
-                entries = translations[coll.key][lang][file_field]
-                if sub:
-                    entries.setdefault(object_id, {})[sub] = value
-                else:
-                    entries[object_id] = value
+                translations[coll.key].append(
+                    [lang, object_id, field, to_cell(field, value)]
+                )
 
             if source is None:  # no English row yet; push adds it
                 continue
@@ -184,9 +164,10 @@ def main():
 
     for coll in collections:
         changed = write_english(coll, english[coll.key])
-        written = write_translations(coll, translations[coll.key])
+        write_translations(coll, translations[coll.key])
         print(
-            f"{coll.key}: English changed in {changed} files, {written} translation files"
+            f"{coll.key}: English changed in {changed} files, "
+            f"{len(translations[coll.key])} translated strings"
         )
 
     updated = sum(len(u) for u in updates.values())

@@ -1,0 +1,2317 @@
+language,id,field,text
+cs,AKESI,parameters.placement,na puse/bradě
+cs,AKESI,parameters.orientation,prsty směrem od sebe
+cs,ALA,parameters.placement,rameno
+cs,ALASA-1,parameters.movement,pohyb od sebe
+cs,ALASA-2,parameters.movement,pohyb od sebe
+cs,ALE-1,parameters.movement,svislý krouživý pohyb
+cs,ALE-2,parameters.movement,svislý krouživý pohyb
+cs,ANPA-LON,parameters.orientation,prst směřující dolů
+cs,ANPA-TAWA,parameters.movement,pohyb dolů
+cs,AWEN-AWEN,parameters.placement,na rameni
+cs,AWEN-TAWA,parameters.movement,pohyb k sobě
+cs,EN-KIN-KAN,parameters.movement,přetočení dlaně dolů
+cs,ESUN-1,parameters.movement,vodorovný krouživý pohyb
+cs,ESUN-1,parameters.orientation,dlaň směřující nahoru
+cs,ESUN-2,parameters.movement,vodorovný krouživý pohyb
+cs,ESUN-2,parameters.orientation,dlaň směřující nahoru
+cs,IJO-LUKA,parameters.placement,na protilehlé ruce
+cs,IJO-NENA,parameters.placement,na rameni
+cs,ILO,parameters.placement,na protilehlé ruce
+cs,INSA,parameters.placement,na hrudi/břiše
+cs,JAKI,parameters.placement,na očích
+cs,JAN-LA,parameters.movement,pohyb dolů
+cs,JAN-LA,parameters.orientation,dlaň směřující dolů
+cs,JAN-WAN,parameters.movement,pohyb dolů
+cs,JAN-WAN,parameters.orientation,prsty směřující nahoru
+cs,JELO,parameters.movement,vedle hlavy
+cs,JO,parameters.orientation,dlaň směřující nahoru
+cs,KALA,parameters.movement,třes/kroucení ruky
+cs,KALA,parameters.orientation,dlaň směřující do strany
+cs,KALAMA-KUTE,parameters.placement,vedle hlavy
+cs,KALAMA-KUTE,parameters.orientation,dlaň směřující dolů
+cs,KALAMA-MU,parameters.placement,na ústech
+cs,KALAMA-MU,parameters.orientation,dlaň směřující dolů
+cs,KASI,parameters.orientation,dlaň směřující k sobě
+cs,KEN-1,parameters.movement,pohyb dolů
+cs,KEN-2,parameters.movement,pohyb dolů
+cs,KIJETESANTAKALU-1,parameters.placement,na očích
+cs,KIJETESANTAKALU-2,parameters.placement,na očích
+cs,KIKI,parameters.movement,pohyb nahoru
+cs,KIKI,parameters.orientation,dlaň směřující nahoru
+cs,KILI,parameters.placement,na ústech/bradě
+cs,KIPISI,parameters.movement,pohyb dolů
+cs,KIWEN,parameters.orientation,dlaň směřující dolů
+cs,KON,parameters.movement,třes/kroucení ruky
+cs,KULUPU-JAN,parameters.movement,vodorovný krouživý pohyb
+cs,KULUPU-MUTE,parameters.movement,vodorovný krouživý pohyb
+cs,KULUPU-MUTE-2,parameters.movement,vodorovný krouživý pohyb
+cs,KUTE,parameters.placement,vedle hlavy
+cs,LA,parameters.movement,švihnutí prsty nahoru
+cs,LAPE,parameters.movement,vedle hlavy
+cs,LASO,parameters.placement,na protilehlé ruce
+cs,LAWA,parameters.placement,vedle hlavy
+cs,LEKO,parameters.orientation,dlaně směřující na stranu
+cs,LEN-POKA-TAWA-2,parameters.movement,pohyb dolů
+cs,LEN-POKA-TAWA-2,parameters.placement,na rameni
+cs,LETE,parameters.placement,na protilehlé ruce
+cs,LILI-PIPI,parameters.orientation,dlaně směřující od sebe
+cs,LILI-SUPA,parameters.orientation,pohyb dolů
+cs,LILI-SUPA-2,parameters.orientation,pohyb dolů
+cs,LILI-TU,parameters.orientation,pohyb dolů
+cs,LILI-TU-2,parameters.orientation,pohyb dolů
+cs,LINJA-1,parameters.movement,pohyby do strany
+cs,LINJA-2,parameters.movement,pohyby do strany
+cs,LIPU,parameters.placement,na protilehlé ruce
+cs,LOJE,parameters.placement,na ústech
+cs,LOJE,parameters.orientation,dlaň směřující do strany
+cs,LON-IJO,parameters.movement,švihnutí prsty dolů
+cs,LON-LA,parameters.movement,švihnutí prsty dolů
+cs,LUKA,parameters.orientation,dlaně směřující od sebe
+cs,LUKIN-E,parameters.orientation,"prsty směřující od sebe,
+prsty směřující k sobě,
+prsty směřující do strany"
+cs,LUKIN-ISIPIN,parameters.placement,na oku
+cs,LUKIN-OKO,parameters.placement,na oku
+cs,LUPA,parameters.orientation,dlaň směřující do strany
+cs,MA,parameters.movement,vodorovný krouživý pohyb
+cs,MAMA-INSA,parameters.placement,na hrudi/břiše
+cs,MAMA-JO-KILI,parameters.movement,třes/kroucení ruky
+cs,MAMA-JO-KILI,parameters.placement,na protilehlé ruce
+cs,MANI-1,parameters.placement,vedle hlavy
+cs,MANI-2,parameters.placement,vedle hlavy
+cs,MELI,parameters.placement,na ústech/bradě
+cs,MESO,parameters.orientation,dlaň směřující dolů
+cs,MI,parameters.placement,na hrudi/břiše
+cs,MIJE,parameters.placement,na oku
+cs,MISIKEKE-1,parameters.movement,vodorovný krouživý pohyb
+cs,MISIKEKE-2,parameters.movement,vodorovný krouživý pohyb
+cs,MOKU,parameters.placement,na ústech/bradě
+cs,MOLI,parameters.movement,pohyby do strany
+cs,MOLI,parameters.placement,na krku
+cs,MOLI,parameters.orientation,dlaň směřující dolů
+cs,MONSI,parameters.orientation,dlaň směřující k sobě
+cs,MONSUTA-1,parameters.movement,pohyb k sobě
+cs,MONSUTA-1,parameters.orientation,dlaň směřující dolů
+cs,MONSUTA-2,parameters.movement,pohyb k sobě
+cs,MONSUTA-2,parameters.orientation,dlaň směřující dolů
+cs,MU-UTA,parameters.placement,na ústech/bradě
+cs,MUN,parameters.placement,vedle hlavy
+cs,MUSI,parameters.orientation,dlaň směřující do strany
+cs,MUTE,parameters.movement,pohyby do strany
+cs,NANPA,parameters.placement,na oku
+cs,NASIN,parameters.movement,pohyb od sebe
+cs,NENA,parameters.orientation,dlaň směřující dolů
+cs,NI,parameters.orientation,prst směřující dolů
+cs,NIMI,parameters.placement,na oku
+cs,NOKA,parameters.orientation,prsty směřující dolů
+cs,O,parameters.movement,švihnutí prsty dolů
+cs,OLIN,parameters.placement,na hrudi/břiše
+cs,ONA,parameters.orientation,prst směřující do strany
+cs,PAKALA,parameters.movement,přetočení dlaně dolů
+cs,PALI-KON,parameters.movement,třes/kroucení ruky
+cs,PALI-LUKA,parameters.movement,třes/kroucení ruky
+cs,PALI-LUKA,parameters.placement,na protilehlé ruce
+cs,PALI-NENA,parameters.movement,třes/kroucení ruky
+cs,PALI-NENA,parameters.placement,na rameni
+cs,PALISA-1,parameters.movement,pohyby do strany
+cs,PALISA-2,parameters.movement,pohyby do strany
+cs,PAN,parameters.placement,na ústech/bradě
+cs,PANA-LANPAN,parameters.movement,"pohyb od sebe,
+pohyb k sobě,
+pohyb do strany"
+cs,PI,parameters.movement,švihnutí prsty nahoru
+cs,PILIN,parameters.placement,na hrudi/břiše
+cs,PIMEJA,parameters.placement,na rameni
+cs,PINI-1,parameters.movement,přetočení dlaně dolů
+cs,PINI-2,parameters.movement,přetočení dlaně dolů
+cs,PIPI,parameters.movement,třes/kroucení ruky
+cs,POKA,parameters.movement,prsty směřující do strany
+cs,POKI,parameters.movement,dlaň směřující do strany
+cs,PONA,parameters.movement,dlaň směřující k sobě
+cs,SAMA-KIWEN,parameters.movement,přetočení dlaně dolů
+cs,SAMA-KIWEN-2,parameters.movement,přetočení dlaně dolů
+cs,SAMA-WAN,parameters.movement,přetočení dlaně dolů
+cs,SAMA-WAN-2,parameters.movement,přetočení dlaně dolů
+cs,SELI-1,parameters.placement,na rameni
+cs,SELI-2,parameters.placement,na rameni
+cs,SELO,parameters.movement,na protilehlé ruce
+cs,SEME-SUPA-1,parameters.orientation,dlaň směřující nahoru
+cs,SEME-SUPA-2,parameters.orientation,dlaň směřující nahoru
+cs,SEME-WAN-TAWA,parameters.movement,třes/kroucení ruky
+cs,SEWI-LON,parameters.orientation,prst směřující nahoru
+cs,SEWI-TAWA,parameters.movement,pohyb dolů
+cs,SIJELO-AWEN,parameters.placement,na hrudi/břiše
+cs,SIJELO-AWEN-2,parameters.placement,na hrudi/břiše
+cs,SIJELO-TAWA,parameters.movement,pohyb dolů
+cs,SIJELO-TAWA,parameters.placement,na hrudi/břiše
+cs,SIN-JO-MONSI,parameters.movement,pohyb nahoru
+cs,SIN-JO-MONSI,parameters.placement,na protilehlé ruce
+cs,SIN-JO-MONSI,parameters.orientation,dlaň směřující k sobě
+cs,SIN-JO-SINPIN,parameters.movement,pohyb nahoru
+cs,SIN-JO-SINPIN,parameters.placement,na protilehlé ruce
+cs,SIN-JO-SINPIN,parameters.orientation,dlaně směřující od sebe
+cs,SIN-SUPA-MONSI,parameters.movement,pohyb nahoru
+cs,SIN-SUPA-MONSI,parameters.placement,na protilehlé ruce
+cs,SIN-SUPA-MONSI,parameters.orientation,dlaň směřující k sobě
+cs,SIN-SUPA-SINPIN,parameters.movement,pohyb nahoru
+cs,SIN-SUPA-SINPIN,parameters.placement,na protilehlé ruce
+cs,SIN-SUPA-SINPIN,parameters.orientation,dlaně směřující od sebe
+cs,SINA,parameters.orientation,prst směřující od sebe
+cs,SINPIN,parameters.orientation,dlaně směřující od sebe
+cs,SITELEN,parameters.movement,vodorovný kruh
+cs,SOKO,parameters.placement,pod druhou rukou
+cs,SOKO,parameters.orientation,prst směřující nahoru
+cs,SONA-ISIPIN,parameters.placement,vedle hlavy
+cs,SONA-ISIPIN,parameters.orientation,prst směřující nahoru
+cs,SONA-JO,parameters.placement,vedle hlavy
+cs,SOWELI,parameters.orientation,prsty směřující nahoru
+cs,SULI-SUPA,parameters.movement,pohyb nahoru
+cs,SULI-SUPA-2,parameters.movement,pohyb nahoru
+cs,SULI-TU,parameters.movement,pohyb nahoru
+cs,SULI-TU-2,parameters.movement,pohyb nahoru
+cs,SUNO,parameters.placement,vedle hlavy
+cs,SUPA,parameters.movement,pohyby do strany
+cs,SUPA,parameters.orientation,dlaň směřující dolů
+cs,SUWI,parameters.placement,na ústech/bradě
+cs,TAN,parameters.movement,přetočení dlaně dolů
+cs,TASO,parameters.movement,švihnutí prsty nahoru
+cs,TAWA-KAMA,parameters.movement,"pohyb od sebe,
+pohyb k sobě,
+pohyb do strany"
+cs,TELO,parameters.movement,pohyb od sebe
+cs,TENPO-LUKA-MONSI,parameters.placement,na protilehlé ruce
+cs,TENPO-LUKA-SINPIN,parameters.placement,na protilehlé ruce
+cs,TENPO-PALISA-LAWA,parameters.placement,na krku
+cs,TOMO,parameters.orientation,dlaň směřující do strany
+cs,TONSI,parameters.placement,vedle hlavy
+cs,TU,parameters.orientation,dlaň směřující k sobě
+cs,UNPA,parameters.movement,švihnutí prsty dolů
+cs,UNPA,parameters.orientation,prst směřující nahoru
+cs,UTA,parameters.placement,na ústech/bradě
+cs,UTALA,parameters.movement,"pohyb od sebe,
+pohyb k sobě,
+pohyb do strany"
+cs,WALO,parameters.placement,na oku
+cs,WAN,parameters.orientation,dlaň směřující k sobě
+cs,WASO-1,parameters.movement,švihnutí prsty dolů
+cs,WASO-2,parameters.movement,švihnutí prsty dolů
+cs,WAWA,parameters.movement,třes/kroucení ruky
+cs,WAWA,parameters.placement,na hrudi/břiše
+cs,WEKA,parameters.movement,švihnutí prsty nahoru
+cs,WILE-LUKA-OPEN,parameters.movement,pohyb k sobě
+cs,WILE-LUPA,parameters.placement,na hrudi/břiše
+cs,WILE-OPEN-2,parameters.movement,pohyb k sobě
+nl,AKESI,icons,tong of tanden van een slang
+nl,AKESI,parameters.placement,op mond/kin
+nl,AKESI,parameters.orientation,vingers wijzen naar buiten
+nl,ALA,icons,"gekruiste armen, lichaam in verdediging"
+nl,ALA,parameters.handshape,PlatteB
+nl,ALA,parameters.placement,schouder
+nl,ALASA-1,icons,wijzend naar en bewegend in de richting waar naar gezocht wordt
+nl,ALASA-1,parameters.movement,beweging naar buiten
+nl,ALASA-2,icons,wijzend naar en bewegend in de richting waar naar gezocht wordt
+nl,ALASA-2,parameters.movement,beweging naar buiten
+nl,ALE-1,icons,overal naar rondgebaren
+nl,ALE-1,parameters.movement,verticale cirkel beweging
+nl,ALE-2,icons,overal naar rondgebaren
+nl,ALE-2,parameters.movement,verticale cirkel beweging
+nl,ANPA-LON,icons,"naar beneden wijzen, naar beneden gaan, tegenovergestelde van SEWI-LON"
+nl,ANPA-LON,parameters.orientation,vinger naar beneden wijzen
+nl,ANPA-TAWA,icons,iets ergens onder leggen
+nl,ANPA-TAWA,parameters.movement,beweging omlaag
+nl,ANTE-KIWEN,icons,iets van een ene naar een andere toestand veranderen
+nl,ANTE-KIWEN,parameters.movement,palm omhoog draaien
+nl,ANTE-KIWEN-2,icons,van naar binnen wijzend (hetzelfde) naar naar buiten wijzend (anders)
+nl,ANTE-KIWEN-2,parameters.movement,palm omhoog draaien
+nl,ANTE-WAN,icons,éénhandige versie van ANTE-WAN-JASIMA
+nl,ANTE-WAN,parameters.movement,palm omhoog draaien
+nl,ANTE-WAN-2,icons,2 dingen die van elkaar wegdraaien om verschil aan te geven
+nl,ANTE-WAN-2,parameters.movement,palm omhoog draaien
+nl,ANU,icons,tegenovergestelde van EN-KIN-KAN
+nl,ANU,parameters.movement,palm omhoog draaien
+nl,AWEN-AWEN,icons,arm die iets dicht bij de borst bewaakt
+nl,AWEN-AWEN,parameters.placement,geplaatst op schouder
+nl,AWEN-AWEN,parameters.orientation,palm naar binnen geplaatst
+nl,AWEN-TAWA,icons,arm die iets neemt en inhaalt
+nl,AWEN-TAWA,parameters.movement,beweging naar binnen
+nl,AWEN-TAWA,parameters.orientation,palm naar binnen geplaatst
+nl,EN-KIN-KAN,icons,bovenop iets toevoegen
+nl,EN-KIN-KAN,parameters.movement,palm omlaag draaien
+nl,ESUN-1,icons,dingen uitwisselen tussen mensen
+nl,ESUN-1,parameters.movement,horizontale cirkel beweging
+nl,ESUN-1,parameters.orientation,palm wijst omhoog
+nl,ESUN-2,icons,dingen uitwisselen tussen mensen
+nl,ESUN-2,parameters.movement,horizontale cirkel beweging
+nl,ESUN-2,parameters.orientation,palm wijst omhoog
+nl,IJO-LUKA,icons,ding in palm
+nl,IJO-LUKA,parameters.placement,geplaatst op tegenovergestelde hand
+nl,IJO-NENA,icons,verplaatsing van IJO-LUKA om de toegankelijkheid te garanderen voor éénhandige gebaren
+nl,IJO-NENA,parameters.placement,geplaatst op schouder
+nl,IKE,icons,"tegenovergestelde van PONA, duim naar beneden als internationaal gebaar voor ""slecht"""
+nl,IKE,parameters.orientation,palm naar buiten
+nl,ILO,icons,gereedschap met een tuit en een knop bovenaan
+nl,ILO,parameters.placement,geplaatst op tegenovergestelde hand
+nl,INSA,icons,naar binnen wijzen
+nl,INSA,parameters.placement,geplaatst op borst/maag
+nl,JAKI,icons,"slecht voor de ogen, ziet er slecht uit, ruikt slecht"
+nl,JAKI,parameters.placement,geplaatst op de ogen
+nl,JAKI,parameters.orientation,palm naar buiten
+nl,JAN-LA,icons,sillouet van een persoon
+nl,JAN-LA,parameters.movement,beweging omlaag
+nl,JAN-LA,parameters.orientation,palm wijst omlaag
+nl,JAN-WAN,icons,"algemene vorm van een persoon, individu"
+nl,JAN-WAN,parameters.movement,beweging omlaag
+nl,JAN-WAN,parameters.orientation,vinger naar boven wijzen
+nl,JELO,icons,"de kleur van het oorwas, de kleur van de zon"
+nl,JELO,parameters.movement,naast hoofd geplaatst
+nl,JO,icons,een hand dat iets vastheeft
+nl,JO,parameters.orientation,palm wijst omhoog
+nl,KALA,icons,de vorm van een vis die door het water zwemt
+nl,KALA,parameters.handshape,PlatteB
+nl,KALA,parameters.movement,hand schudden/trillen
+nl,KALA,parameters.orientation,palm wijst zijwaarts
+nl,KALAMA-KUTE,icons,geluid gehoord door het oor
+nl,KALAMA-KUTE,parameters.placement,naast hoofd geplaatst
+nl,KALAMA-KUTE,parameters.orientation,palm wijst omlaag
+nl,KALAMA-MU,icons,geluiden gemaakt door de mond
+nl,KALAMA-MU,parameters.placement,geplaatst op de mond
+nl,KALAMA-MU,parameters.orientation,palm wijst omlaag
+nl,KASI,icons,"een boom of struik, een stam met takken"
+nl,KASI,parameters.orientation,palm wijst naar binnen
+nl,KEN-1,icons,"vuist neerzitten met vastberadenheid, het nodige gereedschap oppakken, een actie starten"
+nl,KEN-1,parameters.movement,beweging omlaag
+nl,KEN-2,icons,"vuist neerzitten met vastberadenheid, het nodige gereedschap oppakken, een actie starten"
+nl,KEN-2,parameters.movement,beweging omlaag
+nl,KEPEKEN,icons,iets draaien om het te gebruiken
+nl,KEPEKEN,parameters.movement,verticale cirkelvormige beweging
+nl,KIJETESANTAKALU-1,icons,het bandietenmasker van een wasbeer
+nl,KIJETESANTAKALU-1,parameters.placement,geplaatst op de ogen
+nl,KIJETESANTAKALU-2,icons,het bandietenmasker van een wasbeer
+nl,KIJETESANTAKALU-2,parameters.placement,geplaatst op de ogen
+nl,KIKI,icons,een stekel of naald
+nl,KIKI,parameters.movement,beweging naar boven
+nl,KIKI,parameters.orientation,palm wijst omhoog
+nl,KILI,icons,een vast rond eetbaar iets
+nl,KILI,parameters.placement,geplaatst op mond/kin
+nl,KIPISI,icons,"knippende schaar, snijdend mes"
+nl,KIPISI,parameters.movement,beweging omlaag
+nl,KIWEN,icons,hard rond voorwerp
+nl,KIWEN,parameters.orientation,palm wijst omlaag
+nl,KO-1,icons,draaiend deeg
+nl,KO-1,parameters.movement,verticale cirkelvormige beweging
+nl,KO-2,icons,draaiend deeg
+nl,KO-2,parameters.movement,verticale cirkelvormige beweging
+nl,KON,icons,"bewegende wind, het gevoel van waaien met een waaier"
+nl,KON,parameters.movement,hand schudden/trillen
+nl,KULE,icons,kleuren uit een wiel kiezen
+nl,KULE,parameters.movement,verticale cirkelvormige beweging
+nl,KULUPU-JAN,icons,een cirkel van mensen
+nl,KULUPU-JAN,parameters.movement,horizontale cirkel beweging
+nl,KULUPU-MUTE,icons,een cirkel van veel dingen
+nl,KULUPU-MUTE,parameters.movement,horizontale cirkel beweging
+nl,KULUPU-MUTE-2,icons,een cirkel van veel dingen
+nl,KULUPU-MUTE-2,parameters.movement,horizontale cirkel beweging
+nl,KUTE,icons,naar het oor wijzen
+nl,KUTE,parameters.placement,naast hoofd geplaatst
+nl,LA,icons,de letter L; komt overeen met de deeltjes TASO en PI
+nl,LA,parameters.movement,vingers springen omhoog
+nl,LAPE,icons,je hoofd laten rusten op je hand
+nl,LAPE,parameters.handshape,PlatteB
+nl,LAPE,parameters.movement,naast hoofd geplaatst
+nl,LASO,icons,kleur van de aderen in de pols
+nl,LASO,parameters.placement,geplaatst op tegenovergestelde hand
+nl,LAWA,icons,"het hoofd gebruiken met een doel, sterk zijn, het onder controle hebben"
+nl,LAWA,parameters.placement,naast hoofd geplaatst
+nl,LEKO,icons,de vierkante randen van een doos
+nl,LEKO,parameters.orientation,de palmen richten zich naar de zijkant
+nl,LEN-INSA,icons,kleren op het lichaam
+nl,LEN-INSA-2,icons,kleren op het lichaam
+nl,LEN-INSA-TAWA,icons,kleren op het lichaam
+nl,LEN-POKA,icons,kleren op het lichaam
+nl,LEN-POKA-TAWA,icons,kleren op het lichaam
+nl,LEN-POKA-TAWA-2,icons,kleren op het lichaam
+nl,LEN-POKA-TAWA-2,parameters.movement,beweging omlaag
+nl,LEN-POKA-TAWA-2,parameters.placement,geplaatst op schouder
+nl,LETE,icons,"bibberen, lage stand op een thermometer"
+nl,LETE,parameters.placement,geplaatst op tegenovergestelde hand
+nl,LILI-PIPI,icons,een klein ding vasthebben
+nl,LILI-PIPI,parameters.orientation,de palm wijst naar buiten
+nl,LILI-SUPA,icons,tonen hoe kort iets is
+nl,LILI-SUPA,parameters.handshape,PlatteB
+nl,LILI-SUPA,parameters.orientation,beweging omlaag
+nl,LILI-SUPA-2,icons,tonen hoe klein iets is
+nl,LILI-SUPA-2,parameters.handshape,PlatteB
+nl,LILI-SUPA-2,parameters.orientation,beweging omlaag
+nl,LILI-TU,icons,van zich weg knippen
+nl,LILI-TU,parameters.orientation,beweging omlaag
+nl,LILI-TU-2,icons,van zich weg knippen
+nl,LILI-TU-2,parameters.orientation,beweging omlaag
+nl,LINJA-1,parameters.movement,zijdelingse beweging
+nl,LINJA-2,icons,dunne lijn
+nl,LINJA-2,parameters.movement,zijdelingse beweging
+nl,LIPU,icons,plat document
+nl,LIPU,parameters.handshape,PlatteB
+nl,LIPU,parameters.placement,geplaatst op tegenovergestelde hand
+nl,LOJE,icons,kleur van de mond
+nl,LOJE,parameters.placement,geplaatst op de mond
+nl,LOJE,parameters.orientation,palm wijst zijwaarts
+nl,LON-IJO,icons,"wijzen naar waar het ding is, laten vallen waar het is"
+nl,LON-IJO,parameters.movement,vingers die naar beneden knippen
+nl,LON-LA,icons,iets omlaag plaatsen terwijl het hand een L vormt
+nl,LON-LA,parameters.movement,vingers die naar beneden knippen
+nl,LUKA,icons,het hand tonen
+nl,LUKA,parameters.orientation,de palm wijst naar buiten
+nl,LUKIN-E,icons,kijkende ogen
+nl,LUKIN-E,parameters.orientation,"vingers die naar buiten wijzen,
+vingers die naar binnen wijzen,
+vingers die zijwaarts wijzen"
+nl,LUKIN-ISIPIN,icons,wijzen naar het oog of de binnenkant van het hoofd
+nl,LUKIN-ISIPIN,parameters.placement,op een oog geplaatst
+nl,LUKIN-OKO,icons,naar de ogen wijzen
+nl,LUKIN-OKO,parameters.placement,op een oog geplaatst
+nl,LUKIN-SIKE,icons,kijkende ogen
+nl,LUKIN-SIKE,parameters.movement,verticale cirkelvormige beweging
+nl,LUPA,icons,een gat
+nl,LUPA,parameters.orientation,palm wijst zijwaarts
+nl,MA,icons,het land van een plaats
+nl,MA,parameters.handshape,PlatteB
+nl,MA,parameters.movement,horizontale cirkel beweging
+nl,MAMA-INSA,icons,een persoon die om een baby geeft
+nl,MAMA-INSA,parameters.placement,geplaatst op borst/maag
+nl,MAMA-JO-KILI,icons,een persoon die om een baby geeft
+nl,MAMA-JO-KILI,parameters.movement,hand schudden/trillen
+nl,MAMA-JO-KILI,parameters.placement,geplaatst op tegenovergestelde hand
+nl,MANI-1,icons,de hoorns van een koe
+nl,MANI-1,parameters.placement,naast hoofd geplaatst
+nl,MANI-2,icons,de hoorns van een koe
+nl,MANI-2,parameters.placement,naast hoofd geplaatst
+nl,MELI,icons,"willekeurige locatie voor gender, zoals MIJO en TONSI"
+nl,MELI,parameters.placement,geplaatst op mond/kin
+nl,MESO,icons,gebaar van onzekerheid of benadering
+nl,MESO,parameters.orientation,palm wijst omlaag
+nl,MI,icons,naar zichzelf wijzen
+nl,MI,parameters.placement,geplaatst op borst/maag
+nl,MIJE,icons,"willekeurige locatie voor gender, zoals MELI en TONSI"
+nl,MIJE,parameters.placement,op een oog geplaatst
+nl,MISIKEKE-1,icons,medicijnen verpulveren
+nl,MISIKEKE-1,parameters.movement,horizontale cirkel beweging
+nl,MISIKEKE-2,icons,medicijnen verpulveren
+nl,MISIKEKE-2,parameters.movement,horizontale cirkel beweging
+nl,MOKU,icons,voedsel in je mond steken
+nl,MOKU,parameters.placement,geplaatst op mond/kin
+nl,MOLI,icons,"nek doorsnijden, veelvoorkomend gebaar voor de dood"
+nl,MOLI,parameters.handshape,PlatteB
+nl,MOLI,parameters.movement,zijdelingse beweging
+nl,MOLI,parameters.placement,op een nek geplaatst
+nl,MOLI,parameters.orientation,palm wijst omlaag
+nl,MONSI,icons,tegenovergestelde van SINPIN
+nl,MONSI,parameters.handshape,PlatteB
+nl,MONSI,parameters.orientation,palm wijst naar binnen
+nl,MONSUTA-1,icons,"de klauwen van een monster, achteruit springen door een verrassing"
+nl,MONSUTA-1,parameters.movement,beweging naar binnen
+nl,MONSUTA-1,parameters.orientation,palm wijst omlaag
+nl,MONSUTA-2,icons,"de klauwen van een monster, achteruit springen door een verrassing"
+nl,MONSUTA-2,parameters.movement,beweging naar binnen
+nl,MONSUTA-2,parameters.orientation,palm wijst omlaag
+nl,MU-UTA,icons,een kegel vormen met de handen rond de mond om verder te kunnen roepen
+nl,MU-UTA,parameters.placement,geplaatst op mond/kin
+nl,MUN,icons,rond ding in de lucht
+nl,MUN,parameters.placement,naast hoofd geplaatst
+nl,MUSI,icons,handen die trillen van vreugde
+nl,MUSI,parameters.orientation,palm wijst zijwaarts
+nl,MUTE,icons,tellen hoeveel dingen er op de vingers van beide handen staan
+nl,MUTE,parameters.movement,zijdelingse beweging
+nl,NANPA,icons,(op het zicht) tellen hoeveel dingen er voor je liggen
+nl,NANPA,parameters.placement,op een oog geplaatst
+nl,NASA,icons,verwarringsspiraal
+nl,NASA,parameters.movement,verticale cirkelvormige beweging
+nl,NASIN,icons,rechte lijn of een weg
+nl,NASIN,parameters.handshape,PlatteB
+nl,NASIN,parameters.movement,bewegingen naar buiten
+nl,NENA,icons,hand met de vorm van een heuvel of bergje
+nl,NENA,parameters.orientation,palm wijst omlaag
+nl,NI,icons,naar het relevante voorwerp wijzen
+nl,NI,parameters.orientation,vinger naar beneden wijzen
+nl,NIMI,icons,"naast het oog tikken, om aan te geven dat je het door hebt"
+nl,NIMI,parameters.handshape,PlatteB
+nl,NIMI,parameters.placement,op een oog geplaatst
+nl,NOKA,icons,2 benen
+nl,NOKA,parameters.orientation,vingers die naar beneden wijzen
+nl,O,icons,NASIN neerleggen
+nl,O,parameters.handshape,PlatteB
+nl,O,parameters.movement,vingers die naar beneden knippen
+nl,OLIN,icons,vuur in het hart
+nl,OLIN,parameters.placement,geplaatst op borst/maag
+nl,ONA,icons,naar de relevante persoon wijzen
+nl,ONA,parameters.orientation,vingers die zijwaarts wijzen
+nl,OPEN-1,icons,een doos opendoen
+nl,OPEN-1,parameters.handshape,PlatteB
+nl,OPEN-1,parameters.movement,palm omhoog draaien
+nl,OPEN-2,icons,een doos opendoen
+nl,OPEN-2,parameters.handshape,PlatteB
+nl,OPEN-2,parameters.movement,palm omhoog draaien
+nl,PAKALA,icons,een klap
+nl,PAKALA,parameters.movement,palm omlaag draaien
+nl,PALI-KON,icons,verplaatsing van PALI-LUKA om de toegankelijkheid te garanderen voor éénhandige gebaren
+nl,PALI-KON,parameters.movement,hand schudden/trillen
+nl,PALI-LUKA,icons,op iets slaan om het te maken
+nl,PALI-LUKA,parameters.movement,hand schudden/trillen
+nl,PALI-LUKA,parameters.placement,geplaatst op tegenovergestelde hand
+nl,PALI-NENA,icons,verplaatsing van PALI-LUKA om de toegankelijkheid te garanderen voor éénhandige gebaren
+nl,PALI-NENA,parameters.movement,hand schudden/trillen
+nl,PALI-NENA,parameters.placement,geplaatst op schouder
+nl,PALISA-1,icons,een paal vasthouden
+nl,PALISA-1,parameters.movement,zijdelingse beweging
+nl,PALISA-2,icons,een paal vasthouden
+nl,PALISA-2,parameters.movement,zijdelingse beweging
+nl,PAN,icons,"graan dat in de mond wordt afgebroken, eetbaar"
+nl,PAN,parameters.placement,geplaatst op mond/kin
+nl,PANA-LANPAN,icons,iets overdragen van de ene naar de andere persoon
+nl,PANA-LANPAN,parameters.movement,"beweging naar buiten,
+beweging naar binnen,
+zijdelingse beweging"
+nl,PI,icons,"keuze (uit een groep), hoort samen met de deeltjes TASO & LA"
+nl,PI,parameters.movement,vingers springen omhoog
+nl,PILIN,icons,uitkiezen wat in het hart zit
+nl,PILIN,parameters.placement,geplaatst op borst/maag
+nl,PIMEJA,icons,donkere schaduw onder de oksel
+nl,PIMEJA,parameters.placement,geplaatst op schouder
+nl,PINI-1,icons,sluitende doos
+nl,PINI-1,parameters.handshape,PlatteB
+nl,PINI-1,parameters.movement,palm omlaag draaien
+nl,PINI-2,icons,sluitende doos
+nl,PINI-2,parameters.handshape,PlatteB
+nl,PINI-2,parameters.movement,palm omlaag draaien
+nl,PIPI,icons,rondvliegend insect
+nl,PIPI,parameters.movement,hand schudden/trillen
+nl,POKA,icons,naar links wijzend
+nl,POKA,parameters.movement,vingers die zijdelings wijzen
+nl,POKI,icons,een lege doos
+nl,POKI,parameters.movement,palm wijst zijwaarts
+nl,PONA,icons,"duim omhoog - internationaal gebaar voor ""goed"""
+nl,PONA,parameters.movement,palm wijst naar binnen
+nl,SAMA-KIWEN,icons,tegenovergestelde van ANTE-KIWEN
+nl,SAMA-KIWEN,parameters.movement,palm omlaag draaien
+nl,SAMA-KIWEN-2,icons,tegenovergestelde van ANTE-KIWEN
+nl,SAMA-KIWEN-2,parameters.movement,palm omlaag draaien
+nl,SAMA-WAN,icons,éénhandige versie van SAMA-WAN-2
+nl,SAMA-WAN,parameters.movement,palm omlaag draaien
+nl,SAMA-WAN-2,icons,twee dingen naast elkaar
+nl,SAMA-WAN-2,parameters.movement,palm omlaag draaien
+nl,SELI-1,icons,"vuur, in brand, zonnebrand, hoog op een thermometer"
+nl,SELI-1,parameters.placement,geplaatst op schouder
+nl,SELI-2,icons,"vuur, in brand, zonnebrand, hoog op een thermometer"
+nl,SELI-2,parameters.placement,geplaatst op schouder
+nl,SELO,icons,ei; in huid knijpen
+nl,SELO,parameters.movement,geplaatst op tegenovergestelde hand
+nl,SEME-SUPA-1,icons,ophalende schouders; handen uitstrekken om iets te krijgen
+nl,SEME-SUPA-1,parameters.handshape,PlatteB
+nl,SEME-SUPA-1,parameters.orientation,palm wijst omhoog
+nl,SEME-SUPA-2,icons,ophalende schouders; handen uitstrekken om iets te krijgen
+nl,SEME-SUPA-2,parameters.handshape,PlatteB
+nl,SEME-SUPA-2,parameters.orientation,palm wijst omhoog
+nl,SEME-WAN-TAWA,icons,vraagteken; naar meerdere dingen wijzen
+nl,SEME-WAN-TAWA,parameters.movement,hand schudden/trillen
+nl,SEWI-LON,icons,"omhoog gaan, naar boven wijzen; naar god(en) wijzen"
+nl,SEWI-LON,parameters.orientation,vinger die naar boven wijst
+nl,SEWI-TAWA,icons,ergens boven geplaatst
+nl,SEWI-TAWA,parameters.movement,beweging omlaag
+nl,SIJELO-AWEN,icons,het lichaam aanraken als bij een fouillering
+nl,SIJELO-AWEN,parameters.handshape,PlatteB
+nl,SIJELO-AWEN,parameters.placement,geplaatst op borst/maag
+nl,SIJELO-AWEN-2,icons,het lichaam aanraken als bij een fouillering
+nl,SIJELO-AWEN-2,parameters.handshape,PlatteB
+nl,SIJELO-AWEN-2,parameters.placement,geplaatst op borst/maag
+nl,SIJELO-TAWA,icons,het lichaam aanraken als bij een fouillering
+nl,SIJELO-TAWA,parameters.handshape,PlatteB
+nl,SIJELO-TAWA,parameters.movement,beweging omlaag
+nl,SIJELO-TAWA,parameters.placement,geplaatst op borst/maag
+nl,SIKE,icons,cirkel in een cirkel
+nl,SIKE,parameters.movement,verticale cirkelvormige beweging
+nl,SIN-JO-MONSI,icons,"omhoog springen, eerder niet gezien"
+nl,SIN-JO-MONSI,parameters.handshape,PlatteB
+nl,SIN-JO-MONSI,parameters.movement,beweging naar boven
+nl,SIN-JO-MONSI,parameters.placement,geplaatst op tegenovergestelde hand
+nl,SIN-JO-MONSI,parameters.orientation,palm wijst naar binnen
+nl,SIN-JO-SINPIN,icons,"omhoog springen, eerder niet gezien"
+nl,SIN-JO-SINPIN,parameters.handshape,PlatteB
+nl,SIN-JO-SINPIN,parameters.movement,beweging naar boven
+nl,SIN-JO-SINPIN,parameters.placement,geplaatst op tegenovergestelde hand
+nl,SIN-JO-SINPIN,parameters.orientation,de palm wijst naar buiten
+nl,SIN-SUPA-MONSI,icons,"omhoog springen, eerder niet gezien"
+nl,SIN-SUPA-MONSI,parameters.handshape,PlatteB
+nl,SIN-SUPA-MONSI,parameters.movement,beweging naar boven
+nl,SIN-SUPA-MONSI,parameters.placement,geplaatst op tegenovergestelde hand
+nl,SIN-SUPA-MONSI,parameters.orientation,palm wijst naar binnen
+nl,SIN-SUPA-SINPIN,icons,"omhoog springen, eerder niet gezien"
+nl,SIN-SUPA-SINPIN,parameters.handshape,PlatteB
+nl,SIN-SUPA-SINPIN,parameters.movement,beweging naar boven
+nl,SIN-SUPA-SINPIN,parameters.placement,geplaatst op tegenovergestelde hand
+nl,SIN-SUPA-SINPIN,parameters.orientation,de palm wijst naar buiten
+nl,SINA,icons,naar de andere persoon wijzen
+nl,SINA,parameters.orientation,vinger die naar buiten wijst
+nl,SINPIN,icons,het vlakke oppervlak van een muur; de palm is de muur
+nl,SINPIN,parameters.handshape,PlatteB
+nl,SINPIN,parameters.orientation,de palm wijst naar buiten
+nl,SITELEN,icons,een pen gebruiken om te schrijven of te tekenen
+nl,SITELEN,parameters.movement,horizontale cirkel
+nl,SOKO,icons,een paddenstoel
+nl,SOKO,parameters.placement,onder het andere hand
+nl,SOKO,parameters.orientation,vinger die naar boven wijst
+nl,SONA-ISIPIN,icons,gedachte in/nabij het hoofd
+nl,SONA-ISIPIN,parameters.placement,naast hoofd geplaatst
+nl,SONA-ISIPIN,parameters.orientation,vinger die naar boven wijst
+nl,SONA-JO,icons,gedachte in het hoofd
+nl,SONA-JO,parameters.placement,naast hoofd geplaatst
+nl,SOWELI,icons,de oren van een dier
+nl,SOWELI,parameters.orientation,vinger naar boven wijzen
+nl,SULI-SUPA,icons,visueel de grootte van iets tonen
+nl,SULI-SUPA,parameters.handshape,PlatteB
+nl,SULI-SUPA,parameters.movement,beweging naar boven
+nl,SULI-SUPA-2,icons,visueel de grootte van iets tonen
+nl,SULI-SUPA-2,parameters.handshape,PlatteB
+nl,SULI-SUPA-2,parameters.movement,beweging naar boven
+nl,SULI-TU,icons,het tegenovergestelde van LILI-TU
+nl,SULI-TU,parameters.movement,beweging naar boven
+nl,SULI-TU-2,icons,het tegenovergestelde van LILI-TU-2
+nl,SULI-TU-2,parameters.movement,beweging naar boven
+nl,SUNO,icons,zonnestralen
+nl,SUNO,parameters.placement,naast hoofd geplaatst
+nl,SUPA,icons,plat oppervlak
+nl,SUPA,parameters.handshape,PlatteB
+nl,SUPA,parameters.movement,zijdelingse beweging
+nl,SUPA,parameters.orientation,palm wijst omlaag
+nl,SUWI,icons,vingers aflekken omdat het lekker was
+nl,SUWI,parameters.placement,geplaatst op mond/kin
+nl,TAN,icons,van de ene plaats naar de andere gaan
+nl,TAN,parameters.movement,palm omlaag draaien
+nl,TASO,icons,"een vinger omhoogsteken om te vragen even te wachten, gelijkt op de deeltjes PI & LA"
+nl,TASO,parameters.movement,vingers springen omhoog
+nl,TAWA-KAMA,icons,een pijl die ergens naar wijst
+nl,TAWA-KAMA,parameters.movement,"beweging naar buiten,
+beweging naar binnen,
+zijdelingse beweging"
+nl,TELO,icons,de stroom van water
+nl,TELO,parameters.movement,bewegingen naar buiten
+nl,TENPO-LUKA-MONSI,icons,zien hoe laat het is op je horloge
+nl,TENPO-LUKA-MONSI,parameters.placement,geplaatst op tegenovergestelde hand
+nl,TENPO-LUKA-SINPIN,icons,hartslag nakijken op de pols
+nl,TENPO-LUKA-SINPIN,parameters.placement,geplaatst op tegenovergestelde hand
+nl,TENPO-PALISA-LAWA,icons,hartslag nakijken op de nek
+nl,TENPO-PALISA-LAWA,parameters.placement,op een nek geplaatst
+nl,TOKI-1,icons,iets overdragen van de ene naar de andere persoon
+nl,TOKI-1,parameters.handshape,PlatteB
+nl,TOKI-1,parameters.movement,verticale cirkelvormige beweging
+nl,TOKI-2,icons,iets overdragen van de ene naar de andere persoon
+nl,TOKI-2,parameters.handshape,PlatteB
+nl,TOKI-2,parameters.movement,verticale cirkelvormige beweging
+nl,TOMO,icons,de vorm van een huis/gebouw
+nl,TOMO,parameters.orientation,palm wijst zijwaarts
+nl,TONSI,icons,"3e positie op het hoofd, zie MELI en MIJE"
+nl,TONSI,parameters.placement,naast hoofd geplaatst
+nl,TU,icons,twee vingers omhoog
+nl,TU,parameters.orientation,palm wijst naar binnen
+nl,UNPA,icons,een condoom
+nl,UNPA,parameters.movement,vingers die naar beneden knippen
+nl,UNPA,parameters.orientation,vinger die naar boven wijst
+nl,UTA,icons,naar de mond wijzen
+nl,UTA,parameters.placement,geplaatst op mond/kin
+nl,UTALA,icons,een slag
+nl,UTALA,parameters.movement,"beweging naar buiten,
+beweging naar binnen,
+zijdelingse beweging"
+nl,WALO,icons,de kleur van ogen
+nl,WALO,parameters.placement,op een oog geplaatst
+nl,WAN,icons,één vinger omhoog
+nl,WAN,parameters.orientation,palm wijst naar binnen
+nl,WASO-1,icons,flapperende vleugels
+nl,WASO-1,parameters.movement,vingers die naar beneden knippen
+nl,WASO-2,icons,flapperende vleugels
+nl,WASO-2,parameters.movement,vingers die naar beneden knippen
+nl,WAWA,icons,"als bij overwinning op de borst slaan, kloppend hart"
+nl,WAWA,parameters.movement,hand schudden/trillen
+nl,WAWA,parameters.placement,geplaatst op borst/maag
+nl,WEKA,icons,iemand wegjagen
+nl,WEKA,parameters.handshape,PlatteB
+nl,WEKA,parameters.movement,vingers springen omhoog
+nl,WILE-LUKA-OPEN,icons,iets vastnemen
+nl,WILE-LUKA-OPEN,parameters.movement,beweging naar binnen
+nl,WILE-LUPA,icons,leeg hart; maag wilt iets
+nl,WILE-LUPA,parameters.placement,geplaatst op borst/maag
+nl,WILE-OPEN-2,icons,iets vastnemen
+nl,WILE-OPEN-2,parameters.movement,beweging naar binnen
+pt,AKESI,icons,língua ou presas de uma cobra
+pt,AKESI,parameters.placement,na boca/queixo
+pt,AKESI,parameters.orientation,dedos apontando para fora
+pt,ALA,icons,"braços cruzados, defesa do corpo"
+pt,ALA,parameters.placement,ombro
+pt,ALASA-1,icons,apontando para e dirigindo para aquilo que está sendo procurado
+pt,ALASA-1,parameters.movement,movimento para fora
+pt,ALASA-2,icons,apontando para e dirigindo para aquilo que está sendo procurado
+pt,ALASA-2,parameters.movement,movimento para fora
+pt,ALE-1,icons,gesticulando para tudo
+pt,ALE-1,parameters.movement,movimento circular vertical
+pt,ALE-2,icons,gesticulando para tudo
+pt,ALE-2,parameters.movement,movimento circular vertical
+pt,ANPA-LON,icons,"apontando para baixo, indo para baixo, oposto de SEWI-LON"
+pt,ANPA-LON,parameters.orientation,dedo apontando para baixo
+pt,ANPA-TAWA,icons,colocando algo para baixo
+pt,ANPA-TAWA,parameters.movement,movimento para baixo
+pt,ANTE-KIWEN,icons,mudar algo de um estado para outro
+pt,ANTE-KIWEN,parameters.movement,abaixar a palma da mão
+pt,ANTE-KIWEN-2,icons,apontar para dentro (o mesmo) para apontar para fora (diferente)
+pt,ANTE-KIWEN-2,parameters.movement,abaixar a palma da mão
+pt,ANTE-WAN,icons,versão de uma mão de ANTE-WAN-JASIMA
+pt,ANTE-WAN,parameters.movement,abaixar a palma da mão
+pt,ANTE-WAN-2,icons,"duas coisas sendo invertidas, indicando diferença"
+pt,ANTE-WAN-2,parameters.movement,abaixar a palma da mão
+pt,ANU,icons,oposto de EN-KIN-KAN
+pt,ANU,parameters.movement,abaixar a palma da mão
+pt,AWEN-AWEN,icons,braço protege algo próximo ao peito
+pt,AWEN-AWEN,parameters.placement,colocado no ombro
+pt,AWEN-AWEN,parameters.orientation,palma da mão voltada para dentro
+pt,AWEN-TAWA,icons,braço agarrando e puxando algo
+pt,AWEN-TAWA,parameters.movement,movimento para dentro
+pt,AWEN-TAWA,parameters.orientation,palma da mão voltada para dentro
+pt,EN-KIN-KAN,icons,adicionando algo ao topo
+pt,EN-KIN-KAN,parameters.movement,virar a palma da mão para baixo
+pt,ESUN-1,icons,troca de coisas entre pessoas
+pt,ESUN-1,parameters.movement,movimento circular horizontal
+pt,ESUN-1,parameters.orientation,palma voltada para cima
+pt,ESUN-2,icons,troca de coisas entre pessoas
+pt,ESUN-2,parameters.movement,movimento circular horizontal
+pt,ESUN-2,parameters.orientation,palma voltada para cima
+pt,IJO-LUKA,icons,coisa na palma da mão
+pt,IJO-LUKA,parameters.placement,colocado na mão oposta
+pt,IJO-NENA,icons,realocação de IJO-LUKA para garantir a acessibilidade para sinais com uma única mão
+pt,IJO-NENA,parameters.placement,colocado no ombro
+pt,IKE,icons,"oposto de PONA, gesto internacional de polegar para baixo para ""ruim"""
+pt,IKE,parameters.orientation,palma para fora
+pt,ILO,icons,ferramenta com um bocal direcional e uma alça ou botão na parte superior
+pt,ILO,parameters.placement,colocado na mão oposta
+pt,INSA,icons,apontando para dentro
+pt,INSA,parameters.placement,colocado no peito/estômago
+pt,JAKI,icons,"ruim para os olhos, com aparência ruim, com cheiro ruim"
+pt,JAKI,parameters.placement,colocado nos olhos
+pt,JAKI,parameters.orientation,palma para fora
+pt,JAN-LA,icons,silhueta de uma pessoa
+pt,JAN-LA,parameters.movement,movimento para baixo
+pt,JAN-LA,parameters.orientation,palma voltada para baixo
+pt,JAN-WAN,icons,"forma geral de uma pessoa, indivíduo"
+pt,JAN-WAN,parameters.movement,movimento para baixo
+pt,JAN-WAN,parameters.orientation,dedo apontando para cima
+pt,JELO,icons,"a cor da cera de ouvido, a cor do Sol"
+pt,JELO,parameters.movement,colocado ao lado da cabeça
+pt,JO,icons,mão segurando algo
+pt,JO,parameters.orientation,palma voltada para cima
+pt,KALA,icons,o formato de um peixe nadando na água
+pt,KALA,parameters.movement,tremer/mexer da mão
+pt,KALA,parameters.orientation,palma virada de lado
+pt,KALAMA-KUTE,icons,som escutado pelo ouvido
+pt,KALAMA-KUTE,parameters.placement,colocado ao lado da cabeça
+pt,KALAMA-KUTE,parameters.orientation,palma voltada para baixo
+pt,KALAMA-MU,icons,sons emitidos pela boca
+pt,KALAMA-MU,parameters.placement,colocado na boca
+pt,KALAMA-MU,parameters.orientation,palma voltada para baixo
+pt,KASI,icons,"uma árvore ou arbusto, um caule com galhos"
+pt,KASI,parameters.orientation,palma voltada para dentro
+pt,KEN-1,icons,"baixar os punhos com determinação, pegar as ferramentas necessárias e iniciar um processo"
+pt,KEN-1,parameters.movement,movimento para baixo
+pt,KEN-2,icons,"baixar os punhos com determinação, pegar as ferramentas necessárias e iniciar um processo"
+pt,KEN-2,parameters.movement,movimento para baixo
+pt,KEPEKEN,icons,girar algo para operá-lo
+pt,KEPEKEN,parameters.movement,movimento circular vertical
+pt,KIJETESANTAKALU-1,icons,a máscara de bandido de um guaxinim
+pt,KIJETESANTAKALU-1,parameters.placement,colocado nos olhos
+pt,KIJETESANTAKALU-2,icons,a máscara de bandido de um guaxinim
+pt,KIJETESANTAKALU-2,parameters.placement,colocado nos olhos
+pt,KIKI,icons,um espinho ou agulha
+pt,KIKI,parameters.movement,movimento para cima
+pt,KIKI,parameters.orientation,palma voltada para cima
+pt,KILI,icons,uma coisa sólida e redonda comestível
+pt,KILI,parameters.placement,colocado na boca/queixo
+pt,KIPISI,icons,"corte com tesoura, corte com lâmina"
+pt,KIPISI,parameters.movement,movimento para baixo
+pt,KIWEN,icons,objeto duro e redondo
+pt,KIWEN,parameters.orientation,palma voltada para baixo
+pt,KO-1,icons,batendo massa
+pt,KO-1,parameters.movement,movimento circular vertical
+pt,KO-2,icons,batendo massa
+pt,KO-2,parameters.movement,movimento circular vertical
+pt,KON,icons,"vento soprando, a sensação do ar ventilando"
+pt,KON,parameters.movement,tremer/mexer da mão
+pt,KULE,icons,escolhendo cores a partir de uma roda
+pt,KULE,parameters.movement,movimento circular vertical
+pt,KULUPU-JAN,icons,um círculo do pessoas
+pt,KULUPU-JAN,parameters.movement,movimento circular horizontal
+pt,KULUPU-MUTE,icons,um círculo de muitas coisas
+pt,KULUPU-MUTE,parameters.movement,movimento circular horizontal
+pt,KULUPU-MUTE-2,icons,um círculo de muitas coisas
+pt,KULUPU-MUTE-2,parameters.movement,movimento circular horizontal
+pt,KUTE,icons,apontando para a orelha
+pt,KUTE,parameters.placement,colocado ao lado da cabeça
+pt,LA,icons,a letra L; alinha com partículas TASO e PI
+pt,LA,parameters.movement,dedos para cima
+pt,LAPE,icons,apoiando a cabeça na mão
+pt,LAPE,parameters.movement,colocado ao lado da cabeça
+pt,LASO,icons,cor das veias no pulso
+pt,LASO,parameters.placement,colocado na mão oposta
+pt,LAWA,icons,"usando a cabeça com um propósito, ser forte e manter o controle"
+pt,LAWA,parameters.placement,colocado ao lado da cabeça
+pt,LEKO,icons,as bordas quadradas de uma caixa
+pt,LEKO,parameters.orientation,palmas viradas para o lado
+pt,LEN-INSA,icons,roupas no corpo
+pt,LEN-INSA-2,icons,roupas no corpo
+pt,LEN-INSA-TAWA,icons,roupas no corpo
+pt,LEN-POKA,icons,roupas no corpo
+pt,LEN-POKA-TAWA,icons,roupas no corpo
+pt,LEN-POKA-TAWA-2,icons,roupas no corpo
+pt,LEN-POKA-TAWA-2,parameters.movement,movimento para baixo
+pt,LEN-POKA-TAWA-2,parameters.placement,colocado no ombro
+pt,LETE,icons,"tremido, baixo em um termômetro"
+pt,LETE,parameters.placement,colocado na mão oposta
+pt,LILI-PIPI,icons,segurando uma coisa pequena
+pt,LILI-PIPI,parameters.orientation,palma voltada para fora
+pt,LILI-SUPA,icons,mostrando quão curto é algo
+pt,LILI-SUPA,parameters.orientation,movimento para baixo
+pt,LILI-SUPA-2,icons,mostrando o tamanho pequeno de algo
+pt,LILI-SUPA-2,parameters.orientation,movimento para baixo
+pt,LILI-TU,icons,cortando fora
+pt,LILI-TU,parameters.orientation,movimento para baixo
+pt,LILI-TU-2,icons,cortando fora
+pt,LILI-TU-2,parameters.orientation,movimento para baixo
+pt,LINJA-1,parameters.movement,movimento para o lado
+pt,LINJA-2,icons,linha fina
+pt,LINJA-2,parameters.movement,movimento para o lado
+pt,LIPU,icons,documento plano
+pt,LIPU,parameters.placement,colocado na mão oposta
+pt,LOJE,icons,cor da boca
+pt,LOJE,parameters.placement,colocado na boca
+pt,LOJE,parameters.orientation,palma virada de lado
+pt,LON-IJO,icons,"apontando para onde a coisa está, soltando-a onde ela está"
+pt,LON-IJO,parameters.movement,dedos para baixo
+pt,LON-LA,icons,colocando algo no chão usando a mão em forma de L
+pt,LON-LA,parameters.movement,dedos para baixo
+pt,LUKA,icons,mostrando a mão
+pt,LUKA,parameters.orientation,palma voltada para fora
+pt,LUKIN-E,icons,olhos olhando
+pt,LUKIN-E,parameters.orientation,"dedos apontando para fora, dedos apontando para dentro, dedos apontando para os lados"
+pt,LUKIN-ISIPIN,icons,apontando para olho ou dentro da cabeça
+pt,LUKIN-ISIPIN,parameters.placement,colocado no olho
+pt,LUKIN-OKO,icons,apontando para os olhos
+pt,LUKIN-OKO,parameters.placement,colocado no olho
+pt,LUKIN-SIKE,icons,olhos olhando
+pt,LUKIN-SIKE,parameters.movement,movimento circular vertical
+pt,LUPA,icons,um buraco
+pt,LUPA,parameters.orientation,palma virada de lado
+pt,MA,icons,a terra de um lugar
+pt,MA,parameters.movement,movimento circular horizontal
+pt,MAMA-INSA,icons,uma pessoa que se importa com um bebê
+pt,MAMA-INSA,parameters.placement,colocado no peito/estômago
+pt,MAMA-JO-KILI,icons,uma pessoa que se importa com um bebê
+pt,MAMA-JO-KILI,parameters.movement,tremer/mexer da mão
+pt,MAMA-JO-KILI,parameters.placement,colocado na mão oposta
+pt,MANI-1,icons,os chifres de uma vaca
+pt,MANI-1,parameters.placement,colocado ao lado da cabeça
+pt,MANI-2,icons,os chifres de uma vaca
+pt,MANI-2,parameters.placement,colocado ao lado da cabeça
+pt,MELI,icons,"localização arbitrária para gênero, alinha-se com MIJE e TONSI"
+pt,MELI,parameters.placement,colocado na boca/queixo
+pt,MESO,icons,gesto de incerteza ou aproximação
+pt,MESO,parameters.orientation,palma voltada para baixo
+pt,MI,icons,apontando para si mesmo
+pt,MI,parameters.placement,colocado no peito/estômago
+pt,MIJE,icons,"localização arbitrária para gênero, alinha-se com MELI e TONSI"
+pt,MIJE,parameters.placement,colocado no olho
+pt,MISIKEKE-1,icons,moagem de medicamentos
+pt,MISIKEKE-1,parameters.movement,movimento circular horizontal
+pt,MISIKEKE-2,icons,moagem de medicamentos
+pt,MISIKEKE-2,parameters.movement,movimento circular horizontal
+pt,MOKU,icons,colocando comida na sua boca
+pt,MOKU,parameters.placement,colocado na boca/queixo
+pt,MOLI,icons,"cortar o pescoço, gesto comum para a morte"
+pt,MOLI,parameters.movement,movimento para o lado
+pt,MOLI,parameters.placement,colocado no pescoço
+pt,MOLI,parameters.orientation,palma voltada para baixo
+pt,MONSI,icons,oposto de SINPIN
+pt,MONSI,parameters.orientation,palma voltada para dentro
+pt,MONSUTA-1,icons,"as garras de um monstro, saltando de surpresa"
+pt,MONSUTA-1,parameters.movement,movimento para dentro
+pt,MONSUTA-1,parameters.orientation,palma voltada para baixo
+pt,MONSUTA-2,icons,"as garras de um monstro, saltando de surpresa"
+pt,MONSUTA-2,parameters.movement,movimento para dentro
+pt,MONSUTA-2,parameters.orientation,palma voltada para baixo
+pt,MU-UTA,icons,colocando a mão na boca para que os gritos cheguem mais longe
+pt,MU-UTA,parameters.placement,colocado na boca/queixo
+pt,MUN,icons,coisa redonda no céu
+pt,MUN,parameters.placement,colocado ao lado da cabeça
+pt,MUSI,icons,mãos tremendo de alegria
+pt,MUSI,parameters.orientation,palma virada de lado
+pt,MUTE,icons,contando quantas coisas há nos dedos com duas mãos
+pt,MUTE,parameters.movement,movimento para o lado
+pt,NANPA,icons,contando (por olho) quantas coisas estão na sua frente
+pt,NANPA,parameters.placement,colocado no olho
+pt,NASA,icons,espiral de confusão
+pt,NASA,parameters.movement,movimento circular vertical
+pt,NASIN,icons,linha reta de um caminho
+pt,NASIN,parameters.movement,movimento para fora
+pt,NENA,icons,mão em forma de protuberância ou colina
+pt,NENA,parameters.orientation,palma voltada para baixo
+pt,NI,icons,apontando para o objeto relevante
+pt,NI,parameters.orientation,dedo apontando para baixo
+pt,NIMI,icons,tocando o olho para indicar identificação
+pt,NIMI,parameters.placement,colocado no olho
+pt,NOKA,icons,duas pernas
+pt,NOKA,parameters.orientation,dedos apontando para baixo
+pt,O,icons,colocando NASIN para baixo
+pt,O,parameters.movement,dedos para baixo
+pt,OLIN,icons,fogo no coração
+pt,OLIN,parameters.placement,colocado no peito/estômago
+pt,ONA,icons,apontando para a pessoa relevante
+pt,ONA,parameters.orientation,dedo apontando para o lado
+pt,OPEN-1,icons,abrindo uma caixa
+pt,OPEN-1,parameters.movement,abaixar a palma da mão
+pt,OPEN-2,icons,abrindo uma caixa
+pt,OPEN-2,parameters.movement,abaixar a palma da mão
+pt,PAKALA,icons,um esmagamento
+pt,PAKALA,parameters.movement,virar a palma da mão para baixo
+pt,PALI-KON,icons,realocação de PALI-LUKA para garantir a acessibilidade para sinais com uma única mão
+pt,PALI-KON,parameters.movement,tremer/mexer da mão
+pt,PALI-LUKA,icons,bater em algo para fase-lo
+pt,PALI-LUKA,parameters.movement,tremer/mexer da mão
+pt,PALI-LUKA,parameters.placement,colocado na mão oposta
+pt,PALI-NENA,icons,realocação de PALI-LUKA para garantir a acessibilidade para sinais com uma única mão
+pt,PALI-NENA,parameters.movement,tremer/mexer da mão
+pt,PALI-NENA,parameters.placement,colocado no ombro
+pt,PALISA-1,icons,segurando um mastro
+pt,PALISA-1,parameters.movement,movimento para o lado
+pt,PALISA-2,icons,segurando um mastro
+pt,PALISA-2,parameters.movement,movimento para o lado
+pt,PAN,icons,"grãos quebrando na boca, comestível"
+pt,PAN,parameters.placement,colocado na boca/queixo
+pt,PANA-LANPAN,icons,dando algo de uma pessoa para outra
+pt,PANA-LANPAN,parameters.movement,"movimento para fora, movimento para dentro, movimento lateral"
+pt,PI,icons,"escolhendo (de um grupo), se alinha com TASO e LA"
+pt,PI,parameters.movement,dedos para cima
+pt,PILIN,icons,escolhendo o que está no coração
+pt,PILIN,parameters.placement,colocado no peito/estômago
+pt,PIMEJA,icons,sombra escura sob a axila
+pt,PIMEJA,parameters.placement,colocado no ombro
+pt,PINI-1,icons,fechamento de caixa
+pt,PINI-1,parameters.movement,virar a palma da mão para baixo
+pt,PINI-2,icons,fechamento de caixa
+pt,PINI-2,parameters.movement,virar a palma da mão para baixo
+pt,PIPI,icons,inseto voando ao redor
+pt,PIPI,parameters.movement,tremer/mexer da mão
+pt,POKA,icons,apontando à esquerda
+pt,POKA,parameters.movement,dedos apontando para o lado
+pt,POKI,icons,um recipiente vazio
+pt,POKI,parameters.movement,palma virada de lado
+pt,PONA,icons,"polegar para cima - um gesto internacional para ""bom"""
+pt,PONA,parameters.movement,palma voltada para dentro
+pt,SAMA-KIWEN,icons,oposto de ANTE-KIWEN
+pt,SAMA-KIWEN,parameters.movement,virar a palma da mão para baixo
+pt,SAMA-KIWEN-2,icons,oposto de ANTE-KIWEN
+pt,SAMA-KIWEN-2,parameters.movement,virar a palma da mão para baixo
+pt,SAMA-WAN,icons,versão para uma mão de SAMA-WAN-2
+pt,SAMA-WAN,parameters.movement,virar a palma da mão para baixo
+pt,SAMA-WAN-2,icons,duas coisas próximas umas às outras
+pt,SAMA-WAN-2,parameters.movement,virar a palma da mão para baixo
+pt,SELI-1,icons,"fogo, queimando, insolação, alto em um termômetro"
+pt,SELI-1,parameters.placement,colocado no ombro
+pt,SELI-2,icons,"fogo, queimando, insolação, alto em um termômetro"
+pt,SELI-2,parameters.placement,colocado no ombro
+pt,SELO,icons,ovo; beliscando a pele
+pt,SELO,parameters.movement,colocado na mão oposta
+pt,SEME-SUPA-1,icons,"dar de ombros; mãos abertas, prontas para receber algo"
+pt,SEME-SUPA-1,parameters.orientation,palma voltada para cima
+pt,SEME-SUPA-2,icons,"dar de ombros; mãos abertas, prontas para receber algo"
+pt,SEME-SUPA-2,parameters.orientation,palma voltada para cima
+pt,SEME-WAN-TAWA,icons,sinal de ponto de interrogação; apontando para várias coisas
+pt,SEME-WAN-TAWA,parameters.movement,tremer/mexer da mão
+pt,SEWI-LON,icons,"subindo, apontando para cima; apontando, para Deus(es)"
+pt,SEWI-LON,parameters.orientation,dedos apontando para cima
+pt,SEWI-TAWA,icons,colocado acima
+pt,SEWI-TAWA,parameters.movement,movimento para baixo
+pt,SIJELO-AWEN,icons,revistando o corpo
+pt,SIJELO-AWEN,parameters.placement,colocado no peito/estômago
+pt,SIJELO-AWEN-2,icons,revistando o corpo
+pt,SIJELO-AWEN-2,parameters.placement,colocado no peito/estômago
+pt,SIJELO-TAWA,icons,revistando o corpo
+pt,SIJELO-TAWA,parameters.movement,movimento para baixo
+pt,SIJELO-TAWA,parameters.placement,colocado no peito/estômago
+pt,SIKE,icons,círculo em um círculo
+pt,SIKE,parameters.movement,movimento circular vertical
+pt,SIN-JO-MONSI,icons,"emergindo , anteriormente invisível"
+pt,SIN-JO-MONSI,parameters.movement,movimento para cima
+pt,SIN-JO-MONSI,parameters.placement,colocado na mão oposta
+pt,SIN-JO-MONSI,parameters.orientation,palma voltada para dentro
+pt,SIN-JO-SINPIN,icons,"emergindo , anteriormente invisível"
+pt,SIN-JO-SINPIN,parameters.movement,movimento para cima
+pt,SIN-JO-SINPIN,parameters.placement,colocado na mão oposta
+pt,SIN-JO-SINPIN,parameters.orientation,palma voltada para fora
+pt,SIN-SUPA-MONSI,icons,"emergindo , anteriormente invisível"
+pt,SIN-SUPA-MONSI,parameters.movement,movimento para cima
+pt,SIN-SUPA-MONSI,parameters.placement,colocado na mão oposta
+pt,SIN-SUPA-MONSI,parameters.orientation,palma voltada para dentro
+pt,SIN-SUPA-SINPIN,icons,"emergindo , anteriormente invisível"
+pt,SIN-SUPA-SINPIN,parameters.movement,movimento para cima
+pt,SIN-SUPA-SINPIN,parameters.placement,colocado na mão oposta
+pt,SIN-SUPA-SINPIN,parameters.orientation,palma voltada para fora
+pt,SINA,icons,apontando para a outra pessoa
+pt,SINA,parameters.orientation,dedos apontando para fora
+pt,SINPIN,icons,superfície plana de uma parede; a palma da mão é uma face
+pt,SINPIN,parameters.orientation,palma voltada para fora
+pt,SITELEN,icons,usando uma caneta para escrever ou desenhar
+pt,SITELEN,parameters.movement,círculo horizontal
+pt,SOKO,icons,um cogumelo
+pt,SOKO,parameters.placement,abaixo da outra mão
+pt,SOKO,parameters.orientation,dedos apontando para cima
+pt,SONA-ISIPIN,icons,pensamento na/próximo a cabeça
+pt,SONA-ISIPIN,parameters.placement,colocado ao lado da cabeça
+pt,SONA-ISIPIN,parameters.orientation,dedos apontando para cima
+pt,SONA-JO,icons,pensamento dentro da cabeça
+pt,SONA-JO,parameters.placement,colocado ao lado da cabeça
+pt,SOWELI,icons,as orelhas de um animal
+pt,SOWELI,parameters.orientation,dedo apontando para cima
+pt,SULI-SUPA,icons,mostrar visualmente o tamanho de algo
+pt,SULI-SUPA,parameters.movement,movimento para cima
+pt,SULI-SUPA-2,icons,mostrar visualmente o tamanho de algo
+pt,SULI-SUPA-2,parameters.movement,movimento para cima
+pt,SULI-TU,icons,oposto de LILI-TU
+pt,SULI-TU,parameters.movement,movimento para cima
+pt,SULI-TU-2,icons,oposto de LILI-TU-2
+pt,SULI-TU-2,parameters.movement,movimento para cima
+pt,SUNO,icons,raios de sol
+pt,SUNO,parameters.placement,colocado ao lado da cabeça
+pt,SUPA,icons,superfície plana
+pt,SUPA,parameters.movement,movimento para o lado
+pt,SUPA,parameters.orientation,palma voltada para baixo
+pt,SUWI,icons,comer lambendo os dedos porque algo está gostoso
+pt,SUWI,parameters.placement,colocado na boca/queixo
+pt,TAN,icons,ir de um lugar a outro
+pt,TAN,parameters.movement,virar a palma da mão para baixo
+pt,TASO,icons,"segurar um dedo pedindo para esperar, alinha-se com PI & LA de partículas"
+pt,TASO,parameters.movement,dedos para cima
+pt,TAWA-KAMA,icons,uma seta apontando para algum lugar
+pt,TAWA-KAMA,parameters.movement,"movimento para fora, movimento para dentro, movimento lateral"
+pt,TELO,icons,o fluxo da água
+pt,TELO,parameters.movement,movimento para fora
+pt,TENPO-LUKA-MONSI,icons,ver as horas num relógio de pulso
+pt,TENPO-LUKA-MONSI,parameters.placement,colocado na mão oposta
+pt,TENPO-LUKA-SINPIN,icons,verificar o pulso no pulso
+pt,TENPO-LUKA-SINPIN,parameters.placement,colocado na mão oposta
+pt,TENPO-PALISA-LAWA,icons,verificar o pulso no pescoço
+pt,TENPO-PALISA-LAWA,parameters.placement,colocado no pescoço
+pt,TOKI-1,icons,transmitir algo de uma pessoa para outra
+pt,TOKI-1,parameters.movement,movimento circular vertical
+pt,TOKI-2,icons,transmitir algo de uma pessoa para outra
+pt,TOKI-2,parameters.movement,movimento circular vertical
+pt,TOMO,icons,o formato de uma casa/construção
+pt,TOMO,parameters.orientation,palma virada de lado
+pt,TONSI,icons,terceira posição na cabeça em comparação com as MELI e MIJE
+pt,TONSI,parameters.placement,colocado ao lado da cabeça
+pt,TU,icons,dois dedos pra cima
+pt,TU,parameters.orientation,palma voltada para dentro
+pt,UNPA,icons,uma camisinha
+pt,UNPA,parameters.movement,dedos para baixo
+pt,UNPA,parameters.orientation,dedos apontando para cima
+pt,UTA,icons,apontando para a boca
+pt,UTA,parameters.placement,colocado na boca/queixo
+pt,UTALA,icons,um soco
+pt,UTALA,parameters.movement,"movimento para fora, movimento para dentro, movimento lateral"
+pt,WALO,icons,a cor dos olhos
+pt,WALO,parameters.placement,colocado no olho
+pt,WAN,icons,um dedo para cima
+pt,WAN,parameters.orientation,palma voltada para dentro
+pt,WASO-1,icons,bater de asas
+pt,WASO-1,parameters.movement,dedos para baixo
+pt,WASO-2,icons,bater de asas
+pt,WASO-2,parameters.movement,dedos para baixo
+pt,WAWA,icons,"bater no peito em sinal de triunfo, coração batendo forte"
+pt,WAWA,parameters.movement,tremer/mexer da mão
+pt,WAWA,parameters.placement,colocado no peito/estômago
+pt,WEKA,icons,afastar alguém
+pt,WEKA,parameters.movement,dedos para cima
+pt,WILE-LUKA-OPEN,icons,pegar algo
+pt,WILE-LUKA-OPEN,parameters.movement,movimento para dentro
+pt,WILE-LUPA,icons,coração vazio; estômago em necessidade de algo
+pt,WILE-LUPA,parameters.placement,colocado no peito/estômago
+pt,WILE-OPEN-2,icons,pegar algo
+pt,WILE-OPEN-2,parameters.movement,movimento para dentro
+sv,AKESI,parameters.placement,på munnen/hakan
+sv,AKESI,parameters.orientation,fingrarna pekaande utåt
+sv,ALA,parameters.placement,axel
+sv,ALASA-1,parameters.movement,rörelse utåt
+sv,ALASA-2,parameters.movement,rörelse utåt
+sv,ALE-1,parameters.movement,vertikal cirkelrörelse
+sv,ALE-2,parameters.movement,vertikal cirkelrörelse
+sv,ANPA-LON,parameters.orientation,fingrarna pekande nedåt
+sv,ANPA-TAWA,parameters.movement,rörelse nedåt
+sv,ANTE-KIWEN,parameters.movement,handflatan snärtar uppåt
+sv,ANTE-KIWEN-2,parameters.movement,handflatan snärtar uppåt
+sv,ANTE-WAN,parameters.movement,handflatan snärtar uppåt
+sv,ANTE-WAN-2,parameters.movement,handflatan snärtar uppåt
+sv,ANU,parameters.movement,handflatan snärtar uppåt
+sv,AWEN-AWEN,parameters.placement,lagd på axeln
+sv,AWEN-AWEN,parameters.orientation,handflatan innåt
+sv,AWEN-TAWA,parameters.movement,rörelse inåt
+sv,AWEN-TAWA,parameters.orientation,handflatan innåt
+sv,EN-KIN-KAN,parameters.movement,nedåtvänd handflata
+sv,ESUN-1,parameters.movement,horisontell cirkelrörelse
+sv,ESUN-1,parameters.orientation,handflatan vänd uppåt
+sv,ESUN-2,parameters.movement,horisontell cirkelrörelse
+sv,ESUN-2,parameters.orientation,handflatan vänd uppåt
+sv,IJO-LUKA,parameters.placement,lagd på motsatt hand
+sv,IJO-NENA,parameters.placement,lagd på axeln
+sv,ILO,parameters.placement,lagd på motsatt hand
+sv,INSA,parameters.placement,lagd på bröstet/magen
+sv,JAKI,parameters.placement,lagd över ögonen
+sv,JAN-LA,parameters.movement,rörelse nedåt
+sv,JAN-LA,parameters.orientation,handflatan vänd nedåt
+sv,JAN-WAN,parameters.movement,rörelse nedåt
+sv,JAN-WAN,parameters.orientation,fingrarna pekande uppåt
+sv,JELO,parameters.movement,lagd bredvid handen
+sv,JO,parameters.orientation,handflatan vänd uppåt
+sv,KALA,parameters.movement,skakande hand
+sv,KALA,parameters.orientation,handflatan vänd åt sidan
+sv,KALAMA-KUTE,parameters.placement,lagd bredvid handen
+sv,KALAMA-KUTE,parameters.orientation,handflatan vänd nedåt
+sv,KALAMA-MU,parameters.placement,lagd över munnen
+sv,KALAMA-MU,parameters.orientation,handflatan vänd nedåt
+sv,KASI,parameters.orientation,handflatan vänd inåt
+sv,KEN-1,parameters.movement,rörelse nedåt
+sv,KEN-2,parameters.movement,rörelse nedåt
+sv,KEPEKEN,parameters.movement,vertikal cirkelrörelse
+sv,KIJETESANTAKALU-1,parameters.placement,lagd över ögonen
+sv,KIJETESANTAKALU-2,parameters.placement,lagd över ögonen
+sv,KIKI,parameters.movement,rörelse uppåt
+sv,KIKI,parameters.orientation,handflatan vänd uppåt
+sv,KILI,parameters.placement,lagd på munnen/hakan
+sv,KIPISI,parameters.movement,rörelse nedåt
+sv,KIWEN,parameters.orientation,handflatan vänd nedåt
+sv,KO-1,parameters.movement,vertikal cirkelrörelse
+sv,KO-2,parameters.movement,vertikal cirkelrörelse
+sv,KON,parameters.movement,skakande hand
+sv,KULE,parameters.movement,vertikal cirkelrörelse
+sv,KULUPU-JAN,parameters.movement,horisontell cirkelrörelse
+sv,KULUPU-MUTE,parameters.movement,horisontell cirkelrörelse
+sv,KULUPU-MUTE-2,parameters.movement,horisontell cirkelrörelse
+sv,KUTE,parameters.placement,lagd bredvid handen
+sv,LA,parameters.movement,fingrarna snärtar uppåt
+sv,LAPE,parameters.movement,lagd bredvid handen
+sv,LASO,parameters.placement,lagd på motsatt hand
+sv,LAWA,parameters.placement,lagd bredvid handen
+sv,LEKO,parameters.orientation,handflatorna vända mot sidan
+sv,LEN-POKA-TAWA-2,parameters.movement,rörelse nedåt
+sv,LEN-POKA-TAWA-2,parameters.placement,lagd på axeln
+sv,LETE,parameters.placement,lagd på motsatt hand
+sv,LILI-PIPI,parameters.orientation,handflatan vänd utåt
+sv,LILI-SUPA,parameters.orientation,rörelse nedåt
+sv,LILI-SUPA-2,parameters.orientation,rörelse nedåt
+sv,LILI-TU,parameters.orientation,rörelse nedåt
+sv,LILI-TU-2,parameters.orientation,rörelse nedåt
+sv,LINJA-1,parameters.movement,rörelse i sidled
+sv,LINJA-2,parameters.movement,rörelse i sidled
+sv,LIPU,parameters.placement,lagd på motsatt hand
+sv,LOJE,parameters.placement,lagd över munnen
+sv,LOJE,parameters.orientation,handflatan vänd åt sidan
+sv,LON-IJO,parameters.movement,fingrarna snärtar nedåt
+sv,LON-LA,parameters.movement,fingrarna snärtar nedåt
+sv,LUKA,parameters.orientation,handflatan vänd utåt
+sv,LUKIN-E,parameters.orientation,"fingrarna pekar utåt, 
+fingrarna pekar inåt, 
+fingrarna pekar åt sidan"
+sv,LUKIN-ISIPIN,parameters.placement,lagd över ögat
+sv,LUKIN-OKO,parameters.placement,lagd över ögat
+sv,LUKIN-SIKE,parameters.movement,vertikal cirkelrörelse
+sv,LUPA,parameters.orientation,handflatan vänd åt sidan
+sv,MA,parameters.movement,horisontell cirkelrörelse
+sv,MAMA-INSA,parameters.placement,lagd på bröstet/magen
+sv,MAMA-JO-KILI,parameters.movement,skakande hand
+sv,MAMA-JO-KILI,parameters.placement,lagd på motsatt hand
+sv,MANI-1,parameters.placement,lagd bredvid handen
+sv,MANI-2,parameters.placement,lagd bredvid handen
+sv,MELI,parameters.placement,lagd på munnen/hakan
+sv,MESO,parameters.orientation,handflatan vänd nedåt
+sv,MI,parameters.placement,lagd på bröstet/magen
+sv,MIJE,parameters.placement,lagd över ögat
+sv,MISIKEKE-1,parameters.movement,horisontell cirkelrörelse
+sv,MISIKEKE-2,parameters.movement,horisontell cirkelrörelse
+sv,MOKU,parameters.placement,lagd på munnen/hakan
+sv,MOLI,parameters.movement,rörelse i sidled
+sv,MOLI,parameters.placement,lagd på halsen
+sv,MOLI,parameters.orientation,handflatan vänd nedåt
+sv,MONSI,parameters.orientation,handflatan vänd inåt
+sv,MONSUTA-1,parameters.movement,rörelse inåt
+sv,MONSUTA-1,parameters.orientation,handflatan vänd nedåt
+sv,MONSUTA-2,parameters.movement,rörelse inåt
+sv,MONSUTA-2,parameters.orientation,handflatan vänd nedåt
+sv,MU-UTA,parameters.placement,lagd på munnen/hakan
+sv,MUN,parameters.placement,lagd bredvid handen
+sv,MUSI,parameters.orientation,handflatan vänd åt sidan
+sv,MUTE,parameters.movement,rörelse i sidled
+sv,NANPA,parameters.placement,lagd över ögat
+sv,NASA,parameters.movement,vertikal cirkelrörelse
+sv,NASIN,parameters.movement,rörelse utåt
+sv,NENA,parameters.orientation,handflatan vänd nedåt
+sv,NI,parameters.orientation,fingrarna pekande nedåt
+sv,NIMI,parameters.placement,lagd över ögat
+sv,NOKA,parameters.orientation,fingrarna pekande nedåt
+sv,O,parameters.movement,fingrarna snärtar nedåt
+sv,OLIN,parameters.placement,lagd på bröstet/magen
+sv,ONA,parameters.orientation,finger pekande åt sidan
+sv,OPEN-1,parameters.movement,handflatan snärtar uppåt
+sv,OPEN-2,parameters.movement,handflatan snärtar uppåt
+sv,PAKALA,parameters.movement,nedåtvänd handflata
+sv,PALI-KON,parameters.movement,skakande hand
+sv,PALI-LUKA,parameters.movement,skakande hand
+sv,PALI-LUKA,parameters.placement,lagd på motsatt hand
+sv,PALI-NENA,parameters.movement,skakande hand
+sv,PALI-NENA,parameters.placement,lagd på axeln
+sv,PALISA-1,parameters.movement,rörelse i sidled
+sv,PALISA-2,parameters.movement,rörelse i sidled
+sv,PAN,parameters.placement,lagd på munnen/hakan
+sv,PANA-LANPAN,parameters.movement,"rörelse utåt,
+rörelse inåt,
+rörelse i sidled"
+sv,PI,parameters.movement,fingrarna snärtar uppåt
+sv,PILIN,parameters.placement,lagd på bröstet/magen
+sv,PIMEJA,parameters.placement,lagd på axeln
+sv,PINI-1,parameters.movement,nedåtvänd handflata
+sv,PINI-2,parameters.movement,nedåtvänd handflata
+sv,PIPI,parameters.movement,skakande hand
+sv,POKA,parameters.movement,fingrarna pekande åt sidan
+sv,POKI,parameters.movement,handflatan vänd åt sidan
+sv,PONA,parameters.movement,handflatan vänd inåt
+sv,SAMA-KIWEN,parameters.movement,nedåtvänd handflata
+sv,SAMA-KIWEN-2,parameters.movement,nedåtvänd handflata
+sv,SAMA-WAN,parameters.movement,nedåtvänd handflata
+sv,SAMA-WAN-2,parameters.movement,nedåtvänd handflata
+sv,SELI-1,parameters.placement,lagd på axeln
+sv,SELI-2,parameters.placement,lagd på axeln
+sv,SELO,parameters.movement,lagd på motsatt hand
+sv,SEME-SUPA-1,parameters.orientation,handflatan vänd uppåt
+sv,SEME-SUPA-2,parameters.orientation,handflatan vänd uppåt
+sv,SEME-WAN-TAWA,parameters.movement,skakande hand
+sv,SEWI-LON,parameters.orientation,finger pekande uppåt
+sv,SEWI-TAWA,parameters.movement,rörelse nedåt
+sv,SIJELO-AWEN,parameters.placement,lagd på bröstet/magen
+sv,SIJELO-AWEN-2,parameters.placement,lagd på bröstet/magen
+sv,SIJELO-TAWA,parameters.movement,rörelse nedåt
+sv,SIJELO-TAWA,parameters.placement,lagd på bröstet/magen
+sv,SIKE,parameters.movement,vertikal cirkelrörelse
+sv,SIN-JO-MONSI,parameters.movement,rörelse uppåt
+sv,SIN-JO-MONSI,parameters.placement,lagd på motsatt hand
+sv,SIN-JO-MONSI,parameters.orientation,handflatan vänd inåt
+sv,SIN-JO-SINPIN,parameters.movement,rörelse uppåt
+sv,SIN-JO-SINPIN,parameters.placement,lagd på motsatt hand
+sv,SIN-JO-SINPIN,parameters.orientation,handflatan vänd utåt
+sv,SIN-SUPA-MONSI,parameters.movement,rörelse uppåt
+sv,SIN-SUPA-MONSI,parameters.placement,lagd på motsatt hand
+sv,SIN-SUPA-MONSI,parameters.orientation,handflatan vänd inåt
+sv,SIN-SUPA-SINPIN,parameters.movement,rörelse uppåt
+sv,SIN-SUPA-SINPIN,parameters.placement,lagd på motsatt hand
+sv,SIN-SUPA-SINPIN,parameters.orientation,handflatan vänd utåt
+sv,SINA,parameters.orientation,finger pekar utåt
+sv,SINPIN,parameters.orientation,handflatan vänd utåt
+sv,SITELEN,parameters.movement,horisontell cirkel
+sv,SOKO,parameters.placement,under andra handen
+sv,SOKO,parameters.orientation,finger pekande uppåt
+sv,SONA-ISIPIN,parameters.placement,lagd bredvid handen
+sv,SONA-ISIPIN,parameters.orientation,finger pekande uppåt
+sv,SONA-JO,parameters.placement,lagd bredvid handen
+sv,SOWELI,parameters.orientation,fingrarna pekande uppåt
+sv,SULI-SUPA,parameters.movement,rörelse uppåt
+sv,SULI-SUPA-2,parameters.movement,rörelse uppåt
+sv,SULI-TU,parameters.movement,rörelse uppåt
+sv,SULI-TU-2,parameters.movement,rörelse uppåt
+sv,SUNO,parameters.placement,lagd bredvid handen
+sv,SUPA,parameters.movement,rörelse i sidled
+sv,SUPA,parameters.orientation,handflatan vänd nedåt
+sv,SUWI,parameters.placement,lagd på munnen/hakan
+sv,TAN,parameters.movement,nedåtvänd handflata
+sv,TASO,parameters.movement,fingrarna snärtar uppåt
+sv,TAWA-KAMA,parameters.movement,"rörelse utåt,
+rörelse inåt,
+rörelse i sidled"
+sv,TELO,parameters.movement,rörelse utåt
+sv,TENPO-LUKA-MONSI,icons,kolla tiden på ett armbandsur
+sv,TENPO-LUKA-MONSI,parameters.placement,lagd på motsatt hand
+sv,TENPO-LUKA-SINPIN,icons,kontrollera pulsen på handleden
+sv,TENPO-LUKA-SINPIN,parameters.placement,lagd på motsatt hand
+sv,TENPO-PALISA-LAWA,icons,kontrollera pulsen på nacken
+sv,TENPO-PALISA-LAWA,parameters.placement,lagd på halsen
+sv,TOKI-1,parameters.movement,vertikal cirkelrörelse
+sv,TOKI-2,parameters.movement,vertikal cirkelrörelse
+sv,TOMO,parameters.orientation,handflatan vänd åt sidan
+sv,TONSI,parameters.placement,lagd bredvid handen
+sv,TU,parameters.orientation,handflatan vänd inåt
+sv,UNPA,icons,en kondom
+sv,UNPA,parameters.movement,fingrarna snärtar nedåt
+sv,UNPA,parameters.orientation,finger pekande uppåt
+sv,UTA,parameters.placement,lagd på munnen/hakan
+sv,UTALA,parameters.movement,"rörelse utåt,
+rörelse inåt,
+rörelse i sidled"
+sv,WALO,parameters.placement,lagd över ögat
+sv,WAN,parameters.orientation,handflatan vänd inåt
+sv,WASO-1,parameters.movement,fingrarna snärtar nedåt
+sv,WASO-2,parameters.movement,fingrarna snärtar nedåt
+sv,WAWA,parameters.movement,skakande hand
+sv,WAWA,parameters.placement,lagd på bröstet/magen
+sv,WEKA,parameters.movement,fingrarna snärtar uppåt
+sv,WILE-LUKA-OPEN,icons,ta något
+sv,WILE-LUKA-OPEN,parameters.movement,rörelse inåt
+sv,WILE-LUPA,icons,tomt hjärta; en mage som behöver något
+sv,WILE-LUPA,parameters.placement,lagd på bröstet/magen
+sv,WILE-OPEN-2,icons,ta något
+sv,WILE-OPEN-2,parameters.movement,rörelse inåt
+tok,AKESI,parameters.handshape,tu
+tok,AKESI,parameters.placement,luka li lon uta
+tok,AKESI,parameters.orientation,palisa luka li lon weka
+tok,ALA,parameters.handshape,supa
+tok,ALA,parameters.placement,luka li lon nena pi poka sijelo
+tok,ALASA-1,parameters.handshape,wan
+tok,ALASA-1,parameters.movement,luka li tawa weka
+tok,ALASA-2,parameters.handshape,wan
+tok,ALASA-2,parameters.movement,luka li tawa weka
+tok,ALE-1,parameters.handshape,telo
+tok,ALE-1,parameters.movement,luka li tawa sike sewi
+tok,ALE-2,parameters.handshape,telo
+tok,ALE-2,parameters.movement,luka li tawa sike sewi
+tok,ANPA-LON,parameters.handshape,tawa
+tok,ANPA-LON,parameters.orientation,palisa luka li lon anpa
+tok,ANPA-TAWA,parameters.handshape,nena
+tok,ANPA-TAWA,parameters.movement,luka li tawa anpa
+tok,ANTE-KIWEN,parameters.handshape,kiwen
+tok,ANTE-KIWEN,parameters.movement,o ante e sinpin luka tawa sewi
+tok,ANTE-KIWEN-2,parameters.handshape,kiwen
+tok,ANTE-KIWEN-2,parameters.movement,o ante e sinpin luka tawa sewi
+tok,ANTE-WAN,parameters.handshape,wan
+tok,ANTE-WAN,parameters.movement,o ante e sinpin luka tawa sewi
+tok,ANTE-WAN-2,parameters.handshape,wan
+tok,ANTE-WAN-2,parameters.movement,o ante e sinpin luka tawa sewi
+tok,ANU,parameters.handshape,tawa
+tok,ANU,parameters.movement,o ante e sinpin luka tawa sewi
+tok,AWEN-AWEN,parameters.handshape,nena
+tok,AWEN-AWEN,parameters.placement,luka li lon nena pi poka sijelo
+tok,AWEN-TAWA,parameters.handshape,nena
+tok,AWEN-TAWA,parameters.movement,luka li tawa jan
+tok,EN-KIN-KAN,parameters.handshape,tawa
+tok,EN-KIN-KAN,parameters.movement,o ante e sinpin luka tawa anpa
+tok,ESUN-1,parameters.handshape,nena
+tok,ESUN-1,parameters.movement,luka li tawa sike supa
+tok,ESUN-1,parameters.orientation,sinpin luka li lon sewi
+tok,ESUN-2,parameters.handshape,nena
+tok,ESUN-2,parameters.movement,luka li tawa sike supa
+tok,ESUN-2,parameters.orientation,sinpin luka li lon sewi
+tok,IJO-LUKA,parameters.handshape,wan
+tok,IJO-LUKA,parameters.placement,luka li lon luka
+tok,IJO-NENA,parameters.handshape,wan
+tok,IJO-NENA,parameters.placement,luka li lon nena pi poka sijelo
+tok,IKE,parameters.handshape,kiwen
+tok,IKE,parameters.orientation,sinpin luka li lon weka
+tok,ILO,parameters.handshape,tawa
+tok,ILO,parameters.placement,luka li lon luka
+tok,INSA,parameters.handshape,tawa
+tok,INSA,parameters.placement,luka li lon sijelo
+tok,JAKI,parameters.handshape,kiwen
+tok,JAKI,parameters.placement,luka li lon oko
+tok,JAKI,parameters.orientation,sinpin luka li lon weka
+tok,JAN-LA,parameters.handshape,tawa
+tok,JAN-LA,parameters.movement,luka li tawa anpa
+tok,JAN-LA,parameters.orientation,sinpin luka li lon anpa
+tok,JAN-WAN,parameters.handshape,tu
+tok,JAN-WAN,parameters.movement,luka li tawa anpa
+tok,JAN-WAN,parameters.orientation,palisa luka li lon sewi
+tok,JELO,parameters.movement,luka li lon poka lawa
+tok,JO,parameters.handshape,nena
+tok,JO,parameters.orientation,sinpin luka li lon sewi
+tok,KALA,parameters.handshape,supa
+tok,KALA,parameters.movement,luka li tawa wawa
+tok,KALA,parameters.orientation,sinpin luka li lon poka
+tok,KALAMA-KUTE,parameters.handshape,telo
+tok,KALAMA-KUTE,parameters.placement,luka li lon poka lawa
+tok,KALAMA-KUTE,parameters.orientation,sinpin luka li lon anpa
+tok,KALAMA-MU,parameters.handshape,telo
+tok,KALAMA-MU,parameters.placement,luka li lon uta
+tok,KALAMA-MU,parameters.orientation,sinpin luka li lon anpa
+tok,KASI,parameters.handshape,telo
+tok,KASI,parameters.orientation,sinpin luka li lon insa
+tok,KEN-1,parameters.handshape,kiwen
+tok,KEN-1,parameters.movement,luka li tawa anpa
+tok,KEN-2,parameters.handshape,kiwen
+tok,KEN-2,parameters.movement,luka li tawa anpa
+tok,KEPEKEN,parameters.handshape,kiwen
+tok,KEPEKEN,parameters.movement,luka li tawa sike sewi
+tok,KIJETESANTAKALU-1,parameters.handshape,tu
+tok,KIJETESANTAKALU-1,parameters.placement,luka li lon oko
+tok,KIJETESANTAKALU-2,parameters.handshape,tu
+tok,KIJETESANTAKALU-2,parameters.placement,luka li lon oko
+tok,KIKI,parameters.movement,luka li tawa sewi
+tok,KIKI,parameters.orientation,sinpin luka li lon sewi
+tok,KILI,parameters.handshape,kiwen
+tok,KILI,parameters.placement,luka li lon uta
+tok,KIPISI,parameters.handshape,tu
+tok,KIPISI,parameters.movement,luka li tawa anpa
+tok,KIWEN,parameters.handshape,kiwen
+tok,KIWEN,parameters.orientation,sinpin luka li lon anpa
+tok,KO-1,parameters.handshape,nena
+tok,KO-1,parameters.movement,luka li tawa sike sewi
+tok,KO-2,parameters.handshape,nena
+tok,KO-2,parameters.movement,luka li tawa sike sewi
+tok,KON,parameters.handshape,telo
+tok,KON,parameters.movement,luka li tawa wawa
+tok,KULE,parameters.movement,luka li tawa sike sewi
+tok,KULUPU-JAN,parameters.handshape,wan
+tok,KULUPU-JAN,parameters.movement,luka li tawa sike supa
+tok,KULUPU-MUTE,parameters.handshape,telo
+tok,KULUPU-MUTE,parameters.movement,luka li tawa sike supa
+tok,KULUPU-MUTE-2,parameters.handshape,telo
+tok,KULUPU-MUTE-2,parameters.movement,luka li tawa sike supa
+tok,KUTE,parameters.handshape,wan
+tok,KUTE,parameters.placement,luka li lon poka lawa
+tok,LA,parameters.handshape,tawa
+tok,LA,parameters.movement,o tawa sewi lili e luka
+tok,LAPE,parameters.handshape,supa
+tok,LAPE,parameters.movement,luka li lon poka lawa
+tok,LASO,parameters.placement,luka li lon luka
+tok,LAWA,parameters.handshape,kiwen
+tok,LAWA,parameters.placement,luka li lon poka lawa
+tok,LEKO,parameters.handshape,nena
+tok,LEKO,parameters.orientation,sinpin luka li lon poka
+tok,LEN-INSA,parameters.handshape,nena
+tok,LEN-INSA-2,parameters.handshape,nena
+tok,LEN-INSA-TAWA,parameters.handshape,nena
+tok,LEN-POKA,parameters.handshape,nena
+tok,LEN-POKA-TAWA,parameters.handshape,nena
+tok,LEN-POKA-TAWA-2,parameters.handshape,nena
+tok,LEN-POKA-TAWA-2,parameters.movement,luka li tawa anpa
+tok,LEN-POKA-TAWA-2,parameters.placement,luka li lon nena pi poka sijelo
+tok,LETE,parameters.placement,luka li lon luka
+tok,LILI-PIPI,parameters.orientation,sinpin luka li lon weka
+tok,LILI-SUPA,parameters.handshape,supa
+tok,LILI-SUPA,parameters.orientation,luka li tawa anpa
+tok,LILI-SUPA-2,parameters.handshape,supa
+tok,LILI-SUPA-2,parameters.orientation,luka li tawa anpa
+tok,LILI-TU,parameters.handshape,tu
+tok,LILI-TU,parameters.orientation,luka li tawa anpa
+tok,LILI-TU-2,parameters.handshape,tu
+tok,LILI-TU-2,parameters.orientation,luka li tawa anpa
+tok,LINJA-1,parameters.movement,luka li tawa poka
+tok,LINJA-2,parameters.movement,luka li tawa poka
+tok,LIPU,parameters.handshape,supa
+tok,LIPU,parameters.placement,luka li lon luka
+tok,LOJE,parameters.placement,luka li lon uta
+tok,LOJE,parameters.orientation,sinpin luka li lon poka
+tok,LON-IJO,parameters.handshape,wan
+tok,LON-IJO,parameters.movement,o tawa anpa lili e luka
+tok,LON-LA,parameters.handshape,tawa
+tok,LON-LA,parameters.movement,o tawa anpa lili e luka
+tok,LUKA,parameters.handshape,telo
+tok,LUKA,parameters.orientation,sinpin luka li lon weka
+tok,LUKIN-E,parameters.handshape,tu
+tok,LUKIN-E,parameters.orientation,"palisa luka li lon weka,
+palisa luka li lon insa,
+palisa luka li lon poka"
+tok,LUKIN-ISIPIN,parameters.handshape,wan
+tok,LUKIN-ISIPIN,parameters.placement,luka li lon oko
+tok,LUKIN-OKO,parameters.handshape,tu
+tok,LUKIN-OKO,parameters.placement,luka li lon oko
+tok,LUKIN-SIKE,parameters.handshape,tu
+tok,LUKIN-SIKE,parameters.movement,luka li tawa sike sewi
+tok,LUPA,parameters.handshape,sike
+tok,LUPA,parameters.orientation,sinpin luka li lon poka
+tok,MA,parameters.handshape,supa
+tok,MA,parameters.movement,luka li tawa sike supa
+tok,MAMA-INSA,parameters.handshape,tu
+tok,MAMA-INSA,parameters.placement,luka li lon sijelo
+tok,MAMA-JO-KILI,parameters.handshape,tu
+tok,MAMA-JO-KILI,parameters.movement,luka li tawa wawa
+tok,MAMA-JO-KILI,parameters.placement,luka li lon luka
+tok,MANI-1,parameters.handshape,wan
+tok,MANI-1,parameters.placement,luka li lon poka lawa
+tok,MANI-2,parameters.handshape,wan
+tok,MANI-2,parameters.placement,luka li lon poka lawa
+tok,MELI,parameters.handshape,tawa
+tok,MELI,parameters.placement,luka li lon uta
+tok,MESO,parameters.handshape,telo
+tok,MESO,parameters.orientation,sinpin luka li lon anpa
+tok,MI,parameters.handshape,wan
+tok,MI,parameters.placement,luka li lon sijelo
+tok,MIJE,parameters.handshape,tawa
+tok,MIJE,parameters.placement,luka li lon oko
+tok,MISIKEKE-1,parameters.handshape,kiwen
+tok,MISIKEKE-1,parameters.movement,luka li tawa sike supa
+tok,MISIKEKE-2,parameters.handshape,kiwen
+tok,MISIKEKE-2,parameters.movement,luka li tawa sike supa
+tok,MOKU,parameters.handshape,sike
+tok,MOKU,parameters.placement,luka li lon uta
+tok,MOLI,parameters.handshape,supa
+tok,MOLI,parameters.movement,luka li tawa poka
+tok,MOLI,parameters.placement,luka li lon palisa lawa
+tok,MOLI,parameters.orientation,sinpin luka li lon anpa
+tok,MONSI,parameters.handshape,supa
+tok,MONSI,parameters.orientation,sinpin luka li lon insa
+tok,MONSUTA-1,parameters.handshape,telo
+tok,MONSUTA-1,parameters.movement,luka li tawa jan
+tok,MONSUTA-1,parameters.orientation,sinpin luka li lon anpa
+tok,MONSUTA-2,parameters.handshape,telo
+tok,MONSUTA-2,parameters.movement,luka li tawa jan
+tok,MONSUTA-2,parameters.orientation,sinpin luka li lon anpa
+tok,MU-UTA,parameters.handshape,nena
+tok,MU-UTA,parameters.placement,luka li lon uta
+tok,MUN,parameters.handshape,sike
+tok,MUN,parameters.placement,luka li lon poka lawa
+tok,MUSI,parameters.handshape,telo
+tok,MUSI,parameters.orientation,sinpin luka li lon poka
+tok,MUTE,parameters.handshape,telo
+tok,MUTE,parameters.movement,luka li tawa poka
+tok,NANPA,parameters.handshape,telo
+tok,NANPA,parameters.placement,luka li lon oko
+tok,NASA,parameters.handshape,wan
+tok,NASA,parameters.movement,luka li tawa sike sewi
+tok,NASIN,parameters.handshape,supa
+tok,NASIN,parameters.movement,luka li tawa weka
+tok,NENA,parameters.handshape,nena
+tok,NENA,parameters.orientation,sinpin luka li lon anpa
+tok,NI,parameters.handshape,wan
+tok,NI,parameters.orientation,palisa luka li lon anpa
+tok,NIMI,parameters.handshape,supa
+tok,NIMI,parameters.placement,luka li lon oko
+tok,NOKA,parameters.handshape,tu
+tok,NOKA,parameters.orientation,palisa luka li lon anpa
+tok,O,parameters.handshape,supa
+tok,O,parameters.movement,o tawa anpa lili e luka
+tok,OLIN,parameters.handshape,telo
+tok,OLIN,parameters.placement,luka li lon sijelo
+tok,ONA,parameters.handshape,wan
+tok,ONA,parameters.orientation,palisa luka li lon poka
+tok,OPEN-1,parameters.handshape,supa
+tok,OPEN-1,parameters.movement,o ante e sinpin luka tawa sewi
+tok,OPEN-2,parameters.handshape,supa
+tok,OPEN-2,parameters.movement,o ante e sinpin luka tawa sewi
+tok,PAKALA,parameters.handshape,telo
+tok,PAKALA,parameters.movement,o ante e sinpin luka tawa anpa
+tok,PALI-KON,parameters.handshape,kiwen
+tok,PALI-KON,parameters.movement,luka li tawa wawa
+tok,PALI-LUKA,parameters.handshape,kiwen
+tok,PALI-LUKA,parameters.movement,luka li tawa wawa
+tok,PALI-LUKA,parameters.placement,luka li lon luka
+tok,PALI-NENA,parameters.handshape,kiwen
+tok,PALI-NENA,parameters.movement,luka li tawa wawa
+tok,PALI-NENA,parameters.placement,luka li lon nena pi poka sijelo
+tok,PALISA-1,parameters.handshape,sike
+tok,PALISA-1,parameters.movement,luka li tawa poka
+tok,PALISA-2,parameters.handshape,sike
+tok,PALISA-2,parameters.movement,luka li tawa poka
+tok,PAN,parameters.handshape,telo
+tok,PAN,parameters.placement,luka li lon uta
+tok,PANA-LANPAN,parameters.handshape,nena
+tok,PANA-LANPAN,parameters.movement,"luka li tawa weka,
+luka li tawa insa,
+luka li tawa poka,"
+tok,PI,parameters.movement,o tawa sewi lili e luka
+tok,PILIN,parameters.placement,luka li lon sijelo
+tok,PIMEJA,parameters.placement,luka li lon nena pi poka sijelo
+tok,PINI-1,parameters.handshape,supa
+tok,PINI-1,parameters.movement,o ante e sinpin luka tawa anpa
+tok,PINI-2,parameters.handshape,supa
+tok,PINI-2,parameters.movement,o ante e sinpin luka tawa anpa
+tok,PIPI,parameters.movement,luka li tawa wawa
+tok,POKA,parameters.handshape,tawa
+tok,POKA,parameters.movement,palisa luka li lon poka
+tok,POKI,parameters.handshape,sike
+tok,POKI,parameters.movement,sinpin luka li lon poka
+tok,PONA,parameters.handshape,kiwen
+tok,PONA,parameters.movement,sinpin luka li lon insa
+tok,SAMA-KIWEN,parameters.handshape,kiwen
+tok,SAMA-KIWEN,parameters.movement,o ante e sinpin luka tawa anpa
+tok,SAMA-KIWEN-2,parameters.handshape,kiwen
+tok,SAMA-KIWEN-2,parameters.movement,o ante e sinpin luka tawa anpa
+tok,SAMA-WAN,parameters.handshape,wan
+tok,SAMA-WAN,parameters.movement,o ante e sinpin luka tawa anpa
+tok,SAMA-WAN-2,parameters.handshape,wan
+tok,SAMA-WAN-2,parameters.movement,o ante e sinpin luka tawa anpa
+tok,SELI-1,parameters.handshape,telo
+tok,SELI-1,parameters.placement,luka li lon nena pi poka sijelo
+tok,SELI-2,parameters.handshape,telo
+tok,SELI-2,parameters.placement,luka li lon nena pi poka sijelo
+tok,SELO,parameters.handshape,sike
+tok,SELO,parameters.movement,luka li lon luka
+tok,SEME-SUPA-1,parameters.handshape,supa
+tok,SEME-SUPA-1,parameters.orientation,sinpin luka li lon sewi
+tok,SEME-SUPA-2,parameters.handshape,supa
+tok,SEME-SUPA-2,parameters.orientation,sinpin luka li lon sewi
+tok,SEME-WAN-TAWA,parameters.handshape,wan
+tok,SEME-WAN-TAWA,parameters.movement,luka li tawa wawa
+tok,SEWI-LON,parameters.handshape,tawa
+tok,SEWI-LON,parameters.orientation,palisa luka li lon sewi
+tok,SEWI-TAWA,parameters.handshape,nena
+tok,SEWI-TAWA,parameters.movement,luka li tawa anpa
+tok,SIJELO-AWEN,parameters.handshape,supa
+tok,SIJELO-AWEN,parameters.placement,luka li lon sijelo
+tok,SIJELO-AWEN-2,parameters.handshape,supa
+tok,SIJELO-AWEN-2,parameters.placement,luka li lon sijelo
+tok,SIJELO-TAWA,parameters.handshape,supa
+tok,SIJELO-TAWA,parameters.movement,luka li tawa anpa
+tok,SIJELO-TAWA,parameters.placement,luka li lon sijelo
+tok,SIKE,parameters.handshape,sike
+tok,SIKE,parameters.movement,luka li tawa sike sewi
+tok,SIN-JO-MONSI,parameters.handshape,supa
+tok,SIN-JO-MONSI,parameters.movement,luka li tawa sewi
+tok,SIN-JO-MONSI,parameters.placement,luka li lon luka
+tok,SIN-JO-MONSI,parameters.orientation,sinpin luka li lon insa
+tok,SIN-JO-SINPIN,parameters.handshape,supa
+tok,SIN-JO-SINPIN,parameters.movement,luka li tawa sewi
+tok,SIN-JO-SINPIN,parameters.placement,luka li lon luka
+tok,SIN-JO-SINPIN,parameters.orientation,sinpin luka li lon weka
+tok,SIN-SUPA-MONSI,parameters.handshape,supa
+tok,SIN-SUPA-MONSI,parameters.movement,luka li tawa sewi
+tok,SIN-SUPA-MONSI,parameters.placement,luka li lon luka
+tok,SIN-SUPA-MONSI,parameters.orientation,sinpin luka li lon insa
+tok,SIN-SUPA-SINPIN,parameters.handshape,supa
+tok,SIN-SUPA-SINPIN,parameters.movement,luka li tawa sewi
+tok,SIN-SUPA-SINPIN,parameters.placement,luka li lon luka
+tok,SIN-SUPA-SINPIN,parameters.orientation,sinpin luka li lon weka
+tok,SINA,parameters.handshape,wan
+tok,SINA,parameters.orientation,palisa luka li lon weka
+tok,SINPIN,parameters.handshape,supa
+tok,SINPIN,parameters.orientation,sinpin luka li lon weka
+tok,SITELEN,parameters.movement,luka li tawa sike sewi
+tok,SOKO,parameters.handshape,wan
+tok,SOKO,parameters.orientation,palisa luka li lon sewi
+tok,SONA-ISIPIN,parameters.handshape,wan
+tok,SONA-ISIPIN,parameters.placement,luka li lon poka lawa
+tok,SONA-ISIPIN,parameters.orientation,palisa luka li lon sewi
+tok,SONA-JO,parameters.handshape,nena
+tok,SONA-JO,parameters.placement,luka li lon poka lawa
+tok,SOWELI,parameters.handshape,tu
+tok,SOWELI,parameters.orientation,palisa luka li lon sewi
+tok,SULI-SUPA,parameters.handshape,supa
+tok,SULI-SUPA,parameters.movement,luka li tawa sewi
+tok,SULI-SUPA-2,parameters.handshape,supa
+tok,SULI-SUPA-2,parameters.movement,luka li tawa sewi
+tok,SULI-TU,parameters.handshape,tu
+tok,SULI-TU,parameters.movement,luka li tawa sewi
+tok,SULI-TU-2,parameters.handshape,tu
+tok,SULI-TU-2,parameters.movement,luka li tawa sewi
+tok,SUNO,parameters.handshape,telo
+tok,SUNO,parameters.placement,luka li lon poka lawa
+tok,SUPA,parameters.handshape,supa
+tok,SUPA,parameters.movement,luka li tawa poka
+tok,SUPA,parameters.orientation,sinpin luka li lon anpa
+tok,SUWI,parameters.handshape,tu
+tok,SUWI,parameters.placement,luka li lon uta
+tok,TAN,parameters.handshape,telo
+tok,TAN,parameters.movement,o ante e sinpin luka tawa anpa
+tok,TASO,parameters.handshape,wan
+tok,TASO,parameters.movement,o tawa sewi lili e luka
+tok,TAWA-KAMA,parameters.handshape,tawa
+tok,TAWA-KAMA,parameters.movement,"luka li tawa weka,
+luka li tawa insa,
+luka li tawa poka,"
+tok,TELO,parameters.handshape,telo
+tok,TELO,parameters.movement,luka li tawa weka
+tok,TENPO-LUKA-MONSI,parameters.handshape,tu
+tok,TENPO-LUKA-MONSI,parameters.placement,luka li lon luka
+tok,TENPO-LUKA-SINPIN,parameters.handshape,tu
+tok,TENPO-LUKA-SINPIN,parameters.placement,luka li lon luka
+tok,TENPO-PALISA-LAWA,parameters.handshape,tu
+tok,TENPO-PALISA-LAWA,parameters.placement,luka li lon palisa lawa
+tok,TOKI-1,parameters.handshape,supa
+tok,TOKI-1,parameters.movement,luka li tawa sike sewi
+tok,TOKI-2,parameters.handshape,supa
+tok,TOKI-2,parameters.movement,luka li tawa sike sewi
+tok,TOMO,parameters.handshape,nena
+tok,TOMO,parameters.orientation,sinpin luka li lon poka
+tok,TONSI,parameters.handshape,tawa
+tok,TONSI,parameters.placement,luka li lon poka lawa
+tok,TU,parameters.handshape,tu
+tok,TU,parameters.orientation,sinpin luka li lon insa
+tok,UNPA,parameters.handshape,tu
+tok,UNPA,parameters.movement,o tawa anpa lili e luka
+tok,UNPA,parameters.orientation,palisa luka li lon sewi
+tok,UTA,parameters.handshape,wan
+tok,UTA,parameters.placement,luka li lon uta
+tok,UTALA,parameters.handshape,kiwen
+tok,UTALA,parameters.movement,"luka li tawa weka,
+luka li tawa insa,
+luka li tawa poka,"
+tok,WALO,parameters.placement,luka li lon oko
+tok,WAN,parameters.handshape,wan
+tok,WAN,parameters.orientation,sinpin luka li lon insa
+tok,WASO-1,parameters.handshape,telo
+tok,WASO-1,parameters.movement,o tawa anpa lili e luka
+tok,WASO-2,parameters.handshape,telo
+tok,WASO-2,parameters.movement,o tawa anpa lili e luka
+tok,WAWA,parameters.handshape,kiwen
+tok,WAWA,parameters.movement,luka li tawa wawa
+tok,WAWA,parameters.placement,luka li lon sijelo
+tok,WEKA,parameters.handshape,supa
+tok,WEKA,parameters.movement,o tawa sewi lili e luka
+tok,WILE-LUKA-OPEN,parameters.handshape,telo
+tok,WILE-LUKA-OPEN,parameters.movement,luka li tawa jan
+tok,WILE-LUPA,parameters.handshape,sike
+tok,WILE-LUPA,parameters.placement,luka li lon sijelo
+tok,WILE-OPEN-2,parameters.handshape,telo
+tok,WILE-OPEN-2,parameters.movement,luka li tawa jan
+tr,AKESI,icons,yılanın dili veya dişleri
+tr,AKESI,parameters.placement,ağzın / çenenin üzerinde
+tr,AKESI,parameters.orientation,parmaklar dışarıya bakar
+tr,ALA,icons,"kollar çapraz, vücudun savunması"
+tr,ALA,parameters.handshape,Düz B
+tr,ALA,parameters.placement,omuz
+tr,ALASA-1,icons,işaret etmek ve aranan şeye doğru yürümek
+tr,ALASA-1,parameters.movement,dışarıya doğru hareket
+tr,ALASA-2,icons,işaret etmek ve aranan şeye doğru yürümek
+tr,ALASA-2,parameters.movement,dışarıya doğru hareket
+tr,ALE-1,icons,her şeye el kol hareketleri yapmak
+tr,ALE-1,parameters.movement,dikey daire hareketi
+tr,ALE-2,icons,her şeye el kol hareketleri yapmak
+tr,ALE-2,parameters.movement,dikey daire hareketi
+tr,ANPA-LON,icons,"aşağıya doğru işaret etmek, aşağıya doğru gitmek, SEWI-LON durumunun tam tersi"
+tr,ANPA-LON,parameters.orientation,parmak aşağıyı gösterir
+tr,ANPA-TAWA,icons,altına bir şey yerleştirmek
+tr,ANPA-TAWA,parameters.handshape,Bükülmüş B
+tr,ANPA-TAWA,parameters.movement,aşağı doğru hareket
+tr,ANTE-KIWEN,parameters.handshape,Açık A
+tr,ANTE-KIWEN,parameters.movement,avuç içi yukarı doğru çevrilir
+tr,ANTE-KIWEN-2,parameters.handshape,Açık A
+tr,ANTE-KIWEN-2,parameters.movement,avuç içi yukarı doğru çevrilir
+tr,ANTE-WAN,parameters.movement,avuç içi yukarı doğru çevrilir
+tr,ANTE-WAN-2,parameters.movement,avuç içi yukarı doğru çevrilir
+tr,ANU,parameters.movement,avuç içi yukarı doğru çevrilir
+tr,AWEN-AWEN,parameters.handshape,Bükülmüş B
+tr,AWEN-AWEN,parameters.placement,omuza yerleştirilir
+tr,AWEN-AWEN,parameters.orientation,avuç içi içe doğru yerleştirilir
+tr,AWEN-TAWA,parameters.handshape,Bükülmüş B
+tr,AWEN-TAWA,parameters.movement,içe doğru hareket
+tr,AWEN-TAWA,parameters.orientation,avuç içi içe doğru yerleştirilir
+tr,EN-KIN-KAN,icons,üste bir şey eklemek
+tr,EN-KIN-KAN,parameters.movement,avuç içi aşağıya doğru çevrilir
+tr,ESUN-1,icons,insanlar arası değiş tokuş
+tr,ESUN-1,parameters.handshape,Bükülmüş B
+tr,ESUN-1,parameters.movement,yatay daire hareketi
+tr,ESUN-1,parameters.orientation,avuç içi yukarıya dönük
+tr,ESUN-2,icons,insanlar arası değiş tokuş
+tr,ESUN-2,parameters.handshape,Bükülmüş B
+tr,ESUN-2,parameters.movement,yatay daire hareketi
+tr,ESUN-2,parameters.orientation,avuç içi yukarıya dönük
+tr,IJO-LUKA,icons,avuçtaki şey
+tr,IJO-LUKA,parameters.placement,diğer ele yerleştirilir
+tr,IJO-NENA,parameters.placement,omuza yerleştirilir
+tr,IKE,icons,"PONA'nın zıttı, ""kötü"" anlamında uluslararası sembol, başparmak aşağı"
+tr,IKE,parameters.handshape,Açık A
+tr,IKE,parameters.orientation,avuç içi dışa doğru
+tr,ILO,parameters.placement,diğer ele yerleştirilir
+tr,INSA,parameters.placement,göğüs/karın üzerine yerleştirilir
+tr,JAKI,parameters.handshape,Açık A
+tr,JAKI,parameters.placement,gözlere yerleştirilir
+tr,JAKI,parameters.orientation,avuç içi dışa doğru
+tr,JAN-LA,parameters.movement,aşağı doğru hareket
+tr,JAN-LA,parameters.orientation,avuç içi aşağıya dönük
+tr,JAN-WAN,parameters.movement,aşağı doğru hareket
+tr,JAN-WAN,parameters.orientation,parmaklar yukarı gösterir
+tr,JELO,parameters.movement,başın yanına yerleştirilir
+tr,JO,parameters.handshape,Bükülmüş B
+tr,JO,parameters.orientation,avuç içi yukarıya dönük
+tr,KALA,parameters.handshape,Düz B
+tr,KALA,parameters.movement,el sallama/kıpırdatma
+tr,KALA,parameters.orientation,avuç içi yanlara bakar
+tr,KALAMA-KUTE,parameters.placement,başın yanına yerleştirilir
+tr,KALAMA-KUTE,parameters.orientation,avuç içi aşağıya dönük
+tr,KALAMA-MU,icons,ağız tarafından yapılan sesler
+tr,KALAMA-MU,parameters.placement,ağzın üstüne yerleştirilir
+tr,KALAMA-MU,parameters.orientation,avuç içi aşağıya dönük
+tr,KASI,parameters.orientation,avuç içi dönük
+tr,KEN-1,parameters.handshape,Açık A
+tr,KEN-1,parameters.movement,aşağı doğru hareket
+tr,KEN-2,parameters.handshape,Açık A
+tr,KEN-2,parameters.movement,aşağı doğru hareket
+tr,KEPEKEN,parameters.handshape,Açık A
+tr,KEPEKEN,parameters.movement,dikey daire hareketi
+tr,KIJETESANTAKALU-1,parameters.placement,gözlere yerleştirilir
+tr,KIJETESANTAKALU-2,parameters.placement,gözlere yerleştirilir
+tr,KIKI,icons,diken yada iğne
+tr,KIKI,parameters.movement,yukarı doğru hareket
+tr,KIKI,parameters.orientation,avuç içi yukarıya dönük
+tr,KILI,icons,katı yuvarlak yenir şey
+tr,KILI,parameters.handshape,Açık A
+tr,KILI,parameters.placement,ağza/çeneye yerleştirilir
+tr,KIPISI,parameters.movement,aşağı doğru hareket
+tr,KIWEN,icons,sert yuvarlak nesne
+tr,KIWEN,parameters.handshape,Açık A
+tr,KIWEN,parameters.orientation,avuç içi aşağıya dönük
+tr,KO-1,icons,hamur yoğurma
+tr,KO-1,parameters.handshape,Bükülmüş B
+tr,KO-1,parameters.movement,dikey daire hareketi
+tr,KO-2,icons,hamur yoğurma
+tr,KO-2,parameters.handshape,Bükülmüş B
+tr,KO-2,parameters.movement,dikey daire hareketi
+tr,KON,parameters.movement,el sallama/kıpırdatma
+tr,KULE,parameters.movement,dikey daire hareketi
+tr,KULUPU-JAN,icons,bir grup insan
+tr,KULUPU-JAN,parameters.movement,yatay daire hareketi
+tr,KULUPU-MUTE,icons,birçok şeyden oluşan bir grup
+tr,KULUPU-MUTE,parameters.movement,yatay daire hareketi
+tr,KULUPU-MUTE-2,icons,birçok şeyden oluşan bir grup
+tr,KULUPU-MUTE-2,parameters.movement,yatay daire hareketi
+tr,KUTE,parameters.placement,başın yanına yerleştirilir
+tr,LA,parameters.movement,parmaklar yukarı doğru döner
+tr,LAPE,parameters.handshape,Düz B
+tr,LAPE,parameters.movement,başın yanına yerleştirilir
+tr,LASO,parameters.placement,diğer ele yerleştirilir
+tr,LAWA,parameters.handshape,Açık A
+tr,LAWA,parameters.placement,başın yanına yerleştirilir
+tr,LEKO,icons,kutunun kare kenarları
+tr,LEKO,parameters.handshape,Bükülmüş B
+tr,LEKO,parameters.orientation,avuç içleri yana dönük
+tr,LEN-INSA,parameters.handshape,Bükülmüş B
+tr,LEN-INSA-2,parameters.handshape,Bükülmüş B
+tr,LEN-INSA-TAWA,parameters.handshape,Bükülmüş B
+tr,LEN-POKA,parameters.handshape,Bükülmüş B
+tr,LEN-POKA-TAWA,parameters.handshape,Bükülmüş B
+tr,LEN-POKA-TAWA-2,parameters.handshape,Bükülmüş B
+tr,LEN-POKA-TAWA-2,parameters.movement,aşağı doğru hareket
+tr,LEN-POKA-TAWA-2,parameters.placement,omuza yerleştirilir
+tr,LETE,parameters.placement,diğer ele yerleştirilir
+tr,LILI-PIPI,parameters.orientation,avuç içi dışarı dönük
+tr,LILI-SUPA,parameters.handshape,Düz B
+tr,LILI-SUPA,parameters.orientation,aşağı doğru hareket
+tr,LILI-SUPA-2,parameters.handshape,Düz B
+tr,LILI-SUPA-2,parameters.orientation,aşağı doğru hareket
+tr,LILI-TU,parameters.orientation,aşağı doğru hareket
+tr,LILI-TU-2,parameters.orientation,aşağı doğru hareket
+tr,LINJA-1,parameters.movement,yanlara doğru hareket
+tr,LINJA-2,parameters.movement,yanlara doğru hareket
+tr,LIPU,parameters.handshape,Düz B
+tr,LIPU,parameters.placement,diğer ele yerleştirilir
+tr,LOJE,parameters.placement,ağzın üstüne yerleştirilir
+tr,LOJE,parameters.orientation,avuç içi yanlara bakar
+tr,LON-IJO,parameters.movement,parmaklar aşağı doğru döner
+tr,LON-LA,parameters.movement,parmaklar aşağı doğru döner
+tr,LUKA,parameters.orientation,avuç içi dışarı dönük
+tr,LUKIN-E,parameters.orientation,"parmaklar dışarıyı gösterir,
+parmaklar içeriyi gösterir,
+parmaklar yanları gösterir"
+tr,LUKIN-ISIPIN,parameters.placement,göze yerleştirilmiş
+tr,LUKIN-OKO,parameters.placement,göze yerleştirilmiş
+tr,LUKIN-SIKE,parameters.movement,dikey daire hareketi
+tr,LUPA,icons,bir delik
+tr,LUPA,parameters.orientation,avuç içi yanlara bakar
+tr,MA,parameters.handshape,Düz B
+tr,MA,parameters.movement,yatay daire hareketi
+tr,MAMA-INSA,parameters.placement,göğüs/karın üzerine yerleştirilir
+tr,MAMA-JO-KILI,parameters.handshape,"V, Bükülmüş B"
+tr,MAMA-JO-KILI,parameters.movement,el sallama/kıpırdatma
+tr,MAMA-JO-KILI,parameters.placement,diğer ele yerleştirilir
+tr,MANI-1,parameters.placement,başın yanına yerleştirilir
+tr,MANI-2,parameters.placement,başın yanına yerleştirilir
+tr,MELI,parameters.placement,ağza/çeneye yerleştirilir
+tr,MESO,parameters.orientation,avuç içi aşağıya dönük
+tr,MI,parameters.placement,göğüs/karın üzerine yerleştirilir
+tr,MIJE,parameters.placement,göze yerleştirilmiş
+tr,MISIKEKE-1,parameters.handshape,Açık A
+tr,MISIKEKE-1,parameters.movement,yatay daire hareketi
+tr,MISIKEKE-2,parameters.handshape,Açık A
+tr,MISIKEKE-2,parameters.movement,yatay daire hareketi
+tr,MOKU,parameters.placement,ağza/çeneye yerleştirilir
+tr,MOLI,parameters.handshape,Düz B
+tr,MOLI,parameters.movement,yanlara doğru hareket
+tr,MOLI,parameters.placement,boynuna yerleştirilmiş
+tr,MOLI,parameters.orientation,avuç içi aşağıya dönük
+tr,MONSI,parameters.handshape,Düz B
+tr,MONSI,parameters.orientation,avuç içi içe dönük
+tr,MONSUTA-1,parameters.movement,içe doğru hareket
+tr,MONSUTA-1,parameters.orientation,avuç içi aşağıya dönük
+tr,MONSUTA-2,parameters.movement,içe doğru hareket
+tr,MONSUTA-2,parameters.orientation,avuç içi aşağıya dönük
+tr,MU-UTA,parameters.handshape,Bükülmüş B
+tr,MU-UTA,parameters.placement,ağza/çeneye yerleştirilir
+tr,MUN,parameters.placement,başın yanına yerleştirilir
+tr,MUSI,parameters.orientation,avuç içi yanlara bakar
+tr,MUTE,parameters.movement,yanlara doğru hareket
+tr,NANPA,parameters.placement,göze yerleştirilmiş
+tr,NASA,parameters.movement,dikey daire hareketi
+tr,NASIN,parameters.handshape,Düz B
+tr,NASIN,parameters.movement,dışarıya doğru hareket
+tr,NENA,parameters.handshape,Bükülmüş B
+tr,NENA,parameters.orientation,avuç içi aşağıya dönük
+tr,NI,parameters.orientation,parmak aşağıyı gösterir
+tr,NIMI,parameters.handshape,Düz B
+tr,NIMI,parameters.placement,göze yerleştirilmiş
+tr,NOKA,parameters.orientation,parmaklar aşağıyı gösterir
+tr,O,parameters.handshape,Düz B
+tr,O,parameters.movement,parmaklar aşağı doğru döner
+tr,OLIN,parameters.placement,göğüs/karın üzerine yerleştirilir
+tr,ONA,parameters.orientation,parmak yanları gösterir
+tr,OPEN-1,parameters.handshape,Düz B
+tr,OPEN-1,parameters.movement,avuç içi yukarı doğru çevrilir
+tr,OPEN-2,parameters.handshape,Düz B
+tr,OPEN-2,parameters.movement,avuç içi yukarı doğru çevrilir
+tr,PAKALA,parameters.movement,avuç içi aşağıya doğru çevrilir
+tr,PALI-KON,parameters.handshape,Açık A
+tr,PALI-KON,parameters.movement,el sallama/kıpırdatma
+tr,PALI-LUKA,parameters.handshape,Açık A
+tr,PALI-LUKA,parameters.movement,el sallama/kıpırdatma
+tr,PALI-LUKA,parameters.placement,diğer ele yerleştirilir
+tr,PALI-NENA,parameters.handshape,Açık A
+tr,PALI-NENA,parameters.movement,el sallama/kıpırdatma
+tr,PALI-NENA,parameters.placement,omuza yerleştirilir
+tr,PALISA-1,parameters.movement,yanlara doğru hareket
+tr,PALISA-2,parameters.movement,yanlara doğru hareket
+tr,PAN,parameters.placement,ağza/çeneye yerleştirilir
+tr,PANA-LANPAN,parameters.handshape,Bükülmüş B
+tr,PANA-LANPAN,parameters.movement,"dışarıya doğru hareket,
+içeri doğru hareket,
+yanlara doğru hareket"
+tr,PI,parameters.movement,parmaklar yukarı doğru döner
+tr,PILIN,parameters.placement,göğüs/karın üzerine yerleştirilir
+tr,PIMEJA,parameters.placement,omuza yerleştirilir
+tr,PINI-1,parameters.handshape,Düz B
+tr,PINI-1,parameters.movement,avuç içi aşağıya doğru çevrilir
+tr,PINI-2,parameters.handshape,Düz B
+tr,PINI-2,parameters.movement,avuç içi aşağıya doğru çevrilir
+tr,PIPI,parameters.movement,el sallama/kıpırdatma
+tr,POKA,parameters.movement,parmaklar yanları gösterir
+tr,POKI,parameters.movement,avuç içi yanlara bakar
+tr,PONA,parameters.handshape,Açık A
+tr,PONA,parameters.movement,avuç içi içe dönük
+tr,SAMA-KIWEN,parameters.handshape,Açık A
+tr,SAMA-KIWEN,parameters.movement,avuç içi aşağıya doğru çevrilir
+tr,SAMA-KIWEN-2,parameters.handshape,Açık A
+tr,SAMA-KIWEN-2,parameters.movement,avuç içi aşağıya doğru çevrilir
+tr,SAMA-WAN,parameters.movement,avuç içi aşağıya doğru çevrilir
+tr,SAMA-WAN-2,parameters.movement,avuç içi aşağıya doğru çevrilir
+tr,SELI-1,parameters.placement,omuza yerleştirilir
+tr,SELI-2,parameters.placement,omuza yerleştirilir
+tr,SELO,parameters.movement,diğer ele yerleştirilir
+tr,SEME-SUPA-1,parameters.handshape,Düz B
+tr,SEME-SUPA-1,parameters.orientation,avuç içi yukarıya dönük
+tr,SEME-SUPA-2,parameters.handshape,Düz B
+tr,SEME-SUPA-2,parameters.orientation,avuç içi yukarıya dönük
+tr,SEME-WAN-TAWA,parameters.movement,el sallama/kıpırdatma
+tr,SEWI-LON,parameters.orientation,parmak yukarıyı gösterir
+tr,SEWI-TAWA,parameters.handshape,Bükülmüş B
+tr,SEWI-TAWA,parameters.movement,aşağı doğru hareket
+tr,SIJELO-AWEN,parameters.handshape,Düz B
+tr,SIJELO-AWEN,parameters.placement,göğüs/karın üzerine yerleştirilir
+tr,SIJELO-AWEN-2,parameters.handshape,Düz B
+tr,SIJELO-AWEN-2,parameters.placement,göğüs/karın üzerine yerleştirilir
+tr,SIJELO-TAWA,parameters.handshape,Düz B
+tr,SIJELO-TAWA,parameters.movement,aşağı doğru hareket
+tr,SIJELO-TAWA,parameters.placement,göğüs/karın üzerine yerleştirilir
+tr,SIKE,parameters.movement,dikey daire hareketi
+tr,SIN-JO-MONSI,parameters.handshape,Düz B
+tr,SIN-JO-MONSI,parameters.movement,yukarı doğru hareket
+tr,SIN-JO-MONSI,parameters.placement,diğer ele yerleştirilir
+tr,SIN-JO-MONSI,parameters.orientation,avuç içi içe dönük
+tr,SIN-JO-SINPIN,parameters.handshape,Düz B
+tr,SIN-JO-SINPIN,parameters.movement,yukarı doğru hareket
+tr,SIN-JO-SINPIN,parameters.placement,diğer ele yerleştirilir
+tr,SIN-JO-SINPIN,parameters.orientation,avuç içi dışarı dönük
+tr,SIN-SUPA-MONSI,parameters.handshape,Düz B
+tr,SIN-SUPA-MONSI,parameters.movement,yukarı doğru hareket
+tr,SIN-SUPA-MONSI,parameters.placement,diğer ele yerleştirilir
+tr,SIN-SUPA-MONSI,parameters.orientation,avuç içi içe dönük
+tr,SIN-SUPA-SINPIN,parameters.handshape,Düz B
+tr,SIN-SUPA-SINPIN,parameters.movement,yukarı doğru hareket
+tr,SIN-SUPA-SINPIN,parameters.placement,diğer ele yerleştirilir
+tr,SIN-SUPA-SINPIN,parameters.orientation,avuç içi dışarı dönük
+tr,SINA,parameters.orientation,parmak dışı gösterir
+tr,SINPIN,parameters.handshape,Düz B
+tr,SINPIN,parameters.orientation,avuç içi dışarı dönük
+tr,SITELEN,parameters.movement,yatay daire
+tr,SOKO,parameters.placement,diğer elin altında
+tr,SOKO,parameters.orientation,parmak yukarıyı gösterir
+tr,SONA-ISIPIN,parameters.placement,başın yanına yerleştirilir
+tr,SONA-ISIPIN,parameters.orientation,parmak yukarıyı gösterir
+tr,SONA-JO,parameters.handshape,Bükülmüş B
+tr,SONA-JO,parameters.placement,başın yanına yerleştirilir
+tr,SOWELI,parameters.orientation,parmaklar yukarı gösterir
+tr,SULI-SUPA,parameters.handshape,Düz B
+tr,SULI-SUPA,parameters.movement,yukarı doğru hareket
+tr,SULI-SUPA-2,parameters.handshape,Düz B
+tr,SULI-SUPA-2,parameters.movement,yukarı doğru hareket
+tr,SULI-TU,parameters.movement,yukarı doğru hareket
+tr,SULI-TU-2,parameters.movement,yukarı doğru hareket
+tr,SUNO,parameters.placement,başın yanına yerleştirilir
+tr,SUPA,parameters.handshape,Düz B
+tr,SUPA,parameters.movement,yanlara doğru hareket
+tr,SUPA,parameters.orientation,avuç içi aşağıya dönük
+tr,SUWI,parameters.placement,ağza/çeneye yerleştirilir
+tr,TAN,parameters.movement,avuç içi aşağıya doğru çevrilir
+tr,TASO,parameters.movement,parmaklar yukarı doğru döner
+tr,TAWA-KAMA,parameters.movement,"dışarıya doğru hareket,
+içeri doğru hareket,
+yanlara doğru hareket"
+tr,TELO,parameters.movement,dışarıya doğru hareket
+tr,TENPO-LUKA-MONSI,parameters.placement,diğer ele yerleştirilir
+tr,TENPO-LUKA-SINPIN,parameters.placement,diğer ele yerleştirilir
+tr,TENPO-PALISA-LAWA,parameters.placement,boynuna yerleştirilmiş
+tr,TOKI-1,parameters.handshape,Düz B
+tr,TOKI-1,parameters.movement,dikey daire hareketi
+tr,TOKI-2,parameters.handshape,Düz B
+tr,TOKI-2,parameters.movement,dikey daire hareketi
+tr,TOMO,parameters.handshape,Bükülmüş B
+tr,TOMO,parameters.orientation,avuç içi yanlara bakar
+tr,TONSI,parameters.placement,başın yanına yerleştirilir
+tr,TU,parameters.orientation,avuç içi içe dönük
+tr,UNPA,parameters.movement,parmaklar aşağı doğru döner
+tr,UNPA,parameters.orientation,parmak yukarıyı gösterir
+tr,UTA,parameters.placement,ağza/çeneye yerleştirilir
+tr,UTALA,parameters.handshape,Açık A
+tr,UTALA,parameters.movement,"dışarıya doğru hareket,
+içeri doğru hareket,
+yanlara doğru hareket"
+tr,WALO,parameters.placement,göze yerleştirilmiş
+tr,WAN,parameters.orientation,avuç içi içe dönük
+tr,WASO-1,parameters.movement,parmaklar aşağı doğru döner
+tr,WASO-2,parameters.movement,parmaklar aşağı doğru döner
+tr,WAWA,parameters.handshape,Açık A
+tr,WAWA,parameters.movement,el sallama/kıpırdatma
+tr,WAWA,parameters.placement,göğüs/karın üzerine yerleştirilir
+tr,WEKA,parameters.handshape,Düz B
+tr,WEKA,parameters.movement,parmaklar yukarı doğru döner
+tr,WILE-LUKA-OPEN,parameters.movement,içe doğru hareket
+tr,WILE-LUPA,parameters.placement,göğüs/karın üzerine yerleştirilir
+tr,WILE-OPEN-2,parameters.movement,içe doğru hareket
+wuu,LINJA-2,icons,細線
+wuu,LIPU,icons,平个文檔
+wuu,LUKIN-E,icons,鉚牢
+wuu,LUKIN-SIKE,icons,鉚牢
+yue,ALA,parameters.handshape,平B
+yue,ANPA-TAWA,parameters.handshape,彎咗B
+yue,ANTE-KIWEN,parameters.handshape,開放A
+yue,ANTE-KIWEN-2,parameters.handshape,開放A
+yue,AWEN-AWEN,parameters.handshape,彎咗B
+yue,AWEN-TAWA,parameters.handshape,彎咗B
+yue,ESUN-1,parameters.handshape,彎咗B
+yue,ESUN-2,parameters.handshape,彎咗B
+yue,IKE,parameters.handshape,開放A
+yue,IKE,parameters.orientation,手掌向外
+yue,JAKI,parameters.handshape,開放A
+yue,JAKI,parameters.orientation,手掌向外
+yue,JO,parameters.handshape,彎咗B
+yue,KALA,parameters.handshape,平B
+yue,KEN-1,parameters.handshape,開放A
+yue,KEN-2,parameters.handshape,開放A
+yue,KEPEKEN,parameters.handshape,開放A
+yue,KEPEKEN,parameters.movement,向上嘅圓圈運動
+yue,KILI,parameters.handshape,開放A
+yue,KIWEN,parameters.handshape,開放A
+yue,KO-1,parameters.handshape,彎咗B
+yue,KO-1,parameters.movement,向上嘅圓圈運動
+yue,KO-2,parameters.handshape,彎咗B
+yue,KO-2,parameters.movement,向上嘅圓圈運動
+yue,KULE,parameters.movement,向上嘅圓圈運動
+yue,LAPE,parameters.handshape,平B
+yue,LAWA,parameters.handshape,開放A
+yue,LEKO,parameters.handshape,彎咗B
+yue,LEN-INSA,parameters.handshape,彎咗B
+yue,LEN-INSA-2,parameters.handshape,彎咗B
+yue,LEN-INSA-TAWA,parameters.handshape,彎咗B
+yue,LEN-POKA,parameters.handshape,彎咗B
+yue,LEN-POKA-TAWA,parameters.handshape,彎咗B
+yue,LEN-POKA-TAWA-2,parameters.handshape,彎咗B
+yue,LILI-SUPA,parameters.handshape,平B
+yue,LILI-SUPA-2,parameters.handshape,平B
+yue,LIPU,parameters.handshape,平B
+yue,LUKIN-SIKE,parameters.movement,向上嘅圓圈運動
+yue,MA,parameters.handshape,平B
+yue,MISIKEKE-1,parameters.handshape,開放A
+yue,MISIKEKE-2,parameters.handshape,開放A
+yue,MOLI,parameters.handshape,平B
+yue,MONSI,parameters.handshape,平B
+yue,MU-UTA,parameters.handshape,彎咗B
+yue,NASA,parameters.movement,向上嘅圓圈運動
+yue,NASIN,parameters.handshape,平B
+yue,NENA,parameters.handshape,彎咗B
+yue,NIMI,parameters.handshape,平B
+yue,O,parameters.handshape,平B
+yue,OPEN-1,parameters.handshape,平B
+yue,OPEN-2,parameters.handshape,平B
+yue,PALI-KON,parameters.handshape,開放A
+yue,PALI-LUKA,parameters.handshape,開放A
+yue,PALI-NENA,parameters.handshape,開放A
+yue,PANA-LANPAN,parameters.handshape,彎咗B
+yue,PINI-1,parameters.handshape,平B
+yue,PINI-2,parameters.handshape,平B
+yue,PONA,parameters.handshape,開放A
+yue,SAMA-KIWEN,parameters.handshape,開放A
+yue,SAMA-KIWEN-2,parameters.handshape,開放A
+yue,SEME-SUPA-1,parameters.handshape,平B
+yue,SEME-SUPA-2,parameters.handshape,平B
+yue,SEWI-TAWA,parameters.handshape,彎咗B
+yue,SIJELO-AWEN,parameters.handshape,平B
+yue,SIJELO-AWEN-2,parameters.handshape,平B
+yue,SIJELO-TAWA,parameters.handshape,平B
+yue,SIKE,parameters.movement,向上嘅圓圈運動
+yue,SIN-JO-MONSI,parameters.handshape,平B
+yue,SIN-JO-SINPIN,parameters.handshape,平B
+yue,SIN-SUPA-MONSI,parameters.handshape,平B
+yue,SIN-SUPA-SINPIN,parameters.handshape,平B
+yue,SINPIN,parameters.handshape,平B
+yue,SONA-JO,parameters.handshape,彎咗B
+yue,SULI-SUPA,parameters.handshape,平B
+yue,SULI-SUPA-2,parameters.handshape,平B
+yue,SUPA,parameters.handshape,平B
+yue,TOKI-1,parameters.handshape,平B
+yue,TOKI-1,parameters.movement,向上嘅圓圈運動
+yue,TOKI-2,parameters.handshape,平B
+yue,TOKI-2,parameters.movement,向上嘅圓圈運動
+yue,TOMO,parameters.handshape,彎咗B
+yue,UTALA,parameters.handshape,開放A
+yue,WAWA,parameters.handshape,開放A
+yue,WEKA,parameters.handshape,平B
+zh_hans,AKESI,icons,蛇的舌头或尖牙
+zh_hans,ALA,icons,交叉双手，防身
+zh_hans,ALA,parameters.handshape,FlatB（五指平放向上）
+zh_hans,ALASA-1,icons,指向并移到正在寻求的物体
+zh_hans,ALASA-2,icons,指向并移到正在寻求的物体
+zh_hans,ALE-1,icons,向所有东西比划
+zh_hans,ALE-2,icons,向所有东西比划
+zh_hans,ANPA-LON,icons,向下指，下落，SEWI-LON 的相反
+zh_hans,ANPA-LON,parameters.handshape,L 形
+zh_hans,ANPA-TAWA,icons,放在物体下面
+zh_hans,ANPA-TAWA,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,ANTE-KIWEN,icons,变化物体的状态
+zh_hans,ANTE-KIWEN,parameters.handshape,OpenA（拇指伸出，四指向内）
+zh_hans,ANTE-KIWEN-2,icons,向内指（相同）再向外指（不同）
+zh_hans,ANTE-KIWEN-2,parameters.handshape,OpenA（拇指伸出，四指向内）
+zh_hans,ANTE-WAN,icons,ANTE-WAN-JASIMA 的单手变体
+zh_hans,ANU,parameters.handshape,L 形
+zh_hans,AWEN-AWEN,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,AWEN-TAWA,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,EN-KIN-KAN,parameters.handshape,L 形
+zh_hans,ESUN-1,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,ESUN-2,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,IKE,parameters.handshape,OpenA（拇指伸出，四指向内）
+zh_hans,IKE,parameters.orientation,手掌向外
+zh_hans,ILO,parameters.handshape,L 形
+zh_hans,INSA,icons,指向内部
+zh_hans,INSA,parameters.handshape,L 形
+zh_hans,JAKI,parameters.handshape,OpenA（拇指伸出，四指向内）
+zh_hans,JAKI,parameters.orientation,手掌向外
+zh_hans,JAN-LA,parameters.handshape,L 形
+zh_hans,JO,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,KALA,parameters.handshape,FlatB（五指平放向上）
+zh_hans,KEN-1,parameters.handshape,OpenA（拇指伸出，四指向内）
+zh_hans,KEN-2,parameters.handshape,OpenA（拇指伸出，四指向内）
+zh_hans,KEPEKEN,parameters.handshape,OpenA（拇指伸出，四指向内）
+zh_hans,KEPEKEN,parameters.movement,垂直比划圆形
+zh_hans,KILI,parameters.handshape,OpenA（拇指伸出，四指向内）
+zh_hans,KIWEN,parameters.handshape,OpenA（拇指伸出，四指向内）
+zh_hans,KO-1,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,KO-1,parameters.movement,垂直比划圆形
+zh_hans,KO-2,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,KO-2,parameters.movement,垂直比划圆形
+zh_hans,KULE,parameters.movement,垂直比划圆形
+zh_hans,KUTE,icons,指耳朵
+zh_hans,LA,parameters.handshape,L 形
+zh_hans,LAPE,parameters.handshape,FlatB（五指平放向上）
+zh_hans,LAWA,parameters.handshape,OpenA（拇指伸出，四指向内）
+zh_hans,LEKO,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,LEN-INSA,icons,身体上的衣服
+zh_hans,LEN-INSA,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,LEN-INSA-2,icons,身体上的衣服
+zh_hans,LEN-INSA-2,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,LEN-INSA-TAWA,icons,身体上的衣服
+zh_hans,LEN-INSA-TAWA,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,LEN-POKA,icons,身体上的衣服
+zh_hans,LEN-POKA,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,LEN-POKA-TAWA,icons,身体上的衣服
+zh_hans,LEN-POKA-TAWA,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,LEN-POKA-TAWA-2,icons,身体上的衣服
+zh_hans,LEN-POKA-TAWA-2,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,LILI-SUPA,parameters.handshape,FlatB（五指平放向上）
+zh_hans,LILI-SUPA-2,parameters.handshape,FlatB（五指平放向上）
+zh_hans,LINJA-2,icons,细线
+zh_hans,LIPU,parameters.handshape,FlatB（五指平放向上）
+zh_hans,LON-LA,parameters.handshape,L 形
+zh_hans,LUKIN-SIKE,parameters.movement,垂直比划圆形
+zh_hans,LUPA,parameters.handshape,O 形
+zh_hans,MA,parameters.handshape,FlatB（五指平放向上）
+zh_hans,MELI,parameters.handshape,L 形
+zh_hans,MIJE,parameters.handshape,L 形
+zh_hans,MISIKEKE-1,parameters.handshape,OpenA（拇指伸出，四指向内）
+zh_hans,MISIKEKE-2,parameters.handshape,OpenA（拇指伸出，四指向内）
+zh_hans,MOKU,icons,在你的嘴里放食物
+zh_hans,MOKU,parameters.handshape,O 形
+zh_hans,MOLI,parameters.handshape,FlatB（五指平放向上）
+zh_hans,MONSI,parameters.handshape,FlatB（五指平放向上）
+zh_hans,MU-UTA,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,MUN,icons,天上的圆东西
+zh_hans,MUN,parameters.handshape,O 形
+zh_hans,NASA,parameters.movement,垂直比划圆形
+zh_hans,NASIN,parameters.handshape,FlatB（五指平放向上）
+zh_hans,NENA,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,NIMI,parameters.handshape,FlatB（五指平放向上）
+zh_hans,NOKA,icons,两腿
+zh_hans,O,parameters.handshape,FlatB（五指平放向上）
+zh_hans,OPEN-1,parameters.handshape,FlatB（五指平放向上）
+zh_hans,OPEN-2,parameters.handshape,FlatB（五指平放向上）
+zh_hans,PALI-KON,parameters.handshape,OpenA（拇指伸出，四指向内）
+zh_hans,PALI-LUKA,parameters.handshape,OpenA（拇指伸出，四指向内）
+zh_hans,PALI-NENA,parameters.handshape,OpenA（拇指伸出，四指向内）
+zh_hans,PALISA-1,parameters.handshape,O 形
+zh_hans,PALISA-2,parameters.handshape,O 形
+zh_hans,PANA-LANPAN,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,PINI-1,parameters.handshape,FlatB（五指平放向上）
+zh_hans,PINI-2,parameters.handshape,FlatB（五指平放向上）
+zh_hans,POKA,parameters.handshape,L 形
+zh_hans,POKI,parameters.handshape,O 形
+zh_hans,PONA,parameters.handshape,OpenA（拇指伸出，四指向内）
+zh_hans,SAMA-KIWEN,parameters.handshape,OpenA（拇指伸出，四指向内）
+zh_hans,SAMA-KIWEN-2,parameters.handshape,OpenA（拇指伸出，四指向内）
+zh_hans,SELO,parameters.handshape,O 形
+zh_hans,SEME-SUPA-1,parameters.handshape,FlatB（五指平放向上）
+zh_hans,SEME-SUPA-2,parameters.handshape,FlatB（五指平放向上）
+zh_hans,SEWI-LON,parameters.handshape,L 形
+zh_hans,SEWI-TAWA,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,SIJELO-AWEN,parameters.handshape,FlatB（五指平放向上）
+zh_hans,SIJELO-AWEN-2,parameters.handshape,FlatB（五指平放向上）
+zh_hans,SIJELO-TAWA,parameters.handshape,FlatB（五指平放向上）
+zh_hans,SIKE,parameters.handshape,O 形
+zh_hans,SIKE,parameters.movement,垂直比划圆形
+zh_hans,SIN-JO-MONSI,parameters.handshape,FlatB（五指平放向上）
+zh_hans,SIN-JO-SINPIN,parameters.handshape,FlatB（五指平放向上）
+zh_hans,SIN-SUPA-MONSI,parameters.handshape,FlatB（五指平放向上）
+zh_hans,SIN-SUPA-SINPIN,parameters.handshape,FlatB（五指平放向上）
+zh_hans,SINPIN,parameters.handshape,FlatB（五指平放向上）
+zh_hans,SONA-JO,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,SULI-SUPA,parameters.handshape,FlatB（五指平放向上）
+zh_hans,SULI-SUPA-2,parameters.handshape,FlatB（五指平放向上）
+zh_hans,SUPA,parameters.handshape,FlatB（五指平放向上）
+zh_hans,TAWA-KAMA,parameters.handshape,L 形
+zh_hans,TOKI-1,parameters.handshape,FlatB（五指平放向上）
+zh_hans,TOKI-1,parameters.movement,垂直比划圆形
+zh_hans,TOKI-2,parameters.handshape,FlatB（五指平放向上）
+zh_hans,TOKI-2,parameters.movement,垂直比划圆形
+zh_hans,TOMO,parameters.handshape,BentB（拇指向上，四指向前弯）
+zh_hans,TONSI,parameters.handshape,L 形
+zh_hans,UTALA,parameters.handshape,OpenA（拇指伸出，四指向内）
+zh_hans,WAWA,parameters.handshape,OpenA（拇指伸出，四指向内）
+zh_hans,WEKA,parameters.handshape,FlatB（五指平放向上）
+zh_hans,WILE-LUPA,parameters.handshape,O 形
+zh_hant,AKESI,icons,蛇的舌頭或尖牙
+zh_hant,ALA,icons,交叉雙手，防身
+zh_hant,ALA,parameters.handshape,FlatB（五指平放向上）
+zh_hant,ALASA-1,icons,指向並移到正在尋求的物體
+zh_hant,ALASA-2,icons,指向並移到正在尋求的物體
+zh_hant,ALE-1,icons,向所有東西比劃
+zh_hant,ALE-2,icons,向所有東西比劃
+zh_hant,ANPA-LON,icons,向下指，下落，SEWI-LON 的相反
+zh_hant,ANPA-LON,parameters.handshape,L 形
+zh_hant,ANPA-TAWA,icons,放在物體下面
+zh_hant,ANPA-TAWA,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,ANTE-KIWEN,icons,變化物體的狀態
+zh_hant,ANTE-KIWEN,parameters.handshape,OpenA（拇指伸出，四指向內）
+zh_hant,ANTE-KIWEN-2,icons,向內指（相同）再向外指（不同）
+zh_hant,ANTE-KIWEN-2,parameters.handshape,OpenA（拇指伸出，四指向內）
+zh_hant,ANTE-WAN,icons,ANTE-WAN-JASIMA 的單手變體
+zh_hant,ANU,parameters.handshape,L 形
+zh_hant,AWEN-AWEN,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,AWEN-TAWA,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,EN-KIN-KAN,parameters.handshape,L 形
+zh_hant,ESUN-1,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,ESUN-2,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,IKE,parameters.handshape,OpenA（拇指伸出，四指向內）
+zh_hant,IKE,parameters.orientation,手掌向外
+zh_hant,ILO,parameters.handshape,L 形
+zh_hant,INSA,parameters.handshape,L 形
+zh_hant,JAKI,parameters.handshape,OpenA（拇指伸出，四指向內）
+zh_hant,JAKI,parameters.orientation,手掌向外
+zh_hant,JAN-LA,parameters.handshape,L 形
+zh_hant,JO,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,KALA,parameters.handshape,FlatB（五指平放向上）
+zh_hant,KEN-1,parameters.handshape,OpenA（拇指伸出，四指向內）
+zh_hant,KEN-2,parameters.handshape,OpenA（拇指伸出，四指向內）
+zh_hant,KEPEKEN,parameters.handshape,OpenA（拇指伸出，四指向內）
+zh_hant,KEPEKEN,parameters.movement,垂直比劃圓形
+zh_hant,KILI,parameters.handshape,OpenA（拇指伸出，四指向內）
+zh_hant,KIWEN,parameters.handshape,OpenA（拇指伸出，四指向內）
+zh_hant,KO-1,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,KO-1,parameters.movement,垂直比劃圓形
+zh_hant,KO-2,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,KO-2,parameters.movement,垂直比劃圓形
+zh_hant,KULE,parameters.movement,垂直比劃圓形
+zh_hant,LA,parameters.handshape,L 形
+zh_hant,LAPE,parameters.handshape,FlatB（五指平放向上）
+zh_hant,LAWA,parameters.handshape,OpenA（拇指伸出，四指向內）
+zh_hant,LEKO,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,LEN-INSA,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,LEN-INSA-2,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,LEN-INSA-TAWA,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,LEN-POKA,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,LEN-POKA-TAWA,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,LEN-POKA-TAWA-2,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,LILI-SUPA,parameters.handshape,FlatB（五指平放向上）
+zh_hant,LILI-SUPA-2,parameters.handshape,FlatB（五指平放向上）
+zh_hant,LIPU,parameters.handshape,FlatB（五指平放向上）
+zh_hant,LON-LA,parameters.handshape,L 形
+zh_hant,LUKIN-SIKE,parameters.movement,垂直比劃圓形
+zh_hant,LUPA,parameters.handshape,O 形
+zh_hant,MA,parameters.handshape,FlatB（五指平放向上）
+zh_hant,MELI,parameters.handshape,L 形
+zh_hant,MIJE,parameters.handshape,L 形
+zh_hant,MISIKEKE-1,parameters.handshape,OpenA（拇指伸出，四指向內）
+zh_hant,MISIKEKE-2,parameters.handshape,OpenA（拇指伸出，四指向內）
+zh_hant,MOKU,parameters.handshape,O 形
+zh_hant,MOLI,parameters.handshape,FlatB（五指平放向上）
+zh_hant,MONSI,parameters.handshape,FlatB（五指平放向上）
+zh_hant,MU-UTA,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,MUN,parameters.handshape,O 形
+zh_hant,NASA,parameters.movement,垂直比劃圓形
+zh_hant,NASIN,parameters.handshape,FlatB（五指平放向上）
+zh_hant,NENA,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,NIMI,parameters.handshape,FlatB（五指平放向上）
+zh_hant,O,parameters.handshape,FlatB（五指平放向上）
+zh_hant,OPEN-1,parameters.handshape,FlatB（五指平放向上）
+zh_hant,OPEN-2,parameters.handshape,FlatB（五指平放向上）
+zh_hant,PALI-KON,parameters.handshape,OpenA（拇指伸出，四指向內）
+zh_hant,PALI-LUKA,parameters.handshape,OpenA（拇指伸出，四指向內）
+zh_hant,PALI-NENA,parameters.handshape,OpenA（拇指伸出，四指向內）
+zh_hant,PALISA-1,parameters.handshape,O 形
+zh_hant,PALISA-2,parameters.handshape,O 形
+zh_hant,PANA-LANPAN,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,PINI-1,parameters.handshape,FlatB（五指平放向上）
+zh_hant,PINI-2,parameters.handshape,FlatB（五指平放向上）
+zh_hant,POKA,parameters.handshape,L 形
+zh_hant,POKI,parameters.handshape,O 形
+zh_hant,PONA,parameters.handshape,OpenA（拇指伸出，四指向內）
+zh_hant,SAMA-KIWEN,parameters.handshape,OpenA（拇指伸出，四指向內）
+zh_hant,SAMA-KIWEN-2,parameters.handshape,OpenA（拇指伸出，四指向內）
+zh_hant,SELO,parameters.handshape,O 形
+zh_hant,SEME-SUPA-1,parameters.handshape,FlatB（五指平放向上）
+zh_hant,SEME-SUPA-2,parameters.handshape,FlatB（五指平放向上）
+zh_hant,SEWI-LON,parameters.handshape,L 形
+zh_hant,SEWI-TAWA,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,SIJELO-AWEN,parameters.handshape,FlatB（五指平放向上）
+zh_hant,SIJELO-AWEN-2,parameters.handshape,FlatB（五指平放向上）
+zh_hant,SIJELO-TAWA,parameters.handshape,FlatB（五指平放向上）
+zh_hant,SIKE,parameters.handshape,O 形
+zh_hant,SIKE,parameters.movement,垂直比劃圓形
+zh_hant,SIN-JO-MONSI,parameters.handshape,FlatB（五指平放向上）
+zh_hant,SIN-JO-SINPIN,parameters.handshape,FlatB（五指平放向上）
+zh_hant,SIN-SUPA-MONSI,parameters.handshape,FlatB（五指平放向上）
+zh_hant,SIN-SUPA-SINPIN,parameters.handshape,FlatB（五指平放向上）
+zh_hant,SINPIN,parameters.handshape,FlatB（五指平放向上）
+zh_hant,SONA-JO,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,SULI-SUPA,parameters.handshape,FlatB（五指平放向上）
+zh_hant,SULI-SUPA-2,parameters.handshape,FlatB（五指平放向上）
+zh_hant,SUPA,parameters.handshape,FlatB（五指平放向上）
+zh_hant,TAWA-KAMA,parameters.handshape,L 形
+zh_hant,TOKI-1,parameters.handshape,FlatB（五指平放向上）
+zh_hant,TOKI-1,parameters.movement,垂直比劃圓形
+zh_hant,TOKI-2,parameters.handshape,FlatB（五指平放向上）
+zh_hant,TOKI-2,parameters.movement,垂直比劃圓形
+zh_hant,TOMO,parameters.handshape,BentB（拇指向上，四指向前彎）
+zh_hant,TONSI,parameters.handshape,L 形
+zh_hant,UTALA,parameters.handshape,OpenA（拇指伸出，四指向內）
+zh_hant,WAWA,parameters.handshape,OpenA（拇指伸出，四指向內）
+zh_hant,WEKA,parameters.handshape,FlatB（五指平放向上）
+zh_hant,WILE-LUPA,parameters.handshape,O 形

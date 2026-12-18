@@ -1,17 +1,11 @@
+import tomllib
 from pathlib import Path
-from typing import Final, Literal, NotRequired, TypedDict
+from typing import Final, NotRequired, TypedDict
 
-import tomlkit
-
-DATA_FOLDER: Final[str] = "metadata"
-TRANSLATIONS_FOLDER: Final[str] = "translations"
-LANG_DIR = Path("languages/metadata")
 REPO_ROOT = Path(__file__).resolve().parents[2]
 
-# English doesn't have a folder under translations and the
-# values are stored alongside their metadata
-# this makes it easier to add new words since only a single file
-# needs to be added
+# English is stored inline under each object's [translations], so adding an object
+# only takes a single file
 SOURCE_LANG: Final[str] = "en"
 
 LIST_FIELDS: Final[set[str]] = {"names"}
@@ -25,20 +19,17 @@ class Refs(TypedDict):
 
 
 class DataToPackage(TypedDict):
+    """See collections.toml."""
+
     input: str
-    output: str
-    sandbox_output: NotRequired[str]
-    type: Literal["data", "locales"]
     schema: NotRequired[str]
-    translations: NotRequired[str]
-    # the data key whose inline [translations] hold the English source in a locale
-    source: NotRequired[str]
     refs: NotRequired[list[Refs]]
 
+    translations: NotRequired[str]
     translation_fields: NotRequired[list[str]]
     nocodb_table: NotRequired[str]
 
 
-DATA: dict[str, DataToPackage] = tomlkit.parse(
+DATA: dict[str, DataToPackage] = tomllib.loads(
     (REPO_ROOT / "collections.toml").read_text(encoding="utf-8")
-).unwrap()
+)

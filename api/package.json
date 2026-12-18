@@ -80,7 +80,7 @@
     "generate:watch": "tsx ./generateSchemas.ts --watch-path=./**/*.ts",
     "format": "oxfmt .",
     "lint": "oxlint",
-    "package-data": "tsx ./build/writeData.ts"
+    "check-data": "tsx ./build/checkData.ts"
   },
   "dependencies": {
     "@hono/zod-validator": "^0.9.0",
@@ -93,9 +93,7 @@
     "@hono/vite-build": "^1.11.1",
     "@hono/vite-dev-server": "^0.26.0",
     "@types/node": "^25.5.2",
-    "ajv": "^8.18.0",
-    "ajv-cli": "^5.0.0",
-    "ajv-formats": "^3.0.1",
+    "csv-parse": "^7.0.3",
     "smol-toml": "^1.9.1",
     "tsdown": "^0.23.0",
     "tsx": "^4.21.0",

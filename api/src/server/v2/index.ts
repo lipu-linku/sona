@@ -2,92 +2,28 @@ import { zValidator } from "@hono/zod-validator";
 import { Hono } from "hono";
 import { HTTPException } from "hono/http-exception";
 import { z } from "zod/v4";
-import {
-  Fingerspellings,
-  Fonts,
-  Glyphs,
-  Languages,
-  Signs,
-  Words,
-} from "../../lib/v2/";
+import v2Data from "virtual:sona";
 import { langIdCoalesce, langValidator } from "../utils";
-import { fetchFile, type ApiVersion } from "../versioning";
+import { endpoints, localize, type Endpoint, type EndpointData } from "./data";
 
-const API_VERSION: ApiVersion = "v2";
-export const config = {
-  words: {
-    root: "/",
-    filename: "words.json",
-    schema: Words,
-    translations: true,
-  },
-  glyphs: {
-    root: "/",
-    filename: "glyphs.json",
-    schema: Glyphs,
-    translations: true,
-  },
-  sandbox_words: {
-    root: "sandbox/",
-    filename: "words.json",
-    schema: Words,
-    translations: true,
-  },
-  sandbox_glyphs: {
-    root: "sandbox/",
-    filename: "glyphs.json",
-    schema: Glyphs,
-    translations: true,
-  },
-  signs: {
-    root: "luka_pona/",
-    filename: "signs.json",
-    schema: Signs,
-    translations: true,
-  },
-  fingerspellings: {
-    root: "luka_pona/",
-    filename: "fingerspellings.json",
-    schema: Fingerspellings,
-    translations: true,
-  },
-  fonts: {
-    root: "/",
-    filename: "fonts.json",
-    schema: Fonts,
-    translations: false,
-  },
-  languages: {
-    root: "/",
-    filename: "languages.json",
-    schema: Languages,
-    translations: false,
-  },
-} as const;
+const CACHE = new Map<string, unknown>();
 
-let CACHE: {
-  [K in keyof typeof config]?: Record<
-    string,
-    z.output<(typeof config)[K]["schema"]>
-  >;
-} = {};
-export const fetchData = async <K extends keyof typeof config>(
+export const fetchData = async <K extends Endpoint>(
   key: K,
   langcode: string = "en",
-): Promise<z.output<(typeof config)[K]["schema"]>> => {
-  // NOTE: if langcode is not provided, data goes under "en" despite having no translations
-  if (CACHE && CACHE[key] && CACHE[key][langcode]) {
-    return CACHE[key][langcode];
-  }
+): Promise<EndpointData<K>> => {
+  const cacheKey = `${key}/${langcode}`;
+  const cached = CACHE.get(cacheKey);
+  if (cached) return cached as EndpointData<K>;
 
-  const file = await fetchFile(API_VERSION, config[key], langcode);
-  if (!file.success) {
-    throw new HTTPException(500, { message: z.prettifyError(file.error) });
+  const parsed = await endpoints[key].schema.safeParseAsync(
+    localize(v2Data, key, langcode),
+  );
+  if (!parsed.success) {
+    throw new HTTPException(500, { message: z.prettifyError(parsed.error) });
   }
-
-  CACHE[key] ??= {};
-  CACHE[key][langcode] = file.data;
-  return file.data;
+  CACHE.set(cacheKey, parsed.data);
+  return parsed.data as EndpointData<K>;
 };
 
 const langParamtoLangcode = async (langParam: string | undefined) => {

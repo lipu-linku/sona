@@ -4,7 +4,7 @@
 
 ### API
 
-- The packaged JSON files in `api/src/raw/v2/` were removed from the repo. They are now generated when the API builds, with `pnpm run package-data`. If you fetched them from GitHub directly, use the API at https://api.linku.la/ instead.
+- The packaged JSON files in `api/src/raw/v2/` were removed from the repo. The API now reads the TOML and CSV data when it builds. If you fetched them from GitHub directly, use the API at https://api.linku.la/ instead.
 
 ### Repo
 
@@ -12,7 +12,8 @@
 
 - Sandbox data was merged back into the main directories (`words/metadata/`, `glyphs/metadata/`).
 - Translation files no longer contain copies of the English text. Untranslated strings are left out, and the API falls back to English for them.
-- `collections.toml` now describes where each type of object lives and how the API packages it into JSON.
+- `collections.toml` now describes where each type of object lives.
+- Translations of each type are in a single `translations.csv` (`language,id,field,text`) instead of a TOML file per language and field.
 
 #### Translations
 
@@ -24,6 +25,7 @@
 - Added `nocodb_push.py` and `nocodb_pull.py` to sync text between the repo and NocoDB.
 - Added `validate_english.py`, which fails if the English of existing objects changed.
 - Removed `upsync_translations.py`, `fetch_langs.py`, `package_data.py`, and `crowdin.yml`.
+- Replaced `validate_generated_json.sh` with `pnpm run check-data`.
 
 ## Changes from v1 to v2
 

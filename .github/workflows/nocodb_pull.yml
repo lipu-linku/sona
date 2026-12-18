@@ -53,14 +53,8 @@ jobs:
             - args: [--frozen-lockfile]
               cwd: ./api
 
-      - name: Package data
-        run: pnpm run package-data "$RUNNER_TEMP/data"
-        working-directory: ./api
-
-      - name: Validate packaged data
-        run: |
-          npm i -g ajv-cli ajv-formats
-          ../.github/workflows/validate_generated_json.sh "$RUNNER_TEMP/data"
+      - name: Validate what the API serves against its schemas
+        run: pnpm run check-data
         working-directory: ./api
 
       - name: Open pull request
