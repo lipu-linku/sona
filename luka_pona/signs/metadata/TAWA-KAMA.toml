@@ -1,4 +1,3 @@
-#:schema ../../../api/generated/v2/sign.json
 definition = "kama, tawa"
 id = "TAWA-KAMA"
 is_two_handed = false

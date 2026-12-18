@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "linja suwi"
 author = ["jan Ana"]
 features = ["ASCII transcription", "supports combined glyphs", "nimi ku suli"]

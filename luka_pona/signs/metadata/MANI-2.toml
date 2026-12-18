@@ -1,4 +1,3 @@
-#:schema ../../../api/generated/v2/sign.json
 definition = "mani"
 id = "MANI-2"
 is_two_handed = true

@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "Toki Pona Bubble"
 author = ["Jordan W Martin"]
 features = ["ASCII transcription", "supports all nimi ku suli"]

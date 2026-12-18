@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "toki pona updated"
 author = ["ashcrash9"]
 features = ["codepoints only"]

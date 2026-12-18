@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "linja waso Bold"
 author = ["jan Maku (ItMarki)"]
 features = ["UCSUR-compliant", "ku suli", "supports cartouches", "extended pi"]

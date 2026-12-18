@@ -1,4 +1,3 @@
-#:schema ../../../api/generated/v2/sign.json
 definition = "tenpo"
 id = "TENPO-LUKA-MONSI"
 is_two_handed = false

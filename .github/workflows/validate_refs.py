@@ -57,7 +57,7 @@ def main():
                     error(f"{where}: duplicate translation")
                 seen.add((lang, obj_id, field))
 
-        if config.get("schema") == "word.json":
+        if key == "words":
             for obj_id, obj_data in data[key].items():
                 if is_sandbox(obj_data):
                     continue

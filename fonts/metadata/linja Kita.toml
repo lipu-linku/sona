@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "linja Kita"
 author = ["jan Kita", "jan Ke Tami"]
 features = [

@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "Xim Sans Conlang"
 author = ["Ximco"]
 features = ["supports cartouches", "codepoints only", "combined glyphs"]

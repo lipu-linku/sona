@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "sitelen seli kiwen mono juniko"
 author = ["jan Lepeka"]
 features = [

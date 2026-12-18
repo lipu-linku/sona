@@ -1,4 +1,3 @@
-#:schema ../../../api/generated/v2/sign.json
 definition = "esun"
 id = "ESUN-2"
 is_two_handed = true

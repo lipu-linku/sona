@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/glyph.json
 id = "pini-1"
 word = "pini"
 word_id = "pini"

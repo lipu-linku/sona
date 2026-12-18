@@ -1,4 +1,3 @@
-#:schema ../../../api/generated/v2/sign.json
 definition = "kiwen"
 id = "KIWEN"
 is_two_handed = false

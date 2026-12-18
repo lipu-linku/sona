@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/word.json
 id = "kute"
 author_verbatim = ""
 author_source = ""

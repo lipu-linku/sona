@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "linja pi pu lukin"
 author = ["jan Sa"]
 features = ["ASCII transcription", "supports all ku lili"]

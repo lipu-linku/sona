@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "linja namako"
 author = ["jan Sikusi"]
 features = ["ASCII transcription"]

@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/word.json
 id = "omen"
 author_verbatim = """canonize *'o·m·e·m'* (← 'o moli e mi') into an actuall tp word *'omen'*, meaning "sarcasm, sarcastic""""
 author_source = "https://discord.com/channels/301377942062366741/301377942062366741/384819868815458314"

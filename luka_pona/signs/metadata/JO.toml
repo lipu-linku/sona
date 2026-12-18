@@ -1,4 +1,3 @@
-#:schema ../../../api/generated/v2/sign.json
 definition = "jo"
 id = "JO"
 is_two_handed = false

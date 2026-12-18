@@ -26,6 +26,7 @@
 - Added `validate_english.py`, which fails if the English of existing objects changed.
 - Removed `upsync_translations.py`, `fetch_langs.py`, `package_data.py`, and `crowdin.yml`.
 - Replaced `validate_generated_json.sh` with `pnpm run check-data`.
+- Removed `update_schemas.py`. `taplo.toml` can do the schema assignment per folder so we don't need it per file.
 
 ## Changes from v1 to v2
 

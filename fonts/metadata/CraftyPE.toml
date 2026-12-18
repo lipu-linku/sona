@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "CraftyPE"
 author = ["ParanormalChicken / Erek Butcher"]
 features = [

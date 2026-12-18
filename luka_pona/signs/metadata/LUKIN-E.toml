@@ -1,4 +1,3 @@
-#:schema ../../../api/generated/v2/sign.json
 definition = "lukin"
 id = "LUKIN-E"
 is_two_handed = false

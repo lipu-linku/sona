@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "sitelen telo"
 author = ["u/efofecks"]
 features = ["ASCII transcription"]

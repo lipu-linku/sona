@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/word.json
 id = "poni"
 author_verbatim = """<:nimisin:743741432350769152> ***poni*** - *~a good word~* pony
 	← English *pony*"""

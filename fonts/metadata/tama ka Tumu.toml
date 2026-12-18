@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "tama ka Tumu"
 author = ["ka Tumu", "ka Ke Tami", "ka Kili"]
 features = ["ASCII transcription", "cartouches", "tuki tiki"]

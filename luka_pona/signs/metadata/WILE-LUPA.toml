@@ -1,4 +1,3 @@
-#:schema ../../../api/generated/v2/sign.json
 definition = "wile"
 id = "WILE-LUPA"
 is_two_handed = false

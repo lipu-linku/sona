@@ -80,10 +80,6 @@ These scripts need `NOCODB_URL`, `NOCODB_TOKEN` and `NOCODB_BASE_ID` environment
 - `python ./.github/workflows/nocodb_pull.py` writes English and translations from NocoDB into the repo. If any English text changed, it also marks translations as stale in NocoDB.
 - `python ./.github/workflows/validate_english.py <base commit>` fails if the English of existing objects changed since the base commit.
 
-### Helpers
-
-- `python ./.github/workflows/update_schemas.py` corrects the schema line of any type checked TOML file.
-
 ## Changes
 
 See [CHANGELOG.md](CHANGELOG.md).

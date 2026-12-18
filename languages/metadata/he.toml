@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/language.json
 direction = "rtl"
 id = "he"
 locale = "he-IL"

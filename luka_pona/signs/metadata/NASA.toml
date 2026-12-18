@@ -1,4 +1,3 @@
-#:schema ../../../api/generated/v2/sign.json
 definition = "nasa"
 id = "NASA"
 is_two_handed = false

@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "suno toki"
 author = ["jan Ke Tami"]
 features = [

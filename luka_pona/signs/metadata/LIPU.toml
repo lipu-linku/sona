@@ -1,4 +1,3 @@
-#:schema ../../../api/generated/v2/sign.json
 definition = "lipu"
 id = "LIPU"
 is_two_handed = true

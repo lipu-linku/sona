@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/word.json
 id = "konwe"
 author_verbatim = """KONWE
 Conway's game of life -> konwe

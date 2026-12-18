@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "sitelen pi jan Soja"
 author = ["jan Soja"]
 features = ["ASCII transcription"]

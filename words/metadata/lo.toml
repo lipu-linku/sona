@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/word.json
 id = "lo"
 author_verbatim = """if you really wanted to use alu you could shorten it to just lu
 and lu = prep marker"""

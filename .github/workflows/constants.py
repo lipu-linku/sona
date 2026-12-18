@@ -22,7 +22,6 @@ class DataToPackage(TypedDict):
     """See collections.toml."""
 
     input: str
-    schema: NotRequired[str]
     refs: NotRequired[list[Refs]]
 
     translations: NotRequired[str]

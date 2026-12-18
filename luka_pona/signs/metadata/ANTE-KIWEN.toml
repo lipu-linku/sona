@@ -1,4 +1,3 @@
-#:schema ../../../api/generated/v2/sign.json
 definition = "ante"
 id = "ANTE-KIWEN"
 is_two_handed = false

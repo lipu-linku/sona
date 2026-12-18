@@ -1,4 +1,3 @@
-#:schema ../../../api/generated/v2/sign.json
 definition = "poki"
 id = "POKI"
 is_two_handed = false

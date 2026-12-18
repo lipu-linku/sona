@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "sitelen pona kiwen nanpa tu"
 author = ["jan Sewaka / jan Weko"]
 features = ["codepoints only", "supports nimi ku suli"]

@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/word.json
 id = "ja"
 author_verbatim = """.. ja2 **ja** - *post-ku*: marks the end of a preverb (or preposition, with lu)
 

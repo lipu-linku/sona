@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "Neoletters"
 author = ["Oren Watson"]
 features = ["codepoints only"]

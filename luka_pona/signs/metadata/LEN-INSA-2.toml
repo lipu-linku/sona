@@ -1,4 +1,3 @@
-#:schema ../../../api/generated/v2/sign.json
 definition = "len"
 id = "LEN-INSA-2"
 is_two_handed = true

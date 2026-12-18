@@ -1,4 +1,3 @@
-#:schema ../../../api/generated/v2/sign.json
 definition = "sin, namako"
 id = "SIN-SUPA-MONSI"
 is_two_handed = true

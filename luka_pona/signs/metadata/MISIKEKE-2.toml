@@ -1,4 +1,3 @@
-#:schema ../../../api/generated/v2/sign.json
 definition = "misikeke"
 id = "MISIKEKE-2"
 is_two_handed = true

@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "5x5 sitelen pona"
 author = ["jan Sewaka / jan Weko"]
 features = ["codepoints only"]

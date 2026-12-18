@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/word.json
 id = "kokosila"
 author_verbatim = """aaa mi kokosila
 kokosila = to speak a non-Toki Pona language in an environment where Toki Pona is more appropriate    (any better definition?)"""

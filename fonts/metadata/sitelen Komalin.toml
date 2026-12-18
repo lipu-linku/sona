@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "sitelen Komalin"
 author = ["Kolmaryn / jan Komalin"]
 features = []

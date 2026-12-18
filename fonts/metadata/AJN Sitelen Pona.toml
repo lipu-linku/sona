@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "AJN Sitelen Pona"
 author = ["AidenFont"]
 features = ["codepoints only", "incomplete"]

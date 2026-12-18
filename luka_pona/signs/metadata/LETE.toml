@@ -1,4 +1,3 @@
-#:schema ../../../api/generated/v2/sign.json
 definition = "lete"
 id = "LETE"
 is_two_handed = true

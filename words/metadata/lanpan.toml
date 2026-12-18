@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/word.json
 id = "lanpan"
 author_verbatim = ""
 author_source = ""

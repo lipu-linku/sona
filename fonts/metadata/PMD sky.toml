@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "PMD sky"
 author = ["differentthings"]
 features = ["codepoints only"]

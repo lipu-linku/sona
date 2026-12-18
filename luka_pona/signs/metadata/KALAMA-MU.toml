@@ -1,4 +1,3 @@
-#:schema ../../../api/generated/v2/sign.json
 definition = "kalama, mu"
 id = "KALAMA-MU"
 is_two_handed = false

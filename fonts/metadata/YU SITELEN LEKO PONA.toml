@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "YU SITELEN LEKO PONA"
 author = ["miukumauku"]
 features = ["ASCII transcription", "ku suli", "UCSUR-compliant"]

@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "sitelen pona lili"
 author = ["jan Melon"]
 features = ["ku suli", "ASCII transcription", "cartouches"]

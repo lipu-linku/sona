@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "sitelen pona pi palisa mute"
 author = ["WMCook"]
 features = ["codepoints only"]

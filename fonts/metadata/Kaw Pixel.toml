@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "Kaw Pixel"
 author = ["kaw57"]
 features = [

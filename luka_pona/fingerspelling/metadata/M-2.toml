@@ -1,4 +1,3 @@
-#:schema ../../../api/generated/v2/fingerspelling.json
 id = "M-2"
 is_two_handed = true
 

@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "sike en linja"
 author = ["jan Silani"]
 features = ["ASCII transcription", "ku suli"]

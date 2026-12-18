@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "linja Enki"
 author = ["kije Enki"]
 features = ["UCSUR-compliant", "supports cartouches"]

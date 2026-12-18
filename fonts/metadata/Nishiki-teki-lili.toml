@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/font.json
 id = "Nishiki-teki-lili"
 author = ["Umihotaru", "jan Ke Tami"]
 features = [

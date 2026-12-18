@@ -1,4 +1,3 @@
-#:schema ../../api/generated/v2/word.json
 id = "masenta"
 author_verbatim = "magenta"
 author_source = "https://github.com/kreativekorp/sitelen-seli-kiwen/blob/main/features/asuki.txt"
