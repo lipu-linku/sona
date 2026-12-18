@@ -268,7 +268,13 @@ def row_languages() -> list[str]:
     return [SOURCE_LANG, *translation_languages()]
 
 
-def status_for(source: str, translation, current: str | None, source_changed: bool):
+def status_for(
+    source: str,
+    translation,
+    current: str | None,
+    source_changed: bool,
+    translation_changed: bool,
+):
     if not source:
         return None
     if not translation:
@@ -276,6 +282,8 @@ def status_for(source: str, translation, current: str | None, source_changed: bo
     if source_changed:
         return STALE
     if current in (None, UNTRANSLATED):
+        return TRANSLATED
+    if current in (STALE, APPROVED) and translation_changed:
         return TRANSLATED
     return current
 

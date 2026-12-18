@@ -4,6 +4,7 @@
 - other languages are rewritten into the translation files
 - in NocoDB, copies changed English into each translation's source_<field> column and
   marks the translation stale, and marks translations translated once they're filled in
+  or edited after going stale or being approved
 """
 
 import argparse
@@ -157,9 +158,15 @@ def main():
             )
             if source_changed:
                 row[f"source_{column}"] = to_cell(field, source[field])
+            previous = coll.objects[object_id].translations.get(lang, {}).get(field)
+            translation_changed = value != from_cell(field, to_cell(field, previous))
             current = cells.get(f"{column}_status")
             status = status_for(
-                to_cell(field, source[field]), value, current, source_changed
+                to_cell(field, source[field]),
+                value,
+                current,
+                source_changed,
+                translation_changed,
             )
             if status != current:
                 row[f"{column}_status"] = status

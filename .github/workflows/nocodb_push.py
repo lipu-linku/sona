@@ -149,7 +149,7 @@ def main():
                     if translation:
                         row[column] = to_cell(field, translation)
                     row[f"source_{column}"] = source
-                    status = status_for(source, translation, None, False)
+                    status = status_for(source, translation, None, False, False)
                     if status:
                         row[f"{column}_status"] = status
                 inserts[coll.table].append(
