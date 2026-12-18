@@ -9,14 +9,10 @@
 
 import argparse
 import csv
-import os
 import sys
 from collections import defaultdict
 
 import tomlkit
-
-SCRIPT_DIR = os.path.dirname(os.path.realpath(__file__))
-sys.path.append(SCRIPT_DIR)
 
 from constants import DATA, SOURCE_LANG
 from nocodb import (

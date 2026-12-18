@@ -31,7 +31,7 @@ jobs:
 
 
       - name: Push to NocoDB
-        run: python .github/workflows/nocodb_push.py
+        run: python scripts/nocodb_push.py
         env:
           NOCODB_URL: ${{ vars.NOCODB_URL }}
           NOCODB_BASE_ID: ${{ vars.NOCODB_BASE_ID }}

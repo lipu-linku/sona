@@ -15,9 +15,6 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
-SCRIPT_DIR = os.path.dirname(os.path.realpath(__file__))
-sys.path.append(SCRIPT_DIR)
-
 from constants import DATA, LIST_FIELDS, SOURCE_LANG
 from utils import (
     fetch_data,

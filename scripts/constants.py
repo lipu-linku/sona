@@ -2,7 +2,7 @@ import tomllib
 from pathlib import Path
 from typing import Final, NotRequired, TypedDict
 
-REPO_ROOT = Path(__file__).resolve().parents[2]
+REPO_ROOT = Path(__file__).resolve().parents[1]
 
 # English is stored inline under each object's [translations], so adding an object
 # only takes a single file

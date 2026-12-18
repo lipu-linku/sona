@@ -10,11 +10,7 @@ Should run after changes to main.
 """
 
 import argparse
-import os
 import sys
-
-SCRIPT_DIR = os.path.dirname(os.path.realpath(__file__))
-sys.path.append(SCRIPT_DIR)
 
 from constants import SOURCE_LANG
 from nocodb import (

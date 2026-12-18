@@ -4,13 +4,9 @@ for new objects but not change the English of existing ones.
 Usage: python validate_english.py <base commit>
 """
 
-import os
 import subprocess
 import sys
 import tomllib
-
-SCRIPT_DIR = os.path.dirname(os.path.realpath(__file__))
-sys.path.append(SCRIPT_DIR)
 
 from constants import DATA
 from utils import get_field

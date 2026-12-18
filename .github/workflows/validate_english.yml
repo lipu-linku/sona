@@ -27,6 +27,6 @@ jobs:
 
 
       - name: Check English
-        run: python .github/workflows/validate_english.py "$BASE"
+        run: python scripts/validate_english.py "$BASE"
         env:
           BASE: ${{ github.event.pull_request.base.sha }}

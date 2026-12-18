@@ -1,5 +1,5 @@
 # Collections of TOML data.
-# Read by the API (api/build/packageData.ts) and scripts in .github/workflows.
+# Read by the API (api/build/packageData.ts) and the scripts in scripts/.
 
 [words]
 input = "data/words"

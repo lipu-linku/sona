@@ -1,12 +1,7 @@
 import csv
-import os
-import sys
 import tomllib
 from pathlib import Path
 from typing import Any
-
-SCRIPT_DIR = os.path.dirname(os.path.realpath(__file__))
-sys.path.append(SCRIPT_DIR)
 
 from constants import DATA, DataToPackage
 

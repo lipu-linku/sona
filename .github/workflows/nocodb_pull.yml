@@ -32,7 +32,7 @@ jobs:
         run: pip install tomlkit==0.15.2
 
       - name: Pull from NocoDB
-        run: python .github/workflows/nocodb_pull.py
+        run: python scripts/nocodb_pull.py
         env:
           NOCODB_URL: ${{ vars.NOCODB_URL }}
           NOCODB_BASE_ID: ${{ vars.NOCODB_BASE_ID }}
@@ -43,7 +43,7 @@ jobs:
         run: npx --yes @taplo/cli check
 
       - name: Validate toml data relationships to other toml data (refs)
-        run: python .github/workflows/validate_refs.py
+        run: python scripts/validate_refs.py
 
       - name: Setup pnpm
         uses: pnpm/action-setup@v6
