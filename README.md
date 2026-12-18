@@ -32,7 +32,7 @@ More information on translating is in [TRANSLATING.md](TRANSLATING.md).
 
 Everything other than text is edited on GitHub. Fork the repo, edit or add a file in the right [directory](#directories), and [submit a pull request](https://github.com/lipu-linku/sona/compare). For example:
 
-- To add a font, add a file to [`fonts/metadata/`](fonts/metadata/). Existing fonts there show the format.
+- To add a font, add a file to [`fonts/`](fonts/). Existing fonts there show the format.
 - To edit a word's metadata, edit its file in [`words/metadata/`](words/metadata/).
 
 New to GitHub? [We can help!](https://github.com/pona-la/.github/blob/main/help/README.md)
@@ -47,7 +47,7 @@ Each object (words, glyphs, fonts, etc.) has a single metadata file. It holds da
 - `words/metadata/[id].toml`: words
 - `glyphs/metadata/[id].toml`: sitelen pona glyphs
 - `luka_pona/signs/metadata/[id].toml` and `luka_pona/fingerspelling/metadata/[id].toml`: Luka Pona signs
-- `fonts/metadata/[id].toml` and `languages/metadata/[id].toml`: fonts and languages (not translated)
+- `fonts/[id].toml` and `languages/[id].toml`: fonts and languages (not translated)
 - `api/src/lib/v2`: Zod schemas for each type of data in this repo
 
 ### Automated

@@ -52,7 +52,7 @@ refs = []
 
 # not translated
 [fonts]
-input = "fonts/metadata"
+input = "fonts"
 
 [languages]
-input = "languages/metadata"
+input = "languages"

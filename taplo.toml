@@ -27,9 +27,9 @@ include = ["luka_pona/fingerspelling/metadata/*.toml"]
 schema.path = "api/generated/v2/fingerspelling.json"
 
 [[rule]]
-include = ["fonts/metadata/*.toml"]
+include = ["fonts/*.toml"]
 schema.path = "api/generated/v2/font.json"
 
 [[rule]]
-include = ["languages/metadata/*.toml"]
+include = ["languages/*.toml"]
 schema.path = "api/generated/v2/language.json"
