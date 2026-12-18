@@ -7,8 +7,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "**/metadata/**.toml"
-      - "languages/*.toml"
+      - "data/**.toml"
   workflow_dispatch:
 
 concurrency:

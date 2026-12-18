@@ -2,8 +2,8 @@
 # Read by the API (api/build/packageData.ts) and scripts in .github/workflows.
 
 [words]
-input = "words/metadata"
-translations = "words/translations.csv"
+input = "data/words"
+translations = "data/translations/words.csv"
 translation_fields = ["definition", "etymology", "commentary"]
 nocodb_table = "words"
 refs = [
@@ -15,8 +15,8 @@ refs = [
 ]
 
 [glyphs]
-input = "glyphs/metadata"
-translations = "glyphs/translations.csv"
+input = "data/glyphs"
+translations = "data/translations/glyphs.csv"
 translation_fields = ["names", "etymology", "commentary"]
 nocodb_table = "glyphs"
 refs = [
@@ -26,8 +26,8 @@ refs = [
 ]
 
 [lp_signs]
-input = "luka_pona/signs/metadata"
-translations = "luka_pona/signs/translations.csv"
+input = "data/luka_pona/signs"
+translations = "data/translations/signs.csv"
 translation_fields = [
   "icons",
   "parameters.handshape",
@@ -39,8 +39,8 @@ nocodb_table = "signs"
 refs = []
 
 [lp_fingerspelling]
-input = "luka_pona/fingerspelling/metadata"
-translations = "luka_pona/fingerspelling/translations.csv"
+input = "data/luka_pona/fingerspelling"
+translations = "data/translations/fingerspelling.csv"
 translation_fields = [
   "parameters.handshape",
   "parameters.movement",
@@ -52,7 +52,7 @@ refs = []
 
 # not translated
 [fonts]
-input = "fonts"
+input = "data/fonts"
 
 [languages]
-input = "languages"
+input = "data/languages"

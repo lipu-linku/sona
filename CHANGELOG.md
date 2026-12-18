@@ -13,8 +13,8 @@
 - Sandbox data was merged back into the main directories (`words/metadata/`, `glyphs/metadata/`).
 - Translation files no longer contain copies of the English text. Untranslated strings are left out, and the API falls back to English for them.
 - `collections.toml` now describes where each type of object lives.
-- Fonts and languages were moved out of their `metadata/` folders.
-- Translations of each type are in a single `translations.csv` (`language,id,field,text`) instead of a TOML file per language and field.
+- All data moved under `data/`.
+- Translations of each type are in a single CSV in `data/translations/` (`language,id,field,text`) instead of a TOML file per language and field.
 
 #### Translations
 

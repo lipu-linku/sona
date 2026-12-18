@@ -6,7 +6,7 @@ name: Check English is edited in NocoDB
 on:
   pull_request:
     paths:
-      - "**/metadata/**.toml"
+      - "data/**.toml"
 
 permissions:
   contents: read

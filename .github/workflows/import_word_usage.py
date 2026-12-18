@@ -7,7 +7,7 @@ import tomllib
 from pathlib import Path
 
 
-DEFAULT_METADATA_DIR = Path(__file__).resolve().parents[2] / "words/metadata"
+DEFAULT_METADATA_DIR = Path(__file__).resolve().parents[2] / "data/words"
 
 
 def updated_usage(source: str, period: str, value: int) -> str:

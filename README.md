@@ -32,8 +32,8 @@ More information on translating is in [TRANSLATING.md](TRANSLATING.md).
 
 Everything other than text is edited on GitHub. Fork the repo, edit or add a file in the right [directory](#directories), and [submit a pull request](https://github.com/lipu-linku/sona/compare). For example:
 
-- To add a font, add a file to [`fonts/`](fonts/). Existing fonts there show the format.
-- To edit a word's metadata, edit its file in [`words/metadata/`](words/metadata/).
+- To add a font, add a file to [`data/fonts/`](data/fonts/). Existing fonts there show the format.
+- To edit a word's metadata, edit its file in [`data/words/`](data/words/).
 
 New to GitHub? [We can help!](https://github.com/pona-la/.github/blob/main/help/README.md)
 
@@ -44,15 +44,16 @@ New to GitHub? [We can help!](https://github.com/pona-la/.github/blob/main/help/
 Each object (words, glyphs, fonts, etc.) has a single metadata file. It holds data that doesn't need translation, like creation date, author, and ku data, **as well as** the English text under the `[translations]` key. The English text should only be edited in Git when a new object is added.
 
 - `collections.toml`: where each type of object and its translations live
-- `words/metadata/[id].toml`: words
-- `glyphs/metadata/[id].toml`: sitelen pona glyphs
-- `luka_pona/signs/metadata/[id].toml` and `luka_pona/fingerspelling/metadata/[id].toml`: Luka Pona signs
-- `fonts/[id].toml` and `languages/[id].toml`: fonts and languages (not translated)
+- `data/`: the data itself
+  - `words/[id].toml`: words
+  - `glyphs/[id].toml`: sitelen pona glyphs
+  - `luka_pona/signs/[id].toml` and `luka_pona/fingerspelling/[id].toml`: Luka Pona signs
+  - `fonts/[id].toml` and `data/languages/[id].toml`: fonts and languages (not translated)
 - `api/src/lib/v2`: Zod schemas for each type of data in this repo
 
 ### Automated
 
-- `*/translations.csv`: Translations from NocoDB for every language **except** English.
+- `data/translations/*.csv`: Translations from NocoDB for every language **except** English.
 - `api/generated/v2`: Generated JSON schemas for each TOML file in the repo.
 
 ## Development

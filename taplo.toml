@@ -11,25 +11,25 @@ formatting.align_single_comments = true
 
 # Schemas are generated from api/src/lib/v2 by `pnpm run generate`
 [[rule]]
-include = ["words/metadata/*.toml"]
+include = ["data/words/*.toml"]
 schema.path = "api/generated/v2/word.json"
 
 [[rule]]
-include = ["glyphs/metadata/*.toml"]
+include = ["data/glyphs/*.toml"]
 schema.path = "api/generated/v2/glyph.json"
 
 [[rule]]
-include = ["luka_pona/signs/metadata/*.toml"]
+include = ["data/luka_pona/signs/*.toml"]
 schema.path = "api/generated/v2/sign.json"
 
 [[rule]]
-include = ["luka_pona/fingerspelling/metadata/*.toml"]
+include = ["data/luka_pona/fingerspelling/*.toml"]
 schema.path = "api/generated/v2/fingerspelling.json"
 
 [[rule]]
-include = ["fonts/*.toml"]
+include = ["data/fonts/*.toml"]
 schema.path = "api/generated/v2/font.json"
 
 [[rule]]
-include = ["languages/*.toml"]
+include = ["data/languages/*.toml"]
 schema.path = "api/generated/v2/language.json"
