@@ -1540,6 +1540,7 @@ da,ilo,definition,"værktøj, redskab, maskine, apparat, udstyr, anordning"
 da,insa,definition,"centrum, indhold, inde, mellem; indre organ, mave"
 da,ipi,definition,"han, hun, det, de [alternativ form af ona]"
 da,isipin,definition,"at tænke, brainstorme, rationalisere, konkludere, overveje"
+da,itomi,definition,"Schadenfreude, indirekte fornærmelse eller mangel på respekt, skygge"
 da,jaki,definition,"ulækkert, uanstændigt, sygeligt, giftigt, urent, uhygiejnisk"
 da,jaku,definition,et hundrede
 da,jalan,definition,fod [alternativ form af noka]
@@ -1633,6 +1634,7 @@ da,misa,definition,"Glires eller Eulipotyphla; rotte, mus, egern, kanin, gnaver;
 da,misikeke,definition,"medicin, medicinsk"
 da,moku,definition,"spise, drikke, forbruge, sluge, indtage"
 da,moli,definition,"død, døende"
+da,molusa,definition,"et blødt dyr, f.eks. en snegl, en snegl eller en svamp"
 da,monsi,definition,"til, bag, bagside"
 da,monsuta,definition,"frygt, frygt; monster, rovdyr; trussel, fare"
 da,mu,definition,(dyrestøj eller kommunikation) | ALT (ikke-talende vokalisering)
@@ -1770,6 +1772,7 @@ da,wi,definition,"vi (undtagen dig, dvs. 1. person eksklusiv)"
 da,wile,definition,"skal, har brug for, kræver, bør, ønsker, vil"
 da,wuwojiti,definition,"at bruge en eller flere af de ""forbudte"" stavelser wu, wo, ji eller ti; at bryde toki pona fonotaktikken"
 da,yupekosi,definition,at opføre sig som George Lucas og revidere sine gamle kreative værker og faktisk gøre dem værre
+da,yutu,definition,"{på Discord} den stjerne-emoji, der bruges til styrbord (#pona-kulupu in ma pona)"
 de,Pingo,definition,Auto
 de,a,definition,"(Betonung, Emotion, Bestätigung)"
 de,aka,definition,"kreuzartige Form, Wegeskreuzung, Überschneidung [Alternative zu natu]"
@@ -1802,6 +1805,7 @@ de,ilo,definition,"Werkzeug, Gerät, Maschine, Mittel"
 de,insa,definition,"Mitte, Inhalt, innen, drin, zwischen, intern, innerlich"
 de,ipi,definition,"er, sie, es, sie (pl.) [Alternativform von ona]"
 de,isipin,definition,"denken, glauben, vorstellen, erinnern; Gedanke, Idee"
+de,itomi,definition,"Schadenfreude, indirekte Beleidung/Respektlosigkeit"
 de,jaki,definition,"ekelhaft, dreckig, giftig, unrein, obszön"
 de,jaku,definition,einhundert
 de,jalan,definition,Fuß [Alternativform von noka]
@@ -2031,6 +2035,7 @@ de,wekama,definition,"weggehen und zurückkommen, wegsein mit der Intention zur�
 de,wi,definition,wir (exklusiv)
 de,wile,definition,"wollen, wünschen, sollen, erfordern, brauchen, müssen, Wunsch"
 de,yupekosi,definition,sich wie George Lucas verhalten und seine alten Arbeiten überarbeiten und sie in Wirklichkeit schlechter machen
+de,yutu,definition,"{auf Discord} das Stern-Emoji, das für das Starboard verwended wird (#pona-kulupu in ma pona)"
 el,Pingo,definition,Αμάξι
 el,a,definition,"(Έμφαση, συναίσθημα ή επιβεβαίωση)"
 el,aka,definition,"Σχήμα σαν Σταυρό, διασταύρωση, επικάλυψη (διαφορετική λέξη για “natu”)"
@@ -2068,6 +2073,7 @@ el,inisa,definition,να ξεχάσεις
 el,insa,definition,"Κέντρο, περιεχόμενο, (άπω) μέσα"
 el,ipi,definition,"Αυτός, αυτή, αυτό, αυτοί (διαφορετική λέξη για “ona”)"
 el,isipin,definition,"Να σκέφτεσαι, ""brainstorm"", αιτιολόγησή, κατάληξή, βαθιά σκέψη"
+el,itomi,definition,"Χαιρεκακία, έμμεση προσβολή ή ασέβειά"
 el,jaki,definition,"Αηδία, άσεμνο, αισχρός, άρρωστο, τοξικό, βρόμικο, ανθυγιεινό"
 el,jaku,definition,Εκατό
 el,jalan,definition,Πόδι/πατούσα (άλλη λέξη για “noka”)
@@ -2170,6 +2176,7 @@ el,misa,definition,"Αρουραίος, ποντίκι, σκίουρος, κου
 el,misikeke,definition,Φάρμακο
 el,moku,definition,"Να τρως, να πίνεις, να καταναλώνεις, να καταπίνεις"
 el,moli,definition,"Θάνατός, να πεθαίνεις"
+el,molusa,definition,"Ένα “squishy” ζώο, όπως ένα σαλιγκάρι, γυμνοσάλιαγκας ή σφουγγάρι"
 el,monsi,definition,"Πίσω, από πίσω, όπισθέν"
 el,monsuta,definition,"Φόβος, τέρας, θηρευτής, κίνδυνος"
 el,mu,definition,('Ηχος ζώου) | ALT (ήχος που φτιάχνει άνθρωπός που δεν είναι γλώσσα)
@@ -2320,6 +2327,7 @@ el,wi,definition,Εμείς (χωρίς εσένα)
 el,wile,definition,"Πρέπει, ανάγκη, απαιτώ, θα έπρεπε, θέλω, επιθυμώ"
 el,wuwojiti,definition,"Να χρησιμοποιείς μία ή περισσότερες από τις ""απαγορευμένες"" συλλαβές wu, wo, ji ή ti. που σπάνε την φωνοτακτική της Toki Pona"
 el,yupekosi,definition,Να συμπεριφέρεσαι σαν τον George Lucas και να αναθεωρήσεις τα παλιά σου δημιουργικά έργα και να τα κάνεις χειρότερα
+el,yutu,definition,(Στο Discord) το emoji αστεριού χρησιμοποιημένο στο “starboard” (#pona-kulupu in ma pona)
 eo,Pingo,definition,aŭto
 eo,a,definition,"(emfazo, emocio aŭ konfirmo)"
 eo,a,commentary,"En la plej ofta lingvouzo (kaj antaŭ kaj post pu), “a” kaj “kin” estas apartaj vortoj, kiuj ambaŭ havas propran signifon. En pu, ili estas konsiderataj sinonimoj."
@@ -4991,6 +4999,7 @@ hi,iki,definition,"ये, वो, यह, वह (इंसान), (ओना 
 hi,insa,etymology,"insait: Tok Pisin, inside, center, stomach; inside: अंग्रेज़ी, inside"
 hi,ipi,definition,"ये, वो, यह, वह (इंसान), (ओना बोलने का एक और तरीका)"
 hi,isipin,definition,"सोचना, कल्पना करना, विचार करना, मानना"
+hi,itomi,definition,ताना मारना
 hi,itomi,etymology,"hit or miss: अंग्रेज़ी, hit or miss"
 hi,jaki,definition,"गंदा, गंदगी, कचड़ा ज़हरीली"
 hi,jaki,etymology,"yucky: अंग्रेज़ी, yucky"
@@ -5191,6 +5200,7 @@ hr,ilo,definition,"alat, stroj, uređaj"
 hr,insa,definition,"sredina, sadržaj, unutar, između; unutarnji organ, stomak"
 hr,ipi,definition,"on, ona, ono, oni [alternativna riječ za ""ona""]"
 hr,isipin,definition,"misliti, zamisliti, vjerovati, sjetiti se; misao, ideja"
+hr,itomi,definition,"Schadenfreude, neizravna uvreda ili nepoštovanje"
 hr,jaki,definition,"odvratno, sramotno, nečisto"
 hr,jaku,definition,sto
 hr,jalan,definition,"stopalo [alternativna riječ za ""noka""]"
@@ -5282,6 +5292,7 @@ hr,misa,definition,"štakor, miš, vjeverica, zec, glodavac i dr.; {~ suli} kapi
 hr,misikeke,definition,"medicina, lijek, medicinski, tableta/pilula"
 hr,moku,definition,"jesti, piti, konzumirati, progutati"
 hr,moli,definition,"mrtvo, umiruće"
+hr,molusa,definition,"mekana, vlažna životinja, npr. puž, puž golać, spužva"
 hr,monsi,definition,"iza, stražnja strana, stražnjica"
 hr,monsuta,definition,"strah; čudovište, predator; prijetnja, opasnost"
 hr,mu,definition,(životinjski zvuk ili glasanje) | ALT (neartikulirano glasanje)
@@ -5412,6 +5423,7 @@ hr,wekama,definition,"otići i vratiti se, privremeno otići s namjerom vraćanj
 hr,wi,definition,mi (isključujući 2. lice jednine)
 hr,wile,definition,"morati, trebati, htjeti, željeti"
 hr,yupekosi,definition,preraditi prijašnja stvaralačka djela i time ih upropastiti
+hr,yutu,definition,"{na Discordu} emoji zvijezde korišten za ploču poruka koje ljudi žele istaknuti (kanal #pona-kulupu u ""ma pona pi toki pona"" Discord serveru)"
 hu,Pingo,definition,autó
 hu,a,definition,"(mondatszó) na, á!, aha!, ó!, hé!, eh (indulatszó) [egy szó után rakva hangsúlyt helyez rá]"
 hu,aka,definition,"keresztalak, kereszteződés, átfedés [natu alternatív formája]"
@@ -5463,6 +5475,7 @@ id,ilo,definition,"alat, mesin"
 id,insa,definition,"pusat, isi, tengah, di dalam; organ dalam, perut"
 id,ipi,definition,"dia, mereka [bentuk lain dari ona]"
 id,isipin,definition,"berpikir, membayangkan, percaya, mengingat; pikiran, ide"
+id,itomi,definition,"senang lihat orang lain susah, ejekan tidak langsung,"
 id,jaki,definition,"jorok, menjijikkan, cabul, tidak bersih, tidak sehat"
 id,jaku,definition,seratus
 id,jalan,definition,kaki [bentuk lain dari noka]
@@ -5662,6 +5675,7 @@ io,i,definition,"il(u), el(u), ol(u), lu, ili, eli, oli, li [alternativa formo d
 io,iki,definition,"il(u), el(u), ol(u), lu, ili, eli, oli, li [alternativa formo de la vorto ona]"
 io,ipi,definition,"il(u), el(u), ol(u), lu, ili, eli, oli, li [alternativa formo de la vorto ona]"
 io,isipin,definition,"pensar, imaginar, kredar, memorar, rimemorar; penso, pensajo"
+io,itomi,definition,nedireta insulto o desrespekto
 io,jaku,definition,cento
 io,jalan,definition,pedo [alternativa formo de la vorto noka]
 io,jami,definition,delicioza
@@ -6833,6 +6847,7 @@ ja,insa,etymology,"insait: トク・ピシン, inside, center, stomach; inside: 
 ja,ipi,definition,彼、彼女、彼ら、それ、それら [ona の別体]
 ja,isipin,definition,考える、想像する、信じる、思い出す; 考え、アイディア
 ja,isipin,etymology,"isipin: タガログ語, to think"
+ja,itomi,definition,人の不幸は蜜の味、間接的な侮辱や無礼、陰
 ja,jaki,definition,不快な、汚れた、有毒の、不潔な、卑猥な、病的な
 ja,jaki,etymology,"yucky: 英語, ゲェーッと不快感を催すような"
 ja,jaku,definition,百
@@ -7003,6 +7018,7 @@ ja,moku,definition,食べる、飲む、摂取する、食べ物、食事
 ja,moku,etymology,"モグモグ (mogumogu): 日本語, ものを食べるときの擬音"
 ja,moli,definition,死ぬ、死の、殺す
 ja,moli,etymology,"mourir: アカディ・フランス語, 死ぬ"
+ja,molusa,definition,ぬめぬめした動物 (カタツムリ、ナメクジ、海綿など)
 ja,monsi,definition,後ろ、後部、背後、背中
 ja,monsi,etymology,"mon tchu: アカディ・フランス語, my ass (vulgar)"
 ja,monsuta,definition,恐れる、怖がる; 怪物、捕食者; 脅威、危険
@@ -7259,6 +7275,7 @@ ja,wuwojiti,commentary,これはトキポナの単語には見えないかもし
 ja,yupekosi,definition,ジョージ・ルーカスのように、自身の昔の創作物をリメイクして改悪する
 ja,yupekosi,etymology,アプリオリ (特定の語源無し)
 ja,yupekosi,commentary,適当にキーボードを打つことで造語されました。「y」という文字が含まれていますが、これは jan Sonja が間違えて使ったと考えられています。しかしその後に「誰も y の発音の仕方を知らない」と付け加えられてジョークの一部になりました。
+ja,yutu,definition,{Discordサーヴァー「ma pona」で使われる} 星の絵文字⭐ (この絵文字で多く反応されたメッセージが #pona-kulupu チャンネルに掲載される)
 kbt,a,definition,"{siv(f)daf(p)fov(p)fer(f)fil(t)leb(f)san(t)ap(t)vlir(t)sang(b)es(p)u(t)vom(b)e(f)vlim(p)kay(f)sna(f)ga(f)} bof(t)kok(p)shis(f)feb(f)ship(p), vik(t)les(p)!av(f)sil(t), seb(b)buf(t)!um(f)fok(b); {seg(t)gu!(t)fuf(p)bap(f)suf(t)ful(f)san(t)ap(t)vlir(t)sang(b)es(p)u(t)vom(b)e(f)vlim(p)kay(f)sna(f)ga(f)} [su*(b)duf(f)shef(f)sud(t)ga(f) vuzh(p)gel(b)duf(f)lun(p) ver(t)log(p)siv(p)rak(b)gog(b)sa(p)vlir(t)sang(b)es(p)u(t)vom(b)e(f)vlim(p)kay(f)sna(f)ga(f) dan(f)kay(f)fob(p)san(t)ap(t)vlir(t)sang(b)es(p)u(t)vom(b)grog(f)vlir(t)sang(b)es(p)u(t)vom(b)ash(f)tin(f)vlim(p)ga(f) sif(p)!uv(t)zhuk(t)mut(t)bop(f)nat(b)sa(p)vlir(t)sang(b)es(p)u(t)vom(b)e(f)vlim(p)kay(f)sna(f)ga(f) vet(b)sir(b)vi(f)puf(b)!es(f)cizh(p) fiv(p)fel(b)bi*(f)*ib(t)sa(p)vlir(t)sang(b)es(p)u(t)vom(b)e(f)vlim(p)kay(f)sna(f)ga(f)]"
 kbt,a,etymology,fef(b)​sel(f)​fi(f)​sil(f)​san(t)​ap(t)​vlir(t)​sang(b)​es(p)​u(t)​vom(b)​e(f)​ash(f)​tin(f)​vlim(p)​ga(f)
 kbt,aka,etymology,"过 (guò): seb(t)pof(p)pas(f)pis(p)ga(f) lab(b)​lik(f)​pav(f)​mal(p)​fof(b)​bot(b)​san(t)​ap(t)​vlir(t)​sang(b)​es(p)​u(t)​vom(b)​ngo(p)​da(t)​grog(f)​kay(f)vlim(p)​ga(f)​vlim(p)​ga(f), to cross, to pass; across: kus(f)​lib(p)​sab(b)​tip(t)​bot(t)​vev(f)​san(t)​ap(t)​vlir(t)​sang(b)​es(p)​u(t)​vom(b)​ngo(p)​da(t)​grog(f)​kay(f)vlim(p)​ga(f)​vlim(p)​ga(f), across"
@@ -7566,50 +7583,95 @@ kbt,wiwi,etymology,"oui, oui: gin(t)​vek(t)​bis(f)​sub(b)​san(t)​ap(t)
 kbt,wuwojiti,etymology,"wu: kay(f)​to(t)ki(t)po(t)na(t)san(t)​ap(t)​vlir(t)​sang(b)​es(p)​u(t)​vom(b)​ngo(p)​ngag(t)​vlim(p)​kay(f)​sna(f)​yup(f)​a(f), (sound); wo: kay(f)​to(t)ki(t)po(t)na(t)san(t)​ap(t)​vlir(t)​sang(b)​es(p)​u(t)​vom(b)​ngo(p)​ngag(t)​vlim(p)​kay(f)​sna(f)​yup(f)​a(f), (sound); ji: kay(f)​to(t)ki(t)po(t)na(t)san(t)​ap(t)​vlir(t)​sang(b)​es(p)​u(t)​vom(b)​ngo(p)​ngag(t)​vlim(p)​kay(f)​sna(f)​yup(f)​a(f), (sound); ti: kay(f)​to(t)ki(t)po(t)na(t)san(t)​ap(t)​vlir(t)​sang(b)​es(p)​u(t)​vom(b)​ngo(p)​ngag(t)​vlim(p)​kay(f)​sna(f)​yup(f)​a(f), (sound)"
 kbt,yupekosi,etymology,ges(b)suw(t)boc(t)ceg(t)bel(p)-puf(b)fuv(f)pesh(p)fup(b)ga(f)
 kbt,yutu,etymology,"yıldız: vim(b)​tog(b)​rab(t)​sis(f)​san(t)​ap(t)​vlir(t)​sang(b)​es(p)​u(t)​vom(b)​ngo(p)​da(t)​grog(f)​kay(f)​vlim(p)​ga(f)​vlim(p)​ga(f), star"
+ko,Pingo,definition,자동차
 ko,a,definition,강조/확인하는 표현
+ko,aka,definition,"십자 모양, 교차, 겹치다 [natu의 동의어]"
 ko,akesi,definition,"파충류, 양서류"
+ko,ako,definition,(일반적인 감탄사. 의미는 문맥에 따라 다름)
 ko,ala,definition,반대하는 표현 (혹은 0); 찬반 질문에도 쓰임 (~ ala ~)
 ko,alasa,definition,사냥하다; 찾다; 먹이를 찾다; 시도하다; (동사 접두사) 노력하다
 ko,ale,definition,"모든, 모두; 전부; 아무거나; (수) 백"
+ko,alente,definition,상대적 사용률에 따라 가중치를 부여한 기존의 도기 보나 단어로 표현할 수 있는 전체 개념에서 누락된 인간이 가진 모든 개념의 집합체
 ko,ali,definition,[ale 대신 사용 가능]
+ko,alu,definition,(본문과 문맥구 사이)
 ko,anpa,definition,"맨 아래, 맨 아래 부분; 밑, 아래; 패배시키다, 겸손하다, 지위가 낮다"
 ko,ante,definition,"다른, 바뀐; 수정하다, 바꾸다; 차이"
 ko,anu,definition,또는 (ALT: 고르다)
 ko,apeja,definition,"죄책감, 부끄러움, 기피하다, 오명, 불명예; 고발하다, 골라내다, 드러내다, 불명예를 주다, 부끄럽게 하다"
+ko,awase,definition,"부딪히다, 두드리다, 충격을 주다"
 ko,awen,definition,"안전하다, 기다리다, 보존하다"
 ko,e,definition,(목적어 전에 오는 단어)
+ko,eki,definition,"십자 모양, 교차, 겹치다 [natu의 동의어]"
+ko,eliki,definition,"시련, 역경; 씁쓸하면서 달콤한"
 ko,en,definition,(여러 주어를 연결하는 단어)
+ko,enko,definition,"(tenpo의 시간적 의미와 대등한, 공간적인 것) 공간, 장소, 거리, 크기(길이, 너비, 높이, 깊이, 면적, 부피)"
 ko,epiku,definition,"대박, 멋진, 엄청난, 놀라운"
 ko,esun,definition,"가게, 거래"
+ko,ete,definition,"~의 저편으로, ~너머, ~의 밖에, ~을 웃도는"
+ko,ewe,definition,"돌, 자갈, 바위, 조약돌, 용암, 마그마"
+ko,i,definition,"그, 그녀, 그것, 그들 [ona의 동의어]"
 ko,ijo,definition,"물건, 존재, 물질, 현상"
 ko,ike,definition,"나쁘다, 중요하지 않다, 부정적 (혹은 복잡하다)"
+ko,iki,definition,"그, 그녀, 그것, 그들 [ona의 동의어]"
 ko,ilo,definition,도구; 기계
 ko,insa,definition,"중심, 안쪽, 내용; 위장"
+ko,ipi,definition,"그, 그녀, 그것, 그들 [ona의 동의어]"
 ko,isipin,definition,"생각하다, 브레인스토밍, 합리화하다, 결론을 짓다, 숙고하다"
+ko,itomi,definition,"사람의 불행을 즐기다, 간접적인 모욕이나 무례, 그늘"
 ko,jaki,definition,"더러운, 지독한, 독성 있는"
+ko,jaku,definition,"100, 백"
+ko,jalan,definition,발 [noka의 동의어]
 ko,jami,definition,"맛있는, 긍정적인 감각적 경험을 유도하거나 자극하기"
 ko,jan,definition,"인간, 사람, 누군가"
+ko,jans,definition,디스코드 서버 'ma pona'의 초기 멤버들로 구성된 특정 그룹
+ko,jasima,definition,"거울, 반사하다, 메아리 치다, 비추다, 상대하다, 반대쪽에 있는"
+ko,je,definition,[감탄사] (흥분을 나타냄)
 ko,jelo,definition,노랑
 ko,jo,definition,가지다
+ko,jonke,definition,"거위, 거위 울음 소리"
+ko,ju,definition,(Sonja Lang이 향후 사용할 수 있도록 확보해둔 단어)
+ko,jule,definition,"불확실한, 확정되지 않은, 모호한; 예측할 수 없는, 불안정한, 변덕스러운; 흔들리다, 진동하다, 떨리다; 파도"
+ko,jume,definition,꿈
 ko,kala,definition,물고기; 바다 동물
+ko,kalamARR,definition,해적 고함 소리
 ko,kalama,definition,소리를 내다
+ko,kalijopilale,definition,"석죽목 식물 (모든 선인장, 카네이션, 비트, 식충식물들을 포함)"
 ko,kama,definition,"도착하다, 오다, 미래, 호출되다; (동사 접두사) 되다, 해내다, 성공하다"
 ko,kamalawala,definition,"무정부상태, 반란, 폭동, 저항"
+ko,kan,definition,"~와 함께, ~사이에서,~와 같이"
+ko,kapa,definition,"밀려나온 것, 돌기, 언덕, 산, 버튼"
+ko,kapesi,definition,"갈색, 회색"
 ko,kasi,definition,"식물, 허브, 나뭇잎"
+ko,ke,definition,"(동의, 승낙의 나타냄)"
 ko,ken,definition,"능력, 허락; 가능성, 아마도; 허락하다, 가능하게 하다; (동사 접두사) 할 수 있다"
 ko,kepeken,definition,"사용하다, 함께"
+ko,kepen,definition,(kepeken의 축약형)
+ko,kese,definition,"퀴어, 성적 다양성 (LGBT+)"
+ko,ki,definition,(관계절을 이끔)
+ko,kijetesantakalu,definition,"라쿤과에 속한 동물들 (라쿤, 긴코너구리, 킹카주, 올링고, 링테일, 캐코미슬 등) | ALT 족제비과에 속한 동물들 (라쿤, 족제비, 수달, 스컹크, 레서팬더 등)"
+ko,kiki,definition,"뾰족한, 날카로운, 각, 포인트, 삼각형의"
 ko,kili,definition,"과일, 채소, 종자, 버섯"
+ko,kin,definition,"{a 참조} | ALT 확실히, 정말로, 또한, 역시"
+ko,kipisi,definition,"분할하다, 절단하다, 잘라내다, 분리하다; 뾰족한"
+ko,kisa,definition,고양이
 ko,kiwen,definition,"딱딱한 물체; 바위, 돌, 금속"
 ko,ko,definition,"반고체 e.g. 풀, 반죽, 찐득한 물질, 모래, 흙, 점토; 질퍽한, 묽은; 끈적끈적한"
 ko,kokosila,definition,토키 포나가 더 적절한 환경에서 토키 포나가 아닌 언어로 말하기
 ko,kon,definition,"공기, 숨; 영혼"
+ko,konsi,definition,"공지하다, 알려주다, 가르치다"
 ko,konwe,definition,"삶, 자율성; 자율적인 존재, 생명체, 조직; 살아있는, 활기 있는, 역동적인; 생명을 불어넣다"
+ko,kosan,definition,"지키다, 보호하다, 방어하다, 방패, 방어구, 방비를 튼튼하게 하다"
 ko,ku,definition,소냐 랭의 토키 포나 사전 (2021) 과의 상호작용
 ko,kule,definition,"색, 안료; 카테고리, 장르, 풍미; 다채로운, 다양한"
+ko,kulijo,definition,"[감탄사] (감사, 인정을 나타내는 가벼운 표현); 멋지네, 좋네, 오케이"
+ko,kulu,definition,"(kulupu의 축약형); 6, 여섯 (특히 육진법에서)"
 ko,kulupu,definition,"커뮤니티, 회사, 모임, 나라, 사회, 종족"
+ko,kuntu,definition,"웃다, 웃음, 코미디, 유머, 희극"
 ko,kute,definition,"귀, 청각 기관; 듣다, 주목하다, 복종하다"
+ko,kutopoma,definition,한국 카톡 오픈채팅방 'kulupu pi toki pona pi ma Anku (한국 도기보나 모임)'
 ko,la,definition,(조사) 앞 문장을 뒤 문장의 문맥으로 이어주는 조사
 ko,lan,etymology,"lon: toki pona, present, existing, real, true. (preposition) located at, in, during, in the context of; wan: toki pona, unique, united. one; jan: toki pona, 인간, 사람, 누군가"
+ko,lanpan,definition,"븥잡다, 쥐다, 훔치다, 손에 넣다, 받다"
 ko,lape,definition,"자다, 쉬다"
 ko,laso,definition,"파랑, 초록"
 ko,lawa,definition,"머리, 정신; 제어하다, 도우다, 소유하다, 계획하다, 규칙을 정하다"
@@ -7617,11 +7679,18 @@ ko,leko,definition,"정사각형, 정육면체, 모퉁이; 블록, 블록 형태
 ko,len,definition,"옷, 옷감, 섬유, 직물; 덮인, 숨겨진, 비밀, 개인적인"
 ko,lete,definition,"차갑다, 시원하다; 익지 않은"
 ko,li,definition,"(""mi""와 ""sina""를 제외한 모든 주어와 동사 사이; 같은 주어에 대해 새 동사를 넣을 때도 사용 가능)"
+ko,lijokuku,definition,"(웃으면서) 동의하다, ㄹㅇㅋㅋ"
+ko,likujo,definition,"모으다, 수집, 채취, 잡다한 집단, 오합지졸 무리; 7, 일곱"
 ko,lili,definition,"작다, 짧다; 조금; 어리다"
 ko,linja,definition,"길고 유연한 물체; 머리카락, 밧줄, 실 | ALT 선, 연결"
+ko,linluwi,definition,"네트워크, 인터넷, 연결; 짜다, 엮다"
 ko,lipu,definition,"납작하고 구부러지는 물체, e.g. 종이, 카드, 나뭇잎; 작성된 글 혹은 문서, e.g. 책, 웹사이트, 점토판"
+ko,lo,definition,(전치사 구 앞에 쓰임)
 ko,loje,definition,"빨강, 불그스름한"
+ko,loka,definition,"팔다리, 손발"
+ko,lokon,definition,{lukin과 oko의 절충}
 ko,lon,definition,"현재, 존재하는, 실재하는, 참; (전치사) ~에 있는, ~안에, ~동안, ~인 맥락에서"
+ko,lu,definition,(Sonja Lang이 향후 사용할 수 있도록 확보해둔 단어)
 ko,luka,definition,"손, 팔, 촉각을 갖고 있는 팔다리, 붙잡을 수 있는 팔다리; 붙잡다, 상호작용하다, 느끼다; (수) 다섯"
 ko,lukin,definition,"보다, 바라보다, 구경하다, 검사하다, 읽다, 지켜보다; 시각의; 눈, 시각 기관; (동사 접두사) 시도하다"
 ko,lupa,definition,"문, 구멍, 창문"
@@ -7630,34 +7699,54 @@ ko,majuna,definition,"오래 된, 나이 든, 고대의"
 ko,mama,definition,"부모, 조상; 창조자; 보호자, 유지자"
 ko,mani,definition,"돈, 현금, 저금, 재산; 큰 가축 동물"
 ko,meli,definition,"여자, 암컷, 여성; 아내, 여자친구"
+ko,melome,definition,"여성 동성애자, 레즈비언"
 ko,meso,definition,"중앙, 중간 지점, 보통; 어느 쪽도 아닌"
 ko,mi,definition,"나, 우리"
 ko,mije,definition,"남자, 수컷, 남성; 남편, 남자친구"
+ko,mijomi,definition,"남성 동성애자, 게이"
 ko,misa,definition,"Glires 또는 Eulipotyphla; 쥐, 생쥐, 다람쥐, 토끼, 설치류; {~ suli} 카피바라"
+ko,misikeke,definition,"약, 의학의, 치료"
 ko,moku,definition,"음식, 마시다, 섭취하다, 삼키다, 소화하다"
 ko,moli,definition,"죽다, 죽음"
+ko,molusa,definition,"미끌미끌한 동물 (달팽이, 민달팽이, 해면 스펀지 등)"
 ko,monsi,definition,"등, 뒤"
+ko,monsuta,definition,"두려움, 공포; 괴물, 포식자; 위협, 위험"
 ko,mu,definition,(동물의 소리) | ALT (말이 아닌 소리)
 ko,mulapisu,definition,피자
 ko,mun,definition,"달, 밤하늘의 물체, 별 | ALT 빛"
 ko,musi,definition,"예술적인, 재미있는, 해맑은"
 ko,mute,definition,"많은, 더, 개수 | ALT 3 이상의 숫자, 스물"
+ko,n,definition,"(고민하다, 숙고하다, 깨닫다, 동의하다, 우물쭈물하다 등의 상황에서 내는 소리)"
+ko,nalanja,definition,주황색
+ko,namako,definition,"{sin 참조} | ALT 장식, 조미료, 덤; 추가적인, 여분의"
 ko,nanpa,definition,-번째; 숫자
 ko,nasa,definition,이상한; 술에 취한
 ko,nasin,definition,"방법, 교리, 전통; 경로, 길, 방법"
+ko,natu,definition,"관계, 상관, 공통성; 교차, 매듭, 접합; 겹치다, 포개다; 뛰어넘다, 특정 지점을 넘다"
+ko,neja,definition,"4, 넷"
+ko,nele,definition,"투명한 것, 사생활 보호 결여; 투명한, 막을 수 없는; 명확하게 하다, 투명하게 하다, 숨기지 않다, 방해물을 치우다"
 ko,nena,definition,"혹, 단추, 언덕, 코"
 ko,ni,definition,"이것, 저것, 그것"
 ko,nimi,definition,"이름, 낱말"
 ko,nimisin,definition,토키 포나에서 비공식 단어; 새로운 단어; 농담 단어;
+ko,nja,definition,"야옹, 고양이 울음소리"
 ko,noka,definition,"발, 다리; 아랫부분"
+ko,nu,definition,(Sonja Lang이 향후 사용할 수 있도록 확보해둔 단어)
 ko,o,definition,야!
 ko,ojuta,definition,"영어 밈 ""ligma"" 의 적용, (문자 그대로) ""lick my"""
 ko,oke,definition,(확인 혹은 수락)
+ko,okepuma,definition,"베이비붐 세대, 사려 깊지 못 한 연장자; [그런 사람들의 언행에 대해 '네~ 알겠습니다~' 대답 같은 감탄사나 모욕]"
+ko,oki,definition,"오케이 (동의, 승낙을 표하다)"
 ko,oko,definition,"보다, 바라보다, 구경하다, 검사하다, 읽다, 지켜보다; 시각의; 눈, 시각 기관; (동사 접두사) 시도하다"
 ko,olin,definition,"강한 감정적인 유대감을 갖는 것, e.g. 애정, 감사; 플라토닉, 로맨틱, 또는 가족적인 관계"
+ko,omekalike,definition,jan Usawi의 음악제목 ('맛없는 물고기라도 먹어라' 라는 뜻)
 ko,omekapo,definition,"잘 가, 작별 인사, 나중에 봐, (문자 근대로: 좋은 물고기를 먹다)"
+ko,omen,definition,"빈정거림, 풍자, 아이러니"
 ko,ona,definition,"그, 그녀, 그것, 그들"
+ko,oni,definition,"꿈, 백일몽, 상상놀이, 상상력, 신비한 체험; 매혹하다, 황홀하게 하다"
 ko,open,definition,시작하다; 열다; 켜다
+ko,owe,definition,"전체주의자, 빅 브라더(소설 '1984'에 나오는 존재), kamalawala의 반의어"
+ko,pa,definition,"[감탄사] 야임마, 이봐; 불신, 초조, 분노 또는 흥분을 나타내는 표현"
 ko,pakala,definition,"손상시키다, 부수다, 망치다, 해를 끼치다; 실수"
 ko,pake,definition,"멈추다, 멎다, 중단하다; 길을 막다; 방해하다; 막다"
 ko,pakola,definition,[pakala의 철자 오류]
@@ -7665,33 +7754,96 @@ ko,pali,definition,"일, 연습하다; 생성하다, 만들다, 설계하다; �
 ko,palisa,definition,"길고 딱딱한 물체; 나뭇가지, 낚시대, 막대"
 ko,pan,definition,"시리얼, 곡식; 옥수수, 밥, 빵, 파스타"
 ko,pana,definition,"주다, 보내다, 전송하다, 넣다"
+ko,pasila,definition,"좋다, 쉽다; 단순한, 편안한, 평화로운, 복잡하지 않은"
+ko,pata,definition,"형제, 자매"
 ko,penpo,definition,"(""(pi) toki pona taso""와 동의어)"
+ko,peta,definition,"녹색, 초록빛의; 푸르른, 파릇파릇한, 싱싱한; 친환경"
+ko,peto,definition,"울다, 눈물; 슬픔, 비탄"
 ko,pi,definition,(조사) 뒤 단어를 하나의 수식어로 묶어 앞 단어를 꾸며주는 조사
 ko,pika,definition,"전기, 전자, 전도, 기계식, 온라인; 전기, 번개, 천둥, 네트워크"
 ko,pilin,definition,"경험 e.g. 감정, 느낌, 감동; 하트 (심장 또는 마음)"
 ko,pimeja,definition,"까맣다, 깜깜하다"
 ko,pini,definition,"끝내다, 완성하다, 과거"
 ko,pipi,definition,"벌레, 곤충, 개미, 거미"
+ko,pipo,definition,"괴롭히다, 귀찮다, 성가시다, 지루하다"
+ko,po,definition,"4, 넷"
 ko,poka,definition,"옆구리; 옆, 근처 | ALT -와 함께"
+ko,poki,definition,"용기, 가방, 그릇, 상자, 컵, 찬장, 서랍, 용기"
+ko,polinpin,definition,볼링핀
+ko,pomotolo,definition,"효과적인, 유익한, 좋은 결과를 가져오는"
+ko,pona,definition,"좋은, 긍정적인, 유용한; 친절한, 평화로운; 단순한"
+ko,poni,definition,말 (동물)
 ko,powe,definition,"가상, 가짜, 거짓; ~하는 척하다; 기만하다, 속이다"
 ko,pu,definition,Sonja Lang 의 Toki Pona: Dictionary (2021) 와의 상호작용
 ko,puwa,definition,"푹신한, 부드러운, 흐늘흐늘한 (압축할 수 있고 원래 모양으로 돌아가려고 하는 무언가)"
 ko,sama,definition,"같다, 비슷하다, 닮다; (형용사) 동등한, 동행하는, 서로의 (전치사) ~와 비슷한, ~와 같은"
+ko,samu,definition,새로운단어를 만들고 싶어하는 욕구
+ko,san,definition,"3, 셋"
+ko,seli,definition,"불; 가열 (조리), 화학반응, 열원"
 ko,selo,definition,"바깥 층, e.g. 피부, 껍질, 껍데기, 나무 껍질; 바깥 공간, 외형, 경계"
+ko,seme,definition,무엇? 어떤?
+ko,sewi,definition,"위쪽, 최상단, 높다, 하늘; 경외롭다, 신, 신성한, 초자연적인"
 ko,sijelo,definition,"몸 (사람 또는 동물의), 물리적인 상태, 상반신"
+ko,sike,definition,"둥근 것, 원형의 것; 공, 원, 구, 사이클, 바퀴; 1년의"
+ko,sikomo,definition,"고차원적인, 깨달음을 얻은, 계몽적인, 끝내주는; 매우 뛰어난, 한계를 뛰어넘는"
+ko,sin,definition,"새로운, 신선한; 추가적인, 또다른"
+ko,sina,definition,"너, 너희"
+ko,sinpin,definition,"얼굴, 앞, 선두, 전면부, 벽"
+ko,sipi,definition,"자기자신, 본인"
 ko,sitelen,definition,"이미지, 사진, 표현, 상징, 기호, 글"
+ko,slape,definition,[lape의 해학적인 동의어]
+ko,soko,definition,"버섯, 균류"
+ko,sona,definition,"알다, 지식이 있다, 정보, 이해; ~할 줄 안다"
 ko,soto,definition,"왼쪽, 좌현"
+ko,soweli,definition,"동물, 짐승, 육지 포유류"
 ko,su,definition,Sonja Lang 이 제작한 The Wonderful Wizard of Oz로 시작한 동화책 시리즈와 상호작용하기
+ko,suke,definition,[sike의 오타]
+ko,suli,definition,"크다, 무겁다, 넓다, 길다, (키가) 크다; 중요한; 어른"
+ko,suno,definition,"태양; 빛, 조명, 밝다, 빛나다; 광원"
+ko,supa,definition,"수평면, (가구 등) 물건을 놓을 수 있는 것"
 ko,sutopatikuna,definition,오리너구리
+ko,suwi,definition,"달다, 향기롭다; 귀여운, 순진한, 사랑스러운"
 ko,taki,definition,"붙는, 자성이 있는; 접착하다, 끌어 당기다, 붙이다, 고정하다"
 ko,tan,definition,"(전치사) ~부터, ~를 이유로, 원인, 기원"
+ko,taso,definition,"그러나, 하지만; 오직"
+ko,tawa,definition,"~로 가다, ~을 향해, ~에 대해; ~에; ~의 입장에서; 가다, 이동, 움직임 | ALT (pv.) ~하러 가다"
+ko,te,definition,(인용구 앞에 오는 조사)
 ko,teje,definition,"오른쪽, 우현"
+ko,telo,definition,"물, 액체, 흐르다, 젖다; 마실 것, 음료"
+ko,ten,definition,(tenpo의 축약형)
+ko,tenpo,definition,"시간, 때, 기간, 순간, 기회, 시기, 상황"
+ko,to,definition,(인용구 끝에 오는 조사)
+ko,tokana,definition,"초점, 주목, 집중, 해상도, 정교함; ~에 집중하다"
+ko,toki,definition,"대화하다, 말하다, 회화, 언어, 생각하다; 안녕! (인사)"
+ko,toma,definition,[tomo의 오타]
+ko,tomo,definition,"실내 공간; 건물, 주택, 집, 방"
+ko,tonsi,definition,"논바이너리, 기존 성별의 범위에 속하지 않다| ALT 트랜스젠더, 간성"
+ko,tu,definition,"2, 둘 | ALT 나누다, 자르다"
+ko,tuli,definition,"3, 셋"
+ko,u,definition,(Sonja Lang이 향후 사용할 수 있도록 확보해둔 단어)
+ko,umesu,definition,도기 보나 게임의 리더보드 탑에 올라 모두를 놀라게 하다
+ko,unpa,definition,"성관계를 하다, 성적인"
+ko,unu,definition,보라색의
 ko,usawi,definition,"마술, 마법; 인챈트; 마법의, 초자연적인, 오컬트, 불가해의"
 ko,uta,definition,"입, 목, 목구멍"
+ko,utala,definition,"싸우다, 다투다, 도전하다, 겨루다, 공격하다"
+ko,wa,definition,와! [감탄사] (경외심을 나타내다)
+ko,waleja,definition,"맥락, 주제, 중요점, 관련성, 화제의, 관련된"
+ko,walo,definition,"흰색, 하얀; 옅은, 연한, 창백한"
+ko,wan,definition,"유일한, 독특한, 통일된; 1, 하나"
 ko,waso,definition,"새, 비행 생명체, 날개가 있는 동물"
+ko,wasoweli,definition,waso와 soweli 양쪽의 특징을 가진 동물 (펭귄 등)
+ko,wawa,definition,"강한, 강력한; 자신 있는, 확실한; 활기찬, 강렬한; 힘, 에너지"
+ko,wawajete,definition,"규칙을 어긴 것 같지만 그렇지 않은 것; 악취미, 도발"
+ko,we,definition,친구
+ko,we1,definition,(어느 완전한 문장을 다른 분장으로 전환할 때 사용함)
+ko,weka,definition,"부재한, 사라진, 멀다, 무시당한, 제외된, 버리다, 지우다"
 ko,wekama,definition,"떠났다가 돌아오다, 돌아올 것을 염두해두는 일시적인 부재"
+ko,wi,definition,"우리 (듣는 이를 포함하지 않는, 1인칭 표현)"
+ko,wile,definition,"~하고 싶다, ~해야 한다, ~할 필요가 있다, 원하다, 희망하다"
 ko,wuwojiti,definition,"하나 또는 여러개의 금지된 음절을  사용하는 것. wu, wo, ji, 또는 ti; 토키 포나 음운론을 파괴하는 것"
 ko,yupekosi,definition,George Lucas 처럼 행동하며 기존의 창의적인 작업물을 고치지만 사실은 악화시키는 것
+ko,yutu,definition,{디스코드 서버 'ma pona'에 사용됨} 별 이모티콘 (이 이모티콘이 많이 달린 메세지는 #pona_kulupu 채널에 등재됨)
 la,Pingo,definition,currus
 la,a,definition,"quippe, nempe, ita (accentiō, permōtiō, vōx, exclāmātiō)"
 la,aka,definition,"crux [alternātum verbum ""natu""]"
@@ -8193,6 +8345,7 @@ nb,ilo,definition,"verktøy, redskap, instrument, maskin, apparat"
 nb,insa,definition,"sentrum, innhold, innside, inni, mellom; indre organ, mage"
 nb,ipi,definition,"han, hun, hen, den, det, de [alternativ form av ona]"
 nb,isipin,definition,"å tenke, brainstorme, rasjonalisere, konkludere, undre"
+nb,itomi,definition,"skadefryd, indirekte fornærmelse eller krenkelse, uthenging"
 nb,jaki,definition,"ekkel, stygg, motbydelig, sykelig, giftig, skitten, uhygienisk"
 nb,jaku,definition,ett hundre
 nb,jalan,definition,fot [alternativ form av noka]
@@ -9209,6 +9362,7 @@ nn,ilo,definition,"verktøy, reiskap, instrument, maskin, apparat"
 nn,insa,definition,"sentrum, innhald, innside, inni, mellom; indre organ, mage"
 nn,ipi,definition,"han, ho, hen, den, det, dei [alternativ form av ona]"
 nn,isipin,definition,"å tenkje, brainstorme, rasjonalisere, konkludere, undre"
+nn,itomi,definition,"skadefryd, indirekte fornærming eller krenking, uthenging"
 nn,jaki,definition,"ekkel, stygg, motbydeleg, sjukeleg, giftig, skiten, uhygienisk"
 nn,jaku,definition,eitt hundre
 nn,jalan,definition,fot [alternativ form av noka]
@@ -9396,6 +9550,7 @@ pa,i,definition,"ਇਹ, ਓਹ (ਇਨਸਾਨ), (ਓਨਾ ਨੂੰ ਬੋ�
 pa,iki,definition,"ਇਹ, ਓਹ (ਇਨਸਾਨ), (ਓਨਾ ਨੂੰ ਬੋਲਣ ਦਾ ਇੱਕ ਹੋਰ ਤਰੀਕਾ)"
 pa,ipi,definition,"ਇਹ, ਓਹ (ਇਨਸਾਨ), (ਓਨਾ ਨੂੰ ਬੋਲਣ ਦਾ ਇੱਕ ਹੋਰ ਤਰੀਕਾ)"
 pa,isipin,definition,"ਸੋਚਣਾ, ਕਲਪਨਾ ਕਰਨਾ, ਵਿਚਾਰ ਕਰਨਾ, ਮਨਣਾ, ਖਿਆਲ ਕਰਨਾ"
+pa,itomi,definition,ਤਾਨਾ ਮਾਰਨਾ
 pa,jaku,definition,ਇੱਕ ਸੌ
 pa,jalan,definition,"ਪੈਰ, ਟਾੰਗ, ਲੱਤ (ਨੋਕਾ ਨੂੰ ਬੋਲਣ ਦਾ ਇੱਕ ਹੋਰ ਤਰੀਕਾ)"
 pa,jami,definition,"ਸਵਾਦ, ਸੁਆਦੀ, ਸੁਆਦਲਾ"
@@ -10818,6 +10973,7 @@ ru,awase,definition,"удар, стук, толчок"
 ru,awen,definition,"оставаться, ждать, медлить; защищать, оберегать; продолжать; (преверб) продолжать"
 ru,e,definition,(частица) [отмечает начало прямого дополнения]
 ru,eki,definition,"крестообразная форма, пересечение, перекрытие [альтернативная форма natu]"
+ru,eliki,definition,"испытание, невзгода; горько-сладкий (об опыте)"
 ru,en,definition,(частица) [разделяет несколько подлежащих]
 ru,enko,definition,"(пространственные эквиваленты конструкций с tenpo) пространство, место, расстояние, размер (длина, ширина, высота, глубина, площадь, объём)"
 ru,epiku,definition,"эпичный, крутой, потрясающий, классный"
@@ -10832,6 +10988,7 @@ ru,ilo,definition,"инструмент, приспособление, маши�
 ru,insa,definition,"внутри, центр, между, середина, внутренний"
 ru,ipi,definition,"он, она, оно, они [альтернативная форма ona]"
 ru,isipin,definition,"думать, размышлять, рассуждать, делать выводы, обдумывать"
+ru,itomi,definition,"злорадство, косвенное оскорбление или неуважение"
 ru,jaki,definition,"отвратительный, грязный, нечистый, токсичный, мерзкий, гнилой"
 ru,jaku,definition,сто
 ru,jalan,definition,"нога, стопа [альтернативная форма noka]"
@@ -10926,6 +11083,7 @@ ru,misa,definition,"грызун или насекомоядное; крыса, 
 ru,misikeke,definition,"медицинское средство или практика: лекарства, медитация, упражнения, бинты, терапия"
 ru,moku,definition,"есть, пить, потреблять, глотать; еда, съедобное"
 ru,moli,definition,"смерть, мёртвый, умирать; убивать"
+ru,molusa,definition,"мягкое животное, например улитка, слизняк или губка"
 ru,monsi,definition,"спина, позади, зад"
 ru,monsuta,definition,"страх, тревога, ужас; страшный, пугающий; нечто страшное: хищник, угроза, опасность"
 ru,mu,definition,(звук животного или звукоподражание)
@@ -10967,6 +11125,7 @@ ru,owe,definition,"тоталитарный, оруэлловский; отно�
 ru,pa,definition,"[междометие] bruh; выражение неверия, раздражения или волнения"
 ru,pakala,definition,"повреждённый, сломанный, испорченный; ошибка"
 ru,pake,definition,"останавливать, прекращать; преграждать путь, прерывать; предотвращать"
+ru,pakola,definition,"[слово pakala, написанное с опечаткой]"
 ru,pali,definition,"работа, деятельность; создавать, строить, проектировать; прилагать усилия, действовать"
 ru,palisa,definition,"длинное и твёрдое: ветка, шест, стержень, палка, позвоночник, мачта"
 ru,pan,definition,"злаки, крахмалистая еда, выпечка: рис, хлеб, лапша, каша"
@@ -11059,6 +11218,7 @@ ru,waso,definition,"птица, летающее существо, крылат�
 ru,wasoweli,definition,"животное с чертами и waso, и soweli"
 ru,wawa,definition,"сила, энергия, мощь; уверенный, интенсивный, напористый; поразительный, впечатляющий"
 ru,wawajete,definition,"то, что кажется нарушающим правила, но находится в их рамках; фальшивая дерзость, провокация"
+ru,we,definition,"чел, кореш, друг, приятель"
 ru,we1,definition,(действует как переход от одного полного предложения к другому)
 ru,weka,definition,"отсутствующий, далёкий; убирать, избавляться"
 ru,wekama,definition,"уйти и вернуться, временно отсутствовать с намерением возвращения"
@@ -11066,6 +11226,7 @@ ru,wi,definition,"мы (за исключением вас, т.е. первое 
 ru,wile,definition,"хотеть, желать, нуждаться; (преверб) хотеть"
 ru,wuwojiti,definition,"использовать один или несколько «запрещённых» слогов wu, wo, ji или ti; нарушать фонотактику токи-пона"
 ru,yupekosi,definition,"вести себя как Джордж Лукас и переделывать старые творческие работы, делая их хуже"
+ru,yutu,definition,"{в Дискорде} эмодзи звёздочки, используемая для доски избранного (starboard, #pona-kulupu в ma pona)"
 sl,lan,etymology,"lon: toki pona, present, existing, real, true. (preposition) located at, in, during, in the context of; wan: toki pona, unique, united. one; jan: toki pona, human being, person, somebody"
 sv,Pingo,definition,bil
 sv,a,definition,"(interjektion) aha, oh, ha, öh, eh, oj; (partikel) [kommer efter något för betoning eller som känsla]"
@@ -12340,6 +12501,7 @@ tok,moku,definition,ijo li moku e ijo ante la ijo nanpa tu li tawa insa pi ijo n
 tok,moku,etymology,"モグモグ (mogumogu): toki Nijon, munching"
 tok,moli,definition,"pali ijo li pini ale la ona li moli. ijo li moli la, ona o ken ala open sin lon tenpo kama."
 tok,moli,etymology,"mourir: toki Kanse pi ma Akasi, die"
+tok,molusa,definition,soweli anu kala anu pipi anu akesi anu waso la ona li sama ko la ona li molusa
 tok,molusa,etymology,"mollusk: toki Inli, Invertebrae related to snails, slugs, mussels, octopi (scientific nomenclature); mollusca: toki Lasina, thin shelled"
 tok,monsi,definition,monsi ijo li poka ijo. ijo li tawa la ona li tawa nasin pi monsi ona ala
 tok,monsi,etymology,"mon tchu: toki Kanse pi ma Akasi, my ass (vulgar)"
@@ -13824,6 +13986,7 @@ ur,i,definition,یہ، وہ، یے، وو (انسان)، (اونہ بولنے ک
 ur,iki,definition,یہ، وہ، یے، وو (انسان)، (اونہ بولنے کا ایک اور تریقا)
 ur,ipi,definition,یہ، وہ، یے، وو (انسان)، (اونہ بولنے کا ایک اور تریقا)
 ur,isipin,definition,سوچنا ، تصور کرنا ، یقین کرنا، ماننا، کلپنا کرنا
+ur,itomi,definition,طعنہ مارنا
 ur,jaku,definition,ایک سو
 ur,jalan,definition,پاؤں، پیر، ٹانگ (نوکہ بولنے کا ایک اور تریقا)
 ur,jami,definition,لذیذ، خوش ذائقہ
