@@ -38,7 +38,7 @@ jobs:
           NOCODB_BASE_ID: ${{ vars.NOCODB_BASE_ID }}
           NOCODB_TOKEN: ${{ secrets.NOCODB_TOKEN }}
 
-      # pull requests opened with GITHUB_TOKEN don't trigger other workflows,
+      # workflows on pull requests opened with GITHUB_TOKEN wait for approval, so validate here
       - name: Validate toml data against their json schemas (typing)
         run: npx --yes @taplo/cli check
 
@@ -62,14 +62,14 @@ jobs:
         uses: peter-evans/create-pull-request@v7
         with:
           branch: nocodb-sync
-          commit-message: Sync text from NocoDB
+          commit-message: Sync text from NocoDB [skip ci]
           title: Sync text from NocoDB
           body: Text edited in NocoDB, written into the repo by `nocodb_pull.py`.
           delete-branch: true
 
       - name: Merge pull request
         if: steps.pr.outputs.pull-request-number && steps.pr.outputs.pull-request-operation != 'closed'
-        run: gh pr merge "$PR" --squash --delete-branch
+        run: gh pr merge "$PR" --squash --delete-branch --subject "Sync text from NocoDB (#$PR)" --body ""
         env:
           GH_TOKEN: ${{ github.token }}
           PR: ${{ steps.pr.outputs.pull-request-number }}
