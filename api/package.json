@@ -103,5 +103,6 @@
   },
   "engines": {
     "pnpm": ">=12"
-  }
+  },
+  "packageManager": "pnpm@12.30.1"
 }
