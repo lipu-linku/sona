@@ -6,7 +6,7 @@ import { HTTPException } from "hono/http-exception";
 import PLazy from "p-lazy";
 import { z } from "zod/v4";
 
-const files = import.meta.glob<unknown>("@raw/v1/*.json", {
+const files = import.meta.glob<unknown>("/src/raw/v1/*.json", {
   import: "default",
   eager: true,
 });

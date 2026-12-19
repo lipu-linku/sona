@@ -2,6 +2,7 @@ node_modules
 dist
 
 vite.config.ts.timestamp-*
+.cloudflare/
 .wrangler/
 .npmrc
 src/raw/v2/

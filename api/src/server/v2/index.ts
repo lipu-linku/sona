@@ -16,9 +16,7 @@ export const fetchData = async <K extends Endpoint>(
   const cached = CACHE.get(cacheKey);
   if (cached) return cached as EndpointData<K>;
 
-  const parsed = await endpoints[key].schema.safeParseAsync(
-    localize(v2Data, key, langcode),
-  );
+  const parsed = await endpoints[key].schema.safeParseAsync(localize(v2Data, key, langcode));
   if (!parsed.success) {
     throw new HTTPException(500, { message: z.prettifyError(parsed.error) });
   }
@@ -193,24 +191,20 @@ const app = new Hono()
     const data = await fetchData("fonts");
     return c.json(data, 200);
   })
-  .get(
-    "/fonts/:font",
-    zValidator("param", z.object({ font: z.string() })),
-    async (c) => {
-      const data = await fetchData("fonts");
-      const id = c.req.param("font");
-      const itemData = data[id];
-      return itemData
-        ? c.json({ success: true as const, data: itemData }, 200)
-        : c.json(
-            {
-              success: false as const,
-              message: `Could not find the font ${id}`,
-            },
-            400,
-          );
-    },
-  )
+  .get("/fonts/:font", zValidator("param", z.object({ font: z.string() })), async (c) => {
+    const data = await fetchData("fonts");
+    const id = c.req.param("font");
+    const itemData = data[id];
+    return itemData
+      ? c.json({ success: true as const, data: itemData }, 200)
+      : c.json(
+          {
+            success: false as const,
+            message: `Could not find the font ${id}`,
+          },
+          400,
+        );
+  })
 
   .get("/languages", async (c) => {
     const data = await fetchData("languages");

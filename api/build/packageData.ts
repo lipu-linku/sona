@@ -30,9 +30,7 @@ export class DataPackager {
   /** Input directories and translation files. */
   inputs(): string[] {
     return Object.values(this.collections()).flatMap((collection) =>
-      [collection.input, collection.translations ?? []]
-        .flat()
-        .map((p) => path.join(this.root, p)),
+      [collection.input, collection.translations ?? []].flat().map((p) => path.join(this.root, p)),
     );
   }
 

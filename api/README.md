@@ -9,7 +9,7 @@ The API is built using TypeScript, [Vite](https://vitejs.dev/), and [Hono](https
 Requirements:
 
 - [Node.js](https://nodejs.org/) (preferably latest)
-- [pnpm](https://pnpm.io/) v8
+- [pnpm](https://pnpm.io/) v12 or later
 
 How to contribute:
 

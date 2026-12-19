@@ -25,11 +25,7 @@ export function sona(): Plugin {
       server.watcher.add([packager.collectionsFile, ...packager.inputs()]);
 
       const onChange = (file: string) => {
-        if (
-          !/\.(toml|csv)$/.test(file) ||
-          !file.startsWith(packager.root + path.sep)
-        )
-          return;
+        if (!/\.(toml|csv)$/.test(file) || !file.startsWith(packager.root + path.sep)) return;
         if (file.startsWith(path.join(packager.root, "api") + path.sep)) return;
         packager.invalidate(file);
 

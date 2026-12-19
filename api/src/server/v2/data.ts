@@ -1,12 +1,5 @@
 import type { z } from "zod/v4";
-import {
-  Fingerspellings,
-  Fonts,
-  Glyphs,
-  Languages,
-  Signs,
-  Words,
-} from "../../lib/v2/";
+import { Fingerspellings, Fonts, Glyphs, Languages, Signs, Words } from "../../lib/v2/";
 
 type Json = Record<string, any>;
 
@@ -32,15 +25,9 @@ export const endpoints = {
 } as const;
 
 export type Endpoint = keyof typeof endpoints;
-export type EndpointData<K extends Endpoint> = z.output<
-  (typeof endpoints)[K]["schema"]
->;
+export type EndpointData<K extends Endpoint> = z.output<(typeof endpoints)[K]["schema"]>;
 
-export function localize(
-  data: Packaged,
-  endpoint: Endpoint,
-  langcode: string,
-): Json {
+export function localize(data: Packaged, endpoint: Endpoint, langcode: string): Json {
   const config = endpoints[endpoint];
   const sandbox = "sandbox" in config;
   const { objects, translations } = data[config.collection]!;
