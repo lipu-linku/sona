@@ -12220,7 +12220,7 @@ tok,anta,etymology,"油 (anda): toki Usinakusi, oil"
 tok,ante,definition,sama ala. sina ni la ijo li kama sama ala. ijo sama ala. kule sama ala.
 tok,ante,etymology,"ander: toki Netelan, other, different"
 tok,antikontitutonelema,etymology,"anticonstitutionnellement: toki Kanse, anticonstitutionally"
-tok,anu,definition,"ken la, ijo li nanpa wan. ken la, ijo li nanpa tu. ni la, ijo li nanpa wan anu nanpa tu."
+tok,anu,definition,(nimi pali) [nimi anu li tu e ken mute]
 tok,anu,etymology,"ან (an): toki Katelo, or"
 tok,apeja,definition,"mi mute li weka e ona tan kulupu pi mi mute la, ona li pilin ike mute. ona li pilin apeja tan ni: mi mute li apeja e ona."
 tok,apeja,etymology,"häpeä: toki Somi, shame, disgrace, dishonor"
@@ -12232,7 +12232,7 @@ tok,awase,definition,"jan li tawa wawa e sina la, ona li awase e sina."
 tok,awase,etymology,"հարվածել (harvacel): toki Aja, hit, strike"
 tok,awen,definition,"ijo li ante ala la, ona li awen. sina awen pali la, sina pali lon tenpo pini li pali lon tenpo lon. mi awen e tomo la, tomo li ante ala lon tenpo tan mi."
 tok,awen,etymology,"houden: toki Netelan, keep, care for, hold (in a particular state)"
-tok,e,definition,nimi e li pana e sona ni: nimi kama li ken kama ante tan pali pi ijo toki nanpa wan li ken pana e pilin tawa ijo toki nanpa wan
+tok,e,definition,(nimi pali) [nimi ni li pana e sona ni: nimi kama li ken kama ante tan pali pi ijo toki nanpa wan li ken pana e pilin tawa ijo toki nanpa wan]
 tok,e,etymology,nimi ni li kama ala tan toki ante
 tok,eki,definition,"natu li nasin pilin pi jan tu, anu ni: palisa tu li lon la, ona li kama wan lon ma lili wan. ni li sama sitelen pi nimi ""ala."""
 tok,eki,etymology,"x (letter name): toki Inli, x (letter name)"
@@ -12240,7 +12240,7 @@ tok,eki,commentary,"o kepeken ala nimi ni. o kepeken nimi ""natu""."
 tok,eliki,definition,utala la sina kama sona e ken sina; ijo li utala e sina tan ijo sina; pilin sina li pona li nasa li ike lon tenpo sama
 tok,eliki,etymology,"ehisdi: toki Salaki, pain, distress"
 tok,eliki,commentary,tawa ijo pi nimi ni la sina pilin suli a taso: kin la sina pilin ike ala en pona ala anu pilin ike en pona
-tok,en,definition,(nimi pali) [kipisi e nimi ijo mute]
+tok,en,definition,(nimi pali) [nimi en li ken e toki ni: ijo mute li pali sama]
 tok,en,etymology,"en: toki Netelan, and"
 tok,enepi,etymology,"NFT: toki Inli, non-fungible token"
 tok,enko,definition,enko li ma anu tomo anu mute suli anu mute weka lon insa pi ijo tu.
@@ -12414,7 +12414,7 @@ tok,kute,etymology,"écouter: toki Kanse pi ma Akasi, listen"
 tok,kutopoma,definition,kulupu pi toki pona pi ma Anku lon ilo toki Kakoto
 tok,kutopoma,etymology,"kulupu pi toki pona pi ma Anku: toki pona, kulupu pi toki pona tan ma Anku"
 tok,kutopoma,commentary,jan li lon ala kulupu pi ma Anku la ona mute li sona ala e nimi ni.
-tok,la,definition,nimi la li tu e toki lon e toki sin
+tok,la,definition,(nimi pali) [sona poka li lon pini pi nimi la]
 tok,la,etymology,"la: toki Epelanto, (definite article); la: toki tan toki Lasina, (feminine singular definite article); -la: toki Kanse pi ma Akasi, (proximal & topical suffix)"
 tok,lajotu,definition,"kisa li soweli. ona li jo e noka tu tu e monsi linja. ona li soweli tomo. kalama la, ona li mu pi wawa lili."
 tok,lajotu,etymology,ᓚᘏᗢ (layotʼu): sitelen pi ma Kanata
@@ -12595,7 +12595,7 @@ tok,pali,definition,ijo li pali la ona li kepeken wawa ona li lon e ijo sin.
 tok,pali,etymology,"fari: toki Epelanto, do, make"
 tok,palisa,definition,palisa li suli lon poka wan taso li lili lon poka ante. palisa li kiwen li ken ala kama linja.
 tok,palisa,etymology,"палица (palica): toki Sopolowasi, bat, rod, cane"
-tok,pan,definition,moku tan kasi.
+tok,pan,definition,pan li kama tan kasi. ona li ken ko li ken kama tan ko. ko li kama seli li ken kama linja li ken kama telo.
 tok,pan,etymology,"pan: toki tan toki Lasina, pan; パン (pan): toki Nijon, pan; pão: toki Potuke, pan"
 tok,pana,definition,ijo li pana e ijo ante la ijo ante li tawa tan ijo ni; open la ijo li jo e ijo ante. pini la ijo ante li weka tan ijo ni
 tok,pana,etymology,"panna: toki Somi, put, set, place; pana: toki Sawili, give to each other"
@@ -12639,7 +12639,7 @@ tok,polinpin,definition,polinpin li palisa sike tawa musi Polin. jan li anpa e p
 tok,polinpin,etymology,"bowling pin: toki Inli, polinpin li palisa sike tawa musi Polin. jan li anpa e polinpin kepeken sike pimeja kiwen."
 tok,pomotolo,definition,"lipu li ilo tawa sina la, ona li pomotolo. ijo pomotolo li ijo pi ilo wawa."
 tok,pomotolo,etymology,"pomodoro: toki Italija, tomato"
-tok,pona,definition,ijo pona li ike ala. ijo pona li pana e pilin suwi e pilin olin tawa jan. ijo pona li wile ala e pali wawa.
+tok,pona,definition,ijo pona li ike ala. ijo pona li pana e pilin suwi e pilin olin.
 tok,pona,etymology,"bona: toki Epelanto, good"
 tok,poni,definition,ona li soweli. jan li tawa kepeken ona. musi la ona li lili. lon la ona li suli. sitelen musi la selo ona li kule.
 tok,poni,etymology,"pony: toki Inli, ona li soweli. jan li tawa kepeken ona. musi la ona li lili. lon la ona li suli. sitelen musi la selo ona li kule."
@@ -12648,7 +12648,7 @@ tok,positu,etymology,forty two: toki Inli
 tok,potesu,etymology,bodacious: toki Inli
 tok,powe,definition,"ijo li lon ala la, ijo li powe."
 tok,powe,etymology,"pas vrai: toki Kanse pi ma Akasi, not true"
-tok,pu,definition,lipu li lon li tan jan Sonja. ni li lipu nanpa wan tan jan Sonja. sina luka anu lukin anu kepeken lipu ni la sina pu.
+tok,pu,definition,lipu li lon li tan jan Sonja. ni li lipu nanpa wan tan jan Sonja. jan li luka anu lukin anu kepeken lipu ni la ona li pu.
 tok,pu,etymology,"樸 (pǔ): toki Sonko, unworked wood, sincere, honest, inherent quality, simple; book: toki Inli, book"
 tok,pu,commentary,sina wile esun e lipu ni la o tawa lipu kon pi toki pona.
 tok,pulaso,definition,"kon pi nimi ni li sama ""laso"". taso ona li laso pi kule sewi taso. ona li laso pi kule kasi ala li laso telo ala."
@@ -12671,7 +12671,7 @@ tok,seli,definition,lete ala. ijo li seli la insa ona li kama tawa mute li kama 
 tok,seli,etymology,"ცხელი (cxeli): toki Katelo, hot"
 tok,selo,definition,selo li sama len li awen e ijo insa.
 tok,selo,etymology,"ŝelo: toki Epelanto, skin, peel; schale: toki Tosi, peel, husk, shell"
-tok,seme,definition,nimi pi wile sona
+tok,seme,definition,(nimi pali) [nimi ni li lon toki la jan toki li wile sona e ijo ni]
 tok,seme,etymology,"什麼 (shénme): toki Sonko, what, something"
 tok,sewi,definition,ijo li lon ala anpa la ona li lon sewi. sewi li nasin e ale. jan li ken ala sona e nasin ona.
 tok,sewi,etymology,"ზევით (zevit): toki Katelo, upwards"
