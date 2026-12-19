@@ -1,0 +1,26 @@
+id = "test"
+author_verbatim = ""
+author_source = ""
+book = "none"
+coined_era = "post-ku"
+creation_date = "2026-12-19"
+author = ["ilo Tani"]
+see_also = ["alasa", "lukin", "ken"]
+source_language = "Test Language"
+usage_category = "sandbox"
+word = "test"
+deprecated = false
+audio = []
+glyph_ids = []
+
+[representations]
+ligatures = []
+
+[usage]
+
+[resources]
+
+[translations]
+commentary = "This is a test word for pana Linku."
+definition = "test word"
+etymology = "test: English, test"
