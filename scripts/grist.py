@@ -1,0 +1,403 @@
+"""Like NocoDB.
+
+- the Translators table says who can edit which languages
+"""
+
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.request
+from collections.abc import Iterable, Iterator
+from itertools import groupby
+from typing import Any
+
+from nocodb import APPROVED, STALE, TRANSLATED, UNTRANSLATED, RepoCollection
+from utils import load_languages
+
+# Grist rejects request bodies over 1 MB
+MAX_BODY = 900_000
+MAX_ROWS = 1000
+
+LANGUAGES = "Languages"
+TRANSLATORS = "Translators"
+
+NO_ACCESS = "Ask a maintainer on Discord for access to this language"
+
+STATUS_COLORS = {
+    UNTRANSLATED: {"fillColor": "#E8E8E8", "textColor": "#494949"},
+    TRANSLATED: {"fillColor": "#D0E4FF", "textColor": "#0B3D78"},
+    STALE: {"fillColor": "#FFE1B3", "textColor": "#7A4100"},
+    APPROVED: {"fillColor": "#CDEFD3", "textColor": "#14532D"},
+}
+
+
+class Grist:
+    def __init__(self, url: str, key: str, doc_id: str):
+        self.url = url.rstrip("/")
+        self.key = key
+        self.doc_id = doc_id
+        self._languages: dict[str, int] | None = None
+
+    @classmethod
+    def from_env(cls) -> "Grist":
+        names = ("GRIST_URL", "GRIST_API_KEY", "GRIST_DOC_ID")
+        missing = [name for name in names if not os.environ.get(name)]
+        if missing:
+            sys.exit(f"missing environment variables: {', '.join(missing)}")
+        return cls(*(os.environ[name] for name in names))
+
+    def request(self, method: str, path: str, body=None) -> Any:
+        url = f"{self.url}/api/docs/{self.doc_id}/{path}"
+        data = encode(body) if body is not None else None
+        for attempt in range(6):
+            req = urllib.request.Request(url, data=data, method=method)
+            req.add_header("Authorization", f"Bearer {self.key}")
+            req.add_header("Content-Type", "application/json")
+            req.add_header("User-Agent", "sona-grist-sync")
+            try:
+                with urllib.request.urlopen(req) as resp:
+                    return json.loads(resp.read())
+            except urllib.error.HTTPError as e:
+                if e.code in (429, 502, 503, 504) and attempt < 5:
+                    time.sleep(2**attempt)
+                    continue
+                detail = e.read().decode(errors="replace")
+                raise RuntimeError(f"{method} {url} failed: {e.code} {detail}") from e
+
+    def apply(self, actions: list[list]) -> list:
+        return self.request("POST", "apply", actions)["retValues"]
+
+    def rows(self, table_id: str) -> list[dict]:
+        return self.request("GET", f"tables/{table_id}/records")["records"]
+
+    # schema
+
+    def tables(self) -> dict[str, str]:
+        """title -> id"""
+        res = self.request("GET", "tables")
+        return {t["id"].lower(): t["id"] for t in res["tables"]}
+
+    def create_table(self, title: str, fields: list[dict]) -> str:
+        columns = [to_column(f) for f in fields]
+        res = self.request(
+            "POST", "tables", {"tables": [{"id": title, "columns": columns}]}
+        )
+        table_id = res["tables"][0]["id"]
+        self.show_language_codes(table_id)
+        return table_id
+
+    def show_language_codes(self, table_id: str, field: str = "language"):
+        name = self.columns(LANGUAGES)["name"]
+        column = self.columns(table_id)[field]
+        self.apply(
+            [
+                ["UpdateRecord", "_grist_Tables_column", column, {"visibleCol": name}],
+                ["SetDisplayFormula", table_id, None, column, f"${field}.name"],
+            ]
+        )
+
+    def columns(self, table_id: str) -> dict[str, int]:
+        """column id -> metadata row"""
+        res = self.request("GET", f"tables/{table_id}/columns")
+        return {c["id"]: c["fields"]["colRef"] for c in res["columns"]}
+
+    def fields(self, table_id: str) -> dict[str, str]:
+        return {id: id for id in self.columns(table_id)}
+
+    def create_field(self, table_id: str, field: dict):
+        self.request(
+            "POST", f"tables/{table_id}/columns", {"columns": [to_column(field)]}
+        )
+
+    # records, with language as its code like in NocoDB
+
+    def languages(self) -> dict[str, int]:
+        """language code -> row id"""
+        if self._languages is None:
+            self._languages = {
+                r["fields"]["code"]: r["id"] for r in self.rows(LANGUAGES)
+            }
+        return self._languages
+
+    def records(self, table_id: str) -> list[dict]:
+        codes = {row_id: code for code, row_id in self.languages().items()}
+        out = self.rows(table_id)
+        for record in out:
+            fields = record["fields"]
+            fields["language"] = codes.get(fields["language"])
+            for column, value in fields.items():
+                if value == "":  # NocoDB gives null for empty cells
+                    fields[column] = None
+        return out
+
+    def insert(self, table_id: str, rows: list[dict]):
+        languages = self.languages()
+        records = (
+            {"fields": {**row, "language": languages[row["language"]]}} for row in rows
+        )
+        for batch in batches(records):
+            self.request("POST", f"tables/{table_id}/records", {"records": batch})
+
+    def update(self, table_id: str, rows: dict[int, dict]):
+        def columns(record):
+            return sorted(record["fields"])
+
+        records = [{"id": row_id, "fields": fields} for row_id, fields in rows.items()]
+        records.sort(key=columns)
+        for _, group in groupby(records, key=columns):
+            for batch in batches(group):
+                self.request("PATCH", f"tables/{table_id}/records", {"records": batch})
+
+    def delete(self, table_id: str, ids: list[int]):
+        if ids:
+            self.request("POST", f"tables/{table_id}/data/delete", ids)
+
+
+def encode(body) -> bytes:
+    return json.dumps(body, ensure_ascii=False).encode()
+
+
+def batches(records: Iterable[dict]) -> Iterator[list[dict]]:
+    batch, size = [], 0
+    for record in records:
+        length = len(encode(record)) + 2
+        if batch and (size + length > MAX_BODY or len(batch) >= MAX_ROWS):
+            yield batch
+            batch, size = [], 0
+        batch.append(record)
+        size += length
+    if batch:
+        yield batch
+
+
+def to_column(field: dict) -> dict:
+    title = field["title"]
+    column: dict[str, Any] = {"label": title, "type": "Text"}
+    if title == "language":
+        column["type"] = f"Ref:{LANGUAGES}"
+    elif field["type"] == "SingleSelect":
+        choices = [c["title"] for c in field["options"]["choices"]]
+        column["type"] = "Choice"
+        column["widgetOptions"] = json.dumps(
+            {
+                "choices": choices,
+                "choiceOptions": {
+                    c: STATUS_COLORS[c] for c in choices if c in STATUS_COLORS
+                },
+            }
+        )
+    elif field["type"] == "LongText":
+        column["widgetOptions"] = json.dumps({"wrap": True})
+    return {"id": title, "fields": column}
+
+
+# languages and translators
+
+
+def ensure_people_tables(db: Grist):
+    tables = db.tables()
+    if LANGUAGES.lower() not in tables:
+        text = {"type": "Text"}
+        people = [
+            {"id": "email", "fields": text},
+            {"id": "languages", "fields": {"type": f"RefList:{LANGUAGES}"}},
+        ]
+        db.apply(
+            [
+                ["AddRawTable", LANGUAGES],
+                ["RenameColumn", LANGUAGES, "A", "code"],
+                ["RenameColumn", LANGUAGES, "B", "name"],
+                ["RemoveColumn", LANGUAGES, "C"],
+                [
+                    "ModifyColumn",
+                    LANGUAGES,
+                    "code",
+                    {**text, "label": "code", "isFormula": False},
+                ],
+                [
+                    "ModifyColumn",
+                    LANGUAGES,
+                    "name",
+                    {**text, "label": "name", "isFormula": False},
+                ],
+            ]
+        )
+        db.request(
+            "POST", "tables", {"tables": [{"id": TRANSLATORS, "columns": people}]}
+        )
+        db.show_language_codes(TRANSLATORS, "languages")
+
+    names = {id: data["name"]["en"] for id, data in load_languages().items()}
+    existing = {r["fields"]["code"]: r for r in db.rows(LANGUAGES)}
+    actions: list[list] = [
+        ["AddRecord", LANGUAGES, None, {"code": code, "name": name}]
+        for code, name in names.items()
+        if code not in existing
+    ]
+    actions += [
+        ["UpdateRecord", LANGUAGES, record["id"], {"name": names[code]}]
+        for code, record in existing.items()
+        if code in names and record["fields"]["name"] != names[code]
+    ]
+    if actions:
+        db.apply(actions)
+        db._languages = None
+
+
+# pages
+
+
+def ensure_pages(db: Grist, collections: list[RepoCollection], tables: dict[str, str]):
+    table_refs = {
+        r["fields"]["tableId"]: (r["id"], r["fields"]["primaryViewId"])
+        for r in db.rows("_grist_Tables")
+    }
+    sections = db.rows("_grist_Views_section")
+    pages = {r["fields"]["viewRef"]: r["id"] for r in db.rows("_grist_Pages")}
+    translators_page = pages.get(table_refs[TRANSLATORS][1])
+    languages_ref = table_refs[LANGUAGES][0]
+    name = db.columns(LANGUAGES)["name"]
+
+    for coll in collections:
+        table_id = tables[coll.table]
+        _, view = table_refs[table_id]
+        on_page = [s for s in sections if s["fields"]["parentId"] == view]
+        if len(on_page) != 1:  # already set up, or rearranged by hand
+            continue
+        grid = on_page[0]["id"]
+        columns = db.columns(table_id)
+        [created] = db.apply(
+            [["CreateViewSection", languages_ref, view, "record", None, None]]
+        )
+        picker = created["sectionRef"]
+        fields = db.rows("_grist_Views_section_field")
+
+        actions: list[list] = [
+            [
+                "UpdateRecord",
+                "_grist_Views_section",
+                picker,
+                {"title": "Language", "sortColRefs": json.dumps([name])},
+            ],
+            [
+                "UpdateRecord",
+                "_grist_Views_section",
+                grid,
+                {
+                    "title": coll.table,
+                    "linkSrcSectionRef": picker,
+                    "linkTargetColRef": columns["language"],
+                    "sortColRefs": json.dumps([columns["object_id"]]),
+                    "options": json.dumps({"numFrozen": 1}),
+                },
+            ],
+            [
+                "UpdateRecord",
+                "_grist_Views",
+                view,
+                {
+                    "layoutSpec": json.dumps(
+                        {
+                            "children": [
+                                {
+                                    "children": [
+                                        {"leaf": picker, "size": 16},
+                                        {"leaf": grid, "size": 84},
+                                    ]
+                                }
+                            ]
+                        }
+                    )
+                },
+            ],
+        ]
+        wide = {
+            columns[key]
+            for field in coll.columns().values()
+            for key in (field, f"source_{field}")
+        }
+        for field in fields:
+            section = field["fields"]["parentId"]
+            column = field["fields"]["colRef"]
+            if section == grid:
+                hidden = column == columns["language"]
+                width = 260 if column in wide else 120
+            elif section == picker:
+                hidden = column != name
+                width = 130
+            else:
+                continue
+
+            target = "_grist_Views_section_field"
+            if hidden:
+                actions.append(["RemoveRecord", target, field["id"]])
+            else:
+                actions.append(["UpdateRecord", target, field["id"], {"width": width}])
+        if coll.has_usage_category:
+            actions.append(
+                [
+                    "AddRecord",
+                    "_grist_Filters",
+                    None,
+                    {
+                        "viewSectionRef": grid,
+                        "colRef": columns["usage_category"],
+                        "filter": json.dumps({"excluded": ["sandbox"]}),
+                        "pinned": True,
+                    },
+                ]
+            )
+        if translators_page:  # keep it below the collections
+            actions.append(
+                ["UpdateRecord", "_grist_Pages", translators_page, {"pagePos": None}]
+            )
+        db.apply(actions)
+        print(f"Created page for {coll.table}")
+
+
+# access
+
+
+def ensure_access(db: Grist, collections: list[RepoCollection], tables: dict[str, str]):
+    """Owners can do anything. Everyone else can read, and people in Translators can edit
+    the text and status of their languages.
+    """
+    if any(r["fields"]["aclFormula"] for r in db.rows("_grist_ACLRules")):
+        return
+    actions: list[list] = []
+    position = 1
+
+    def resource(ref: int, table: str, columns: str = "*"):
+        fields = {"tableId": table, "colIds": columns}
+        actions.append(["AddRecord", "_grist_ACLResources", ref, fields])
+
+    def rule(ref: int, **fields):
+        nonlocal position
+        fields.update(resource=ref, rulePos=position)
+        actions.append(["AddRecord", "_grist_ACLRules", None, fields])
+        position += 1
+
+    attribute = {
+        "name": "Translator",
+        "tableId": TRANSLATORS,
+        "lookupColId": "email",
+        "charId": "Email",
+    }
+    not_owner = "user.Access != OWNER"
+    resource(-1, "*")
+    rule(-1, userAttributes=json.dumps(attribute))
+    rule(-1, aclFormula=not_owner, permissionsText="-CUDS", memo="")
+    resource(-2, TRANSLATORS)
+    rule(-2, aclFormula=not_owner, permissionsText="-CRUD", memo="")
+
+    can_edit = "user.Access == OWNER or rec.language in user.Translator.languages"
+    for i, coll in enumerate(collections, 3):
+        editable = [c for f in coll.columns().values() for c in (f, f"{f}_status")]
+        resource(-i, tables[coll.table], ",".join(editable))
+        rule(-i, aclFormula=can_edit, permissionsText="+U", memo="")
+        rule(-i, aclFormula="", permissionsText="-U", memo=NO_ACCESS)
+
+    db.apply(actions)
+    print("Created access rules")
