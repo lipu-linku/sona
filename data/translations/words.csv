@@ -5483,6 +5483,7 @@ id,jami,definition,lezat
 id,jan,definition,"manusia, orang"
 id,jasima,definition,"memantulkan, menggema, cermin, kebalikan"
 id,jelo,definition,"kuning, warna kekuningan"
+id,jelo,etymology,"yellow: Inggris, kuning"
 id,jo,definition,"memiliki, membawa, mengandung, memegang"
 id,kala,definition,"ikan, binatang laut"
 id,kalama,definition,"menghasilkan bunyi; mengucapkan, menyuarakan"
@@ -5507,6 +5508,7 @@ id,kiwen,definition,"benda keras, logam, batu"
 id,ko,definition,"liat, menggumpal, adonan, setengah padat, pasta, bubuk"
 id,kokosila,definition,berbicara bahasa selain Toki Pona di lingkungan yang lebih sesuai untuk Toki Pona
 id,kon,definition,"udara, uap, napas; esensi, roh; realitas tersembunyi, agen yang tak terlihat"
+id,konwe,definition,"animasi, kehidupan; makhluk hidup, organisme; hidup, teranimasi, dinamis; menganimasi, membuat hidup"
 id,ku,definition,berinteraksi dengan Kamus Toki Pona karya Sonja Lang
 id,kule,definition,"berwarna, berpigmen, dilukis | ALT dari atau berhubungan dengan komunitas LGBT+"
 id,kulijo,definition,boleh juga
@@ -5567,8 +5569,12 @@ id,neja,etymology,"neljä: Finnish, empat"
 id,nena,definition,"gundukan, tombol, bukit, gunung, hidung, tonjolan"
 id,ni,definition,"ini, itu"
 id,nimi,definition,"nama, kata"
+id,nimisin,definition,kata non-pu apa saja; kata baru apa saja; kata joke apa saja
+id,nimisin,etymology,"nimi sin: toki pona, kata baru"
+id,nja,definition,"meong, suara kucing"
 id,noka,definition,"kaki, tungkai, organ pergerakan; bagian bawah"
 id,o,definition,"hei! wahai! (vokatif, imperatif, atau optatif)"
+id,ojuta,definition,"adaptasi dari meme Inggris ""ligma"", (secara harfiah) ""o uta"" (menjilat)"
 id,oke,definition,(pengakuan atau penerimaan)
 id,okepuma,definition,"Baby Boomer, orang yang lahir pada masa ledakan kelahiran setelah Perang Dunia II, tetua yang tidak peduli orang lain"
 id,oki,definition,(pengakuan atau penerimaan)
@@ -5587,6 +5593,7 @@ id,pan,definition,"biji-bijian yang digunakan sebagai makanan; barli, jagung, ha
 id,pana,definition,"memberikan, mengirimkan, memancarkan, menyediakan, meletakkan, mengeluarkan"
 id,pasila,definition,"baik, mudah; sederhana, santai, damai, tidak rumit"
 id,pata,definition,"adik, kakak, saudara, saudari"
+id,penpo,definition,"(sama dengan ""(pi) toki pona taso"")"
 id,peta,definition,"hijau, kehijauan; segar, hidup; ramah lingkungan"
 id,peto,definition,"menangis, air mata; sedih"
 id,pi,definition,dari (digunakan untuk memisahkan kelompok nomina kedua yang menguraikan kelompok nomina pertama) | ALT (memasukkan nomina genitif)
@@ -5597,6 +5604,7 @@ id,pipi,definition,"serangga, semut, laba-laba"
 id,pipo,definition,"mengganggu, menjahili, membosankan"
 id,po,definition,empat
 id,po,etymology,"four: English, empat"
+id,poka,definition,"pinggul, sebelah; area sekitar, sekitar"
 id,poki,definition,"wadah, tas, mangkuk, kotak, gelas, lemari, laci, bejana, bak"
 id,polinpin,definition,pin boling
 id,polinpin,etymology,"bowling pin: English, pin boling"
@@ -5634,6 +5642,7 @@ id,suwi,definition,"manis, wangi; imut, polos, menggemaskan"
 id,taki,definition,lengket; magnetik
 id,tan,definition,"oleh, dari, karena; asal, sebab"
 id,taso,definition,"tetapi, namun; hanya, saja"
+id,tawa,definition,"gerakan, seperti: berjalan, bergetar, penerbangan; (preposisi) untuk, berjalan ke, dalam perspektif"
 id,te,definition,(partikel untuk mengawali kutipan)
 id,teje,definition,kanan
 id,telo,definition,"air, cairan, fluida, zat basah; minuman"
@@ -5657,7 +5666,9 @@ id,wa,definition,(mengungkapkan rasa takjub)
 id,waleja,definition,"konteks, topik, penting, tentang, relevan"
 id,walo,definition,"putih, keputihan; berwarna muda, pucat"
 id,wan,definition,"unik, bersatu; satu"
+id,wan,etymology,"one: Inggris, satu"
 id,waso,definition,"burung, makhluk terbang, binatang bersayap"
+id,wasoweli,definition,hewan yang mempunyai kualitas untuk soweli dan waso
 id,wawa,definition,"kuat, berkuasa; percaya diri, yakin; penuh energi, intens, bersemangat"
 id,wawajete,definition,"sesuatu yang hampir melanggar aturan, tapi tidak jadi; keberanian palsu, provokasi"
 id,we1,definition,(berfungsi sebagai penghubung antara satu kalimat dengan kalimat lain)
