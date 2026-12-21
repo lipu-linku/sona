@@ -13,6 +13,7 @@ from collections.abc import Iterable, Iterator
 from itertools import groupby
 from typing import Any
 
+from constants import SOURCE_LANG
 from nocodb import APPROVED, STALE, TRANSLATED, UNTRANSLATED, RepoCollection
 from utils import load_languages
 
@@ -25,11 +26,16 @@ TRANSLATORS = "Translators"
 
 NO_ACCESS = "Ask a maintainer on Discord for access to this language"
 
-STATUS_COLORS = {
-    UNTRANSLATED: {"fillColor": "#E8E8E8", "textColor": "#494949"},
-    TRANSLATED: {"fillColor": "#D0E4FF", "textColor": "#0B3D78"},
-    STALE: {"fillColor": "#FFE1B3", "textColor": "#7A4100"},
-    APPROVED: {"fillColor": "#CDEFD3", "textColor": "#14532D"},
+CHOICE_COLORS = {
+    "core": {"fillColor": "#078360", "textColor": "#FFFFFF"},
+    "common": {"fillColor": "#0679AC", "textColor": "#FFFFFF"},
+    "uncommon": {"fillColor": "#A56808", "textColor": "#FFFFFF"},
+    "obscure": {"fillColor": "#AE39BB", "textColor": "#FFFFFF"},
+    "sandbox": {"fillColor": "#677388", "textColor": "#FFFFFF"},
+    UNTRANSLATED: {"fillColor": "#68717D", "textColor": "#FFFFFF"},
+    TRANSLATED: {"fillColor": "#336CC0", "textColor": "#FFFFFF"},
+    STALE: {"fillColor": "#A35E14", "textColor": "#FFFFFF"},
+    APPROVED: {"fillColor": "#318149", "textColor": "#FFFFFF"},
 }
 
 
@@ -184,7 +190,7 @@ def to_column(field: dict) -> dict:
             {
                 "choices": choices,
                 "choiceOptions": {
-                    c: STATUS_COLORS[c] for c in choices if c in STATUS_COLORS
+                    c: CHOICE_COLORS[c] for c in choices if c in CHOICE_COLORS
                 },
             }
         )
@@ -222,6 +228,16 @@ def ensure_people_tables(db: Grist):
                     "name",
                     {**text, "label": "name", "isFormula": False},
                 ],
+                [
+                    "AddColumn",
+                    LANGUAGES,
+                    "is_source",
+                    {
+                        "type": "Bool",
+                        "isFormula": True,
+                        "formula": f'$code == "{SOURCE_LANG}"',
+                    },
+                ],
             ]
         )
         db.request(
@@ -230,6 +246,7 @@ def ensure_people_tables(db: Grist):
         db.show_language_codes(TRANSLATORS, "languages")
 
     names = {id: data["name"]["en"] for id, data in load_languages().items()}
+    names[SOURCE_LANG] += " (source)"
     existing = {r["fields"]["code"]: r for r in db.rows(LANGUAGES)}
     actions: list[list] = [
         ["AddRecord", LANGUAGES, None, {"code": code, "name": name}]
@@ -258,7 +275,9 @@ def ensure_pages(db: Grist, collections: list[RepoCollection], tables: dict[str,
     pages = {r["fields"]["viewRef"]: r["id"] for r in db.rows("_grist_Pages")}
     translators_page = pages.get(table_refs[TRANSLATORS][1])
     languages_ref = table_refs[LANGUAGES][0]
-    name = db.columns(LANGUAGES)["name"]
+    language_columns = db.columns(LANGUAGES)
+    name = language_columns["name"]
+    picker_sort = json.dumps([-language_columns["is_source"], name])
 
     for coll in collections:
         table_id = tables[coll.table]
@@ -279,7 +298,7 @@ def ensure_pages(db: Grist, collections: list[RepoCollection], tables: dict[str,
                 "UpdateRecord",
                 "_grist_Views_section",
                 picker,
-                {"title": "Language", "sortColRefs": json.dumps([name])},
+                {"title": "Language", "sortColRefs": picker_sort},
             ],
             [
                 "UpdateRecord",
