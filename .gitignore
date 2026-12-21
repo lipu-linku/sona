@@ -1,6 +1,7 @@
 .env
 node_modules
 .idea
+.vscode
 
 **/__pycache__/
 

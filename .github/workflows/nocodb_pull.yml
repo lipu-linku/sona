@@ -40,7 +40,7 @@ jobs:
 
       # workflows on pull requests opened with GITHUB_TOKEN wait for approval, so validate here
       - name: Validate toml data against their json schemas (typing)
-        run: npx --yes @taplo/cli check
+        run: npx --yes @taplo/cli check --config data/taplo.toml
 
       - name: Validate toml data relationships to other toml data (refs)
         run: python scripts/validate_refs.py

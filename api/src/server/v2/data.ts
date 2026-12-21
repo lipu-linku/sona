@@ -3,7 +3,7 @@ import { Fingerspellings, Fonts, Glyphs, Languages, Signs, Words } from "../../l
 
 type Json = Record<string, any>;
 
-/** collections.toml */
+/** data/collections.toml */
 export type Packaged = Record<
   string,
   {

@@ -84,7 +84,7 @@ jobs:
 
       - name: Validate toml data against their json schemas (typing)
         if: contains(steps.changes.outputs.changes, 'data')
-        run: pnpm dlx @taplo/cli check
+        run: pnpm dlx @taplo/cli check --config data/taplo.toml
 
       - name: Setup Python
         if: contains(steps.changes.outputs.changes, 'data')
