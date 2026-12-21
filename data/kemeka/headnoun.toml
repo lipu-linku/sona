@@ -1,10 +1,11 @@
 keyword = "headnoun"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "nimi open, nimi lawa"
 eng = "(in toki pona) the word used before a proper name, usually indicating the type or nature of the named object"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**nimi open** pi nimi jan li suli tan seme?"

@@ -1,10 +1,11 @@
 keyword = "plain"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "musi ala, nasa ala"
 eng = "default, the unaltered preset or version"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ko walo mi li **nasa ala.** mi wile ala e ijo lon ona. ko taso."

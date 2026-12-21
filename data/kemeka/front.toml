@@ -1,10 +1,11 @@
 keyword = "front"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "sinpin"
 eng = "the part of an object facing you, the part that usually faces forward"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**sinpin** pi ilo tawa li jaki tan pipi moli."

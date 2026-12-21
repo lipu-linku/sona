@@ -1,10 +1,11 @@
 keyword = "between"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "prep"
 tok = "lon insa"
 eng = "in the middle of"
-pos = "prep"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **lon insa** pi kasi walo pi kasi loje."

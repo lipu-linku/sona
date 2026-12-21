@@ -1,10 +1,11 @@
 keyword = "consume"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "moku"
 eng = "to ingest, take in (food or something food-like)"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina **moku** e telo walo pi poki suli tu wan lon tenpo poka. sijelo sina li ike ala ike tan ni?"

@@ -1,10 +1,11 @@
 keyword = "out"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "weka"
 eng = "not inside of"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi tawa **weka**."

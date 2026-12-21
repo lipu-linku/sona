@@ -1,10 +1,11 @@
 keyword = "any"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "ale"
 eng = "of a set, all possibilities are acceptable"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan **ale** li ken ni."
@@ -15,10 +16,10 @@ tok = "nasin **ale** li ken."
 eng = "**Any** approach will do."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "∅"
 eng = "(determiner used in questions or negative statements)"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sina wile ala wile e sona namako?"

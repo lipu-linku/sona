@@ -1,10 +1,11 @@
 keyword = "omit"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "v"
 tok = "weka e, pana ala e, toki ala e"
 eng = "to not include something"
-pos = "v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "taso ona li **weka** e sona ni: jan ni li lape lon tenpo moli!"

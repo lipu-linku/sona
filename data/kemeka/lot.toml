@@ -1,10 +1,11 @@
 keyword = "lot"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "mute"
 eng = "a large amount of"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan Umeko li ike tan ijo **mute**."
@@ -15,10 +16,10 @@ tok = "ona li moku e pan **mute**."
 eng = "She ate a **lot** of pancakes."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "ma (supa)"
 eng = "a large, open [field]"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi awen e ilo mi lon **ma** ilo."

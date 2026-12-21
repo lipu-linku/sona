@@ -1,10 +1,11 @@
 keyword = "defenestrate"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "pana (lupa) e, pana tan lupa"
 eng = "to throw (something or someone) out of a window"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **pana lupa** e sina."

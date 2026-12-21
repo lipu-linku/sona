@@ -1,10 +1,11 @@
 keyword = "remain"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "awen [lon]"
 eng = "to stay"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi pini e pali tu wan. pali tu li **awen lon**."

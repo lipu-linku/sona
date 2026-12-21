@@ -2,10 +2,10 @@ keyword = "now"
 notes = "\"tenpo ni\" and \"tenpo lon\" both usually describe \"now\", and the former is more frequent overall. However, \"tenpo ni\" more generally means \"at this/that time\", or where \"this/that\" could refer either to the present (especially in isolation) or to something previously mentioned, where \"tenpo lon\" may help disambiguate."
 
 [[definitions]]
+enumeration = ""
+pos = "adv"
 tok = "tenpo ni, tenpo lon"
 eng = "the current time, the present time"
-pos = "adv"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi ken ala toki tawa sina lon **tenpo ni**."

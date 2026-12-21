@@ -1,10 +1,11 @@
 keyword = "accept"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "ken (e)"
 eng = "to [approve]"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "wawa, ona li **ken** e pana mi lon utala!"
@@ -15,20 +16,20 @@ tok = "mi **ken** e sina lon kulupu mi."
 eng = "We shall **accept** you into our group."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "kama jo"
 eng = "to [recieve] willingly and by choice"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **kama jo** e pan sina, lon supa pan mi."
 eng = "I will **accept** your cake onto my table of cakes."
 
 [[definitions]]
+enumeration = "3"
+pos = "v"
 tok = "kute, sona, pona; ike ala, utala ala"
 eng = "to take something as true without rejecting it"
-pos = "v"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "wile mi la ona li kama kin. taso ona li wile ala la mi **kute e wile** ona li tawa lon taso."

@@ -1,20 +1,21 @@
 keyword = "pink"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "loje, loje walo"
 eng = "a pale shade of red"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "pini pi kasi ni li **loje walo**."
 eng = "These flowers are **pink**."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "walo, walo loje"
 eng = "a red-tinted white"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sinpin tomo li **walo loje**."

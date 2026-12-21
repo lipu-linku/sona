@@ -1,10 +1,11 @@
 keyword = "dream"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "lape la ..."
 eng = "to experience imaginary events in the mind while sleeping"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**lape** la mi ken tawa lon kon sama waso."
@@ -15,20 +16,20 @@ tok = "**lape la** mi **lukin** e tomo nasa pi suli mute. lipu ale pi jan ale pi
 eng = "I **dreamt** of a huge building that contained every book anyone had ever written."
 
 [[definitions]]
+enumeration = "1a"
+pos = "n"
 tok = "sitelen lape, musi lape"
 eng = "the events experienced"
-pos = "n"
-enumeration = "1a"
 
 [[definitions.examples]]
 tok = "sijelo li utala e jaki insa la **sitelen lape** sina li ken nasa tan ni."
 eng = "You may experience strange **dreams** while under a fever."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "wile"
 eng = "a goal, wish"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**wile** mi la ala la jan li pakala e jan ante."

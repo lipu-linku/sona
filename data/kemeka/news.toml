@@ -1,10 +1,11 @@
 keyword = "news"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "sona sin"
 eng = "a piece of information about recent events or knowledge (at the time of creation)"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi sona e ni tan pana pi **sona sin**."

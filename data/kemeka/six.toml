@@ -1,10 +1,11 @@
 keyword = "six"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "luka wan"
 eng = "exactly six"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "poki la, pan suwi **luka wan** li lon."

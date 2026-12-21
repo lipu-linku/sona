@@ -1,10 +1,11 @@
 keyword = "barely"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "poka tawa … ala"
 eng = "[almost] not"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mani mi li lili ike li **poka tawa** ni: mi ken **ala** pana e mani wile tawa tomo mi."

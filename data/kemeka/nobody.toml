@@ -1,10 +1,11 @@
 keyword = "nobody"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(jan) ala"
 eng = "no person"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**jan ala** li sona. a, ni li wile sina."

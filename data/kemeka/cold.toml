@@ -1,10 +1,11 @@
 keyword = "cold"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "lete"
 eng = "with little thermal energy"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "kon li **lete** a lon weka tomo! o len seli e sina."

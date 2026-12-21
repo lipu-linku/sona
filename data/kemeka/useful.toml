@@ -1,10 +1,11 @@
 keyword = "useful"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "pona"
 eng = "beneficial, fit for a certain task"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "poki li ken supa kin. ona li **pona** mute a!"

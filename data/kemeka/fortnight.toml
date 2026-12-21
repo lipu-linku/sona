@@ -1,10 +1,11 @@
 keyword = "fortnight"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "suno luka luka tu tu"
 eng = "a period of 14 days and nights"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi awen lon **suno luka luka tu tu,** taso akesi wawa li kama sin ala."

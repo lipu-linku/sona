@@ -1,20 +1,21 @@
 keyword = "first"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "nanpa wan"
 eng = "coming before all others in a list"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "kulupu lipu Tanaka la lipu **nanpa wan** li toki e open ale."
 eng = "The **first** book of the Tanakh talks about the genesis of the world."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "open"
 eng = "to begin with"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "taso **open** la kulupu li pana e mani tawa mi. mi o toki e ona."

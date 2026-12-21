@@ -1,10 +1,11 @@
 keyword = "local"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ma ni, ma {mi}, poka"
 eng = "[nearby]"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi esun e sitelen sin. jan **pi ma ni** li sitelen e ona."

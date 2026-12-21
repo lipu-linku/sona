@@ -1,10 +1,11 @@
 keyword = "physical"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "poka, sijelo, pi ilo ala, lon ala ilo"
 eng = "not on a computer or the internet"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "kalama ona li lon sike a lon tomo mi li **lon ala insa ilo taso**."
@@ -15,10 +16,10 @@ tok = "tenpo pi jaki suli la jan li ken ala **poka** kepeken **sijelo** li kulup
 eng = "During COVID, people couldn't meet up **physically**, so they met up online instead."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "sijelo"
 eng = "relating to the body"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "toki utala li ken ike wawa e jan sama ala pakala **sijelo**."

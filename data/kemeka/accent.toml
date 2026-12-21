@@ -1,10 +1,11 @@
 keyword = "accent"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "(toki la) nasin kalama"
 eng = "features of oral speech that indicate social status"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**nasin kalama** ona la mi sona e ni: ona li awen lon ma Italija lon tenpo suli."

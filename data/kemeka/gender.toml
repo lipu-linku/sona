@@ -1,10 +1,11 @@
 keyword = "gender"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(mije en meli la) poki, kule"
 eng = "social category of man, woman, nonbinary, etc."
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**mije en meli la** mi **poki** ala."

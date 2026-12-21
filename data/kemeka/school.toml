@@ -1,10 +1,11 @@
 keyword = "school"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "kulupu sona"
 eng = "knowledge community"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ni li jan pi **kulupu sona** mi."
@@ -15,10 +16,10 @@ tok = "tan jaki Kowi la **kulupu sona** ale li lon ilo li lon tomo ala."
 eng = "Due to Covid, all **schools** are virtual and not in physical buildings."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "tomo (pi kama) sona"
 eng = "institution of knowledge or learning"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan lili mi li tawa **tomo sona** kepeken ilo pi sike tu."
@@ -29,10 +30,10 @@ tok = "tenpo pini la mi **kama sona lon tomo** lon poka pi jan lili ante."
 eng = "In the past, I learned at **school** with other children."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "tenpo (pi tomo) sona"
 eng = "(metonymically) time spent at school, class"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "**tenpo sona** li pini la mi tu o musi lon tomo mi."

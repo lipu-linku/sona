@@ -1,10 +1,11 @@
 keyword = "data"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "sona, nanpa"
 eng = "statistical information"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**nanpa** la jan li kama ken moku e kon pi kasi nasa la jan sin mute ala li kama ni."

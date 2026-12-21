@@ -2,20 +2,20 @@ keyword = "store"
 notes = "Translations with *jo* and *lon* focus on the object simply *being* in a container, as opposed to someone *storing* it there."
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "esun"
 eng = "building that sells things"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "tan seme la sina esun e len lon **esun** moku a!?"
 eng = "Why are you buying clothes at the soup **store**!?"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "(pana tawa) poki, poki e; jo, lon"
 eng = "to place in a container"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi o **pana** e kili ni tawa **poki** o moku lon tenpo kama."

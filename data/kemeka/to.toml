@@ -1,40 +1,41 @@
 keyword = "to"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "tawa"
 eng = "towards, in the direction of"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ona li lukin **tawa** tomo la ona li kama lukin e kasi suli."
 eng = "When he looked **towards** the house, he saw a huge tree."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "tawa"
 eng = "with the destination of, to arrive at"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi wile ala **tawa** esun a!"
 eng = "I don't want to go **to** the store!"
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "la ... (ken)"
 eng = "in order to, for the purpose of"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "mi pana e mani mute **la** mi **ken** tawa insa."
 eng = "I paid a lot of money **to** go inside."
 
 [[definitions]]
+enumeration = "4"
+pos = ""
 tok = "tawa"
 eng = "in the opinion of"
-pos = ""
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "lukin la, pona **tawa** mi."

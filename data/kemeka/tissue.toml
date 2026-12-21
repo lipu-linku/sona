@@ -2,20 +2,20 @@ keyword = "tissue"
 notes = "Like with other parts-of-objects words, one strategy is to simply name the organ whose tissue is being discussed, e.g. *selo* to refer to skin tissue. See also the note at [part]."
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "len (lili), len pi weka telo, len pi weka jaki"
 eng = "small cloth used to wipe away bodily fluids"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi **weka** e **telo** tan lukin mi kepeken **len**."
 eng = "I wiped the tears from my face with a **tissue**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "ko sijelo; sijelo; (name of the relevant body part)"
 eng = "[material] the body is made of"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan pi pali sijelo li wile pali e linja jaki unpa sin la nasin wan li ken ni: ona li weka e **ko sijelo** tan poka noka li pali e linja kepeken ona."

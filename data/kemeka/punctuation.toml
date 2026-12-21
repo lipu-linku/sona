@@ -1,10 +1,11 @@
 keyword = "punctuation"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "sitelen"
 eng = "symbols that separate sentences and give cues how to read a text aloud"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina kalama li toki sitelen la **sitelen lili li tu e toki** la o lape lili."

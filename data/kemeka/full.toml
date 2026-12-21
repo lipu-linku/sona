@@ -1,10 +1,11 @@
 keyword = "full"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "ale ken li lon, ijo (sin) ala li ken"
 eng = "having little to no empty space"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "poki pan la **pan ale ken li lon**."
@@ -15,10 +16,10 @@ tok = "jan mute la tomo li poka tawa ni: **jan sin ala li ken kama**."
 eng = "The stadium was **almost** full."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "wile ala moku (sin), ken ala moku"
 eng = "no longer needing to eat"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "\"sina wile ala wile moku e suwi?\" ni ala; mi **ken ala moku**."

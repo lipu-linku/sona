@@ -1,20 +1,21 @@
 keyword = "land"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "ma"
 eng = "the part of Earth's surface not covered by sea"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "kala ni majuna li kama awen lon **ma**."
 eng = "These ancient fish began to stay on **land**."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "kama (lon) ma"
 eng = "arriving onto land (usually from the air or sea)"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **kama lon ma** Apika la seli wawa li selo e mi."

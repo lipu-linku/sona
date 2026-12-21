@@ -1,10 +1,11 @@
 keyword = "sure"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "∅"
 eng = "[certain], absolutely confident"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ni li **pona ala pona** tawa sina?"

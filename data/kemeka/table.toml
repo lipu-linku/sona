@@ -1,10 +1,11 @@
 keyword = "table"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "supa (moku)"
 eng = "furniture with a top side for various uses, especially food"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "o pana e **moku** tawa **supa**."

@@ -1,10 +1,11 @@
 keyword = "except"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "taso... ala"
 eng = "excluding"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "tomo ni li open lon tenpo mute. taso, tenpo musi la, ona li open ala."

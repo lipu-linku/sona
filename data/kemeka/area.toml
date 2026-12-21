@@ -1,30 +1,31 @@
 keyword = "area"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "ma"
 eng = "place"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi kama lon **ma** pi kasi nasa mute."
 eng = "We found ourselves in an **area** where strange vegetation was abound."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "poka, ∅"
 eng = "part of surface"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sitelen li pimeja ike lon ni."
 eng = "The picture is too dark in that **area**."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "suli"
 eng = "size, footprint of an object"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "supa lape sina li **suli** seme? o nanpa e ona."

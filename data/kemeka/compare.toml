@@ -1,20 +1,21 @@
 keyword = "compare"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "alasa e ante"
 eng = "to search for differences"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi **alasa e ante** lon lipu jan lon lipu Wikipesija. ken la pali jan li tan lipu ni."
 eng = "I'm **comparing** their essay to a Wikipedia article. Maybe their work is based off it."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "alasa e pona, e ijo pi pona nanpa wan"
 eng = "to [choose] the best option"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi tawa esun tu wan li **alasa** e sona ni: moku pi wile mi la ona seme li wile e mani pi **lili nanpa wan**?"

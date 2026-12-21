@@ -1,10 +1,11 @@
 keyword = "maybe"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ken"
 eng = "possibly, perhaps"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**ken** la mi sitelen nasa e ni."

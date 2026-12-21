@@ -1,10 +1,11 @@
 keyword = "we"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "pn"
 tok = "mi (ale, mute)"
 eng = "multiple people, including the speaker(s)"
-pos = "pn"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**mi ale** li wile ala utala!"
@@ -15,20 +16,20 @@ tok = "ale o kute! **mi** tawa ma weka lon tenpo poka. sina wile poki e ijo sina
 eng = "Everybody please listen! **We**'re getting going in a few moments. If you want to pack your stuff, do it now!"
 
 [[definitions]]
+enumeration = "2"
+pos = "pn"
 tok = "jan"
 eng = "people in general"
-pos = "pn"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**jan** li ni ala lon ma ni."
 eng = "**We** don't do that here."
 
 [[definitions]]
+enumeration = "3"
+pos = "pn"
 tok = "(kulupu) mi"
 eng = "the speaker, on behalf of an organization"
-pos = "pn"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "**kulupu mi** la, nasin ona li pona ala."

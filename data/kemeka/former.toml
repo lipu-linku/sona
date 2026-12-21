@@ -1,10 +1,11 @@
 keyword = "former"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "tenpo weka, tenpo pini"
 eng = "of the past"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**tenpo weka la** mi lawa e kulupu ni: ona li pilin pona tan jan!"

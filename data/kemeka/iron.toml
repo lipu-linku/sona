@@ -1,10 +1,11 @@
 keyword = "iron"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n, v"
 tok = "(supa e ... kepeken) kiwen (len) seli"
 eng = "a device used to flatten clothes with heat; to use that device"
-pos = "n, v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi esun e **kiwen len seli**."

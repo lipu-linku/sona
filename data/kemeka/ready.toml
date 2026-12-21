@@ -1,10 +1,11 @@
 keyword = "ready"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj, v"
 tok = "pali"
 eng = "prepared, to prepare"
-pos = "adj, v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan ale pi ma tomo ni li **pali** mute la ma tomo li awen pona lon ni: lete wawa li kama."

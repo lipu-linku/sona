@@ -2,10 +2,10 @@ keyword = "forget"
 notes = "The distinction between \"I don't know X\" and \"I forgot X\" is whether the given thing was known previously. In context, this detail may not always be necessary to communicate."
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "weka, weka sona, (kama) sona ala"
 eng = "to lose knowledge of something"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi **weka e sona** mute pi tenpo ni: mi jan lili."
@@ -28,10 +28,10 @@ tok = "tenpo pini la jan Nansi li sona pali e moku ante mute. tenpo ni la ona li
 eng = "Previously, Nancy knew how to prepare many different dishes. Now, she has **forgotten**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "kama ala (pali)"
 eng = "to neglect to do something"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **kama ala** pana e namako tawa kala."

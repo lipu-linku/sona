@@ -1,20 +1,21 @@
 keyword = "sacred"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "sewi"
 eng = "to be religious or related to religion"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "kalama musi **sewi** li pona ala tawa mi tan ni: mi, la sewi li lon ala."
 eng = "I don't like **sacred** music because I'm an atheist."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "suli"
 eng = "to be important to a group of people"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ilo ni pi kalama musi li **suli** a tawa kulupu ni."

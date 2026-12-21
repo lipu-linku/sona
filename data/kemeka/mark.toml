@@ -1,20 +1,21 @@
 keyword = "mark"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "sitelen"
 eng = "symbol"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**sitelen** kule li lon kasi li toki e ni: jan li wile moli e ona."
 eng = "There's a spray-painted **mark** on the tree, indicating that people intend to fell it."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "(pana e) sitelen"
 eng = "to [flag], to add a symbol to something so as to make it stand out"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "pali nanpa wan li suli la mi **pana e sitelen** tawa ona."

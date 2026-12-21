@@ -1,10 +1,11 @@
 keyword = "cage"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "poki, tomo"
 eng = "enclosure for animals made of bars"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "soweli li wile lape lon **poki**."

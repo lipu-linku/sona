@@ -2,10 +2,10 @@ keyword = "ash"
 notes = "Descriptions including *seli* imply ash that is still hot."
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ko (seli)"
 eng = "dust formed when something burns, often white or gray"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "seli li pini. **ko** taso li awen lon poki."

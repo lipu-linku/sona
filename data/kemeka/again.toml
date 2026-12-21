@@ -1,10 +1,11 @@
 keyword = "again"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "sin"
 eng = "anew, once more, back"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi weka lili li kama **sin**."

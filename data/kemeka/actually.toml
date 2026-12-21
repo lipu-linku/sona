@@ -1,20 +1,21 @@
 keyword = "actually"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "lon (la)"
 eng = "in reality"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "toki ona li sama ala pali ona **lon**."
 eng = "What he said is different from what he **actually** did."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "mute, a"
 eng = "(used for emphasis)"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "moku ni li pona mute **a**!"

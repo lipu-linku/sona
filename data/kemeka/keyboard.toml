@@ -1,10 +1,11 @@
 keyword = "keyboard"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "ilo luka, ilo nena"
 eng = "a device with buttons on it, usually each associated with individual letters"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**ilo luka** pi majuna mute li pona kalama."

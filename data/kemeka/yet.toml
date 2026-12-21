@@ -1,10 +1,11 @@
 keyword = "yet"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(awen) {kama} ala"
 eng = "thus far"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi kama ilo e ijo tawa tomo mi. taso ona li **awen** kama **ala**."

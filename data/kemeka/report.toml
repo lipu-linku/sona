@@ -1,20 +1,21 @@
 keyword = "report"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "toki"
 eng = "to discuss, disclose"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan li **toki** e ni: akesi mute li lon nasin ale."
 eng = "They **reported** thousands of turtles invading every street."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "lipu"
 eng = "a document discussing something"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**lipu** li **toki** e ijo ale ni: sike ni la mi esun e ona kepeken mani."

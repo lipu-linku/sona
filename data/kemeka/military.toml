@@ -1,10 +1,11 @@
 keyword = "military"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "kulupu utala"
 eng = "organization that fights in wars"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan lawa ike li kama pana e mani mute tawa **kulupu utala** e mani ala tawa pona kulupu."

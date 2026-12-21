@@ -1,10 +1,11 @@
 keyword = "before"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "prep"
 tok = "… la (ijo) li (awen) kama ala"
 eng = "occuring when something else hasn't happened yet"
-pos = "prep"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi kama la jan **li awen pali ala**."

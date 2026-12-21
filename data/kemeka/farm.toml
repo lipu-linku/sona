@@ -1,10 +1,11 @@
 keyword = "farm"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ma {pan, soweli, waso, ...}"
 eng = "place where crops or livestock are raised"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "lon monsi pi tomo mi la mi **mama** e kili moku lon insa **ma**."

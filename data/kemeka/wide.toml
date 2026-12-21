@@ -1,20 +1,21 @@
 keyword = "wide"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "suli (lon poka)"
 eng = "horizontally large"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "supa li **suli** la, ona li ken ala ken tawa lon lupa?"
 eng = "Since the couch is quite **wide**, will it fit through the door?"
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "mute"
 eng = "various, diverse"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan Misuki li ken ijo **mute**."

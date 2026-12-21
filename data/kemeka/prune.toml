@@ -1,20 +1,21 @@
 keyword = "prune"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "kili, kili pi weka telo"
 eng = "A dried plum"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi majuna mute la mi o moku e **kili** ni mute: ona li pona tawa insa mi."
 eng = "I'm really old, so I have to eat lots of **prunes** that support my digestive health."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "weka"
 eng = "To remove a portion of a countable set"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan Alison li **weka** e palisa tan kasi."

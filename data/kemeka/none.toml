@@ -1,10 +1,11 @@
 keyword = "none"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ala, (ijo) ala, (jan) ala, ale... ala"
 eng = "not any; no one"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ona **ala** li sona e ni, anu seme?"

@@ -2,20 +2,20 @@ keyword = "or"
 notes = "The word *anu* on its own merely lists two options as a statement; e.g. \"ona li wile e kili anu pan\" is not a question about which of two options someone wants, but rather a statement that they want one or the other. When such a statement is used together with a question form, it can be understood to be a question about the given options."
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "anu"
 eng = "forming a question of two or more options"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "suwi **anu** namako la moku seme li pona tawa sina?"
 eng = "Do you prefer sweet **or** spicy food?"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "anu, ken"
 eng = "forming a statement of two or more options"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "o kama suli **anu** weka!"

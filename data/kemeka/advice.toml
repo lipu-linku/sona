@@ -1,10 +1,11 @@
 keyword = "advice"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "toki, nasin, sona"
 eng = "instructions, recommendations"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**toki** ona la mi o kute ala e jan ike."

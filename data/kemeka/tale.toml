@@ -1,10 +1,11 @@
 keyword = "tale"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "toki"
 eng = "[story]"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "o kama poka. mi **toki** e tenpo pimeja sama tenpo pimeja pi poka mi."

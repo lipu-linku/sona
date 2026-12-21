@@ -1,10 +1,11 @@
 keyword = "person"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "jan"
 eng = "a human being, a sentient or sapient being"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**jan** mute li sona e nasin pona."

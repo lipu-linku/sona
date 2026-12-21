@@ -1,10 +1,11 @@
 keyword = "air"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "kon"
 eng = "gas of the atmosphere"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "tenpo mute la mi pilin ala e ni lon insa: **kon** en telo li jaki ala lon ma mi."
@@ -15,10 +16,10 @@ tok = "kulupu waso li open e tawa **kon** ona."
 eng = "The flock of birds took to the **air**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "pilin"
 eng = "feeling, sense"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**pilin** la ona li wawa tan sijelo suli ona."

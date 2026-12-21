@@ -1,10 +1,11 @@
 keyword = "throat"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(anpa) uta, (insa) uta"
 eng = "gullet, oesophagus"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ike, kili li pini e **uta** mi!! o pona e mi!!"

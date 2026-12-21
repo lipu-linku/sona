@@ -2,30 +2,30 @@ keyword = "need"
 notes = "Sometimes it may be easier in Toki Pona to reframe a *need* as someone else/something else's *want*, like \"My boss wants me to work\" instead of \"I need to work\", or \"My body wants me to sleep\" instead of \"I need to sleep\"."
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "wile"
 eng = "to require"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "moku la mi **wile** e supa tu wan, e ilo pakala, e ilo jo."
 eng = "For this dish, we'll **need** three plates, knives, and forks."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "o"
 eng = "to be obliged to"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi wile e mani la mi **o** pali."
 eng = "I **need** to work because I need money."
 
 [[definitions]]
+enumeration = "3"
+pos = "v"
 tok = "wile a"
 eng = "to intensely want"
-pos = "v"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "mi **wile a** esun e ko sin pi jan Miku a!"

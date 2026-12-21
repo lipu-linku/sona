@@ -1,10 +1,11 @@
 keyword = "many"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "mute"
 eng = "a large number of"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "kala **mute** li lon telo."

@@ -1,10 +1,11 @@
 keyword = "danger"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ken pakala, ken ike"
 eng = "possible harm"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi alasa lili e **ken pakala** lon nasin mi ni: ona li lon sewi pi lupa suli li linja lili taso pi wawa ala."

@@ -1,10 +1,11 @@
 keyword = "fight"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "utala"
 eng = "conflict, altercation"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "soweli mi li wile **utala** tan ni: ona wan li weka e moku tan ona ante."

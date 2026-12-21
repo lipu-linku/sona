@@ -1,10 +1,11 @@
 keyword = "blues"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "nasin kalama Pu; nasin kalama pi pilin ike"
 eng = "a style of music originating in black communities in the South of the United States that has inherited qualities from spirituals, work songs, etc. (often called \"the blues\")"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina wawa nanpa wan lon **nasin kalama Pu.**"

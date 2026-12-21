@@ -1,10 +1,11 @@
 keyword = "building"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "tomo"
 eng = "a man-made, constructed structure"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**tomo** ni la lawa ma li kama wan."

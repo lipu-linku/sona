@@ -1,10 +1,11 @@
 keyword = "walk"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "tawa (noka)"
 eng = "to move using one's feet"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **tawa** sina lon tenpo ni."

@@ -1,30 +1,31 @@
 keyword = "fix"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "pona (e pakala)"
 eng = "repair, mend"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "o **pona** e ilo tenpo mi **pakala**."
 eng = "Please **fix** my watch."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "awen"
 eng = "attach, affix, hold in place"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "kulupu li pana e supa monsi suli tawa ma monsi pi poki tawa li **awen** e ona kepeken linja wawa."
 eng = "They put a sofa into the trunk of the car and **fixed** it with a strong cord."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "wile"
 eng = "desire, craving"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "mi awen ala **wile** lukin e ma lon suno ni."

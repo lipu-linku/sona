@@ -1,10 +1,11 @@
 keyword = "beg"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(toki e) wile (wawa)"
 eng = "to request, ask for something in desperation, especially money"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **wile wawa** e ni: jan li moli ala e mi."

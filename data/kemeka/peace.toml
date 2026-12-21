@@ -1,10 +1,11 @@
 keyword = "peace"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "utala ala"
 eng = "a lack of fighting or conflict"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi wile e ni: ma ale li **utala ala**."

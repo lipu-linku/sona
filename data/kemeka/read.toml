@@ -1,10 +1,11 @@
 keyword = "read"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "v"
 tok = "lukin"
 eng = "receive information through writing"
-pos = "v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **lukin** e lipu mute kepeken ilo pi sinpin walo."

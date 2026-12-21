@@ -1,10 +1,11 @@
 keyword = "focus"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "wawa lawa"
 eng = "attention, concentration"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "musi Osu en musi sama li wile e **wawa lawa** mute."

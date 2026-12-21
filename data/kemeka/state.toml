@@ -1,10 +1,11 @@
 keyword = "state"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "nasin, (pi tenpo) lon, ∅"
 eng = "condition of being"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan li ken ala lon tomo **pi tenpo lon**."
@@ -19,10 +20,10 @@ tok = "jan ilo li lukin e sina la ona li weka e **nasin** lape li kama lon **nas
 eng = "When the AI robot sees a player, it changes its **state** from idle to attacking."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "(kulupu) lawa; ma"
 eng = "a government or the place that it rules"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sewi o wawa ala! **lawa** o wawa ala! mije o wawa ala!"

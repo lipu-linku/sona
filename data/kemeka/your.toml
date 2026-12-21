@@ -1,10 +1,11 @@
 keyword = "your"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "sina"
 eng = "(possessive form of [you])"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina o! len **sina** li weka tan sina."

@@ -1,10 +1,11 @@
 keyword = "meme"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "sitelen musi"
 eng = "a funny internet image"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan majuna ale li wile pana e **sitelen musi** tawa mi, taso mi sona ala e musi."

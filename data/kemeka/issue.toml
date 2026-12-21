@@ -1,20 +1,21 @@
 keyword = "issue"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "lipu"
 eng = "an edition of a magazine, newspaper, etc."
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "open la jan li wile pali e lipu mute. pini la ona li kama pali e **lipu** wan taso."
 eng = "There were plans for regular releases, but in the end, only a single **issue** was made."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "pakala, ike"
 eng = "[problem]"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ilo la **pakala** sin li seme a?"

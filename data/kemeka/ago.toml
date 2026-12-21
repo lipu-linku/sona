@@ -1,10 +1,11 @@
 keyword = "ago"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "pini"
 eng = "previously (marking a point in the past)"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "suno **pini** nanpa tu wan la mi tawa tenpo musi."

@@ -1,10 +1,11 @@
 keyword = "geek"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "jan sona, jan nasa"
 eng = "[nerd], someone interested in intellectual persuits, usually with a poor understanding of social standards"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi en **jan nasa** mute li utala lon supa musi."

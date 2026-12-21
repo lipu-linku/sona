@@ -2,10 +2,10 @@ keyword = "education"
 notes = "Keep in mind that the simple translations offered may not connote learning in a large-scale, often government-backed system, or the privilege gained by participating in such a system."
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(kama) sona"
 eng = "[teach]ing or the knowledge gained from it"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "kulupu lawa li **pana** ala e **sona** namako tawa mi."

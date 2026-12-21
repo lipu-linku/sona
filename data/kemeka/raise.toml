@@ -1,20 +1,21 @@
 keyword = "raise"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "sewi"
 eng = "move upwards, lift"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi sike e palisa la supa li **kama sewi**."
 eng = "When I turn the lever, the platform is **raised**."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "mama"
 eng = "do parenting, bring up, nurture"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "nasin **mama** pona li wile e kulupu."

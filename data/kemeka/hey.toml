@@ -1,10 +1,11 @@
 keyword = "hey"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "{sina} o; see also [hello]"
 eng = "(used to get someone's attention)"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan Pasi **o**! sina lon ma ni a tan seme!"

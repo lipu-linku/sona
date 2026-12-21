@@ -1,20 +1,21 @@
 keyword = "trip"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "tawa"
 eng = "a journey"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi lukin e lipu tu wan lon **tawa** suli mi."
 eng = "On my long **trip**, I read three books."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "(kama) pakala"
 eng = "to fall or stumble"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "nasin la, mi **kama pakala** tan kiwen lili."

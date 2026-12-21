@@ -1,80 +1,81 @@
 keyword = "run"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "tawa wawa"
 eng = "move with great force"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi wile pona e sijelo mi. mi kama **tawa** kepeken **wawa**."
 eng = "I decided to get back into shape. I have gotten into **running**."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "weka"
 eng = "flee"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ona li jo wawa e poki mi li **weka**."
 eng = "He snatched my purse and **ran**."
 
 [[definitions]]
+enumeration = "3"
+pos = "v"
 tok = "tawa"
 eng = "flow in the manner of a liquid"
-pos = "v"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "telo li tan ma nena li **tawa** ma anpa."
 eng = "Rivers originate in the highlands and **run** to the lowlands."
 
 [[definitions]]
+enumeration = "4"
+pos = "v"
 tok = "awen"
 eng = "persist across time or space"
-pos = "v"
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "kulupu ni li **awen** lon sike mute a!"
 eng = "This community has been **running** for years!"
 
 [[definitions]]
+enumeration = "5"
+pos = "v"
 tok = "kepeken"
 eng = "make use of software"
-pos = "v"
-enumeration = "5"
 
 [[definitions.examples]]
 tok = "mi **kepeken** ilo Winto."
 eng = "I'm **running** Windows."
 
 [[definitions]]
+enumeration = "6"
+pos = "v"
 tok = "lawa"
 eng = "be in charge of"
-pos = "v"
-enumeration = "6"
 
 [[definitions.examples]]
 tok = "jan seme li **lawa** e kulupu ni?"
 eng = "Who **runs** this community?"
 
 [[definitions]]
+enumeration = "7"
+pos = "v"
 tok = "utala (tawa)"
 eng = "compete in a race"
-pos = "v"
-enumeration = "7"
 
 [[definitions.examples]]
 tok = "jan luka luka tu li **utala tawa**."
 eng = "12 people **ran** the marathon."
 
 [[definitions]]
+enumeration = "8"
+pos = "v"
 tok = "wile (kama) lawa"
 eng = "nominate oneself for an election"
-pos = "v"
-enumeration = "8"
 
 [[definitions.examples]]
 tok = "jan li **wile kama jan lawa** la, ona li kepeken mani mute tawa sitelen."

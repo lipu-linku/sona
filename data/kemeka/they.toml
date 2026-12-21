@@ -1,10 +1,11 @@
 keyword = "they"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "ona {mute, ale}"
 eng = "(3rd person pronoun)"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "waso ni li tawa ala lon sewi. **ona** li tawa lon telo."
@@ -15,10 +16,10 @@ tok = "jan li kama lon tomo sina la o pona tawa **ona**."
 eng = "When someone visits you, make sure to be a good host for **them**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "kulupu (jan)"
 eng = "a group of people previously unintroduced"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**kulupu** li wile suli e tomo ona la ona li pali e tomo sin poka."
@@ -29,10 +30,10 @@ tok = "**kulupu ike** li pana e misikeke lon telo la, akesi li kama olin nasa a!
 eng = "**They**'re putting chemicals in the water and turning the friggin' frogs gay!"
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "kulupu, jan, ∅"
 eng = "people in general"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "**kulupu** la toki ni li lon: olin jan li lon tomo jan."

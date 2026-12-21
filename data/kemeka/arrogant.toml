@@ -1,10 +1,11 @@
 keyword = "arrogant"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "wile toki suli e ..."
 eng = "boastful, tending to self-praise"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "tenpo mute la mi toki ala e pali mi. kulupu o pilin ala e ni: **mi alasa toki suli e mi lon ale**."

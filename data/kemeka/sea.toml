@@ -1,10 +1,11 @@
 keyword = "sea"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "telo (suli)"
 eng = "large body of water"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi tawa lon selo **telo** kepeken supa."

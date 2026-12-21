@@ -1,20 +1,21 @@
 keyword = "power"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "wawa"
 eng = "energy produced under electrical or mechanical form, that can make a device operational"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**wawa** ilo li poka ala."
 eng = "Its **power** is low."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "wawa, lawa (ken)"
 eng = "the ability to influence one or multiple events"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ike la jan mute **wawa** li ike."

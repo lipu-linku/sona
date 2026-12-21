@@ -1,10 +1,11 @@
 keyword = "these"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ni (poka)"
 eng = "(proximal determiner or pronoun)"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "kili **poka ni** li pona tawa mi. ona weka li ike."

@@ -1,10 +1,11 @@
 keyword = "universe"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ale"
 eng = "totality, [world], everything that exists"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "nasin sewi mute la ijo sewi li lon e **ale**."

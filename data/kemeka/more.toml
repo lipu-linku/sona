@@ -1,10 +1,11 @@
 keyword = "more"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "mute, sin, namako"
 eng = "additional"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "kili ni taso li weka ale ala e wile moku. o pana e kili **sin**!"
@@ -15,10 +16,10 @@ tok = "sina pana e mani **namako** la kulupu li pali **namako** li suwi e tawa s
 eng = "If you spend **more** money, the crew will put **more** work into making your flight pleasant."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "tawa (as a preposition)"
 eng = "(forms comparatives)"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ona li suwi **tawa** jan ante ale kulupu."

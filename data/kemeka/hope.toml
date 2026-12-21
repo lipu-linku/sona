@@ -1,10 +1,11 @@
 keyword = "hope"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "wile, o"
 eng = "wish (for a good thing to happen)"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "noka sina pakala **o** kama pona!"
@@ -15,10 +16,10 @@ tok = "ona **o** ike sin sama ala."
 eng = "**I hope** she doesn't pull any more bullshit like that."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "pilin ni: (ijo) li ken"
 eng = "confidence that something good can happen"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **pilin a** e ni: mi awen alasa la mi **ken a** lukin sin e soweli mi."

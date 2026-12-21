@@ -1,30 +1,31 @@
 keyword = "potato"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "kili ma, kili pan, pan"
 eng = "edible starchy tuber of a potato plant"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan li kama jo e **kili** tan insa **ma**."
 eng = "People dig up **potatoes**."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "kasi"
 eng = "plant that produces potatoes"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi pana e **kasi** tawa ma pona. tenpo kama la ona o pana e kili."
 eng = "I have replanted the **potato** to better soil, it should grow potatoes eventually."
 
 [[definitions]]
+enumeration = "3"
+pos = "n"
 tok = "ilo {lili, pi wawa ala}"
 eng = "a relatively weak computer"
-pos = "n"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "ilo mi li **wawa ala** li pali pona ala lon musi ni."

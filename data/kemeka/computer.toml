@@ -1,10 +1,11 @@
 keyword = "computer"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "ilo"
 eng = "a general-purpose tool"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi alasa e sona lon **ilo**."
@@ -19,20 +20,20 @@ tok = "mi en jan olin mi li lon weka. **ilo** la mi awen ken toki."
 eng = "Me and my friends are far from each other. Thanks to **computers**, we can still talk."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "ilo suli"
 eng = "a desktop or laptop computer, in contrast to e.g. a smartphone"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi wile sitelen mute la ilo lili li pona ala la mi o kepeken **ilo suli**."
 eng = "Smaller devices aren't great for long-form writing, so I should use my **computer**."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "ilo"
 eng = "a tool for mathematical computation"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "mi kepeken ilo kule wawa mute lon musi Manka la, **ilo nanpa** mi li wile moli pakala."

@@ -1,10 +1,11 @@
 keyword = "gift"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "(ijo) pana"
 eng = "an object given without a required reciprocation"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "a, **pana** mi li ike tawa sina. mi o weka e ona e mi tan poka sina. mi o awen weka tawa tenpo ale."

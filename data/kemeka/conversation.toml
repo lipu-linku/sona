@@ -1,10 +1,11 @@
 keyword = "conversation"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "toki"
 eng = "the act of [talk]ing to someone"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **toki** tawa sina la ni li ike li kama ala e musi."

@@ -1,20 +1,21 @@
 keyword = "penetrate"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "kama lon insa"
 eng = "to enter, often violently"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "kulupu utala li utala wawa li ken a **kama lon insa** pi ma awen."
 eng = "The soldiers fought hard and managed to **penetrate** the fortress."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "insa e {linja, palisa}"
 eng = "to [insert] one's [penis] during sex"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ona li pana e **palisa** tawa sinpin pi sijelo ona li **insa e ona** lon lupa pi jan unpa."

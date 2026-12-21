@@ -1,30 +1,31 @@
 keyword = "still"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adv"
 tok = "awen"
 eng = "continuing past an expected endpoint"
-pos = "adv"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sina **awen** a pali anu seme?"
 eng = "Are you **still** working?"
 
 [[definitions]]
+enumeration = "2"
+pos = "adv"
 tok = "awen"
 eng = "nevertheless"
-pos = "adv"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi sona ala e toki ni, taso mi **awen** sona e toki ante."
 eng = "I don't know this language, but I **still** know other languages."
 
 [[definitions]]
+enumeration = "3"
+pos = "adj"
 tok = "tawa ala"
 eng = "unmoving"
-pos = "adj"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "anpa nena la sike li kama **tawa ala**."

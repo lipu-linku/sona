@@ -1,10 +1,11 @@
 keyword = "mouth"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "uta"
 eng = "body part used for eating"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "telo li lon luka mi li lon **uta** mi."

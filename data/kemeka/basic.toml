@@ -1,10 +1,11 @@
 keyword = "basic"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "open, noka"
 eng = "essential to something larger"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sina pali lon nanpa nimi la, o sona sin e sona **open** nanpa."
@@ -15,20 +16,20 @@ tok = "ale ni li ijo **noka** tawa ijo ale."
 eng = "These elements are the **basic** building blocks of all matter."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "nasa ala, cf. [simple], [plain]"
 eng = "without complexity"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sina jo ala e wile wan la, mi o pana e telo wawa pi **nasa ala**."
 eng = "If you don't know exactly what you want, I'll make you a **basic** coffee."
 
 [[definitions]]
+enumeration = "3"
+pos = "adj"
 tok = "wile e sona lili"
 eng = "[easy] to learn"
-pos = "adj"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "a, sina jan sin anu seme? mi o pana e sona ni tawa sina: ona li **wile e sona lili taso**."

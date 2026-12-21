@@ -1,10 +1,11 @@
 keyword = "how"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "(kepeken) (nasin) seme"
 eng = "in what manner, by what means"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi ken pini e musi ni **kepeken nasin seme**?"
@@ -15,10 +16,10 @@ tok = "mi ken kama pona sin **kepeken seme**?"
 eng = "**How** can I get better again?"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "seme"
 eng = "to what extent"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ilo li seli **seme**?"
@@ -29,20 +30,20 @@ tok = "soweli li ken pana e kiwen la ona li pana e kiwen pi mute **seme**?"
 eng = "**How** much wood would a woodchuck chuck if a woodchuck could chuck wood?"
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "(tan) seme"
 eng = "[why]"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "**tan seme** la pilin sina la mi o sona e ni?"
 eng = "**How** should I know?"
 
 [[definitions]]
+enumeration = "4"
+pos = ""
 tok = "a"
 eng = "an exclamation"
-pos = ""
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "suwi **a**!"

@@ -1,40 +1,41 @@
 keyword = "join"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "kama wan"
 eng = "to meet together"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "nasin telo tu li **kama wan** lon ma ni."
 eng = "The two rivers **join** at that place."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "wan"
 eng = "to put together"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **wan** e pali mi e pali sina la tenpo wile o kama lili."
 eng = "If we **join** our efforts, the required time will decrease."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "kama (lon)"
 eng = "to become a member of"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "mi wile **kama** lon kulupu sina."
 eng = "I want to **join** your group."
 
 [[definitions]]
+enumeration = "4"
+pos = ""
 tok = "kulupu"
 eng = "to meet together"
-pos = ""
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "tenpo musi la sina **kulupu ala kulupu**? / **kulupu**."

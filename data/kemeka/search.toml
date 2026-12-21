@@ -1,10 +1,11 @@
 keyword = "search"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "alasa"
 eng = "to look for"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **alasa** e sitelen musi lon ilo Jutu."

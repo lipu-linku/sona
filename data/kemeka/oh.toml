@@ -1,10 +1,11 @@
 keyword = "oh"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "a"
 eng = "(exclamation/interjection of realization)"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**a**, mi sona ala e ni."

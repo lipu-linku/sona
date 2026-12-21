@@ -1,20 +1,21 @@
 keyword = "too"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "kin"
 eng = "likewise, [also]"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi kama lukin e lipu pona. sina **kin** o lukin."
 eng = "I've found this cool book, you should check it out **too**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "(mute) ike"
 eng = "to an excessive degree"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sina suli **ike** la sina ken ala tawa insa pi tomo ni."

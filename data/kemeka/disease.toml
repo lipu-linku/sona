@@ -1,10 +1,11 @@
 keyword = "disease"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ike (sijelo), jaki (sijelo)"
 eng = "unhealthy condition, sickness"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan sona li ken ala sona e **ike** lon **sijelo** ona."

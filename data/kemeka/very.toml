@@ -1,20 +1,21 @@
 keyword = "very"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adv"
 tok = "mute"
 eng = "to a great extent"
-pos = "adv"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "kala ni li suli **mute**."
 eng = "The whale is a **very** large animal."
 
 [[definitions]]
+enumeration = "2"
+pos = "interj"
 tok = "a"
 eng = "(emphasis)"
-pos = "interj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi esun **a** e tomo!"

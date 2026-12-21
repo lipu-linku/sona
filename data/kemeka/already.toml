@@ -1,20 +1,21 @@
 keyword = "already"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "lon tenpo pini"
 eng = "having happened in the past, perhaps unexpectedly"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "nasa la mi pilin e ni: ni li kama **lon tenpo pini**."
 eng = "It's strange but I feel like this has **already** happened."
 
 [[definitions]]
+enumeration = "1a"
+pos = ""
 tok = "a"
 eng = "emphasizing that something happened"
-pos = ""
-enumeration = "1a"
 
 [[definitions.examples]]
 tok = "I **already** told you the way here!"
@@ -25,10 +26,10 @@ tok = "I went to her room to try and wake her up, but she was **already** awake 
 eng = "mi tawa tomo ona li wile pini e lape ona, taso lape ona li pini **a** lon tenpo kama mi."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "kama"
 eng = "having changed"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sina awen pali e tomo sina. lon la ona li **kama** pona a tawa lukin."

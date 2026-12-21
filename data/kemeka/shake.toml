@@ -1,10 +1,11 @@
 keyword = "shake"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "tawa"
 eng = "to move back and forth"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **tawa** e kasi la kili li anpa tan sewi ona!"

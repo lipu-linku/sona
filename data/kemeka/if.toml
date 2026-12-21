@@ -1,10 +1,11 @@
 keyword = "if"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "la"
 eng = "supposing that, when"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina seli e telo **la** ona li weka."

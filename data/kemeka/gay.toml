@@ -1,10 +1,11 @@
 keyword = "gay"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "olin e {meli/mije}, olin e kule sama"
 eng = "attracted to one's own gender (cf '[straight]')"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ona li mije li **olin e mije**."
@@ -15,10 +16,10 @@ tok = "jan mute li kama kulupu. ona ale li **olin e kule sama**."
 eng = "Many people gathered. They're all **gay**."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "pilin pona, pona pilin"
 eng = "[happy] (dated)"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **pilin pona** mute tan ni: sina kama jo e len noka weka mi!"

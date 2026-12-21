@@ -1,40 +1,41 @@
 keyword = "free"
+notes = ""
 
 [[definitions]]
+enumeration = "1a"
+pos = "v"
 tok = "weka, kama lon ala"
 eng = "release from containment (e.g. prison)"
-pos = "v"
-enumeration = "1a"
 
 [[definitions.examples]]
 tok = "ona li ike ala li lon poki pi jan ike lon tenpo suli. taso, tenpo ni la, ona li ken **weka**."
 eng = "He was innocent, yet they kept him in prison for so long. But now, he's been **freed**."
 
 [[definitions]]
+enumeration = "1b"
+pos = "v"
 tok = "ken e, pana e ken"
 eng = "give freedom or rights to"
-pos = "v"
-enumeration = "1b"
 
 [[definitions.examples]]
 tok = "kulupu Pilisin o **ken ale**!"
 eng = "**Free** Palestine!"
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "ken, ken ale, ala li weka e ken mi"
 eng = "unrestrained, with freedom"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi pali e pan la mi ken pana e suwi pi mute wile tawa ona. mi jan **pi ken ale**."
 eng = "I can put as much sugar as I want in my cookies. I'm a **free** woman."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "wile ala e mani"
 eng = "costing nothing, free of charge"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sijelo jan li kama pakala la ma Kanata la ni li **wile ala e mani**: jan li tawa tomo sijelo la jan sona li pona e sijelo ona."

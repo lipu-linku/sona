@@ -1,10 +1,11 @@
 keyword = "context"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "poka; {ijo, ale, tenpo, toki, sona, ...} poka"
 eng = "prior knowledge of a conversation's participants, or current knowledge about their surroundings"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**toki ni** la 'ilo' li toki e ilo ni: ona li lon luka mi."

@@ -1,10 +1,11 @@
 keyword = "crawl"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "tawa"
 eng = "to move slowly with the body close to the ground"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "pipi li **tawa** lon ma li alasa e kasi moku."

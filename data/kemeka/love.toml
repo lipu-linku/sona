@@ -2,10 +2,10 @@ keyword = "love"
 notes = "In English, the word \"love\" ranges in intensity from being something you like, to being someone you want to stay with for the rest of your life. toki pona \"olin\" is closer to the intense meaning of love, and isn't used for liking something a lot. While olin is most commonly used for partners, pets and family, it can be used for objects and activities too, if you are deeply passionate about these things and they've impacted you deeply. If the feeling of love you want to translate isn't this intense, it's better to use another construction such as \"X li pona mute tawa mi\" - \"X is amazing to me\" or \"mi la, X li pona\" - \"to me, X is good\"."
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "olin"
 eng = "to enjoy somebody's company platonically, romantically, sexually, etc."
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi pilin pona wawa tan kulupu ni. mi **olin** e sina ale."
@@ -16,10 +16,10 @@ tok = "mi **olin** e mije mi."
 eng = "I **love** my husband."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "pona ... (tawa X) , X la ... pona"
 eng = "to enjoy something or somebody"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "pan ni li **pona tawa mi.**"

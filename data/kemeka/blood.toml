@@ -1,10 +1,11 @@
 keyword = "blood"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "telo, telo loje, telo sijelo"
 eng = "a liquid flowing in the bodies of many types of animals, typically red"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi tu e kili kepeken ilo la ilo li pakala a e selo mi, la **telo loje** li kama."

@@ -1,20 +1,21 @@
 keyword = "rate"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "wawa"
 eng = "[speed], intensity"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "pali li awen **wawa** ni la ona li pini lon tenpo poka a!"
 eng = "If the work keeps going at this **rate**, it'll be finished in no time!"
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "pana e pilin, toki e pilin"
 eng = "[choose], give an opinion on"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sina ken lukin e soweli li ken **toki e** ni: ona li suwi ala suwi?"

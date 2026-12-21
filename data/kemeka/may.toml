@@ -1,10 +1,11 @@
 keyword = "may"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ken"
 eng = "have permission to"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan sona o. mi **ken ala ken** weka lili tan kute sina?"

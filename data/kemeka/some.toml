@@ -1,10 +1,11 @@
 keyword = "some"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "∅"
 eng = "an unspecified amount"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina wile ala wile e telo?"

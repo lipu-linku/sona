@@ -1,10 +1,11 @@
 keyword = "eye"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "lukin"
 eng = "an organ through which animals see"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "suno wawa li ike e pilin pi **lukin** mi."

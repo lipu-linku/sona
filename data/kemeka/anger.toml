@@ -1,10 +1,11 @@
 keyword = "anger"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(pilin) utala, (wile) utala"
 eng = "to cause to be hostile"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi weka e moku soweli la ona li wile **utala** e mi..."

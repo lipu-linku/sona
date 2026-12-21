@@ -1,10 +1,11 @@
 keyword = "across"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "tawa poka ante"
 eng = "through to the other side of"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "nasin telo ni li suli a la ni li wile e wawa mute: jan li **tawa poka ante** ona."

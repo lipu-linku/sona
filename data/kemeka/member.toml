@@ -1,10 +1,11 @@
 keyword = "member"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "jan kulupu"
 eng = "person in a group"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**jan** pi mute seme li lon **kulupu** sina pi mama kasi?"

@@ -1,10 +1,11 @@
 keyword = "insect"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "pipi"
 eng = "a six-legged animal with an external skeleton"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan Keko Sansa li weka tan lape ike ona. nasa la sona sin la ona li kama **pipi** suli monsuta."

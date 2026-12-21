@@ -1,10 +1,11 @@
 keyword = "sin"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "ike, pona ala"
 eng = "a bad deed, particularly within the context of a religion"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "nasin Kito la, jan li toki e ni: jan ale li **ike** lon tenpo."

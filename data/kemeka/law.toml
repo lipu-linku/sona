@@ -1,10 +1,11 @@
 keyword = "law"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "nasin, lawa"
 eng = "set of rules enforced by a government"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**lawa** pi ma mute la jan o moku ala e kon pi kasi nasa."

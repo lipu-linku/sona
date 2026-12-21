@@ -1,10 +1,11 @@
 keyword = "excited"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(pilin) {wile, pona, musi} wawa"
 eng = "enthusiastic or energetic"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "tenpo musi kalama li kama poka a. mi **wile a** lon ona!"

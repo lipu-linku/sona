@@ -1,30 +1,31 @@
 keyword = "support"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "awen"
 eng = "hold up, hold in place"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "palisa suli mute li **awen** e nasin ni lon sewi."
 eng = "Many pillars **support** this bridge."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "pilin sama"
 eng = "agree with, endorse"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sina wile ni la, mi **pilin sama** li toki e ni tawa jan lawa."
 eng = "If you want to do this, I'll **support** your decision and tell the officials."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "pona, pana e pona"
 eng = "help, give help to"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "sina wile tawa tomo sona ni la mi wile **pona** e wile sina."

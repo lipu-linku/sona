@@ -1,10 +1,11 @@
 keyword = "map"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "lipu ma, lipu nasin"
 eng = "top-down depiction of an area, used for navigation"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina sona ala e lon sina lon ma Newa Jo, la sina ken kepeken **lipu ma.**"

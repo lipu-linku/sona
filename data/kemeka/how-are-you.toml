@@ -1,0 +1,32 @@
+keyword = "how are you"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "interj"
+tok = "sina seme"
+eng = "a conversation starter"
+
+[[definitions.examples]]
+tok = "jan Aso o! sina lon la pona a! **sina seme** lon tenpo poka!"
+eng = "Hey Ashot! It's good to see you! **How have you been** lately?"
+
+[[definitions]]
+enumeration = "2"
+pos = "interj"
+tok = "mu; cf. [hello]"
+eng = "an acknowledgement of someone's presence (e.g. passing by someone on a hallway), without intent for further conversation"
+
+[[definitions.examples]]
+tok = "**mu**. — mu mu."
+eng = "**How are you**? — Fine, thanks!"
+
+[[definitions]]
+enumeration = "3"
+pos = "interj"
+tok = "pilin sina li seme"
+eng = "a sincere emotional check-in"
+
+[[definitions.examples]]
+tok = "sina o. **pilin sina li seme**. mi lukin a e ni: jan ni li nasa e pilin sina."
+eng = "Hey, **how are you doing**? I noticed that guy really weirded you out."

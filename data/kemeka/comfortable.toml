@@ -1,10 +1,11 @@
 keyword = "comfortable"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "suwi, pona"
 eng = "pleasant"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan li ken jo **pona** e ilo."
@@ -15,10 +16,10 @@ tok = "mi wile lon supa ko **suwi**."
 eng = "I want to sit in the **comfortable** chair."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "pona, ike ala"
 eng = "(of a person) at ease"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan li toki e moli la ni li **pona** ala tawa mi."

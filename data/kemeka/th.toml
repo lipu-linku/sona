@@ -1,0 +1,12 @@
+keyword = "-th"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "nanpa {ijo}"
+eng = "ordinal suffix, e.g. fourth, fifth, sixth"
+
+[[definitions.examples]]
+tok = "ni li ilo sina tawa **nanpa** luka pi tenpo sike ni. sina pakala e ona pi mute ni tan seme?"
+eng = "This is your fif**th** car of this year. Why have you crashed so many?"

@@ -1,10 +1,11 @@
 keyword = "realize"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(kama) sona, (kama) lukin"
 eng = "to be or become aware of"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi kama pana e toki mute tawa kulupu la mi **kama sona** e ni: ilo li pakala la kulupu li kute e ala."

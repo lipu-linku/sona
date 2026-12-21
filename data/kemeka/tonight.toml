@@ -1,10 +1,11 @@
 keyword = "tonight"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "tenpo (pimeja) ni, tenpo (pimeja) kama"
 eng = "the current or upcoming [night]"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi wile kama e musi kulupu lon **pimeja kama**."

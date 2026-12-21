@@ -1,20 +1,21 @@
 keyword = "less"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "pi {mute} (ni) ala"
 eng = "not as much"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "o olin **pi wawa ni ala** e mi."
 eng = "Can you love me just a little **less**?"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "lili tawa ..."
 eng = "to a lower degree (used in comparisons); not [more]"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "pona la kalama ona sin li **lili tawa** kalama ona pini."

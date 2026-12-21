@@ -1,30 +1,31 @@
 keyword = "deal"
+notes = ""
 
 [[definitions]]
+enumeration = "v"
+pos = "1"
 tok = "pana"
 eng = "to distribute playing cards in a game"
-pos = "1"
-enumeration = "v"
 
 [[definitions.examples]]
 tok = "ona li **pana** e lipu musi luka wan tawa jan musi."
 eng = "She **dealt* seven cards to the players."
 
 [[definitions]]
+enumeration = "v"
+pos = "2"
 tok = "esun"
 eng = "to trade in something"
-pos = "2"
-enumeration = "v"
 
 [[definitions.examples]]
 tok = "He **deals** in used cars."
 eng = "ona li **esun** e ilo tawa pi sin ala."
 
 [[definitions]]
+enumeration = "n"
+pos = "3"
 tok = "mani"
 eng = "an amount used to purchase something"
-pos = "3"
-enumeration = "n"
 
 [[definitions.examples]]
 tok = "You got good **deal** for the house!"
@@ -35,10 +36,10 @@ tok = "15 dollars?? That's a bad **deal**!"
 eng = "mani luka luka luka a? ni li **mani** pi mute ike!"
 
 [[definitions]]
+enumeration = "n"
+pos = "4"
 tok = "mute"
 eng = "a large amount"
-pos = "4"
-enumeration = "n"
 
 [[definitions.examples]]
 tok = "telo **mute** li lon supa anpa."

@@ -1,40 +1,41 @@
 keyword = "fat"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "ko, telo; tan soweli, tan kasi; li ken kama seli mute"
 eng = "an organic substance made of lipids with high caloric density"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "moku ni li pona, taso **telo li ken kama seli mute** la ona li lon ala la mi kama wile ala moku e ona mute."
 eng = "This food is good, but because of the low fat content, I don't want to eat a lot of it."
 
 [[definitions]]
+enumeration = "1a"
+pos = "n"
 tok = "ko"
 eng = "solid at room tempurature"
-pos = "n"
-enumeration = "1a"
 
 [[definitions.examples]]
 tok = "o pana e **ko lili** tawa poki seli."
 eng = "Put a little **fat** in the pan."
 
 [[definitions]]
+enumeration = "1b"
+pos = "n"
 tok = "telo"
 eng = "liquid at room tempurature"
-pos = "n"
-enumeration = "1b"
 
 [[definitions.examples]]
 tok = "o pana e **telo jelo** lili tawa sewi pi kili loje, tawa sewi pi ko walo soweli."
 eng = "Drizzle some **fat** on the tomatoes and cheese."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "suli, ko"
 eng = "large, with lots of fatty tissue"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan ni li **suli** mute, sama mi a."

@@ -1,20 +1,21 @@
 keyword = "food"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "moku"
 eng = "consumable sustenance"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sijelo ale li wile e **moku**."
 eng = "All organisms need **food** to survive."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "pan, ko, kili, soweli, ..."
 eng = "a particular foodstuff"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sitelen la **kili** en **kasi** mute li lon."

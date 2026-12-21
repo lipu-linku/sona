@@ -1,10 +1,11 @@
 keyword = "glass"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kiwen, kiwen ni: sina ken lukin e ijo pi monsi ona"
 eng = "a hard substance that is transparent or transluscent"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "lupa pi tomo mi la **kiwen ni** li lon: jan li lukin lon ona la ona li ken lukin e ijo pi monsi ona."

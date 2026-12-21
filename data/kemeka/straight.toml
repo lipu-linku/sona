@@ -1,20 +1,21 @@
 keyword = "straight"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "sama palisa; sama ala sike, sike ala"
 eng = "without curves or other turns"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "luka ona li **sama palisa.**"
 eng = "Her arms were **straight.**"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "olin e meli/mije"
 eng = "attracted to the gender opposite one's own (cf '[gay]')"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi mije li **olin e meli**."

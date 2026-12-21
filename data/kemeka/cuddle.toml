@@ -1,10 +1,11 @@
 keyword = "cuddle"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "wan e sijelo, poka e sijelo, poka suwi"
 eng = "to make prolonged physical contact out of affection"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina wile ala wile **poka suwi e sijelo**?"

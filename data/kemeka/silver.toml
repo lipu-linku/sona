@@ -1,20 +1,21 @@
 keyword = "silver"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "kiwen mani, kiwen walo"
 eng = "a precious, whitish metal (compare [gold])"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "tenpo pini la, jan li kepeken **kiwen walo** ni sama mani."
 eng = "In the past, people used **silver** as money."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "walo"
 eng = "a light shade of gray resembling the metal"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ona li majuna la, linja ona li kama **walo**."

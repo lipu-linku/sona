@@ -2,10 +2,10 @@ keyword = "mile"
 notes = "Similar to units of time, exact units of distance are sometimes avoided in Toki Pona in place of phrasings like \"a long distance\". Where speakers use numbered distances, the unit of distance may not be named explicitly, but left implied: For example, two Americans discussing travel may implicitly understand distances to be in miles. When this shared understanding isn't present, a unit can be described like any other concept."
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "suli, weka, ..."
 eng = "the largest imperial unit of distance, approximately 1.609 km"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi tawa lon nasin pi **suli** luka luka tu."
@@ -16,10 +16,10 @@ tok = "nasin suli sin li **suli** TWA **pi ma Mewika**."
 eng = "The new freeway is 300 **U.S. customary miles** long."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "weka"
 eng = "(in the plural) a long distance"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi wile lon sina la, mi ken kama tan **weka suli**."

@@ -1,10 +1,11 @@
 keyword = "sometimes"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "tenpo"
 eng = "at multiple periods or instances with low to moderate frequency"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**tenpo** la mi moku e kala. taso ona li pona pi suli ala tawa mi."

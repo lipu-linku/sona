@@ -1,10 +1,11 @@
 keyword = "vagina"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "lupa anpa, lupa pi insa noka; lupa unpa, nasin mama"
 eng = "hole between the legs, used for sex and as a pathway to the uterus"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan li unpa palisa e **lupa** mi **anpa** la ni li pana e pilin meli pona."

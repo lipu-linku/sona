@@ -1,10 +1,11 @@
 keyword = "rock"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kiwen"
 eng = "a stone made of a formation of minerals"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi wan wawa e **kiwen** tu la kalama suli li kama."

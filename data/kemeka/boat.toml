@@ -1,10 +1,11 @@
 keyword = "boat"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "ilo (tawa) telo, poki (tawa) telo, tomo (tawa) telo"
 eng = "water vehicle"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi wile toki e wawa pi linja wan ni la mi tu e **ilo telo** ni!"

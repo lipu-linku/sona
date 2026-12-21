@@ -1,20 +1,21 @@
 keyword = "value"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "suli (tawa)"
 eng = "to consider of high worth or importance"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ilo tenpo ni li **suli** mute **tawa** mi."
 eng = "I **value** this watch greatly."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "(mute) mani"
 eng = "quantified worth of something"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "poki ni li **mani** seme?"

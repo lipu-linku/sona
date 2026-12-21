@@ -1,10 +1,11 @@
 keyword = "something"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ijo"
 eng = "an unspecified object"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi wile e **ijo** ni: ona li pona tawa soweli mi."

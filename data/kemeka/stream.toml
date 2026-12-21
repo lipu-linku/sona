@@ -1,10 +1,11 @@
 keyword = "stream"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "sitelen, pana"
 eng = "livestream"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **pana** e **sitelen** ni: mi musi Esi nanpa tu. o kama o lukin."

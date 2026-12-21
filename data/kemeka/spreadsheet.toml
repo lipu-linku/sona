@@ -1,10 +1,11 @@
 keyword = "spreadsheet"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "lipu (suli)"
 eng = "large, tabular document on a computer"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi pana nasin e sona ale tawa **lipu suli**."

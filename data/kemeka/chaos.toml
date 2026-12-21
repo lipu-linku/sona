@@ -1,10 +1,11 @@
 keyword = "chaos"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "nasa, jaki, pakala"
 eng = "disorder"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "tomo li **jaki** tan ni: ijo li lon supa ale a."

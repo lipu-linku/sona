@@ -1,10 +1,11 @@
 keyword = "attack"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(kama) utala"
 eng = "to take a violent or aggressive action against another being or entity"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "suno ni la ma Juwese li **kama utala** e ma Kanata."

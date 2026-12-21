@@ -1,30 +1,31 @@
 keyword = "sick"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "(pilin) jaki"
 eng = "not healthy, suffering illness or disease"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi **pilin jaki** lon suno tu pini."
 eng = "I've been **sick** these past two days."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "nasa (ike)"
 eng = "(of the mind) insane, psychotic"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "seme la, sina sona e ni?? lawa sina li jo e **ike** seme??"
 eng = "Why do you know that?? Are you **sick**??"
 
 [[definitions]]
+enumeration = "3"
+pos = "adj"
 tok = "pona (wawa)"
 eng = "cool, awesome"
-pos = "adj"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "tawa musi ona li **wawa** a."

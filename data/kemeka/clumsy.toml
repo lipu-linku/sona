@@ -1,10 +1,11 @@
 keyword = "clumsy"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "anpa ike e ijo lon tenpo mute"
 eng = "tending to drop things"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "a! ike! mi pana anpa pakala e supa. nasin mi la **mi ni lon tenpo mute**."

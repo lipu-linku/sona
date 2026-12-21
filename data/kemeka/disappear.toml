@@ -1,10 +1,11 @@
 keyword = "disappear"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "weka"
 eng = "to vanish, go away"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina mu wan taso kepeken luka la ike mi ale li **weka**!"

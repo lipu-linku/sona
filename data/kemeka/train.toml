@@ -1,20 +1,21 @@
 keyword = "train"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "ilo tawa (linja), tomo tawa (linja), linja tawa"
 eng = "a vehicle for transportation that drives on a set track"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi esun e lipu kama pi **ilo tawa linja**,"
 eng = "I purchased a **train** ticket."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "kama wawa, kama pona, (li) utala e {mi,sina,ona}"
 eng = "to work repeatedly with the goal to get better, [practice]"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **utala e mi** la mi ken wile mi."

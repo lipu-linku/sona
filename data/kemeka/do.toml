@@ -1,10 +1,11 @@
 keyword = "do"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "∅"
 eng = "placeholder verb"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sina seme?"
@@ -27,30 +28,30 @@ tok = "ona li pona ala pona tawa sina?"
 eng = "**Do** you like it?"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "ni"
 eng = "the same verb as before"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ona li weka e jaki kepeken telo. mi **ni** kin."
 eng = "They washed the floor, and I **did** too."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "a"
 eng = "(emphatic)"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "mi sona **a** e ni."
 eng = "I **do** know that."
 
 [[definitions]]
+enumeration = "4"
+pos = ""
 tok = "pona, ken"
 eng = "be sufficient"
-pos = ""
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "nasin li ken a pakala sin lon tenpo poka. taso tenpo lon la **ale li pona**."

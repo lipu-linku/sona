@@ -1,10 +1,11 @@
 keyword = "job"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "pali (mani)"
 eng = "[work] done compulsorily, usually to receive money"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "tenpo ala la mi o **pali**. sina ken kama lon tenpo wile."

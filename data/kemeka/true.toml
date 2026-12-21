@@ -1,10 +1,11 @@
 keyword = "true"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "lon"
 eng = "factual, conforming with reality"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ona li toki e ijo tu wan. ijo wan taso li **lon**."

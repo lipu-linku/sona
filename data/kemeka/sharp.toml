@@ -1,10 +1,11 @@
 keyword = "sharp"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(jo e) nena (ike)"
 eng = "spiky, piercing"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "o sona: kasi ni li **jo e nena** mute ni: ona li ken open e selo sina!"

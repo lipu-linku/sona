@@ -1,10 +1,11 @@
 keyword = "summer"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "tenpo seli"
 eng = "the hottest season of the year"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi weka tan tomo lon **tenpo seli** la mi telo e len ale mi!"

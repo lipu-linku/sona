@@ -1,10 +1,11 @@
 keyword = "gentle"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "suwi"
 eng = "with little force"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi open **suwi** e lupa."

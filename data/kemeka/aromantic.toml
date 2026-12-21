@@ -2,10 +2,10 @@ keyword = "aromantic"
 notes = "Unlike the English word \"[love]\", *olin* in Toki Pona refers to any kind of love, not just romantic love, meaning it can describe love experienced by most aromantic people.\n\nLike with \"[autistic]\", it may be easier in Toki Pona to describe specific aspects of one's experience, and how they differ from the norm, than to search for a one-to-one translation of the label. The concise description of aromanticism offered here may not reflect the experience of everyone who identifies as aromantic."
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "olin nasa"
 eng = "experiencing romantic attraction in a reduced or divergent way"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "nasin **olin** mi li **nasa**."

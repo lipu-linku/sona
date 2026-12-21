@@ -1,20 +1,21 @@
 keyword = "abandon"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "weka (tan)"
 eng = "leave (someone) behind, forsake"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "tenpo ala la mi **weka** tan olin mi."
 eng = "I would never **abandon** my partner."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "kama pali ala"
 eng = "stop working on"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **kama pali ala** e ilo mi. wile pali mi li weka."

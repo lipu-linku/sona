@@ -1,10 +1,11 @@
 keyword = "but"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "taso"
 eng = "however, apart from, only"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "pali li wile e mi. **taso** mi wile ala pali."

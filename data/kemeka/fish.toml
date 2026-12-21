@@ -1,10 +1,11 @@
 keyword = "fish"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kala"
 eng = "a water-dwelling animal or its flesh"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "tenpo sike pini MLL la poka pi ma Kanata la jan pi mute ike li alasa e **kala** la kala li pini."

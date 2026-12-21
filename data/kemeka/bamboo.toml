@@ -1,10 +1,11 @@
 keyword = "bamboo"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kasi palisa"
 eng = "a long segmented plant indigenous to Asia"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina sona ala sona e ni: **kasi palisa** li lili, la jan li ken moku e ona a!"

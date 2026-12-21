@@ -1,10 +1,11 @@
 keyword = "among"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "lon (kulupu)"
 eng = "mingling with"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sike li **lon** kulupu pi lipu kasi."

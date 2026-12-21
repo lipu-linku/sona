@@ -1,0 +1,12 @@
+keyword = "after all"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ale la"
+eng = "despite everything"
+
+[[definitions.examples]]
+tok = "**ale la**, mi jan taso."
+eng = "I'm only human **after all**."

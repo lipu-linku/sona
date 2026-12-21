@@ -1,10 +1,11 @@
 keyword = "music"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kalama, kalama musi"
 eng = "artistically arranged sound"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi wile **musi** e **kalama** ni."

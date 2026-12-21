@@ -1,20 +1,21 @@
 keyword = "tired"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "wawa ala, wile lape"
 eng = "with low energy due to lack of sleep"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi pana e supa tawa tomo mi lon ale suno la mi **wile lape**."
 eng = "I've been moving furniture into my home all day, so I'm **tired**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "∅"
 eng = "iterated so many times as to become boring"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi kute e musi sama lon tenpo pi mute ike."

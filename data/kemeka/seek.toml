@@ -1,10 +1,11 @@
 keyword = "seek"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "v"
 tok = "alasa"
 eng = "search for, attempt to find (somewhat formal in eng)"
-pos = "v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "\"sina lon tan seme?\" \"mi **alasa** e poki sewi suli!\""

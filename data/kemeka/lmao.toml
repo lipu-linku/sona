@@ -1,10 +1,11 @@
 keyword = "lmao"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "interj"
 tok = "musi"
 eng = "that's funny"
-pos = "interj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "la ona li kama kili a! — **musi a**."

@@ -1,20 +1,21 @@
 keyword = "knife"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "ilo {tu, kipisi} (moku)"
 eng = "a tool used for cutting food"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "o **tu** e kili kepeken **ilo**."
 eng = "**Cut** the tomatoes with a **knife**."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "ilo {utala, moli}"
 eng = "a weapon"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sina ken ala jo e **ilo utala** lon ma musi."

@@ -2,10 +2,10 @@ keyword = "east"
 notes = "It's often a good idea to talk about landmarks instead of directions if possible. The solution \"nasin pi kama suno\" refers to the direction that the sun rises, but if a friend lives to the east of you, you can just as easily use them instead of the sun like this: \"nasin pi jan Elano\" \"the direction of Elanor.\""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "nasin pi kama suno; see usage note"
 eng = "the direction that the Earth rotates in around its axis"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "la ona li tawa tan **nasin pi kama suno,** la ona li kama lukin e ma supa lon ma Sina. ona li awen lon ma ni."

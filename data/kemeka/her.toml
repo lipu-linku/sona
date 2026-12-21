@@ -1,10 +1,11 @@
 keyword = "her"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ona"
 eng = "(object form of [she])"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi pana e ko tawa **ona**. ona o moku kepeken palisa."

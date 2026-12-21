@@ -1,20 +1,21 @@
 keyword = "release"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "pana"
 eng = "to put out, to send out"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sina luka wawa e kili la, kili li **pana** e telo."
 eng = "Lemons **release** juice when you squeeze them."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "weka e jo, kama jo ala"
 eng = "to relinquish ownership of"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ma Juwese la, pini pi utala insa la, jan jo ale li **kama jo ala**."

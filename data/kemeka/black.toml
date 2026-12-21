@@ -1,10 +1,11 @@
 keyword = "black"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "pimeja"
 eng = "a dark color/shade"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina luka e mun lon open pi lipu ni la lipu li kama **pimeja**."

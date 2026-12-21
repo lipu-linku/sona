@@ -2,20 +2,20 @@ keyword = "heart"
 notes = "Much like *nena* meaning \"nose\", the word *pilin* on its own can be used to refer to a physical heart. This is less common than using pilin for feelings, because hearts are simply a less common conversation topic. Words like *sijelo* or *insa* in the same sentence can be used to prevent confusion."
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "pilin"
 eng = "organ that pumps blood"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi pilin e sinpin sijelo la mi ken pilin e ni: **pilin insa** li tawa e telo."
 eng = "When you touch your chest, you can feel your **heart** pumping blood."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "nasin, pilin, ∅"
 eng = "one's character or personality"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sina sona pona e olin, jan lili o. taso, sina ken ala ken awen lon utala?"
@@ -26,10 +26,10 @@ tok = "jan Epinisa Su li weka e **nasin** ike ona li kama pana e olin tawa kulup
 eng = "Ebenezer Scrooge had a change of **heart** and started showing love to those around him."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "sitelen olin"
 eng = "\"heart symbol\", symbol that represents love"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "o lukin a! jan ni li sitelen e jan olin! **sitelen olin** suli li lon monsi ona a! olin ona li nanpa wan tawa mi a."

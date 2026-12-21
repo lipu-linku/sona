@@ -1,10 +1,11 @@
 keyword = "crowd"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "kulupu"
 eng = "a group of people congregated without order"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ale **kulupu** li tawa lon nasin ni la mi o sama."

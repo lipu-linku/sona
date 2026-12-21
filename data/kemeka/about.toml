@@ -1,10 +1,11 @@
 keyword = "about"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "prep"
 tok = "toki e, toki lon, lon"
 eng = "on the topic of"
-pos = "prep"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "lipu ni li **toki e** kala."
@@ -19,10 +20,10 @@ tok = "mi pilin ike **tawa** kama ni."
 eng = "I'm mad **about** what happened."
 
 [[definitions]]
+enumeration = "2"
+pos = "adv"
 tok = "anu poka, sama (lili)"
 eng = "or so, nearly, approximately"
-pos = "adv"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi kute e ona tan sike nanpa 2006 **anu poka**."

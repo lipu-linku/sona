@@ -1,20 +1,21 @@
 keyword = "belong"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "∅"
 eng = "to be [own]ed by"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ni li ilo pi jan Lili."
 eng = "That laptop **belongs** to Lilit."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "o lon, pona tawa"
 eng = "to be welcome (in a community)"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi o **lon ala** kulupu musi ni."

@@ -1,10 +1,11 @@
 keyword = "overt"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "len ala"
 eng = "able to be seen by others, open, without hiding"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ona li **len ala** e pilin ike ona pi kulupu Jejusi."

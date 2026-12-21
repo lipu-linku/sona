@@ -1,10 +1,11 @@
 keyword = "zebra"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "soweli, soweli walo pimeja, soweli pi linja walo, soweli pimeja pi linja walo"
 eng = "an African furry mammal with black-and-white stripes"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi kama lukin e **soweli pimeja walo** lon tomo soweli."

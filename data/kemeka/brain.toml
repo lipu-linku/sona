@@ -1,10 +1,11 @@
 keyword = "brain"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "insa lawa"
 eng = "the control center of an animal's mind in the skull"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**insa** pi **lawa** jan la kipisi tu li lon li pali lon ijo ante."

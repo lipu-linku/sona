@@ -1,10 +1,11 @@
 keyword = "new"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "sin"
 eng = "recent, additional"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "tomo mi pini li lili ike. tomo mi **sin** li pona."
@@ -15,10 +16,10 @@ tok = "kulupu li **sin** e nasin ona."
 eng = "The company pursued a **new** policy."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "wawa ala"
 eng = "inexperienced or unaccustomed"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **wawa ala** lon toki pona."

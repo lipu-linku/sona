@@ -1,20 +1,21 @@
 keyword = "figure"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "nanpa; mute"
 eng = "statistic, number"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**mute** pi jan ni li kama suli sin: jaki Kowi li lon sijelo ona."
 eng = "Covid **figures** are rising again."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "pilin"
 eng = "to suppose, imagine"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**pilin** mi la tenpo pi jaki Kowi li kama pini."

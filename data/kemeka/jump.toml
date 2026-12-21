@@ -1,10 +1,11 @@
 keyword = "jump"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "tawa sewi"
 eng = "to use one's legs to propel oneself upwards"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan lili li **tawa sewi** lon sike."

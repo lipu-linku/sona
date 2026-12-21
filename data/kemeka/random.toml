@@ -1,20 +1,21 @@
 keyword = "random"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "ken ala sona e {nanpa} kama"
 eng = "unpredictable"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "leko li pana ni e nanpa: mi **ken ala sona e nanpa kama**."
 eng = "The dice provides **random** numbers."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "nasa"
 eng = "silly, tending to non sequiturs"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "nasin mi la mi musi tan ijo **nasa** lon tenpo mute."

@@ -1,10 +1,11 @@
 keyword = "sex"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "unpa"
 eng = "sexual intercourse"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**unpa** seme li pona tawa sina?"
@@ -15,10 +16,10 @@ tok = "sina en ona li **unpa**."
 eng = "You and him were having **sex**."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "nasin sijelo"
 eng = "biological category"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "waso la **nasin sijelo** li ken ante ale lon tenpo."

@@ -1,10 +1,11 @@
 keyword = "me"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "mi"
 eng = "the first person singular pronoun, as the object"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina olin ala olin e **mi**?"

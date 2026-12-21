@@ -1,10 +1,11 @@
 keyword = "entirely"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ale, ... e ale"
 eng = "[completely], to full extent"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan li kama ala moku e **ale** pan, la ona li poki e pan li moku lon tenpo kama."

@@ -1,10 +1,11 @@
 keyword = "satisfy"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "pini e wile; pona"
 eng = "to fulfill one's desire, to be sufficient"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "pilin mi la moku li **pini** pona **e wile** mi moku."

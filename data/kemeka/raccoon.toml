@@ -2,10 +2,10 @@ keyword = "raccoon"
 notes = "*kijetesantakalu* was originally coined as a joke, although some speakers use it unironically to refer to raccoons or other musteloids. Using it this way would be akin to referring to *Procyon lotor* in English."
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kijetesantakalu, soweli"
 eng = "an animal in the procyonid family known for stealing garbage from humans"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**kijetesantakalu** li wile moku."

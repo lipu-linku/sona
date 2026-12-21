@@ -1,10 +1,11 @@
 keyword = "song"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kalama (uta)"
 eng = "[music] performed with voice"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi alasa **kalama** kepeken **uta** mi la mi pana e kalama ike."

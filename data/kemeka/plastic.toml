@@ -1,10 +1,11 @@
 keyword = "plastic"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "selo, kiwen"
 eng = "a variety of materials usually made from petroleum"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **selo** e moku mi."

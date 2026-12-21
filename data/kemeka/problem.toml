@@ -1,10 +1,11 @@
 keyword = "problem"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "ike, pakala, utala"
 eng = "something bad or broken (that must be resolved)"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "tomo mi la mi ken lape suwi. taso ni li **ike**."

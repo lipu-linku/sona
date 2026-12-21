@@ -1,20 +1,21 @@
 keyword = "hole"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "lupa"
 eng = "a hollow opening in a surface; a blind hole"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi **lupa** e ma la mi ken mama e kasi sin."
 eng = "I dug a **hole** in the ground to grow a new plant."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "lupa"
 eng = "an opening that goes from one side to another of a surface; a through hole"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "a, len noka mi la **lupa li** lon."

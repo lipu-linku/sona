@@ -1,10 +1,11 @@
 keyword = "bless"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "v"
 tok = "pana e pona (tawa), pana e pona sewi (tawa)"
 eng = "to confer favor upon something, usually relating to a god or religion"
-pos = "v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mama mi li **pana e pona** tawa nasin mi."

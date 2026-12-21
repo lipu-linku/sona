@@ -1,10 +1,11 @@
 keyword = "sweat"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "telo selo"
 eng = "bodily fluid expelled by the skin to cool one's body"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi pali wawa la **selo** mi li kama pana e **telo**."

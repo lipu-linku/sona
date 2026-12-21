@@ -1,20 +1,21 @@
 keyword = "lol"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "interj"
 tok = "musi, a a"
 eng = "that's funny"
-pos = "interj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sina sitelen pakala lon ni li pana pi wile ala e nimi jaki! — **aa**."
 eng = "You typo'd here and accidentally wrote a rude word! — **Lol**."
 
 [[definitions]]
+enumeration = "2"
+pos = "interj"
 tok = "a; (use tone of voice)"
 eng = "(indicating a light-hearted statement)"
-pos = "interj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sina wile lon nasin ni anu seme?"

@@ -1,10 +1,11 @@
 keyword = "drive"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "v"
 tok = "lawa, tawa e"
 eng = "to control a vehicle"
-pos = "v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "wawa a. mi **lawa** e ilo."

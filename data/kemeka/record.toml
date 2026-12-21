@@ -1,20 +1,21 @@
 keyword = "record"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "lipu"
 eng = "to write down information"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "kulupu li **lipu** e jan ale ona."
 eng = "The club **records** all its members."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "sitelen; poki, awen"
 eng = "to store video or audio of"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "o **sitelen** e tawa musi mi!"
@@ -25,10 +26,10 @@ tok = "o sona: mi **awen** e toki ale sina."
 eng = "Be aware that everything you say will be **recorded**."
 
 [[definitions]]
+enumeration = "3"
+pos = "n"
 tok = "lipu"
 eng = "written information"
-pos = "n"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "**lipu** mute pi tenpo pini li toki e tonsi."

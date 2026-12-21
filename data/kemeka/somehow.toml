@@ -1,10 +1,11 @@
 keyword = "somehow"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "nasin"
 eng = "an unspecified method"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**nasin** li lon tawa ni: mi ken pona e pakala ni."

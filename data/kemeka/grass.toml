@@ -1,20 +1,21 @@
 keyword = "grass"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "kasi (ma)"
 eng = "low-growing plant with thin leaves"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "soweli alasa li len lon **kasi**."
 eng = "The cheetah stays hidden in the **grass**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "weka (tomo, ilo)"
 eng = "[outside], in the real world (as in *touch grass*)"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan ale li toki utala lon ilo tan seme? o **weka tan ilo** o toki tawa jan sin!"

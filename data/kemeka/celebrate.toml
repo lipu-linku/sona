@@ -1,10 +1,11 @@
 keyword = "celebrate"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "v"
 tok = "musi"
 eng = "to enjoy one's self due to a positive event"
-pos = "v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan ale li **musi** lon tenpo ni: jan lawa ike pi lon ala li moli."

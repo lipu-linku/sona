@@ -1,10 +1,11 @@
 keyword = "honest"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(toki) lon; len ala e wile lon"
 eng = "expressing one's true feelings or intentions instead of concealing them"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi wile **toki lon** e pilin."

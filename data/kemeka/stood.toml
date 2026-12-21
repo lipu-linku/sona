@@ -1,10 +1,11 @@
 keyword = "stood"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "lon, awen"
 eng = "(past tense of '[stand]')"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "open suno la jan nasa pi len ala li **lon** poka pi tomo mi."

@@ -1,10 +1,11 @@
 keyword = "scream"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "mu wawa"
 eng = "high-pitched cry made in fear or excitement"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "supa li tawa anpa la, jan ale li **mu wawa**."

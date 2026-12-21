@@ -1,20 +1,21 @@
 keyword = "deep"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "suli, (anpa li) weka"
 eng = "extending far away, especially downwards"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "anpa pi poki telo ni li **weka** a."
 eng = "This pool is quite **deep**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "suli, wawa"
 eng = "eye-opening, profound"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan Sena o, ni li sona pi **wawa** suli ala."

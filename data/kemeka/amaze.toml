@@ -1,10 +1,11 @@
 keyword = "amaze"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "pilin wawa (tan)"
 eng = "impress someone, generally by a difficult act"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi tawa sike e sijelo mi la jan lukin li **pilin wawa**!"

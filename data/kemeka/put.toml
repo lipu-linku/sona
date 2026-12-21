@@ -1,10 +1,11 @@
 keyword = "put"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "pana"
 eng = "place"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "o **pana** e len tawa poki."
@@ -15,10 +16,10 @@ tok = "kulupu lawa li **pana** e ona tawa tomo awen."
 eng = "The government **put** him in jail."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "∅"
 eng = "to manifest some quality upon something"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ona li wan e kiwen lili."

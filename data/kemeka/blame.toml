@@ -1,10 +1,11 @@
 keyword = "blame"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "toki la ... li pakala"
 eng = "to claim that someone is responsible for a misdeed"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi en ona kin a li pakala! taso **toki** ona **la pakala li tan** mi taso."

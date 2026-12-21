@@ -1,10 +1,11 @@
 keyword = "four"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "tu tu"
 eng = "one more than three"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan **tu tu** li lon kulupu olin mi."

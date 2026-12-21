@@ -1,20 +1,21 @@
 keyword = "lady"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "meli"
 eng = "a [woman]"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sina ike ala e **meli** sama ni, anu seme?"
 eng = "You wouldn't hit a **lady** like that, would you?"
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "(meli) lawa"
 eng = "a woman of noble rank, typically wife to a [lord]"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**meli lawa** li kama li wile e pan mi."

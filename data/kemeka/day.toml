@@ -1,10 +1,11 @@
 keyword = "day"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(tenpo) suno"
 eng = "a unit of time made up of 24 hours"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**suno** tu wan la mi awen, taso ona li awen toki ala tawa mi."

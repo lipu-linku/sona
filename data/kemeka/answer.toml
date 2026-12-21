@@ -1,30 +1,31 @@
 keyword = "answer"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "sona (kama), toki"
 eng = "information given upon a [question]"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi wile e sona tan mama: jan sin li kama tan seme? **sona kama** ona li nasa tawa mi."
 eng = "I asked my parents: Where to babies come from? Their **answer** surprised me."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "toki (e sona)"
 eng = "to give requested information"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ona li **toki** e nanpa wawa tawa alasa sona mi."
 eng = "He **answered** my question with amazing statistics."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "ken e toki, kute e wile toki"
 eng = "to accept an incoming telephone [call]"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ala li **ken e toki**. ken la ona li lape."

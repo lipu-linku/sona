@@ -1,10 +1,11 @@
 keyword = "essential"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "suli mute a"
 eng = "very important, required"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "pali sina li **suli mute a** tawa pali mi. ona ala la mi ken ala pali."

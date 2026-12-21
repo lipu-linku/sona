@@ -1,10 +1,11 @@
 keyword = "list"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "lipu (pi kulupu ijo); kulupu"
 eng = "document mentioning multiple items"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**lipu** li toki e wile ale esun mi."
@@ -15,10 +16,10 @@ tok = "sina kama lon **kulupu** la mi pana e sona sin tawa sina lon sike."
 eng = "Join our **mailing list** to receive regular updates."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "pana e ale, toki e ale"
 eng = "to create or recite a list"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **toki e** ma **ale** ni: mi lon ona lon tenpo."

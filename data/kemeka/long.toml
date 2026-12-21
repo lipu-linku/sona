@@ -1,10 +1,11 @@
 keyword = "long"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "suli (sama palisa); suli lon {poka, sinpin, ...}"
 eng = "large on one axis, but narrow on the others"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi moku e pan **suli** a."
@@ -15,10 +16,10 @@ tok = "musi la tomo li **suli lon nasin sinpin monsi** li lili lon poka."
 eng = "It's funny how the car is **long towards the back** and really narrow on the sides."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "suli (tenpo)"
 eng = "taking a lot of time"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ona li toki lon tenpo **suli** a!"

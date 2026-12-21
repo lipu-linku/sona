@@ -1,20 +1,21 @@
 keyword = "grand"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "suli"
 eng = "large or important"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "lupa telo **suli** li lon ma Ewisona."
 eng = "The **Grand** Canyon is in Arizona."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "pona"
 eng = "good, nice"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "o esun e pan tawa moku kama. sina ni la **pona**."

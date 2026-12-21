@@ -1,30 +1,31 @@
 keyword = "make"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "∅"
 eng = "to cause to be"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi o sewi e pan."
 eng = "We ought to **make** the pie higher."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "kama"
 eng = "to cause to do"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **kama** e ni: ona li pali e nasin lon sewi telo."
 eng = "I **made** them build a bridge over the river."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "pali"
 eng = "to create, build, fabricate"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "ona li **pali** e tomo lili tawa soweli ona."

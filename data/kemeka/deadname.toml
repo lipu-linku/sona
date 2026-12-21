@@ -1,10 +1,11 @@
 keyword = "deadname"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "nimi {weka, pini, moli}"
 eng = "former name of someone who changed their name"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ike la lipu mute ni li toki e **nimi pini** mi la mi wile ala lukin e ona."

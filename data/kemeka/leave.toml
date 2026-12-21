@@ -1,10 +1,11 @@
 keyword = "leave"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "weka"
 eng = "to depart from somewhere"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "soweli alasa li **weka** la soweli lili li musi."

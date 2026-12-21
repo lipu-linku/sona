@@ -1,10 +1,11 @@
 keyword = "afternoon"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(insa pi) tenpo suno"
 eng = "part of the day after morning but before evening"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi la **insa pi tenpo suno** li pona tawa telo suwi. open suno en tenpo pi kama pimeja la, tenpo pi pona ala."

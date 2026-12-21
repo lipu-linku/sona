@@ -1,10 +1,11 @@
 keyword = "really"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "mute, a"
 eng = "very, a lot of (a quality)"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "tomo musi ni li suli **mute**!"
@@ -15,10 +16,10 @@ tok = "ma moli li nasa **a**..."
 eng = "Graveyards are **really** spooky..."
 
 [[definitions]]
+enumeration = "2"
+pos = "interj"
 tok = "anu seme"
 eng = "qualifying or rhetorical question"
-pos = "interj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ni li lon **anu seme**?"

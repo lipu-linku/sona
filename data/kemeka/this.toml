@@ -1,10 +1,11 @@
 keyword = "this"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ni"
 eng = "(proximal determiner or pronoun)"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "a, sitelen **ni** li suwi a tawa lukin."

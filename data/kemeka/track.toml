@@ -1,20 +1,21 @@
 keyword = "track"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "lukin, alasa"
 eng = "to observe the changes of state of something"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi **lukin** e soweli wawa."
 eng = "I'm **tracking** the lion."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "nasin"
 eng = "a path"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ilo tawa li lon **nasin**."

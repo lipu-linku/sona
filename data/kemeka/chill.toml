@@ -1,20 +1,21 @@
 keyword = "chill"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "lete"
 eng = "to make colder"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "o **lete** e telo suwi."
 eng = "Can you **chill** a few sodas?"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "(kama) utala ala, (kama) lape"
 eng = "to relax, to cool off, to [calm down]"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "o **utala ala**! mi ale li wile toki taso a e pilin mi."

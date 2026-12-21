@@ -1,20 +1,21 @@
 keyword = "another"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "sin"
 eng = "a further or additional one"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "o pana e poki telo **sin** tawa mi."
 eng = "Please grab me **another** cup of tea."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "ante"
 eng = "different"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "musi ni li ike a. mi o lukin e **ante**."

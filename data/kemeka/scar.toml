@@ -1,10 +1,11 @@
 keyword = "scar"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(sitelen) pakala (selo)"
 eng = "visible remains of an old [wound]"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**pakala** li awen lon noka mi tan tenpo ni weka: mi pakala e ona."

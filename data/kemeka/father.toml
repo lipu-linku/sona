@@ -1,20 +1,21 @@
 keyword = "father"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "mama"
 eng = "a parent"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**mama** mi li weka tawa esun."
 eng = "My **father**'s out to shop."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "mama mije"
 eng = "a specifically male parent"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "tenpo pini la, jan li pilin e ni: **mama mije** o pali o kama e mani tawa kulupu."

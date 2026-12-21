@@ -1,10 +1,11 @@
 keyword = "site"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ma"
 eng = "[location]"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan ale li weka wawa tan **ma** pi pakala suli."

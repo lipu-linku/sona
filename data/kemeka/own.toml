@@ -1,10 +1,11 @@
 keyword = "own"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "∅, a"
 eng = "(emphasizes possession of the object it modifies)"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi wile ala kepeken ilo sina. mi wile kepeken ilo **mi**."
@@ -15,10 +16,10 @@ tok = "o lon supa pi sina **a**."
 eng = "Get in your **own** seat."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "mi, lawa"
 eng = "to possess or hold rights over"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ni li ilo tawa **mi**."

@@ -1,10 +1,11 @@
 keyword = "consent"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ken, wile"
 eng = "permission"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi pali e kalama musi li wile kepeken kalama pi uta sina lon ona. sina **ken** ala **ken** e ni?"

@@ -1,10 +1,11 @@
 keyword = "break"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "pakala"
 eng = "to (cause to) separate into many pieces, to interrupt"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "soweli li **pakala** e poki!"
@@ -15,10 +16,10 @@ tok = "jan li **pakala** e sama."
 eng = "Humans **break** the cycle."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "pini (pali), awen ((tan/e) pali), lape"
 eng = "a pause from work or another activity"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "n mi pilin lape a. mi o awen tan lape."

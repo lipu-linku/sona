@@ -1,10 +1,11 @@
 keyword = "fabric"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "len"
 eng = "a cloth material"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi tu e **len** li wan sin e ona la mi ken pali e len lawa musi."

@@ -1,10 +1,11 @@
 keyword = "lowkey"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "lili (la); a; ∅"
 eng = "adding emotion: somewhat, [kind of]"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**lili la** mi wile musi Manka."

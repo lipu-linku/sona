@@ -1,10 +1,11 @@
 keyword = "cleave"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "tu, tu wawa, kipisi e"
 eng = "cut in half, in a single powerful motion"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **tu wawa** e kiwen kasi."

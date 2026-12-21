@@ -2,30 +2,30 @@ keyword = "inch"
 notes = "There are no fixed expressions for units of distance in Toki Pona. If you need to specify that a measurement is in inches, describe what sets it apart from other units: for example, it is small, and it is commonly used in the United States."
 
 [[definitions]]
+enumeration = "1a"
+pos = "n"
 tok = "(nanpa) suli (pi ma Mewika)"
 eng = "American and British unit of measure, approximately 25 millimetres"
-pos = "n"
-enumeration = "1a"
 
 [[definitions.examples]]
 tok = "nanpa pi ma Mewika la, jan li kama lon la mute la ona li lon poka pi **suli** luka luka luka tu tu."
 eng = "(In American units) When people are born, they are often around 19 **inches** tall."
 
 [[definitions]]
+enumeration = "1b"
+pos = "n"
 tok = "lili, ∅"
 eng = "any small distance"
-pos = "n"
-enumeration = "1b"
 
 [[definitions.examples]]
 tok = "noka sina li lon ilo pakala. sina tawa **lili** taso la, ona li ken pakala."
 eng = "You're standing on a mine. If you move even an **inch**, it might explode."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "tawa (lili)"
 eng = "to move in small steps"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "pipi li **tawa** kasi kepeken wawa lili ale ona."

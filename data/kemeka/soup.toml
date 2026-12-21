@@ -1,10 +1,11 @@
 keyword = "soup"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "moku, telo (kili)"
 eng = "liquid with vegetables used as food"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi pana e **kili** ante mute tawa insa **telo** li seli e ona li moku e ona."

@@ -1,10 +1,11 @@
 keyword = "picture"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "sitelen"
 eng = "photo, image"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina tawa ma weka tawa musi la sina **sitelen ala sitelen** e ijo?"

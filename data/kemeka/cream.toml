@@ -1,10 +1,11 @@
 keyword = "cream"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ko"
 eng = "thick, oily substance"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "suno wawa la o awen e selo sina kepeken **ko**."

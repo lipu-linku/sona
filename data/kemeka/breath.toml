@@ -1,10 +1,11 @@
 keyword = "breath"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "kon"
 eng = "air from one's lungs"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ona li awen insa e **kon** lon tawa telo."
@@ -19,10 +20,10 @@ tok = "mi pali e telo wawa kepeken **kon** ni: akesi wawa li pana e ona."
 eng = "I'm making strong potions with dragon's **breath**."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "(nasin) pana kon"
 eng = "way someone breathes"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ona li **pana** nasa **e kon** tan utala pi pilin ona."

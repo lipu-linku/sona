@@ -1,10 +1,11 @@
 keyword = "fucking"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "a, mute, wawa (see [very])"
 eng = "(vulgar intensifier)"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ale li ike **a** lon mi."

@@ -1,10 +1,11 @@
 keyword = "health"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(pona) sijelo"
 eng = "the condition of one's body"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan li moku e kon nasa la ni li **pona** ala tawa **sijelo**."

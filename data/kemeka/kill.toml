@@ -1,10 +1,11 @@
 keyword = "kill"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "moli"
 eng = "to end a life (or something that can be ascribed a life)"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sike pakala wawa li **moli e** jan mute a."
@@ -15,30 +16,30 @@ tok = "kama pi ilo lete li **moli e** esun pi kiwen lete."
 eng = "The arrival of the refrigerator **killed** the ice industry."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "pakala, ike"
 eng = "(hyperbole) to be painful or distressing to"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan ala li toki. ni li **pakala** e mi."
 eng = "No one's saying a word. It's **killing** me."
 
 [[definitions]]
+enumeration = "3"
+pos = "v"
 tok = "pini"
 eng = "to shut off, to stop"
-pos = "v"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "o **pini e** wawa ilo; ona li kipisi e luka jan!"
 eng = "**Kill** the power to the saw, it's cut off someone's arm!"
 
 [[definitions]]
+enumeration = "4"
+pos = "v"
 tok = "(ijo) lon tenpo"
 eng = "(esp. of time) to use up"
-pos = "v"
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "jan li kama lon pini suno. mi ken **seme lon tenpo** awen pi ona ala?"

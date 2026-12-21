@@ -1,20 +1,21 @@
 keyword = "police"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "jan lawa, kulupu lawa"
 eng = "group of people responsible for law enforcement"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "tenpo mute la **jan lawa** li pana e ike mute tawa jan anpa, e ike pi mute ala tawa jan pi anpa ala."
 eng = "**Police** tend to punish marginalized groups disproportionately often."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "nasin e, lawa e"
 eng = "to enforce a norm or standard"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan o alasa ala **lawa** e ni: sitelen seme li pona li pona ala."

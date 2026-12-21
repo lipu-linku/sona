@@ -1,20 +1,21 @@
 keyword = "social"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "pi wile toki, pi wile kulupu"
 eng = "willing to chat and socialize"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "tenpo lon la mi **wile** ala **toki** tawa jan mute."
 eng = "I'm not feeling too **social** right now."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "(nasin) kulupu"
 eng = "relating to society"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan lawa sin li wile kama ante e **nasin kulupu**."

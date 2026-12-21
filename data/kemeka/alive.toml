@@ -1,20 +1,21 @@
 keyword = "alive"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "moli ala; pilin, tawa, unpa, etc."
 eng = "not dead; having the ability to feel, move, reproduce, etc."
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "pilin mi li pona ala. taso mi awen **moli ala**."
 eng = "I'm not okay, but I'm **alive**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "pona, wawa, musi"
 eng = "invigorated, high-spirited, brisk"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mama mi li majuna. taso ona li awen **pilin pona**."

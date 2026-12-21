@@ -1,10 +1,11 @@
 keyword = "hospital"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "tomo misiskeke, tomo pi kama pona"
 eng = "a large institution of medical professionals that provides medical care"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "noka mi li pakala la mi lon **tomo misikeke**."

@@ -1,10 +1,11 @@
 keyword = "mistake"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "pakala"
 eng = "error, slip-up"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan ale li **pakala** lon tenpo."

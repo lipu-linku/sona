@@ -1,0 +1,20 @@
+keyword = "be made of"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "∅; jan li pali kepeken...; sijelo li ..."
+eng = "indicating material or means of manufacture"
+
+[[definitions.examples]]
+tok = "sinpin ni li kiwen wawa la mi ken ala pakala e ona."
+eng = "The door **is made of** solid steel, so we won't be able to break it down."
+
+[[definitions.examples]]
+tok = "jan li **pali e** poki ni **kepeken** linja kasi a."
+eng = "This basket **is made of** straw."
+
+[[definitions.examples]]
+tok = "mute nanpa wan la, **sijelo** jan li telo."
+eng = "Primarily, humans **are made of** water."

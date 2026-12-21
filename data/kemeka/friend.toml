@@ -1,10 +1,11 @@
 keyword = "friend"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "(jan) poka, (jan) pona"
 eng = "someone physically and emotionally close and enjoyable"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan Sankin li pona tawa mi. ike la mi tu li **poka** ala."
@@ -15,10 +16,10 @@ tok = "ona li pona e mi lon tenpo utala. mi tu li awen **pona**."
 eng = "He helped me out during the war, and we've remained **friends** since."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "jan (mi), jan (kulupu)"
 eng = "a nonspecific person from one's social circle"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ni la mi kama pilin e ijo. tenpo poka la **jan** wan pi **kulupu** mi li toki e ijo musi tawa mi."
@@ -29,10 +30,10 @@ tok = "mi en **jan** tu ante li wile lukin e sitelen la mi esun e lipu ken tawa 
 eng = "I bought movie tickets for myself and two **friends**."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "kulupu"
 eng = "in the plural: a friend group, a clique"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "len mi sin li ike tawa **kulupu** mi."

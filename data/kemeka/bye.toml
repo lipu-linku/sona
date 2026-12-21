@@ -1,10 +1,11 @@
 keyword = "bye"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "see [goodbye]"
 eng = "short for 'goodbye'"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi weka a!"

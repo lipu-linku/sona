@@ -1,10 +1,11 @@
 keyword = "island"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "nena, ma telo"
 eng = "a landmass surrounded on all sides by water"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "kulupu pi toki pona li kama lon **nena** Manatan lon mun nanpa luka wan!"

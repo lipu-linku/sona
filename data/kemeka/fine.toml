@@ -1,40 +1,41 @@
 keyword = "fine"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "pona tawa lukin"
 eng = "having an attractive appearance"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan wan pi pali mani mi li **pona mute tawa lukin**, taso mi o olin ala e ona."
 eng = "One of my co-workers looks so **fine**, but I need to not fall for him."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "o pana e mani"
 eng = "charge money due to legal infraction"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi tawa pi wawa ike e ilo mi la jan lawa li kama li toki e ni: mi **o pana e mani**."
 eng = "I was speeding in my car, and a cop came and **fined** me for it."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "(ijo) pona"
 eng = "precise, exact"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "mi wile sitelen lon moku suwi la mi o tawa **pona** e luka."
 eng = "Writing on this cake requires **fine** movements."
 
 [[definitions]]
+enumeration = "4"
+pos = ""
 tok = "pona"
 eng = "well, adequate, unharmed"
-pos = ""
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "mi tawa anpa lon nasin nena, taso mi **pona**."

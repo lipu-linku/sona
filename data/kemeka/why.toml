@@ -1,10 +1,11 @@
 keyword = "why"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "tan seme, seme la"
 eng = "for what reason or purpose"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sewi li laso **tan seme**?"
@@ -15,10 +16,10 @@ tok = "**seme la**, sina lukin ni e mi?"
 eng = "**Why** are you giving me that look?"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "tan"
 eng = "reason"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi sona ala e **tan**."

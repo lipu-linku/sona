@@ -1,10 +1,11 @@
 keyword = "lose"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "(li) weka"
 eng = "to no longer be in possession or company of"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "len mi li **weka**."
@@ -15,10 +16,10 @@ tok = "**weka** pi mama sina la mi wile e pilin pona lon sina."
 eng = "My condolences on the **loss** of your mother."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "anpa"
 eng = "to fail or not succeed in a game"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "kulupu mi li **anpa** tawa kulupu ante."

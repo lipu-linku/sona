@@ -1,10 +1,11 @@
 keyword = "nose"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "nena (sinpin)"
 eng = "body part used to smell things"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "a a! mi jo e **nena** sina!"

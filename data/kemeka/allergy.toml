@@ -1,10 +1,11 @@
 keyword = "allergy"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "∅"
 eng = "immune sensitivity to a given stimulus, often foods or pollen, potentially dangerous"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi ken ala moku e kili kiwen. ona li pini e uta mi la mi ken ala esun e kon."

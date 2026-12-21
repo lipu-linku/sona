@@ -1,10 +1,11 @@
 keyword = "dictionary"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "lipu nimi"
 eng = "a written work on words"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**lipu** Kemeka li pana e **nimi** mute e toki poka ona kin."

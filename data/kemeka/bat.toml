@@ -1,30 +1,31 @@
 keyword = "bat"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "waso"
 eng = "a flying mammal"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**waso** li mu, la ona li ken lukin kute."
 eng = "When **bats** make noises, they can see with their ears."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "palisa"
 eng = "a large stick used for baseball and as a weapon"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi utala **palisa** e sina lon tenpo ni: sina toki jaki e mije mi."
 eng = "I'll hit you with my **bat** the moment you talk shit about my husband."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "pini (sike) e lukin"
 eng = "(of an eye) to close (often repeatedly)"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "meli lili li **pini sike e lukin** ona la o sona e ni: ona li ken ala pali ike."

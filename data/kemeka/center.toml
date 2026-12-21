@@ -1,10 +1,11 @@
 keyword = "center"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "insa"
 eng = "midpoint"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "namako li lon **insa** sike."

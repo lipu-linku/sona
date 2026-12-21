@@ -1,10 +1,11 @@
 keyword = "mirror"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "sinpin lukin, ilo lukin"
 eng = "smooth surface that reflects an image"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi **lukin** e mi lon **sinpin**."
@@ -15,10 +16,10 @@ tok = "**ilo lukin** li pana e sitelen ante."
 eng = "The **mirror** gives off an inverse image."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "sama (ijo)"
 eng = "imitate, represent"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "pipi ni pi wawa ala la selo li jelo li pimeja. ni li **sama** pipi ante wawa."

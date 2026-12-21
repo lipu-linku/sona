@@ -1,10 +1,11 @@
 keyword = "wanna"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "wile"
 eng = "contraction of \"[want] to\""
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **wile** kama a!!"

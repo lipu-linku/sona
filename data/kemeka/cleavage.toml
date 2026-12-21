@@ -1,10 +1,11 @@
 keyword = "cleavage"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "lupa pi insa nena, insa nena"
 eng = "the cavity between two breasts"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "len meli li lili la mi ken lukin e **lupa pi insa nena**."

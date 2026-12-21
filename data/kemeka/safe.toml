@@ -1,20 +1,21 @@
 keyword = "safe"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "pona, (ken) ike ala"
 eng = "that is not dangerous, that protects from danger"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi pilin e ni: tomo ona la **ken ike** li **ala**."
 eng = "I feel **safe** in her home."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "poki (awen)"
 eng = "a tough box used to keep one's valuables safe"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan ike li lon la, o awen e ijo mani sina lon **poki kiwen**."

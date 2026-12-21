@@ -1,20 +1,21 @@
 keyword = "under"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "prep"
 tok = "lon anpa"
 eng = "located beneath"
-pos = "prep"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "soweli mi li awen **lon anpa** pi supa mi."
 eng = "My cat stays **under** my desk."
 
 [[definitions]]
+enumeration = "2"
+pos = "prep"
 tok = "lili tawa"
 eng = "less in number than"
-pos = "prep"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "nanpa o **lili tawa** luka luka."

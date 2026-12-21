@@ -1,10 +1,11 @@
 keyword = "themselves"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ona; see also [self]"
 eng = "(reflexive form of [they])"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan ale o awen e **ona**."

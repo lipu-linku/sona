@@ -1,10 +1,11 @@
 keyword = "alien"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "jan mun, jan nasa, jan pi mun ante"
 eng = "sapient creatures, usually human-like, from another planet"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**jan nasa** li kama tan mun ante tawa mi ale la sina seme?"

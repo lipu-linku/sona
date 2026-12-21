@@ -1,10 +1,11 @@
 keyword = "unknown"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "sona ala"
 eng = "not known (by a specified person, or by everyone)"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan mute li awen **sona ala** e pali wawa pi jan ni wan."

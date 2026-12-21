@@ -1,10 +1,11 @@
 keyword = "reset"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "sin ale"
 eng = "to return to an initial state"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "o **sin** e nasin ilo **ale** la pakala o weka."

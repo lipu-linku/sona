@@ -1,10 +1,11 @@
 keyword = "ghost"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "kon moli, jan moli"
 eng = "spirit of a dead person, sometimes considered frightening"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "pilin mi la jan li **moli** la ona li kama ala **kon**."

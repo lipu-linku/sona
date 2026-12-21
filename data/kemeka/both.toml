@@ -1,10 +1,11 @@
 keyword = "both"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ale"
 eng = "every one of two options"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "kili loje en kili jelo la sina wile e seme? — ona **ale** li ken."

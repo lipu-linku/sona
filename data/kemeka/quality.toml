@@ -1,10 +1,11 @@
 keyword = "quality"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "pona; ∅"
 eng = "[property] of something, typically positive"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**pona** mute li lon mi. sinpin suwi mi li ona wan."
@@ -15,10 +16,10 @@ tok = "kalama li nasa tawa kute."
 eng = "The sound had an uncanny **quality**."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "pona"
 eng = "good"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi moku e moku **pona** taso."

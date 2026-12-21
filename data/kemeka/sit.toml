@@ -1,10 +1,11 @@
 keyword = "sit"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(lon) monsi; lape"
 eng = "to be in a state of rest with the buttocks against a horizontal surface"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**monsi** mi **li lon** supa."

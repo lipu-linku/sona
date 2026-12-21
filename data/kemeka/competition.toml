@@ -1,10 +1,11 @@
 keyword = "competition"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "utala"
 eng = "a contest"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi en jan poka mi li lon **utala** ni: jan seme li ken mu pi wawa nanpa wan?"

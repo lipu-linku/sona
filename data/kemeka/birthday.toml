@@ -1,10 +1,11 @@
 keyword = "birthday"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "tenpo (suli) {mi, sina, pi jan ...}, sike sin"
 eng = "date and celebration centered on the birth of a particular person"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "♪ **tenpo sina** li lon, **tenpo sina** li lon! ♪"

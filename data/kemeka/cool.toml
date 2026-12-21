@@ -1,20 +1,21 @@
 keyword = "cool"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "lete"
 eng = "slightly [cold]"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "o awen tawa ni: moku li kama **lete**."
 eng = "Wait for the dish to **cool**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "wawa, pona"
 eng = "good in a social context"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan Tawa li **wawa** a. mi wile sama ona."

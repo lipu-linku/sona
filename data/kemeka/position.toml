@@ -1,30 +1,31 @@
 keyword = "position"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "pali, ∅"
 eng = "role, such as at a company"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "kulupu mani mi la mi weka e jaki tan supa."
 eng = "At my work, I hold the **position** of janitor."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "ken"
 eng = "describing capability"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "kulupu li **ken** ala pana e mani pi mute ni."
 eng = "The charity is not in **position** to offer that much money."
 
 [[definitions]]
+enumeration = "3"
+pos = "n"
 tok = "lon"
 eng = "location"
-pos = "n"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "sina **lon** seme?"

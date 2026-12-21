@@ -1,20 +1,21 @@
 keyword = "soul"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "kon"
 eng = "the core essence of something alive"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sijelo li moli la **kon** li weka."
 eng = "When the body dies, the **soul** leaves it."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "jan"
 eng = "an individual person"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**jan** pi mute seme li lon ilo tawa?"

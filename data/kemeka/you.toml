@@ -1,20 +1,21 @@
 keyword = "you"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "sina"
 eng = "the second person pronoun, the addressee of a given statement"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**sina** a li lukin e toki ni!"
 eng = "**You**'re reading this sentence!"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "jan, mi, sina"
 eng = "the indefinite pronoun, a person"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**jan** o pona tawa jan ante."

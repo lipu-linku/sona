@@ -1,10 +1,11 @@
 keyword = "misremember"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "sona pakala"
 eng = "to think one knows something from having learned it, but be incorrect"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ike la jan Maka li **sona pakala** e wile ona pi tenpo pini."

@@ -1,20 +1,21 @@
 keyword = "yell"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "(toki pi) kalama suli"
 eng = "to speak with a loud voice"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan pi toki Tosi li lon sinpin suli la ona li **kalama suli** e **toki** ni: \"seme li lawa e ma Wese?\" sinpin li pana sin e kalama Ese. toki Tosi la nimi Ese li toki e jan nasa pi sona ala."
 eng = "When German speakers are at a mountain range, they'll **yell**: \"Who's the mayor of Wesel?\" The mountains will echo \"Esel\". In German, the word Esel means 'fool'."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "toki utala, utala toki"
 eng = "to speak with hostility"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi pakala lili taso la ale la jan mi li kama **utala** e mi kepeken **toki suli**. mi o weka ale e jan ni a."

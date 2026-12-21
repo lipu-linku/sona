@@ -1,30 +1,31 @@
 keyword = "clear"
+notes = ""
 
 [[definitions]]
+enumeration = "1a"
+pos = "v"
 tok = "weka (e ijo)"
 eng = "to remove (obstructions)"
-pos = "v"
-enumeration = "1a"
 
 [[definitions.examples]]
 tok = "mi wile pali sin lon supa la mi **weka e ijo** ale tan ona."
 eng = "I **cleared** the table to make way for a new task."
 
 [[definitions]]
+enumeration = "1b"
+pos = "v"
 tok = "{ijo} li weka"
 eng = "to become free of obstructions"
-pos = "v"
-enumeration = "1b"
 
 [[definitions.examples]]
 tok = "**ko telo li weka** tan sewi la mi ken tawa lon ma."
 eng = "The sky **cleared** and we were able to go for a walk."
 
 [[definitions]]
+enumeration = "1a"
+pos = "adj"
 tok = "pi kule ala, pi len ala, mi ken lukin e ijo monsi"
 eng = "transparent, without cover"
-pos = "adj"
-enumeration = "1a"
 
 [[definitions.examples]]
 tok = "poki li pana e telo **pi kule ala**."
@@ -35,20 +36,20 @@ tok = "**ala** li **len** e lupa tomo."
 eng = "The window was **clear**."
 
 [[definitions]]
+enumeration = "1b"
+pos = "adj"
 tok = "pi ijo ala"
 eng = "without obstructions"
-pos = "adj"
-enumeration = "1b"
 
 [[definitions.examples]]
 tok = "mi kama lon ma supa **pi ijo ala**."
 eng = "We approached a **clear**, open field."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "pona"
 eng = "easy to understand"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ona li sona toki **pona** e ijo."

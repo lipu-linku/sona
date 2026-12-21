@@ -1,60 +1,61 @@
 keyword = "open"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "open"
 eng = "to uncover"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi **open** e poki la waso mute insa li kama tawa mi!"
 eng = "When I **opened** the drawer, hundreds of bats came flying at me!"
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "open, lupa"
 eng = "to make traversable (e.g. of a door)"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **open** e lupa pi tomo mi la, mi kama lukin e ike nanpa wan pi ale mi."
 eng = "When I **opened** the front door, I saw the worst thing I'd ever seen in my life."
 
 [[definitions]]
+enumeration = "3"
+pos = "adj"
 tok = "(ijo) ala li lon; supa"
 eng = "free of objects"
-pos = "adj"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "tenpo musi li pini la ma Alikanka li kama **supa** suli **pi ijo ala**."
 eng = "When the fun fair is over, the Heiligengeistfeld becomes an **open** plane."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "open; li pana e ijo"
 eng = "(of a store) currently selling goods"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "tomo moku ni li lape. o alasa e tomo ante ni: ona li **open** a."
 eng = "This restaurant is closed. Let's look for one that is **open**."
 
 [[definitions]]
+enumeration = "3"
+pos = "adj"
 tok = "len ala"
 eng = "not covert or hidden"
-pos = "adj"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "mi **len ala** e tonsi mi."
 eng = "I'm **open** about being trans."
 
 [[definitions]]
+enumeration = "4"
+pos = "adj"
 tok = "(nasin la) ale li ken pana tawa (ijo)"
 eng = "(of software) with the source code publicly available and free to use"
-pos = "adj"
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "mi pali **pi nasin ni** e ilo lipu: **ale li ken pana tawa ona li ken pona e ona li ken weka e pakala**."

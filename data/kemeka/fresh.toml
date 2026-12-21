@@ -1,20 +1,21 @@
 keyword = "fresh"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "sin"
 eng = "(of raw food) recently harvested, caught, or slaughtered"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi esun e **kili** sin tan tomo moku."
 eng = "I bought some **fresh** produce from the grocery store."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "sin"
 eng = "(in general) new, up-to-date, different"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "pakala **sin** li lon luka jan tan ni: jan li pana e kiwen ilo tawa insa luka lon tenpo poka."

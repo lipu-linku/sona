@@ -1,20 +1,21 @@
 keyword = "wing"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "luka (waso)"
 eng = "(of a bird) arm-like appendage that enables flight"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**luka** pi waso ni li suwi a!"
 eng = "Those bird's **wings** look so cute!"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "lipu"
 eng = "(of an aircraft) solid structure that provides lift"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ilo waso ni li jo e **lipu palisa** suli."

@@ -1,10 +1,11 @@
 keyword = "nice"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "suwi, pona"
 eng = "friendly, pleasant"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan li **pona** tawa mi li ike tawa jan ante."

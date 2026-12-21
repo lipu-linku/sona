@@ -1,20 +1,21 @@
 keyword = "people"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "jan"
 eng = "(plural of '[person]')"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**jan** pi mute seme li lon tomo ni?"
 eng = "How many **people** are in the room right now?"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "kulupu"
 eng = "nation, ethnic group"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**kulupu** Anisinape li pali e len linja li pana e ona lon sewi pi supa lape. ona li awen e jan lape."

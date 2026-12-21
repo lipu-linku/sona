@@ -1,10 +1,11 @@
 keyword = "bathroom"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "tomo jaki, tomo telo"
 eng = "a room deticated to removal of waste from inside one's body and grime from the flesh"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "suno ni la mi tawa **tomo jaki** lon tenpo mute ale tu tu, taso sina ken ala sona e tan."

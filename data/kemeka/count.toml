@@ -1,20 +1,21 @@
 keyword = "count"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "nanpa"
 eng = "to recite numbers in sequence"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan ale pi toki pona li sona ala **nanpa**."
 eng = "Not a single Toki Pona speakers knows how to **count**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "nanpa"
 eng = "to determine the number of"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan li wile kama lape la ona li lukin insa e soweli li alasa **nanpa** e ona."

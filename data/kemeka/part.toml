@@ -1,10 +1,11 @@
 keyword = "part"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kipisi"
 eng = "segments of something"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**kipisi** mute pi ilo mi li pakala la ona li ken ala tawa."

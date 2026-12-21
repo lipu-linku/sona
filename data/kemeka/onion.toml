@@ -1,10 +1,11 @@
 keyword = "onion"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kili"
 eng = "fruit"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "selo mute li lon **kili** ni."

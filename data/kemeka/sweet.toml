@@ -1,20 +1,21 @@
 keyword = "sweet"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "suwi"
 eng = "tasting pleasant, like sugar"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "moku **suwi** li pona tawa mi."
 eng = "I like **sweet** food."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "suwi"
 eng = "pleasant, nice"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ona li pali e kalama **suwi** tawa mi."

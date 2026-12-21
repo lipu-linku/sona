@@ -1,10 +1,11 @@
 keyword = "mom"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "mama"
 eng = "feminine parent, [mother]"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**mama** o! mi lukin e musi nasa lon ilo. sina wile ala wile ni kin?"

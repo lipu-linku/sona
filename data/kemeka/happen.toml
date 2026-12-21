@@ -1,10 +1,11 @@
 keyword = "happen"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "kama, lon; ∅"
 eng = "to occur"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "seme a!? seme li **kama**!"
@@ -15,10 +16,10 @@ tok = "ijo ike li **kama** lon mi la mi ken e ona li utala ala."
 eng = "When something bad **happens**, I let it **happen** and don't put up a fight."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "∅"
 eng = "to occur by chance"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "pona la mi lon ma Nujo sama sina. mi tu o kama wan a."

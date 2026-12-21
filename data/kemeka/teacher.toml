@@ -1,10 +1,11 @@
 keyword = "teacher"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "jan pi pana sona"
 eng = "one who teaches, one who gives knowledge"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**jan pi pana sona** li pali ala la ona li awen lon tomo sona anu seme..."

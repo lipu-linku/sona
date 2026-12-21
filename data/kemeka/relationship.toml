@@ -1,20 +1,21 @@
 keyword = "relationship"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "olin"
 eng = "romantic partnership"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sina en ona li **olin ala olin** a?"
 eng = "Oh my gosh, are you and her in a **relationship**?"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "sama"
 eng = "state of being similar, having something in common"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan li lukin e nimi mute pi tenpo pini la ona li ken kama e sona e nimi ni: ona li ante mute tawa lukin **li** awen **tan** nimi **mama sama**."

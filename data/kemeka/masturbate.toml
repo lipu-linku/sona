@@ -1,10 +1,11 @@
 keyword = "masturbate"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "v"
 tok = "unpa"
 eng = "to make oneself feel sexual pleasure, usually with the hands or a sex toy"
-pos = "v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **unpa** e mi lon lukin sina la ni li ike ala ike tawa sina."

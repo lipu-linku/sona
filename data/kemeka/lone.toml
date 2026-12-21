@@ -1,10 +1,11 @@
 keyword = "lone"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "taso"
 eng = "alone, isolated"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi lukin e waso **taso** laso."

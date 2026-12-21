@@ -1,10 +1,11 @@
 keyword = "winter"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "tenpo lete"
 eng = "the coldest time of year"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ko lete mute li lon la, **tenpo lete** li pona wawa tawa mi."

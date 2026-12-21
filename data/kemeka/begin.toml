@@ -1,20 +1,21 @@
 keyword = "begin"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "open"
 eng = "to make ongoing"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "tenpo moku o **open**."
 eng = "Let the feast **begin**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "kama"
 eng = "to take the first step of an activity"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ilo li pana e suno laso la ilo tu li **kama** tawa."

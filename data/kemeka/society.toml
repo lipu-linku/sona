@@ -1,10 +1,11 @@
 keyword = "society"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "kulupu"
 eng = "a large network of humans"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan Soka li toki e ni: \"mi lon **kulupu.**\""

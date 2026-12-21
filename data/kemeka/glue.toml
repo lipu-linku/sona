@@ -1,20 +1,21 @@
 keyword = "glue"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "ko (wan)"
 eng = "a wet material that can bind two objects together once dried"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**ko** ni li ken **wan** wawa e ale!"
 eng = "This **glue** can fix anything!"
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "wan (kepeken ko)"
 eng = "to join or attach (usually, but not necessarily with such a material)"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi pakala e suno tomo, taso mi ken **wan** sin e anpa e sewi **kepeken ko**!"

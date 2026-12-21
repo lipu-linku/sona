@@ -1,10 +1,11 @@
 keyword = "swim"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "tawa lon telo, kala"
 eng = "move through water"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina wile tawa lon supa telo la, sina o sona **tawa lon insa telo**."

@@ -1,40 +1,41 @@
 keyword = "side"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "poka"
 eng = "a portion of a surface or volume"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi o pana e pan tawa **poka** seme supa?"
 eng = "What **side** of the tray should I put the cookie on?"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "palisa, linja"
 eng = "an edge of a two-dimensional shape"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sitelen ni la **linja** tu tu li lon."
 eng = "This figure has four **sides**."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "ken, ijo"
 eng = "an aspect"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "o sona e **ken** pona!"
 eng = "Look on the bright **side**!"
 
 [[definitions]]
+enumeration = "4"
+pos = ""
 tok = "moku poka"
 eng = "part of a dish not the main entree"
-pos = ""
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "ona li pana e pan. **poka** la kasi en kili li lon."

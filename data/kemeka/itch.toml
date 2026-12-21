@@ -1,20 +1,21 @@
 keyword = "itch"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "wile luka e selo"
 eng = "sensation of wanting to scratch skin"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "selo mi li kama loje. mi kama **wile luka mute e ona**."
 eng = "My skin became red and **itchy**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "wile"
 eng = "a desire"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ale la mi **wile** moku e suwi."

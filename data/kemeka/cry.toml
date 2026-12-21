@@ -1,10 +1,11 @@
 keyword = "cry"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "pana e telo lukin, telo li kama tan lukin"
 eng = "to shed [tear]s, usually out of a strong emotion"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mama pi jan Sola li **pana e telo tan lukin** li mu pi pilin ike."

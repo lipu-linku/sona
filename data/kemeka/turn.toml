@@ -1,30 +1,31 @@
 keyword = "turn"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "tawa poka"
 eng = "to change direction"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "tomo Maka la o **tawa poka** o kama lon nasin sin"
 eng = "**Turn** at the McDonald's."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "tawa sike"
 eng = "to rotate"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sina wile ante e suli kalama la o **tawa sike** e nena."
 eng = "Control the volume by **turning** the knob."
 
 [[definitions]]
+enumeration = "3"
+pos = "n"
 tok = "tenpo, pali"
 eng = "opportunity to act in an activity with multiple participants"
-pos = "n"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "**tenpo** sina li lon, o kalama uta!"

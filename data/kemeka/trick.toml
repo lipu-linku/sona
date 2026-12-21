@@ -1,10 +1,11 @@
 keyword = "trick"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "nasin (nasa)"
 eng = "a method, especially one that is surprising or unexpected"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**nasin** pona la o jo e ona sama ni: sewi li lon poka."

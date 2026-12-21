@@ -1,10 +1,11 @@
 keyword = "design"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "pali e selo, pali e nasin (lukin)"
 eng = "to create something, especially something visual or instructions for creating another thing"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi **pali e nasin pali** sin pi ilo sitelen."
@@ -15,10 +16,10 @@ tok = "jan ni li **pali** e supa nasa."
 eng = "He **designs** avant-garde furniture."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "sitelen, nasin lukin"
 eng = "visual symbol, visual style"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**sitelen** sin pi kulupu sina li suwi anu seme?"

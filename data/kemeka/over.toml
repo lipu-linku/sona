@@ -1,30 +1,31 @@
 keyword = "over"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "pini"
 eng = "that does not continue anymore"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "tenpo musi li **pini**. sina o kama lon tenpo pini suli."
 eng = "The party's **over**. You should have arrived a long time ago."
 
 [[definitions]]
+enumeration = "2a"
+pos = "prep"
 tok = "(lon) sewi (pi)"
 eng = "located closely above but not directly upon"
-pos = "prep"
-enumeration = "2a"
 
 [[definitions.examples]]
 tok = "mun li **lon sewi** mi."
 eng = "The moon is **over** our heads."
 
 [[definitions]]
+enumeration = "2b"
+pos = "prep"
 tok = "tawa {sewi,waso} lon sewi (pi)"
 eng = "moving through the space above something"
-pos = "prep"
-enumeration = "2b"
 
 [[definitions.examples]]
 tok = "musi ni la jan lili li tawa **sewi lon sewi pi** jan lili ante."

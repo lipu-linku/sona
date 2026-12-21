@@ -1,10 +1,11 @@
 keyword = "box"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "poki"
 eng = "a unit of storage, especially of the shape of a cube or a rectangular prism"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "wan, tu, tu wan, tu tu... **poki** wan li weka!"

@@ -1,10 +1,11 @@
 keyword = "rocket"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "tomo, tomo pi weka ma, ilo (tawa mun)"
 eng = "a vessel used for space travel"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan li tawa mun la ona li kepeken **tomo** suli."

@@ -1,20 +1,21 @@
 keyword = "stomach"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "poki moku, insa (moku)"
 eng = "body part that digests food"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi **moku** ike la **insa** mi li ike."
 eng = "I ate something bad and my **stomach** is upset."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "weka e pilin, kama pilin ala"
 eng = "to process an emotion"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan li toki e moli ona tawa mi la mi pilin ike suli. mi ken ala **weka e pilin** ni."

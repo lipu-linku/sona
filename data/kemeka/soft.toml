@@ -1,30 +1,31 @@
 keyword = "soft"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "ko, suwi, pona"
 eng = "not firm; changing its shape when touched"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi wile lape lon **ko** lon ala kiwen."
 eng = "I want to sleep on something **soft**, not something hard."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "suwi"
 eng = "pleasant"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "suno **suwi** li lon ale tomo."
 eng = "There was a **soft** glow filling out the room."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "wawa ala, mije ala"
 eng = "emotionally weak, effeminate"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "mije ale pi kulupu mi li kama **wawa ala**!"

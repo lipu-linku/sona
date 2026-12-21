@@ -1,10 +1,11 @@
 keyword = "accuracy"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "mute pakala"
 eng = "frequency of mistakes"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**tenpo** mute ala la ilo li pana e sona **pakala**."

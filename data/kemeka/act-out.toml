@@ -1,0 +1,12 @@
+keyword = "act out"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "lon e"
+eng = "to perform a plan"
+
+[[definitions.examples]]
+tok = "mi wile tawa ma weka. wile mi ni li open lon tenpo weka a. tenpo poka la mi kama ken **lon** e ona."
+eng = "I've wanted to go to a faraway place for so long. Recently, I finally got to **act** it **out**."

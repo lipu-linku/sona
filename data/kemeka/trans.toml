@@ -2,10 +2,10 @@ keyword = "trans"
 notes = "Not every transgender tokiponist identifies as *tonsi*, with some people using it to refer to any type of gender nonconformity while others use it for only the non-binary. When in doubt, ask the person being talked about."
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "tonsi; kama {meli, mije, tonsi}"
 eng = "transgender, identifying with a gender that differs from one's gender assigned at birth"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi mije **tonsi**."

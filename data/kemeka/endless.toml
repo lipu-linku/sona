@@ -1,10 +1,11 @@
 keyword = "endless"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "pini ala"
 eng = "without an end, infinite"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "nasin ni li **pini ala**"

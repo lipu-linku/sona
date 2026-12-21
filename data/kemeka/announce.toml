@@ -1,10 +1,11 @@
 keyword = "announce"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "v"
 tok = "toki (suli)"
 eng = "to make widely known (especially a future event)"
-pos = "v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi pana e pali mi li **toki suli** ala e ona la jan mute ala li sona e ona."

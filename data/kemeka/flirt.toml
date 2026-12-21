@@ -1,10 +1,11 @@
 keyword = "flirt"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kama e pilin suwi (kepeken toki); toki suwi; suwi e ..."
 eng = "to flatter someone, typically by talking to them"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina sona a **kama e pilin suwi** lon jan **kepeken toki**."

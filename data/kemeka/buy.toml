@@ -1,10 +1,11 @@
 keyword = "buy"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "esun"
 eng = "purchase"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **esun** e poki moku mute luka luka luka wan lon ilo."

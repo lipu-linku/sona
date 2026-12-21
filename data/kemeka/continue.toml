@@ -1,20 +1,21 @@
 keyword = "continue"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "awen (as preverb)"
 eng = "to keep doing something"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ona li **awen** pali e lipu lon tenpo suli."
 eng = "She **continued** to work on the book for many hours."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "open sin"
 eng = "to resume after a break"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "wawa mi li kama sin. mi o **open sin** e tawa."

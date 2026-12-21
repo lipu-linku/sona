@@ -1,10 +1,11 @@
 keyword = "talk"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "toki"
 eng = "communicate with language"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "suno en mun li **toki** lon sewi."

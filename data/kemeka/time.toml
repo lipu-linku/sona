@@ -1,10 +1,11 @@
 keyword = "time"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "tenpo"
 eng = "duration, period, moment"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "pali ni li wile e **tenpo** suli."

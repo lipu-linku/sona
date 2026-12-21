@@ -1,10 +1,11 @@
 keyword = "fate"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "tenpo kama"
 eng = "a predetermined future"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina wile ala wile sona e **tenpo kama** sina? lipu li pana e sona ni."

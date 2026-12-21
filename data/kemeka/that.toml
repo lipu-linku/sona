@@ -2,10 +2,10 @@ keyword = "that"
 notes = "The word \"that\" is one of many English words used for \"embedding\", where one entire sentence is inserted into another sentence: \"I heard that &lbrack;Susie eats bugs&rbrack;\". Since embedding is not possible in Toki Pona, such sentences need to be \"split in two\" before translating: \"I heard this: Susie eats bugs\". This often involves the word *ni* (meaning \"this, that, the following\"), but it isn't strictly required."
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "ni"
 eng = "(proximal determiner or pronoun)"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**ni** li pona a!"
@@ -20,10 +20,10 @@ tok = "jan li toki e ijo pi lon ala lon ilo, anu seme? **ni** li lon ala lon?"
 eng = "You really think someone would do **that**, go on the internet and tell lies?"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "ni; ∅"
 eng = "(linking two clauses)"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ona li toki e **ni**: telo mute li kama."

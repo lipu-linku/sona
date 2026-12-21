@@ -1,20 +1,21 @@
 keyword = "please"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "interj"
 tok = "(o) ∅"
 eng = "(forms polite requests)"
-pos = "interj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "tawa la luka sina en noka sina o awen lon insa tomo lon tenpo ale."
 eng = "**Please** keep your arms and legs inside the vehicle at all times."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "pona e (pilin)"
 eng = "make happy"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ale la mi sona ala **pona e pilin** sina."

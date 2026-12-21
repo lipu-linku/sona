@@ -1,10 +1,11 @@
 keyword = "small"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "lili"
 eng = "of low size level"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "soweli mi li moku e telo walo **lili** tan poki."

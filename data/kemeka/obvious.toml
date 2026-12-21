@@ -1,10 +1,11 @@
 keyword = "obvious"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "nasa ala, len ala; ken sona, ken lukin, ken pilin"
 eng = "that can be known easily, that is known by many; not [obscure]"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sona sama li ken **nasa ala** tawa jan wan, li ken nasa suli tawa jan ante!"

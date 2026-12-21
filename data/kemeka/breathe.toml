@@ -1,10 +1,11 @@
 keyword = "breathe"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "v"
 tok = "esun e kon"
 eng = "to pull air into and push air out of the lungs repeatedly"
-pos = "v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina tawa e sijelo, la sina o **esun** mute **e kon.**"

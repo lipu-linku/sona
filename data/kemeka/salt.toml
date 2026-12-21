@@ -1,10 +1,11 @@
 keyword = "salt"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ko (pi weka telo)"
 eng = "sodium chloride, a rock often used in powdered form in cooking"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "telo ni li wawa lili la mi o pana e **ko** lili tawa ona."

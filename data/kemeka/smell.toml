@@ -1,20 +1,21 @@
 keyword = "smell"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "pilin e kon"
 eng = "to sense the smell of"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi **pilin e kon** pan la sijelo mi li kama wile a moku."
 eng = "When I **smelled** the rice, I got really hungry."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "kon; pilin nena"
 eng = "scent given off by something"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**kon** jaki ni li seme a?"

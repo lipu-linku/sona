@@ -1,10 +1,11 @@
 keyword = "shark"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kala suli"
 eng = "a large carnivorous fish"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sama **kala suli** la mi alasa!"

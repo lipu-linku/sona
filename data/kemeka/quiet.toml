@@ -1,10 +1,11 @@
 keyword = "quiet"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "kalama ala"
 eng = "without sound"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan wawa li kama lon supa la, jan ale li kama **kalama ala**."
@@ -15,10 +16,10 @@ tok = "**kalama ala** li lon tomo lipu."
 eng = "It was **quiet** in the library."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "utala ala, pona"
 eng = "peaceful, calm"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi wile e ni: ma ale o **utala ala**."

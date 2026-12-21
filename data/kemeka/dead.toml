@@ -1,40 +1,41 @@
 keyword = "dead"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "moli"
 eng = "no longer living"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sina o sona e ni: sina **moli** a!"
 eng = "Have you heard the news? You are **dead**!"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "lape; jan ala li {toki, musi, ...}"
 eng = "of a space: currently inactive, not busy"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "a, sin la **jan ala li toki** lon kulupu ni."
 eng = "Great, chat's **dead** again."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "pakala"
 eng = "broken, inoperable"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "sinpin pi ilo mi li **pakala**. mi o esun e ona sin."
 eng = "My monitor is **dead**. Guess I'll have to buy a new one."
 
 [[definitions]]
+enumeration = "4"
+pos = ""
 tok = "lape, pini, pi {wawa, sona, ...} ala"
 eng = "(of a machine) inactive"
-pos = ""
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "**sitelen ala** li kama lon linja. ilo li pana ala pana tawa ona?"

@@ -1,10 +1,11 @@
 keyword = "water"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "telo"
 eng = "a clear liquid found in rain and in all living things"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ale o moku e **telo** lon suno ale a. o awen e sona ni!"

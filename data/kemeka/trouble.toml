@@ -1,10 +1,11 @@
 keyword = "trouble"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ike, pakala"
 eng = "[problem]"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ilo wawa li ken ko pona e moku li **pakala** ala tan ni."

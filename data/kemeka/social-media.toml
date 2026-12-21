@@ -1,0 +1,12 @@
+keyword = "social media"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "ilo toki kulupu"
+eng = "[computer] programs used to socialize"
+
+[[definitions.examples]]
+tok = "**ilo toki** li kama lon tomo ale la jan mute li kama **kulupu** lon ona."
+eng = "As computers entered every household, many people started to gather on **social media**."

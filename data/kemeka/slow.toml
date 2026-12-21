@@ -1,30 +1,31 @@
 keyword = "slow"
+notes = ""
 
 [[definitions]]
+enumeration = "1a"
+pos = ""
 tok = "tenpo suli"
 eng = "happening over a long period of time"
-pos = ""
-enumeration = "1a"
 
 [[definitions.examples]]
 tok = "jan li wile kama sona e toki sin la ni li **wile e tenpo suli**."
 eng = "Learning a new language is a **slow** process."
 
 [[definitions]]
+enumeration = "1c"
+pos = ""
 tok = "wawa ala"
 eng = "only able to move with little speed"
-pos = ""
-enumeration = "1c"
 
 [[definitions.examples]]
 tok = "akesi pi **wawa ala** li kama lon pini nasin la soweli wawa li awen lape lon insa."
 eng = "As the **slow** tortoise finished the race, the quick hare was still sleeping in the middle."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "musi ala"
 eng = "lacking activity"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "suno mute la ijo **musi ala** li lon."

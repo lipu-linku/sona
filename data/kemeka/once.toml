@@ -1,20 +1,21 @@
 keyword = "once"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "tenpo wan"
 eng = "occurs a single time"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sina ken lukin e lipu lon **tenpo wan** taso."
 eng = "You may look at the document exactly **once**."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "tenpo weka"
 eng = "occurred at an unspecified but distant single time in the past"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**tenpo weka** la mi mama e kasi tawa moku."

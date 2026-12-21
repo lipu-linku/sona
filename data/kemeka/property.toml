@@ -1,30 +1,31 @@
 keyword = "property"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "ijo {mi, sina, ...}, ijo jo"
 eng = "thing owned by someone"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ilo ni li **ilo mi**."
 eng = "That car is my **property**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "ma"
 eng = "piece of real estate"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "o kute e mi o lon ala **ma** mi."
 eng = "Hippity hoppity, get off my **property**."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "kule, poki, nasin; ijo; ∅"
 eng = "quality or nature of something"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "kiwen pi tomo mi li pona ni: seli li ken ala pakala e ona."

@@ -1,10 +1,11 @@
 keyword = "short"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "lili"
 eng = "small in size, particularly in height"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan poka mi li **lili**."

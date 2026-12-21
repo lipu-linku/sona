@@ -1,10 +1,11 @@
 keyword = "interesting"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "musi, suli"
 eng = "capable of holding one's attention"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "tenpo ale la ijo **musi** li lon ilo."

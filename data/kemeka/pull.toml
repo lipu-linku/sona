@@ -1,30 +1,31 @@
 keyword = "pull"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "tawa (tawa mi)"
 eng = "move towards oneself"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sina **tawa** e linja la ilo li open."
 eng = "If you **pull** the cord, the machine starts."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "weka"
 eng = "withdraw, make unavailable"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "kulupu li pali pi nasin ike e ko moku. ona li kama sona e ni, la ona li **weka** e ko tan esun ale."
 eng = "The yogurt was **pulled** from shelves when the manufacturer realized the recipe was faulty."
 
 [[definitions]]
+enumeration = "3"
+pos = "v"
 tok = "kama e olin lon, kama e unpa lon, ..."
 eng = "interest someone in dating or sex"
-pos = "v"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "ona li sona ala **kama** e ni: meli li **kama olin** e ona."

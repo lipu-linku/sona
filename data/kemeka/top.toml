@@ -1,10 +1,11 @@
 keyword = "top"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "sewi"
 eng = "the upper part of something"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "lawa li lon **sewi** sijelo."
@@ -15,10 +16,10 @@ tok = "tawa suli li pini la la mi kama lon **sewi** nena."
 eng = "After a long climb, we reached the **top** of the mountain."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "wawa sin, wawa sama, anpa e"
 eng = "outperform, excel"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "kalama ona li wawa a! kalama mi li ken ala ken **wawa sin** tawa kulupu kute?"

@@ -1,20 +1,21 @@
 keyword = "hell"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "ma seli, etc."
 eng = "(in religion) a place where bad people go when they die"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ona la, jan pi ike suli o tawa **ma seli** lon moli."
 eng = "He hopes criminals go to **hell** when they die."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "ike, pakala"
 eng = "something horrible, gruelling, etc."
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "suno pini la, tenpo pali mi li **ike a**."

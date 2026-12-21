@@ -1,10 +1,11 @@
 keyword = "dad"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "mama (mije)"
 eng = "a male parent"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**mama** o, sina wile lukin e lipu ni anu seme?"

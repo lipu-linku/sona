@@ -1,30 +1,31 @@
 keyword = "internet"
+notes = ""
 
 [[definitions]]
+enumeration = "1a"
+pos = ""
 tok = "ilo"
 eng = "the global network of computers used around the world"
-pos = ""
-enumeration = "1a"
 
 [[definitions.examples]]
 tok = "sona. mi toki e ni tawa ona lon **ilo**."
 eng = "Understood. I'll message him over the **internet**."
 
 [[definitions]]
+enumeration = "1b"
+pos = ""
 tok = "ken {lukin, toki, ...}"
 eng = "access to the Internet"
-pos = ""
-enumeration = "1b"
 
 [[definitions.examples]]
 tok = "ilo li pakala la mi ken ala toki tawa sina."
 eng = "I can't talk to you because I don't have **internet**."
 
 [[definitions]]
+enumeration = "1c"
+pos = ""
 tok = "ilo, ma ilo, see [website]"
 eng = "(on) a website or other service accessible over the internet"
-pos = ""
-enumeration = "1c"
 
 [[definitions.examples]]
 tok = "**ma ilo** la, ijo mute li wile pakala e sina."

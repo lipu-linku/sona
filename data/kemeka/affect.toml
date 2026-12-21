@@ -1,20 +1,21 @@
 keyword = "affect"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "ante"
 eng = "to alter or make a difference to something"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ni li **ante** e kulupu kala."
 eng = "This will **affect** the trout population."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "ike e pilin, ante e pilin"
 eng = "to move someone emotionally"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "moli pi mama ona li **ike** suli **e pilin** pi jan Maki."

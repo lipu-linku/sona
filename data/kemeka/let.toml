@@ -1,30 +1,31 @@
 keyword = "let"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "ken"
 eng = "allow, give permission"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mama mi la mi **ken ala** esun e ijo mute kepeken mani ona."
 eng = "My parents **don't let** me spend a lot of their money."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "o"
 eng = "(an optative construction)"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "suno **o** lon!"
 eng = "**Let** there be light!"
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "mi o"
 eng = "used to suggest an idea to a group"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "**mi o** tawa tomo sitelen o lukin e sitelen musi!"

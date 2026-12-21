@@ -1,20 +1,21 @@
 keyword = "case"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "poki"
 eng = "a container"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**poki** mi li jo e lupa telo."
 eng = "There's a water well in my suit**case**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "lon (tenpo)"
 eng = "situation"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ilo pi weka palisa li pona ala **lon** ni."

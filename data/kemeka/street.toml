@@ -1,10 +1,11 @@
 keyword = "street"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "nasin"
 eng = "a [road], particularly one that is narrow and in a city"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "a, mi o tawa poka ante **nasin**."

@@ -1,10 +1,11 @@
 keyword = "a"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "art"
 tok = "∅, wan"
 eng = "one thing"
-pos = "art"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi moku e pan."

@@ -1,50 +1,51 @@
 keyword = "like"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "pona tawa (ijo)"
 eng = "be pleasant to someone"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sona nanpa li **pona** tawa mi."
 eng = "I **like** maths."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "pilin pona tan (ijo)"
 eng = "enjoy emotionally, feel good about something"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **pilin pona** tan sitelen lili ni."
 eng = "I quite **like** this sticker."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "pona, pana e pona"
 eng = "on social media, indicate one's enjoyment of a post"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "a, jan lili taso la sitelen mi li **pona**..."
 eng = "Aw, only a couple of people **liked** my drawing..."
 
 [[definitions]]
+enumeration = "4"
+pos = ""
 tok = "(ijo) lon tenpo mute"
 eng = "have a tendency to"
-pos = ""
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "**tenpo mute** la telo li awen li pakala e kiwen nasin."
 eng = "Water **likes** to collect in puddles and ruin the concrete."
 
 [[definitions]]
+enumeration = "5"
+pos = ""
 tok = "sama"
 eng = "similar"
-pos = ""
-enumeration = "5"
 
 [[definitions.examples]]
 tok = "mi ken sona olin **sama** sina."

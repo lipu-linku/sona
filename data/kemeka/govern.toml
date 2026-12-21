@@ -1,10 +1,11 @@
 keyword = "govern"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "lawa"
 eng = "manage, control, administer"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan majuna li awen **lawa** e ma ni lon tenpo suli."

@@ -1,10 +1,11 @@
 keyword = "consider"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "pilin"
 eng = "think about, especially to come to a decision"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina wile ala wile esun? o **pilin** lon ni, o kama sin lon tenpo suno kama."

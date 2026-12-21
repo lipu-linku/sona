@@ -1,20 +1,21 @@
 keyword = "sleep"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "lape"
 eng = "to rest in a state of reduced consciousness"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi **lape** ala la lawa mi li kama nasa."
 eng = "**Sleep** deprivation makes me go loopy."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "unpa"
 eng = "to have sex"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "pimeja pini la mi tu li **unpa** lon tenpo nanpa wan."

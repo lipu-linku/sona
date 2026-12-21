@@ -1,10 +1,11 @@
 keyword = "conlang"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "toki pali, toki sin"
 eng = "a language deliberately created by a person"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan li wile kama sona e **toki pali** tan seme?"

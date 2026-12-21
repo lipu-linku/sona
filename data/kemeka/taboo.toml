@@ -1,10 +1,11 @@
 keyword = "taboo"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ken ala; (ijo) li ike (tawa kulupu), (ijo) o len"
 eng = "forbidden from use or mention"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "toki unpa li **ken ala** lon kulupu mute."

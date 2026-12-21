@@ -1,10 +1,11 @@
 keyword = "girl"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "meli (lili)"
 eng = "feminine young person"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**meli** li pona la ona li kama lon ma sewi ike lon moli ona."

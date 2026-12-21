@@ -1,10 +1,11 @@
 keyword = "build"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "pali"
 eng = "create, construct"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "kulupu li **pali** e nasin."

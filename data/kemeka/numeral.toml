@@ -1,10 +1,11 @@
 keyword = "numeral"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "nanpa"
 eng = "number"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina sona ala sona e nasin **nanpa** pi kulupu Loma?"

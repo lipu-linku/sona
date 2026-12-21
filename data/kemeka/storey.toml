@@ -1,10 +1,11 @@
 keyword = "storey"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "supa (tomo)"
 eng = "floor; one of many levels in a building, each containing rooms and located above or below others"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "tomo lape sina li lon **supa** nanpa tu wan."

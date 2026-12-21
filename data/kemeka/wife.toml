@@ -2,10 +2,10 @@ keyword = "wife"
 notes = "Most short translations do not connote the long-time, committed relationship or vow of marriage implied by the word \"wife\". When it's necessary to distinguish from another type of relationship like a girlfriend, these details should be stated explicitly."
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "meli (olin)"
 eng = "feminine romantic partner"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **olin** wawa e **meli** mi."

@@ -1,10 +1,11 @@
 keyword = "until"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "tawa (ni)"
 eng = "up to the time of (something)"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "soweli li awen **tawa** kama pi jan Sanson."

@@ -1,10 +1,11 @@
 keyword = "survive"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "moli ala; kama ala moli"
 eng = "to avoid death"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "insa kon ona li pakala la jan o open e sijelo ona o pona e insa. pona a la ona li **moli ala**."

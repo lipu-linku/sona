@@ -2,10 +2,10 @@ keyword = "together"
 notes = "The word \"together\", when modifying a verb, typically implies multiple subjects performing a task. When this plurality is apparent elsewhere in the sentence, it need not be stated again in Toki Pona."
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "lon kulupu, lon poka; ∅"
 eng = "as a group; [with] someone else"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi kama **kulupu** lon tomo mi li pali e pan."

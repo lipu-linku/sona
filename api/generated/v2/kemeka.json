@@ -7,7 +7,7 @@
   "additionalProperties": {
     "$ref": "#/$defs/__schema1"
   },
-  "description": "lipu Kemeka entries by keyword.",
+  "description": "lipu Kemeka entries by normalized keyword ID.",
   "$defs": {
     "__schema0": {
       "type": "string",
@@ -29,6 +29,7 @@
       },
       "required": [
         "keyword",
+        "notes",
         "definitions"
       ],
       "additionalProperties": false,
@@ -36,48 +37,56 @@
     },
     "__schema2": {
       "type": "string",
-      "minLength": 1
+      "minLength": 1,
+      "description": "An English keyword."
     },
     "__schema3": {
-      "type": "string"
+      "type": "string",
+      "description": "Freeform commentary about the entry. Markdown."
     },
     "__schema4": {
       "minItems": 1,
       "type": "array",
       "items": {
         "$ref": "#/$defs/__schema5"
-      }
+      },
+      "description": "The list of distinct meanings denoted by the keyword."
     },
     "__schema5": {
       "type": "object",
       "properties": {
+        "enumeration": {
+          "type": "string",
+          "description": "Enumeration of the sense. Typically integer + optional letter."
+        },
+        "pos": {
+          "type": "string",
+          "description": "Part of speech of the English sense."
+        },
         "tok": {
           "type": "string",
-          "minLength": 1
+          "minLength": 1,
+          "description": "The Toki Pona translation matching the sense in English. Markdown."
         },
         "eng": {
           "type": "string",
-          "minLength": 1
-        },
-        "pos": {
-          "type": "string"
-        },
-        "enumeration": {
-          "type": "string"
+          "minLength": 1,
+          "description": "An explanation of the sense in English. Markdown."
         },
         "examples": {
           "minItems": 1,
           "type": "array",
           "items": {
             "$ref": "#/$defs/__schema6"
-          }
+          },
+          "description": "The list of examples of how this meaning is used in a sentence."
         }
       },
       "required": [
+        "enumeration",
+        "pos",
         "tok",
         "eng",
-        "pos",
-        "enumeration",
         "examples"
       ],
       "additionalProperties": false
@@ -87,11 +96,13 @@
       "properties": {
         "tok": {
           "type": "string",
-          "minLength": 1
+          "minLength": 1,
+          "description": "A sentence in Toki Pona. Markdown."
         },
         "eng": {
           "type": "string",
-          "minLength": 1
+          "minLength": 1,
+          "description": "A sentence in English. Markdown."
         }
       },
       "required": [

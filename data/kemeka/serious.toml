@@ -1,20 +1,21 @@
 keyword = "serious"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "musi ala, lon"
 eng = "earnest or sincere as opposed to being humorous or deceiving"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "toki ona li **musi ala**. ona li toki e lon tawa sina!"
 eng = "He is being **serious**. He's telling you the truth!"
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "suli"
 eng = "significant or important"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ijo mute pi **suli** wawa la mi ken toki musi taso."

@@ -1,10 +1,11 @@
 keyword = "pay"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "pana (e mani)"
 eng = "to give money in exchange"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina wile e ni la o **pana** e mani mute mute."

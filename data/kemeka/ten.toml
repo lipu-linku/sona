@@ -1,10 +1,11 @@
 keyword = "ten"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "luka luka"
 eng = "one more than nine"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "palisa **luka luka** li lon luka tu jan."

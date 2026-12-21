@@ -1,10 +1,11 @@
 keyword = "death"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "moli"
 eng = "the end of life"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi sona e ken **moli** li pilin ike ala tan ona."

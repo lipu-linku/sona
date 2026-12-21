@@ -1,10 +1,11 @@
 keyword = "possible"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "ken"
 eng = "that could realistically happen"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina wile jan suli anu seme? ni li **ken**!"

@@ -1,10 +1,11 @@
 keyword = "general"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "kulupu, mute, ale, ∅"
 eng = "involving many or all members of a group"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "nasin sin li pona e jan **mute**."

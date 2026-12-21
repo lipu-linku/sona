@@ -1,10 +1,11 @@
 keyword = "brother"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "jan (mije pi mama) sama"
 eng = "a masculine person with whom one shares at least one parent"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**jan sama** sina o pana sin e mani tawa mama mi."

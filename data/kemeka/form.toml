@@ -1,30 +1,31 @@
 keyword = "form"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "∅; sijelo"
 eng = "[shape] of one's body"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "musi Patun la jan li kama **kala** la ona li ken tawa lon insa telo."
 eng = "In Splatoon, when players are in **fish form**, they can swim through ink."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "kama"
 eng = "to appear, manifest"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ko walo li **kama** lon selo telo."
 eng = "A white foam **formed** on the edge of the ocean."
 
 [[definitions]]
+enumeration = "3"
+pos = "v"
 tok = "pali (e sijelo); ∅"
 eng = "to shape, create a specified shape"
-pos = "v"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "mi **pali** e poki tan ko."

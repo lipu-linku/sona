@@ -1,10 +1,11 @@
 keyword = "research"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "alasa sona"
 eng = "attempt to gain knowledge"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "soweli lili walo li pona mute tawa mi la mi **alasa e sona** ona lon ale suno."

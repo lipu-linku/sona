@@ -1,20 +1,21 @@
 keyword = "toward"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "tawa"
 eng = "approaching"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi o **tawa** tomo."
 eng = "Let's head **towards** the lighthouse."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "lon (poka)"
 eng = "in the vicinity of"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi pilin e pakala **lon** sewi noka."

@@ -1,30 +1,31 @@
 keyword = "beautiful"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "pona, suwi, (tawa) lukin"
 eng = "pleasant, specifically visually"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "nasin linja la mi kama lon ma kasi pi **pona lukin**."
 eng = "The bending road led us through a **beautiful** valley of flowers."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "pona, suwi (tawa) {kute, pilin, ...}"
 eng = "pleasant (including in nonvisual ways)"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi kute e kalama pi jan Petopen. ona li **pona** a **tawa kute** mi."
 eng = "I listened to Beethoven's most **beautiful** sonata."
 
 [[definitions]]
+enumeration = "3"
+pos = "adj"
 tok = "wawa"
 eng = "aesthetically exciting"
-pos = "adj"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "a, ilo sina li pali kepeken tenpo lili. pali **wawa** a!"

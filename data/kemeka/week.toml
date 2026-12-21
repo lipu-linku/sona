@@ -1,10 +1,11 @@
 keyword = "week"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "(tenpo) suno luka tu, sike pali"
 eng = "seven-day cycle used for timekeeping, often consisting of 1 or 2 rest days between a group of work days"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**suno luka tu** la mi pali lon suno luka."

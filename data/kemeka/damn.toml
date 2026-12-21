@@ -1,30 +1,31 @@
 keyword = "damn"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "interj"
 tok = "pakala, ike (cf. [fuck])"
 eng = "(expression of frustration)"
-pos = "interj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**ike**. nimi ni li lon ala lipu Kemeka."
 eng = "**Damn**. That word isn't on Kemeka."
 
 [[definitions]]
+enumeration = "2"
+pos = "interj"
 tok = "wawa (cf. [wow])"
 eng = "(expression of appreciation)"
-pos = "interj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**wawa** a! ijo ni li tan seme?"
 eng = "**Damn**, son! Where'd you find this?"
 
 [[definitions]]
+enumeration = "3"
+pos = "adj"
 tok = "ike la ... a"
 eng = "(general intensifer, usually negative)"
-pos = "adj"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "**ike la**, ijo sama **a** li kama lon tenpo ale"

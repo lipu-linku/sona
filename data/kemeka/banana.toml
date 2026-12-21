@@ -1,10 +1,11 @@
 keyword = "banana"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kili palisa jelo"
 eng = "a long, yellow-skinned fruit"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "tomo soweli pi pona sijelo li pana e **kili palisa jelo** pi mani ala la jan Sojana li kama jo e kili ni luka tu."

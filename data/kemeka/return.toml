@@ -1,20 +1,21 @@
 keyword = "return"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "kama sin"
 eng = "come back somewhere"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ma mi la waso li weka lon tenpo lete li **kama sin** lon tenpo seli."
 eng = "Where I live, birds leave for the winter and **return** in the summer."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "pana sin"
 eng = "give something back"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sina jo e lipu tan tomo lipu la o **pana sin** e ona tawa tomo."

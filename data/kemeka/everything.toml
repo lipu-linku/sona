@@ -1,10 +1,11 @@
 keyword = "everything"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(ijo) ale"
 eng = "all things"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**ijo ale** li ken lon."

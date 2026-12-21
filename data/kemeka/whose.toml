@@ -1,10 +1,11 @@
 keyword = "whose"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "pi jan seme"
 eng = "belonging to which person"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ni li soweli pi jan seme?"

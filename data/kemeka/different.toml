@@ -1,20 +1,21 @@
 keyword = "different"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "sama ala"
 eng = "not the same"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "pipi en kala li **sama ala**."
 eng = "Bugs are **different** from fish."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "ante"
 eng = "other"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi o lape lon tenpo **ante**."

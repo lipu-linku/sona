@@ -1,10 +1,11 @@
 keyword = "heaven"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "ma sewi, etc."
 eng = "(in religion) a place where good people go when they die"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "soweli mi li moli la, ona li tawa ala tawa **ma sewi**?"

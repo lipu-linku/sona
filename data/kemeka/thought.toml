@@ -1,10 +1,11 @@
 keyword = "thought"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "pilin (lawa), sona; nasin; ijo"
 eng = "an [idea], a sensation felt in the brain"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ona li pali e moku la **ijo** li kama lon lawa ona."
@@ -19,10 +20,10 @@ tok = "pona la kulupu mi li alasa ala lawa e **nasin pi insa lawa**."
 eng = "It's a good thing our government isn't trying to control our **thoughts**."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "alasa (lawa)"
 eng = "the act of considering, deliberating"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **alasa** lon **lawa** mi li kama sona e nasin pona."

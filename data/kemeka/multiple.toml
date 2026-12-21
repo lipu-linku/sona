@@ -1,10 +1,11 @@
 keyword = "multiple"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "mute"
 eng = "more than one"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan **mute** li toki e ni tawa mi: meli ni li ike li utala e mi a!"

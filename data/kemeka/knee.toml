@@ -1,10 +1,11 @@
 keyword = "knee"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "nena (noka)"
 eng = "the joint in the middle of the leg"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan sijelo li ilo e **nena** pi noka mi la noka mi li tawa."

@@ -1,20 +1,21 @@
 keyword = "mine"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "(ijo) mi, mi jo e (ijo)"
 eng = "belonging to [me]"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**mi jo e** sewi **e** anpa! **mi jo e** pilin sina!"
 eng = "The floor and ceiling are **mine**! All your feelings are **mine**!"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "lupa, anpa"
 eng = "pit or tunnel used to extract minerals from the earth"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi jan Si. mi lili la, mi wile lon **anpa ma**!"

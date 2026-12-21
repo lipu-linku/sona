@@ -1,10 +1,11 @@
 keyword = "wrong"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "ike, lon ala, pakala"
 eng = "incorrect"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "toki sina li **pakala**. o kute e tan."
@@ -19,10 +20,10 @@ tok = "mi pana e nanpa **ike** la ilo li toki sama ni: \"jan pi nanpa sina li lo
 eng = "I entered the **wrong** number, so the answerphone was all like \"Number not registered\"."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "ike"
 eng = "morally or ethically unacceptable"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi weka e ijo tan jan pi mani lili la mi **ike** a!"

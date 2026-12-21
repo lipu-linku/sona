@@ -1,10 +1,11 @@
 keyword = "lust"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "wile unpa"
 eng = "sexual desire"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi lukin e tonsi suwi li kama **wile unpa** e ona."

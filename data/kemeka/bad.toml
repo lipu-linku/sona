@@ -1,30 +1,31 @@
 keyword = "bad"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "ike"
 eng = "not good, negative, evil, unpleasant"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "tenpo ale la jan **ike** li kama lawa e ma."
 eng = "It is always **bad** people who get to rule."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "jaki"
 eng = "spoiled, rotten, foul"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "tenpo li weka la moku li kama **jaki**."
 eng = "Given enough time food goes **bad**."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "ken ... ike; wawa ala"
 eng = "unskilled"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "a, **ken** sina utala li **ike** suli a!"
@@ -35,10 +36,10 @@ tok = "mi **wawa ala** lon toki Kanse."
 eng = "I'm pretty **bad** at French."
 
 [[definitions]]
+enumeration = "4"
+pos = ""
 tok = "wawa, a"
 eng = "as an intensifier"
-pos = ""
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "ona li wile **a** utala lon poka."

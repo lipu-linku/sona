@@ -1,20 +1,21 @@
 keyword = "bitter"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "jaki"
 eng = "(of food) having a harsh, disagreeable taste"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sina seli e kili la ona li kama **jaki** ala tawa uta."
 eng = "If you cook cranberries, they stop tasting **bitter**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "pilin ike tawa {jan}"
 eng = "(of a person) resentful, spiteful"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan li awen **pilin ike tawa mi** tan tenpo weka ni: mi toki ike e ona."

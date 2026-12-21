@@ -1,10 +1,11 @@
 keyword = "hill"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "nena, nena lili"
 eng = "a small protrusion of land"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ma musi la **nena lili** mute li lon. sina ken open lon sewi **nena** li ken tawa anpa **nena.** musi mute."

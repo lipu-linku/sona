@@ -1,10 +1,11 @@
 keyword = "breeze"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kon {pona, suwi}"
 eng = "light, pleasant [wind]"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi pilin e **kon** pona lon selo mi lon tawa mi."

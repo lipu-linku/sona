@@ -1,10 +1,11 @@
 keyword = "based"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "pona"
 eng = "politically aligned with the speaker (originally from 4chan)"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "nasin ona li **pona** a."

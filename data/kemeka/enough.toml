@@ -1,10 +1,11 @@
 keyword = "enough"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "mute pona, mute wile"
 eng = "having a sufficient amount"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ni o supa pi **mute pona**."

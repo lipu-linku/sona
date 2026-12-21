@@ -1,10 +1,11 @@
 keyword = "community"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kulupu"
 eng = "group of people"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**kulupu** mute pi toki pona li lon."

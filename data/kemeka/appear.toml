@@ -1,20 +1,21 @@
 keyword = "appear"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "kama (lon)"
 eng = "to show up, to become present or visible"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ni la jan moli li **kama** a!!"
 eng = "And then a skeleton **appeared**!!"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "tawa lukin"
 eng = "to [seem], [look]"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**lukin la** mi ken ala pini e musi ni."

@@ -1,10 +1,11 @@
 keyword = "thin"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "lili; wawa ala"
 eng = "narrow, small (in various senses); flimsy, subject to breaking"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "linja **lili** li awen e poki ale."

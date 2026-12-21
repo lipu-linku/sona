@@ -1,10 +1,11 @@
 keyword = "critter"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "{soweli, waso, pipi ...} suwi"
 eng = "cute [animal]"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi lukin e **soweli** suwi lon nasin! o lukin e sitelen a."

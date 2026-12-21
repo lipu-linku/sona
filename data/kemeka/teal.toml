@@ -1,20 +1,21 @@
 keyword = "teal"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "laso"
 eng = "dark cyan coloured"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**laso** li kule pi pona nanpa wan tawa mi."
 eng = "My favourite colour is **teal**."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "waso (telo)"
 eng = "a kind of wild duck"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**waso** li moku e pan mi!"

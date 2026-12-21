@@ -1,10 +1,11 @@
 keyword = "surround"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "lon poka ale"
 eng = "to be on all sides of"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **lon poka ale** sina! o anpa!"

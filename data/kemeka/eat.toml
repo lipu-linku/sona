@@ -1,10 +1,11 @@
 keyword = "eat"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "moku"
 eng = "to consume or ingest"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ona li **moku e** ijo jaki."

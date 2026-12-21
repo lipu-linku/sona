@@ -1,10 +1,11 @@
 keyword = "besides"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kin la"
 eng = "[also], [furthermore], in addition to"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**kin la**, mi o pali lon tenpo suno ni."

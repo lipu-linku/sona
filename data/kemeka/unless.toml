@@ -1,10 +1,11 @@
 keyword = "unless"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "... ala la"
 eng = "[except] for the condition that; [if] not"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina kama **ala** pana e mani mute **la** mi weka."

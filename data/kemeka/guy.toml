@@ -1,20 +1,21 @@
 keyword = "guy"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "jan"
 eng = "person"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "poka tomo la **jan** li lon li esun e ijo."
 eng = "There was this **guy** next to the building selling some knick-knacks."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "mije"
 eng = "[man], [boy]"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **mije**. awen la mi kule suwi meli e sinpin mi lon tenpo."

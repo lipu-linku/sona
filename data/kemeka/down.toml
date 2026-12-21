@@ -2,60 +2,60 @@ keyword = "down"
 notes = "The preposition \"down\" frequently occurs in phrasal verbs. Seek translations of those as a unit."
 
 [[definitions]]
+enumeration = "1"
+pos = "adv"
 tok = "(tawa) anpa"
 eng = "at or toward the bottom"
-pos = "adv"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi **tawa anpa** tan sewi tomo la mi pilin e lili mi."
 eng = "As I **went down** from the top of the building, I felt how small I was."
 
 [[definitions]]
+enumeration = "2"
+pos = "prep"
 tok = "tawa anpa (pi)"
 eng = "toward the bottom of (something)"
-pos = "prep"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi lukin **tawa anpa** lipu."
 eng = "I read down the page."
 
 [[definitions]]
+enumeration = "3"
+pos = "adj"
 tok = "pilin anpa"
 eng = "sad, dejected"
-pos = "adj"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "suno li wawa ala la, **pilin** li kama **anpa**."
 eng = "I feel **down** because there is not enough sunlight."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "anpa, moli"
 eng = "defeated, dead"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan ale li **moli**. sina kama wawa."
 eng = "All enemies are **down**. Level Up!"
 
 [[definitions]]
+enumeration = "3"
+pos = "adj"
 tok = "wile"
 eng = "interested in, willing"
-pos = "adj"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "sina sewi la ni li suli ala. sina **wile ala wile** moli?"
 eng = "I don't care if you're an angel. Are you **down** to die?"
 
 [[definitions]]
+enumeration = "4"
+pos = "adj"
 tok = "pini, ken (lon)"
 eng = "(of a server, application, or website) not running, not working, not functioning"
-pos = "adj"
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "pakala la lipu ilo mi li **pini** lon tenpo suno tu kama."

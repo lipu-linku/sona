@@ -1,10 +1,11 @@
 keyword = "interest"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kama suli (mani)"
 eng = "for money to grow over time due to investment"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina pana e mani tawa kulupu awen la, mani sina li **kama suli** lon tenpo."

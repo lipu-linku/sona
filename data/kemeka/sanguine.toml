@@ -1,10 +1,11 @@
 keyword = "sanguine"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "pi telo sijelo, pi telo loje"
 eng = "of or relating to [blood]"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "monsuta **pi telo loje** li moku e telo loje mute."

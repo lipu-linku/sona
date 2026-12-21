@@ -1,20 +1,21 @@
 keyword = "blow"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "pana e kon"
 eng = "to emit air from the mouth"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "o **pana e kon lete** tawa pakala noka. ni li lili e pilin pakala."
 eng = "**Blow** on the leg wound to numb the pain."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "ike"
 eng = "to be bad, to [suck]"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "musi ni li **ike a**!!!"

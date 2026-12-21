@@ -1,10 +1,11 @@
 keyword = "listen"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "kute"
 eng = "to [hear] intently, to pay [attention]"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi wile ala **kute** e toki sike mije."
@@ -15,10 +16,10 @@ tok = "sina **kute** ala **kute** e kalama pi jan Antaso?"
 eng = "Do you **listen** to Underscores' music?"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "kute"
 eng = "to obey"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "o **kute** e nasin. mi toki la, sina o **kute**."

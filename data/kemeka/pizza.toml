@@ -1,10 +1,11 @@
 keyword = "pizza"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "pan, pan sike"
 eng = "a style of flatbread with toppings, usually including tomato and cheese, originating in Italy"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ma Newa Jo la **pan sike** li nanpa wan a!"

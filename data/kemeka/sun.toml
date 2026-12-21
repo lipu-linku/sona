@@ -1,10 +1,11 @@
 keyword = "sun"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "suno"
 eng = "the star closest to Earth; sunshine, sunlight"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**suno** li kama pini la mute suno li kama lili."

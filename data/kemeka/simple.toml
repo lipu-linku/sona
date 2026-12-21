@@ -1,30 +1,31 @@
 keyword = "simple"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "wile e {wawa, tenpo, pali, sona} lili"
 eng = "[easy], requiring little effort"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "musi ni li **wile e tenpo lili** a."
 eng = "This puzzle is quite **simple**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "lili"
 eng = "lacking complexity"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ilo ni li **lili**, taso ona li pana e sona mute."
 eng = "This program is **simple**, but it outputs a lot of information."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "nasa ala, kule ala"
 eng = "plain, without decoration or flair"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "len li jo ala e sitelen e ijo **nasa** la, ona li pona tawa mi."

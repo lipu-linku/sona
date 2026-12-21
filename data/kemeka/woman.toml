@@ -1,10 +1,11 @@
 keyword = "woman"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(jan) meli"
 eng = "feminine person, often an adult"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "kulupu **meli** pi ma Intonesija li wile anpa e nasin ike mije."

@@ -1,10 +1,11 @@
 keyword = "round"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "sike"
 eng = "in the approximate shape of a circle or sphere"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sitelen O li **sike**. kalama ona la o **sike** e uta sina."

@@ -1,10 +1,11 @@
 keyword = "portion"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "moku"
 eng = "amount of food"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan wan o jo e **moku** wan taso."

@@ -1,10 +1,11 @@
 keyword = "of"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "∅, pi"
 eng = "relating to, made out of, etc"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ni li jan **pi** alasa kala."

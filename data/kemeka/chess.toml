@@ -2,10 +2,10 @@ keyword = "chess"
 notes = "To differentiate from other board games, the general set-up and win condition may be described. \n\nFor example:\n- *kulupu pimeja en kulupu walo li utala e sama*. The black group and the white group fight each other.\n- *sitelen leko mute li lon supa*. Many squares are on the surface.\n- *sitelen leko wan li jo e jan wan*. One square can contain one person.\n- *jan luka luka luka wan li lon kulupu wan*. Sixteen people are in one group.\n- *jan lawa li moli la kulupu li anpa*. When the king dies, the group is defeated."
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "musi supa pi jan tu"
 eng = "a board game with two players"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**musi supa pi jan tu** la sona pi jan Alesanta li suli tawa sona mi."

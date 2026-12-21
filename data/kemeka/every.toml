@@ -1,10 +1,11 @@
 keyword = "every"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "ale"
 eng = "all"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi lukin e lipu **ale** lon ni."

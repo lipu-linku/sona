@@ -1,10 +1,11 @@
 keyword = "video"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "sitelen (tawa)"
 eng = "a series of images creating the appearance of motion"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina lukin ala lukin e **sitelen tawa** pi jan Misali?"

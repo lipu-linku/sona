@@ -1,10 +1,11 @@
 keyword = "mask"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "len, sinpin"
 eng = "partial or full covering of the face"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi len e sinpin mi kepeken **sinpin** monsuta li alasa pana e pilin monsuta tawa jan."
@@ -15,10 +16,10 @@ tok = "o **len** e uta lon tomo ni."
 eng = "Please wear a **mask** within the building."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "len"
 eng = "to hide one's intentions or personality"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi lon kulupu sin la mi lon li ken ike tawa kulupu la mi **len** e ona."

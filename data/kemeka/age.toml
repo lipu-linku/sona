@@ -1,10 +1,11 @@
 keyword = "age"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "suli (tenpo); lili; see also [old]"
 eng = "amount of time someone has been alive"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sina **suli tenpo** seme?"
@@ -15,20 +16,20 @@ tok = "jan li **lili** sama sina la ona o lon ala tomo ni a!"
 eng = "People your **age** shouldn't be in this building!"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "majuna"
 eng = "majority, oldness"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "toki kulupu la jan li kama **majuna** la ona li kama sona."
 eng = "They say that wisdom comes with **age**."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "tenpo"
 eng = "era"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "**tenpo** lon la jan ale li ken lukin e sona ale lon ilo."

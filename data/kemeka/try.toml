@@ -1,10 +1,11 @@
 keyword = "try"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "v"
 tok = "alasa, lukin (as preverbs)"
 eng = "attempt, make an effort to do something, regardless of success"
-pos = "v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **lukin** seli e pan, taso pilin mi la seli li lili ike."

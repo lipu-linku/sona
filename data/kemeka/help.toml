@@ -2,10 +2,10 @@ keyword = "help"
 notes = "Many translations are possible depending on the kind of help given."
 
 [[definitions]]
+enumeration = ""
+pos = "verb"
 tok = "pona, pana e {pona, sona, ...}, pali (tawa pali mi)"
 eng = "provide assistance"
-pos = "verb"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi taso ala li pali e lipu. jan Lu kin li **pali wawa**."

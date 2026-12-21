@@ -1,30 +1,31 @@
 keyword = "great"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "wawa"
 eng = "powerful"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan **wawa** Kolija li kama."
 eng = "Goliath the **great** is coming."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "pona"
 eng = "good, awesome, cool"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "soweli mi li moli ala. ni li **pona.**"
 eng = "My cat didn't die. That's **great.**"
 
 [[definitions]]
+enumeration = "3"
+pos = "adj"
 tok = "suli, mute"
 eng = "large or significant"
-pos = "adj"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "kiwen **suli** li pini e open lupa."
@@ -35,10 +36,10 @@ tok = "pilin pi ike **mute** li kama lon mi."
 eng = "A **great** sadness has washed over me."
 
 [[definitions]]
+enumeration = "4"
+pos = "interj"
 tok = "wawa a"
 eng = "expression of approval and strong positive emotions"
-pos = "interj"
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "sina pali pona. **wawa a!**"

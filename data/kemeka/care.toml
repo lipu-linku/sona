@@ -1,10 +1,11 @@
 keyword = "care"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "(ijo) li suli tawa..."
 eng = "to be concerned or interested"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "kalama sina ike en len sina li kama **suli ala tawa mi**."
@@ -15,20 +16,20 @@ tok = "ko seme o lon pan sina? — **suli ala**."
 eng = "What spread do you want on your bread? — **Don't care**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "olin, (ijo) li suli tawa..."
 eng = "to feel affection for, to consider important"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi alasa pona e sina pi pilin pakala tan **olin** mi."
 eng = "I try to comfort you when you are down because I **care** about you."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "mama"
 eng = "to look after"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "o **mama** e soweli mi lon weka mi."

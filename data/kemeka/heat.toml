@@ -1,10 +1,11 @@
 keyword = "heat"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "seli"
 eng = "thermal energy or the sensation caused by it"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sijelo sina li kama **seli** tan jaki la o awen lon supa lape o moku mute e telo."

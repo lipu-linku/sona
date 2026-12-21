@@ -69,16 +69,11 @@ def build_entries(
 
     entries = {}
     for keyword, rows in prepare_definitions(definitions).items():
-        if (
-            not keyword
-            or keyword in (".", "..")
-            or "/" in keyword
-            or "\\" in keyword
-        ):
-            raise ValueError(f"Invalid keyword for filename: {keyword!r}")
-        entry = {"keyword": keyword, "definitions": []}
-        if notes_by_keyword.get(keyword):
-            entry["notes"] = notes_by_keyword[keyword]
+        entry = {
+            "keyword": keyword,
+            "notes": notes_by_keyword.get(keyword, ""),
+            "definitions": [],
+        }
         for row in rows:
             examples = []
             for example in row["examples"].splitlines():
@@ -92,10 +87,10 @@ def build_entries(
                 )
             entry["definitions"].append(
                 {
+                    "enumeration": row["enumeration"],
+                    "pos": row["pos"],
                     "tok": row["tok"],
                     "eng": row["eng"],
-                    "pos": row["pos"],
-                    "enumeration": row["enumeration"],
                     "examples": examples,
                 }
             )
@@ -109,11 +104,10 @@ def serialize(entry: dict) -> str:
         return json.dumps(value, ensure_ascii=False)
 
     lines = [f"keyword = {string(entry['keyword'])}"]
-    if "notes" in entry:
-        lines.append(f"notes = {string(entry['notes'])}")
+    lines.append(f"notes = {string(entry['notes'])}")
     for definition in entry["definitions"]:
         lines.extend(["", "[[definitions]]"])
-        for field in ("tok", "eng", "pos", "enumeration"):
+        for field in ("enumeration", "pos", "tok", "eng"):
             lines.append(f"{field} = {string(definition[field])}")
         for example in definition["examples"]:
             lines.extend(
@@ -127,19 +121,42 @@ def serialize(entry: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def filename(keyword: str) -> str:
+    return "".join(
+        char.lower()
+        if char.isascii() and char.isalpha()
+        else "-" if char.isspace() else ""
+        for char in keyword
+    )
+
+
+def render_entries(entries: dict) -> dict[str, str]:
+    keywords = {}
+    for keyword in entries:
+        name = filename(keyword)
+        if not name:
+            raise ValueError(f"Keyword has an empty filename: {keyword!r}")
+        if name in keywords:
+            raise ValueError(
+                f"Filename collision: {keywords[name]!r} and {keyword!r} both map to {name!r}"
+            )
+        keywords[name] = keyword
+    return {name: serialize(entries[keyword]) for name, keyword in keywords.items()}
+
+
 def main() -> None:
     entries = build_entries(read_csv("definitions.csv"), read_csv("notes.csv"))
     if not entries:
         raise ValueError(
             "No complete kemeka entries found; refusing to replace the dataset"
         )
-    rendered = {keyword: serialize(entry) for keyword, entry in entries.items()}
+    rendered = render_entries(entries)
     output = Path(__file__).resolve().parents[1] / "data" / "kemeka"
     output.mkdir(parents=True, exist_ok=True)
-    for keyword, content in rendered.items():
-        (output / f"{keyword}.toml").write_text(content, encoding="utf-8")
+    for name, content in rendered.items():
+        (output / f"{name}.toml").write_text(content, encoding="utf-8")
     for path in output.glob("*.toml"):
-        if path.stem not in entries:
+        if path.stem not in rendered:
             path.unlink()
     print(f"Wrote {len(entries)} kemeka entries to {output}")
 

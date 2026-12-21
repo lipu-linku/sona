@@ -1,20 +1,21 @@
 keyword = "quick"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "lon tenpo lili, kepeken tenpo lili"
 eng = "in little time, [fast]"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sina kama sona e nasin nanpa **kepeken tenpo lili** a!"
 eng = "You learned calculus very **quickly**!"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "∅"
 eng = "(used in polite requests, to suggest that the request won't take up much time)"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "o alasa e pakala lon lipu mi."

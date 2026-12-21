@@ -1,10 +1,11 @@
 keyword = "holy"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "sewi"
 eng = "(with religious belief) sacred"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan Jowane Kutenpe la jan mute li kama ken lukin e lipu **sewi**."

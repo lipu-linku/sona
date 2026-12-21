@@ -1,10 +1,11 @@
 keyword = "road"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "nasin"
 eng = "a large pathway for vehicles"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi wile ala a tawa poka ante **nasin**."

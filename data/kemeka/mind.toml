@@ -1,10 +1,11 @@
 keyword = "mind"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "pilin, lawa, sona, insa"
 eng = "the brain or its ability to think, feel, focus, or remember"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**lawa** mi li pilin e ijo nasa lon tenpo."
@@ -15,20 +16,20 @@ tok = "o kama **pilin** ala e unpa lon toki mi!"
 eng = "Get your **mind** out of the gutter!"
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "(awen) sona"
 eng = "to observe, to notice"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "lupa li lon nasin noka. o **awen sona** e ona."
 eng = "**Mind** the gap!"
 
 [[definitions]]
+enumeration = "3"
+pos = "v"
 tok = "(pilin) suli"
 eng = "have an [opinion] about, feel strongly"
-pos = "v"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "sina la nasin len ona sin li nasa. mi la mi **pilin suli** ala tan ona."

@@ -1,20 +1,21 @@
 keyword = "want"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "wile"
 eng = "a feeling of desire for something"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**wile** mi pi lipu ni li suli."
 eng = "My **want** for this book is significant."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "wile"
 eng = "to enjoy if something were to happen or come"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan ale li **wile** e olin."
@@ -33,10 +34,10 @@ tok = "mi **wile** sama sina."
 eng = "I **want** to be like you."
 
 [[definitions]]
+enumeration = "2a"
+pos = "v"
 tok = "wile; o"
 eng = "with optative meaning: \"to want X to happen\""
-pos = "v"
-enumeration = "2a"
 
 [[definitions.examples]]
 tok = "mi **wile** e ni: jan kute li ken sona e toki mi."

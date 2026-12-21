@@ -1,10 +1,11 @@
 keyword = "fill"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "pana"
 eng = "to insert into a container"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "palisa li **pana** e telo tawa poki."

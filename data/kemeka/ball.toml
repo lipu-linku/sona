@@ -1,20 +1,21 @@
 keyword = "ball"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "sike, sike musi"
 eng = "a spherical object small enough to be held in hand"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "musi la jan li noka e **sike** tawa poki ni sinpin."
 eng = "In the game, you kick the **ball** to that goal in front of us."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "sona, sona len"
 eng = "inside knowledge about a certain field"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**sona len** sina li wawa!"

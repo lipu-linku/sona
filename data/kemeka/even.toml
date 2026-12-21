@@ -1,40 +1,41 @@
 keyword = "even"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "(pi mute) sama"
 eng = "equal"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi pana e moku **pi mute sama** tawa jan ale."
 eng = "I **evenly** distributed the food among the guests."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "wile mani li {pini, lon ala...}"
 eng = "not owing each other money"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi pana e mani luka tu wan e mani lili mute mute luka luka tawa ona. ni la **wile mani** ona **li pini**."
 eng = "I gave them 7.50€. Now we're **even** again."
 
 [[definitions]]
+enumeration = "1a"
+pos = "adv"
 tok = "kin"
 eng = "[also], [too]"
-pos = "adv"
-enumeration = "1a"
 
 [[definitions.examples]]
 tok = "jan lawa **kin** li pilin ike tan moli ona."
 eng = "**Even** the king was distraught by the loss."
 
 [[definitions]]
+enumeration = "1b"
+pos = "adv"
 tok = "a"
 eng = "(used for emphasis)"
-pos = "adv"
-enumeration = "1b"
 
 [[definitions.examples]]
 tok = "len noka li li lili ike a. ona li len ala e insa noka **a**!"

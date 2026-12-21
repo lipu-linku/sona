@@ -1,10 +1,11 @@
 keyword = "cruel"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ike"
 eng = "mean-spirited, evil"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan lawa **ike** li anpa e jan pali li weka e mani ona."

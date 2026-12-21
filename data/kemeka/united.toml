@@ -1,10 +1,11 @@
 keyword = "united"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "wan"
 eng = "having come together"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi ale li **wan** lon wile ni."

@@ -1,40 +1,41 @@
 keyword = "thing"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "ijo"
 eng = "object, stuff"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi lukin e **ijo** nasa lon tomo. ona li seme?"
 eng = "I saw this weird **thing** on the street. Do you know what it is?"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "{ijo} lon"
 eng = "something genuine, something that \"is a thing\""
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "nasin toki pi nimi lili? ni li **ken ala ken lon**?"
 eng = "A language with less than 150 words? Is that an actual **thing**?"
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "nasin, li tawa..."
 eng = "a practice or custom"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "kule sinpin li **tawa** ala meli taso a!"
 eng = "Make-up isn't just a **thing** for girls!"
 
 [[definitions]]
+enumeration = "4"
+pos = ""
 tok = "poki"
 eng = "a unit e.g. a container of something"
-pos = ""
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "mi esun e **poki** pi ko moku."

@@ -1,0 +1,12 @@
+keyword = "because of"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "prep"
+tok = "tan"
+eng = "on account of, for the purpose of"
+
+[[definitions.examples]]
+tok = "mi tawa tomo mama mi **tan** moku."
+eng = "I'm visiting my parents **because of** food."

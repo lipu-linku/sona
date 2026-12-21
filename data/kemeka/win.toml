@@ -1,10 +1,11 @@
 keyword = "win"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kama nanpa wan"
 eng = "to come first place in a competition or battle"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "utala lili la sina anpa e mi. taso utala suli la mi **kama nanpa wan**!"

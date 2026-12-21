@@ -1,10 +1,11 @@
 keyword = "angry"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "pilin utala"
 eng = "in a hostile mood"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "poki telo olin pi jan poka mi li weka la ona li **pilin utala** lili."

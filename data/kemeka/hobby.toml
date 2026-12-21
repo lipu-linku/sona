@@ -1,10 +1,11 @@
 keyword = "hobby"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "musi"
 eng = "activity that one enjoys"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi alasa e kiwen mani pi ma lawa ale tawa **musi**."

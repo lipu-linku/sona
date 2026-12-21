@@ -1,20 +1,21 @@
 keyword = "last"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "pini, nanpa pini"
 eng = "final"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "pali **nanpa pini** li wile e wawa pi suli nanpa wan."
 eng = "The **last** task will require the most work."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "awen"
 eng = "to endure over a period of time"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "kili ni li ken **awen** lon tenpo lete ike."

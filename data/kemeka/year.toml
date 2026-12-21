@@ -1,10 +1,11 @@
 keyword = "year"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "(tenpo) sike"
 eng = "period of the Earth's orbit, about 365 days"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**tenpo sike** ale la ona li kama lon kulupu mama ona."

@@ -1,20 +1,21 @@
 keyword = "it"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "pn"
 tok = "ona"
 eng = "(3rd person inanimate singular pronoun)"
-pos = "pn"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ni li ilo pi pana seli. **ona** li pana e seli."
 eng = "This is a flamethrower. **It** throws flames."
 
 [[definitions]]
+enumeration = "1a"
+pos = "pn"
 tok = "ni"
 eng = "(when referring to a whole sentence or clause)"
-pos = "pn"
-enumeration = "1a"
 
 [[definitions.examples]]
 tok = "mi uta suwi e meli. **ni** li pona tawa mi."
@@ -25,10 +26,10 @@ tok = "**ni** li pona: sina lon poka mi."
 eng = "**It**'s nice that you're here with me."
 
 [[definitions]]
+enumeration = "2"
+pos = "pn"
 tok = "∅; lon"
 eng = "(dummy pronoun)"
-pos = "pn"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "telo li kama tan sewi."

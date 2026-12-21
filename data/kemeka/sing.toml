@@ -1,10 +1,11 @@
 keyword = "sing"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "v"
 tok = "mu, kalama (kepeken uta)"
 eng = "to make [music] with the voice"
-pos = "v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi lon kulupu **mu.** kulupu ni la jan li nasin e kulupu kepeken luka."

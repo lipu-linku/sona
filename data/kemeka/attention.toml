@@ -1,10 +1,11 @@
 keyword = "attention"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "(ken) kute"
 eng = "mental focus"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi **kute** ala e toki pi jan sona."
@@ -15,10 +16,10 @@ tok = "mi **ken** ala awen **kute** e ijo lon tenpo suli."
 eng = "I have a short **attention** span."
 
 [[definitions]]
+enumeration = "2"
+pos = "interj"
 tok = "o kute"
 eng = "call for someone's attention"
-pos = "interj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**o kute a**! sona ni li suli."

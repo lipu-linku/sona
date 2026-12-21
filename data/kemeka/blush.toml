@@ -1,10 +1,11 @@
 keyword = "blush"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(kama) loje"
 eng = "to turn red in the face out of emotion"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "toki suwi la **sinpin** ona li **kama loje**."

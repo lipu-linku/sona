@@ -1,10 +1,11 @@
 keyword = "brat"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "... li kute ala e toki lawa"
 eng = "(in BDSM) submissive partner who disobeys commands"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "unpa la mi nasin ni: **jan li toki lawa tawa mi la mi kute ala lon tenpo mute.**"

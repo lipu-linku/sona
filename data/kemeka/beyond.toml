@@ -1,20 +1,21 @@
 keyword = "beyond"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "lon poka ante, lon weka"
 eng = "on the far side of"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "o awen ala tawa **lon weka** pi sitelen ni."
 eng = "No swimming **beyond** this point."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "sona ala"
 eng = "outside the understanding of"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **ken ala sona** e tan pi nasa ona."

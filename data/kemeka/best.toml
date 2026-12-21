@@ -1,10 +1,11 @@
 keyword = "best"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "nanpa wan, sewi"
 eng = "of the highest quality"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ni li nasin **nanpa wan** pi pali tomo."

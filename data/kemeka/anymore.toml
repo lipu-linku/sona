@@ -1,10 +1,11 @@
 keyword = "anymore"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kama ... ala; ... li weka"
 eng = "no longer"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **kama** olin **ala** e sina. mi weka."

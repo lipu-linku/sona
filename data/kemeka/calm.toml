@@ -1,20 +1,21 @@
 keyword = "calm"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "utala ala"
 eng = "not violent or aggressive"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ilo mi li kama tawa lon telo la telo li **tawa utala ala**."
 eng = "The sea was **calm** when we set out."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "kama utala ala, pini e utala, kama lape"
 eng = "to cease inner turmoil or outwards aggression"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ijo li nasa utala e pilin sina la o alasa pilin e ni: sina insa li weka e kon. ni li ken **pini e utala**."

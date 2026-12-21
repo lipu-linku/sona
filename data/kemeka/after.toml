@@ -1,10 +1,11 @@
 keyword = "after"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ni li pini la, pini ni la"
 eng = "occurring at a point of time following a reference"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi moku e kili. **ni li pini, la** sijelo li pilin pona."

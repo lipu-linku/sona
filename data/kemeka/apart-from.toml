@@ -1,0 +1,12 @@
+keyword = "apart from"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "... ala la"
+eng = "except for, besides"
+
+[[definitions.examples]]
+tok = "sitelen li toki ike **ala** e meli **la** ona li musi mute a."
+eng = "**Apart from** the misogynistic jokes, the movie was pretty funny."

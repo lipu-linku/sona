@@ -1,10 +1,11 @@
 keyword = "stare"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "v"
 tok = "(awen) lukin"
 eng = "[look] persistently"
-pos = "v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan ike li awen **lukin** e me li nasa tawa mi!"

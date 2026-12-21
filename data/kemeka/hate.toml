@@ -2,10 +2,10 @@ keyword = "hate"
 notes = "Dislike is usually expressed with a *tawa*-construction, with the disliked thing as the subject. In contrast, in English the disliked thing is usually the direct object."
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ike (wawa)"
 eng = "dislike"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "kulupu sina li **ike wawa** tawa mi. ona o awen weka tan mi a!"

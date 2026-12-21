@@ -1,10 +1,11 @@
 keyword = "bath"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "poki telo"
 eng = "a receptacle for cleaning one's body, typically while reclined"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi lon **poki telo** la mi ken ala toki uta tan nasa."

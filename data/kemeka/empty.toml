@@ -1,30 +1,31 @@
 keyword = "empty"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "{ala, lili} li lon (insa)"
 eng = "having little or nothing"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan **ala** li lon tomo ni la, mi o kepeken ona."
 eng = "Let's use this room since it's **empty**."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "(musi, sin, pona) li lon ala."
 eng = "having few or no interesting things around"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "tomo suli mute li lon; taso, ijo musi li **lon ala**."
 eng = "It feels like a big city, but it's so **empty**."
 
 [[definitions]]
+enumeration = "3"
+pos = "adj"
 tok = "pilin ala, ken ala pilin"
 eng = "having little reaction or feeling"
-pos = "adj"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "mi en olin mi li kama wan lon tenpo poka, taso, jan poka mi li **pilin ala** tan ni."

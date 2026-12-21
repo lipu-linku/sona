@@ -1,60 +1,61 @@
 keyword = "place"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "ma"
 eng = "a location; usually one outside"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "soweli li tawa **ma** pi kasi kili."
 eng = "The donkey went to the **place** with berry bushes."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "tomo"
 eng = "a location (that is a building)"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "esun moku Asi? a, mi sona e **tomo** ni!"
 eng = "The grocery store Aldi's? Yeah, I know that **place**!"
 
 [[definitions]]
+enumeration = "3"
+pos = "n"
 tok = "pilin"
 eng = "a state of mind"
-pos = "n"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "mi **pilin** nasa."
 eng = "I'm in a strange **place** at the moment."
 
 [[definitions]]
+enumeration = "4"
+pos = "n"
 tok = "anpa, suli, lawa"
 eng = "a social role"
-pos = "n"
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "o toki ala! sina **anpa**!"
 eng = "Don't speak up! Know your **place**!"
 
 [[definitions]]
+enumeration = "5"
+pos = "n"
 tok = "nanpa"
 eng = "(in a competition) a ranking"
-pos = "n"
-enumeration = "5"
 
 [[definitions.examples]]
 tok = "jan Jusen Po li wawa **nanpa** wan lon utala tawa."
 eng = "Usain Bolt won first **place** in the race."
 
 [[definitions]]
+enumeration = "6"
+pos = "v"
 tok = "pana"
 eng = "to put"
-pos = "v"
-enumeration = "6"
 
 [[definitions.examples]]
 tok = "ona li **pana** e ilo tawa supa."

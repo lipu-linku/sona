@@ -1,20 +1,21 @@
 keyword = "minor"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "lili"
 eng = "insignificant"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "pakala **lili** li kama, taso mi ken weka e ona."
 eng = "We ran into some **minor** issues, but we were able to fix them."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "lili (lawa), lili tawa lawa, lili li ken ala ..."
 eng = "person considered young by a government, often not permitted certain things like driving vehicles, buying drugs, or consenting to sex"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **lili pi nasin lawa** la mi ken ala esun e kasi nasa tawa sina."

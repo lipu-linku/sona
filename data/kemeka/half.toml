@@ -1,20 +1,21 @@
 keyword = "half"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "poka, sewi, anpa, etc."
 eng = "(in space) a side"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "poki moku mi la, **poka** wan li jo e kili. **poka** ante li jo e soweli."
 eng = "One **half** of my lunchbox has vegetables. The other **half** has meat."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "tenpo, open, pini, etc."
 eng = "(in time) a section, (e.g. of a sports game)"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**pini** pi musi Supapo la, kulupu ni li musi ike."

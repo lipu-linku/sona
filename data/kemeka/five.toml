@@ -2,10 +2,10 @@ keyword = "five"
 notes = "*luka* is the usual term for 5. Rarely, *tu tu wan* may be used to prevent confusion with the non-numeric senses of *luka*."
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "luka; tu tu wan"
 eng = "(number)"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan pi tomo mi li pali e pan lili mute. mi moku e ona **luka**."

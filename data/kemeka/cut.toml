@@ -1,40 +1,41 @@
 keyword = "cut"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "tu, kipisi"
 eng = "to split into parts with a tool"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan li **tu** e kili la, insa ona li pana e kon li jaki e lukin."
 eng = "When **cutting** onions, their inside releases fumes that irritate the eyes."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "pakala, linja (loje)"
 eng = "an continuous injury in the skin"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**pakala** li awen lon luka mi tan tenpo ni: mi pakala ike ilo e ona."
 eng = "There's still a **cut** on my finger from when I slipped with a knife."
 
 [[definitions]]
+enumeration = "3"
+pos = "v"
 tok = "weka (jo)"
 eng = "on a computer, to remove and take onto the clipboard"
-pos = "v"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "o **weka** e toki open o pana e ona lon pini."
 eng = "**Cut** the first paragraph and paste it at the end."
 
 [[definitions]]
+enumeration = "4"
+pos = "v"
 tok = "weka (e ijo)"
 eng = "to remove a segment of a video or other media in the course of editing/development"
-pos = "v"
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "musi Seta la jan pali li **weka** e ijo mute tan musi."

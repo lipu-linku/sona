@@ -1,10 +1,11 @@
 keyword = "government"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "lawa, lawa ma"
 eng = "an organisation that rules a state"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "pilin pi jan mute la **lawa ma** li pali sama ala wile mi."

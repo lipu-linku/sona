@@ -1,10 +1,11 @@
 keyword = "only"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "taso"
 eng = "sole, alone"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina **taso** li sona e ona."

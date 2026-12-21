@@ -2,10 +2,10 @@ keyword = "cat"
 notes = "To differentiate from other house pets, cats may be described by their *linja pi poka uta* (near-mouth hair) whiskers, by their *palisa luka kipisi* (sharp fingers) claws, by their *sijelo ko* (semi-solid body) physical malleability, and *ken alasa* (hunting ability) hunting prowess, in addition to other characteristics. \n\nTo differentiate from other large predatory animals, large cats may described in relation to their domestic counterparts, or with reference to their characteristics such as *tawa wawa* (energetic movement) speed, *palisa luka kipisi li ken open li ken pini* (cutting fingers can open and close) retractable claws, *ken lukin pona pi tenpo pimeja* (good vision ability of night-time) night vision, and *linja pi poka uta* (near-mouth hair) whiskers, among others."
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "soweli, soweli tomo"
 eng = "a domesticated house pet"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**soweli** mi li musi kepeken linja."
@@ -16,10 +16,10 @@ tok = "kulupu mama mi li jo e **soweli tomo** tu."
 eng = "My family has two **cats**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "soweli alasa"
 eng = "carnivorous predator animal"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan pi ma Sonko li wile lukin e **soweli alasa**."

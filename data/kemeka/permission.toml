@@ -1,10 +1,11 @@
 keyword = "permission"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ken"
 eng = "being allowed to do something"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **ken** e sina la sina ken pali lawa ale."

@@ -1,10 +1,11 @@
 keyword = "wait"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "awen"
 eng = "to refrain from doing something such as going away until something happens"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi **awen** tan pini ale."
@@ -15,10 +16,10 @@ tok = "o **awen** tawa ni: tomo li kama."
 eng = "**Wait** for the bus to arrive."
 
 [[definitions]]
+enumeration = "2"
+pos = "interj"
 tok = "a, n, seme"
 eng = "(expresses confusion or uncertainty)"
-pos = "interj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "\"pali ni la mi tawa sewi tomo.\"<br />— \"**a seme**? supa tu li lon tomo sina anu seme?\"<br />— \"tu a!\"<br />— \"sona sin.\""

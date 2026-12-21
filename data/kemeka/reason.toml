@@ -1,10 +1,11 @@
 keyword = "reason"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "tan"
 eng = "motivation"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan li utala e mi, taso mi sona ala a e **tan!**"

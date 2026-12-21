@@ -1,10 +1,11 @@
 keyword = "lungs"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "insa kon, poki kon"
 eng = "internal organ that holds [breath]"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**insa** mi **kon** li pilin pakala."

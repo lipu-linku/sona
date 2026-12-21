@@ -1,10 +1,11 @@
 keyword = "close"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "pini"
 eng = "to block an opening"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ona li **pini** e lupa."
@@ -15,10 +16,10 @@ tok = "open pi sijelo ilo li **pini** lon tenpo ni."
 eng = "Registration is currently **closed**."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "poka, lon poka (pi)"
 eng = "nearby, in the vicinity (of)"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **poka** tawa tomo sewi."
@@ -33,10 +34,10 @@ tok = "sina **poka** a tawa wile sina! o awen alasa!"
 eng = "You're so **close** to your goal! Keep trying!"
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "poka"
 eng = "emotionally connected, intimate"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi en jan Lusi li **poka** mute."

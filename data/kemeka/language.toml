@@ -1,10 +1,11 @@
 keyword = "language"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "toki"
 eng = "a system for communication, a manner of expression"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan li kama sona **toki** la ona li ken kama sona e jan pi kulupu ante."

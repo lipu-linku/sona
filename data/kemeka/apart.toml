@@ -1,10 +1,11 @@
 keyword = "apart"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "weka, poka ala"
 eng = "separated"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan utala o lon **ala** supa **poka**."
@@ -15,10 +16,10 @@ tok = "mi en sina li **weka** mute. jan li ken ala sona e **weka** pi suli ni. t
 eng = "We might be thousands, if not millions of miles **apart**. But, I think we're going to be okay."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "tu; open; pakala"
 eng = "into [part]s; opened, destroyed"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **open** e ilo li pona e insa li wan sin e ona."

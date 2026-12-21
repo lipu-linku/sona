@@ -1,30 +1,31 @@
 keyword = "okay"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "pona"
 eng = "decent, fine"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan mu ni li **pona**"
 eng = "This singer is **okay**."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "pona ala, ike ala"
 eng = "neither of good or bad quality"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "a moku ni **li pona ala li ike ala**."
 eng = "Hmm, this food is **okay**."
 
 [[definitions]]
+enumeration = "3"
+pos = "interj"
 tok = "a, pona, sona"
 eng = "expression of understanding"
-pos = "interj"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "a, ilo tawa mi li pakala. mi kama lon suno kama taso. — **a sona.**"
@@ -39,10 +40,10 @@ tok = "nasin sin li lon li ken pona e pali sina. — **ken a...** o awen toki."
 eng = "There's this new tool that might be able to improve your workflow! — **Okay...** tell me more."
 
 [[definitions]]
+enumeration = "4"
+pos = "v"
 tok = "ken"
 eng = "to approve"
-pos = "v"
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "mi **ken** e ni."

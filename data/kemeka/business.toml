@@ -1,10 +1,11 @@
 keyword = "business"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "esun, kulupu esun, kulupu pali"
 eng = "commercial establishment"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**kulupu** mi li **esun** e linja kiwen lili."

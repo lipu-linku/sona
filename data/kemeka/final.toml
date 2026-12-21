@@ -1,10 +1,11 @@
 keyword = "final"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "nanpa pini"
 eng = "the last item in a series"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi kulupu li kalama musi mute lon suno **nanpa pini**."

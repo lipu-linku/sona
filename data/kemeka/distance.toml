@@ -1,10 +1,11 @@
 keyword = "distance"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "weka"
 eng = "measure of remoteness"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ma Lanten en ma Paki li **weka** seme?"

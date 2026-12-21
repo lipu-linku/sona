@@ -1,10 +1,11 @@
 keyword = "white"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "walo"
 eng = "a light color"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "len ale mi li **walo** la mi sama jan sewi pona."

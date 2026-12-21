@@ -1,10 +1,11 @@
 keyword = "stuck"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "awen, pini, jo; ken ala tawa, ken ala weka"
 eng = "unable to move or escape"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "len li **awen** e pipi."

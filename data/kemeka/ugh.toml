@@ -1,10 +1,11 @@
 keyword = "ugh"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "a"
 eng = "(exclamation/interjection of annoyance)"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**a**, mi o weka tan tomo."

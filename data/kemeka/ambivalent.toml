@@ -1,20 +1,21 @@
 keyword = "ambivalent"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "pilin li tu, wile li tu"
 eng = "feeling two contradicting emotions simultaneously"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sitelen pi selo mi la **wile** mi **li tu**."
 eng = "I'm sort of **ambivalent** over getting a tattoo."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "pilin suli ala"
 eng = "indifferent, apathetic"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "kalama li seme tawa sina? — a, mi **pilin suli ala** tawa ona."

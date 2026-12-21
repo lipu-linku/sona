@@ -1,20 +1,21 @@
 keyword = "hot"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "seli"
 eng = "radiating thermal energy"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "telo li awen **seli**. mi ken ala moku e ona."
 eng = "The tea is still **hot**. I can't drink it."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "suwi"
 eng = "cute, sexy, attractive"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "tan seme a la tonsi **suwi** ala li lon supa mi!?"

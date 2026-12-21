@@ -1,10 +1,11 @@
 keyword = "learn"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kama sona"
 eng = "gain knowledge, find out"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi wile **kama sona** e toki Epelanto."

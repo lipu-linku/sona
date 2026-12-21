@@ -1,30 +1,31 @@
 keyword = "opposite"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "ante (ale)"
 eng = "completely different"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ma Oseja en ma Kanata li kama lete lon tenpo pi **ante ale**."
 eng = "Australia and Canada get colder at **opposite** times."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "poka ante"
 eng = "located across from"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "soweli li lukin e tomo tawa ala la ona li tawa **poka ante** pi nasin suli."
 eng = "When the deer saw no cars, it went to the **opposite** side of the street."
 
 [[definitions]]
+enumeration = "3"
+pos = "prep"
 tok = "lon poka"
 eng = "alongside"
-pos = "prep"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "sitelen tawa suli 'utala moli musi pi wile moku' la jan So Atuson li musi **lon poka** pi jan Senipa Lowen."

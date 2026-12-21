@@ -1,10 +1,11 @@
 keyword = "exist"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "v"
 tok = "lon"
 eng = "to be"
-pos = "v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "lon pi wile mi taso li pona. lon soweli pi wile ala li pona tawa ni. taso **lon** ala li pona nanpa wan."

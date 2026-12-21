@@ -1,10 +1,11 @@
 keyword = "baby"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(jan) lili"
 eng = "a very young animal, before being a child"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**jan lili** li musi kepeken leko."

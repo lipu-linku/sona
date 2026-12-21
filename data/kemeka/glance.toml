@@ -1,10 +1,11 @@
 keyword = "glance"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "v"
 tok = "lukin lili"
 eng = "to look briefly"
-pos = "v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **lukin lili** taso e kulupu la mi awen ala sona e sinpin jan."

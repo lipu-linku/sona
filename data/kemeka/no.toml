@@ -1,10 +1,11 @@
 keyword = "no"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ala, (ijo) ala"
 eng = "answer to a negative question, not any"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "— sina sona ala sona toki Tosi? — **sona ala**."

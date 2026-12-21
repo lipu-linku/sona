@@ -1,20 +1,21 @@
 keyword = "see"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "lukin"
 eng = "witness with the eyes"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sitelen ni la sina ken **lukin** e soweli."
 eng = "In this picture you can **see** a cat."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "sona"
 eng = "form a mental picture of"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sina **sona** ala **sona**?"

@@ -1,10 +1,11 @@
 keyword = "melt"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(kama) telo"
 eng = "to (cause to) become liquid from heat"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **telo** e kiwen suwi kepeken seli li pana e ona tawa sewi pan."

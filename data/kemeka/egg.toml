@@ -1,10 +1,11 @@
 keyword = "egg"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "sike waso, sike mama"
 eng = "the ball produced by a parent, often a bird"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sina pali seme kepeken ko jelo pi **sike waso**?"
@@ -15,10 +16,10 @@ tok = "seme li kama lon open: mama sike anu **sike mama**?"
 eng = "What came first, the [chicken] or the **egg**?"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "jan ni: ona li sona ala e {meli, mije, tonsi} ona"
 eng = "person who doesn't know they are [transgender]"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "tenpo weka la **mi sona ala e mije mi** li awen wile a sama mije pona pi kulupu mi."

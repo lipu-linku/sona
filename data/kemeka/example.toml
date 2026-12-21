@@ -1,20 +1,21 @@
 keyword = "example"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "∅ (cf [for example])"
 eng = "an illustration of a rule"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi sona ala kepeken nimi ni. o kepeken ona lon toki. mi o ken sona tan ni."
 eng = "I don't understand how to use that word. Could you give an **example** in a sentence so I can see how it works?"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "nasin ken, nasin pona"
 eng = "good behavior that encourages imitation"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "o tawa lon suno laso taso. jan o lukin e **nasin pona sina** o wile sama."

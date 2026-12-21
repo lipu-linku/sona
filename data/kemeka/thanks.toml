@@ -1,10 +1,11 @@
 keyword = "thanks"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "pona; see also [thank you]"
 eng = "short for 'thank you'"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi wile weka e jaki lon ilo moku la len li lon poki seme tawa ni? — ona li lon anpa pi poki telo. — **pona**."

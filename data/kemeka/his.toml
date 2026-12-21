@@ -1,10 +1,11 @@
 keyword = "his"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ona"
 eng = "(possessive form of [he])"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan nasa li lon nasin lon tomo poka. len ale **ona** li loje."

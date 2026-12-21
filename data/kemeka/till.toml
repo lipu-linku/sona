@@ -1,20 +1,21 @@
 keyword = "till"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "lupa e"
 eng = "to dig strips in farmland"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi **lupa** e ma li pana e sike pan tawa ona."
 eng = "I **tilled** the farmland and sowed some seeds."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "poki/ilo mani"
 eng = "a machine used in shops to store money and account for sales, a cash register"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ike a! mani li weka tan **poki mani**!"

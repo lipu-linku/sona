@@ -2,10 +2,10 @@ keyword = "all"
 notes = "Be careful with the meanings of \"entire\" vs \"every\", which are often distinct but both expressed through ale:\n\n- ***ale** pi tenpo suno la mi lon tomo.* I have been home all day. (= the entire day)\n- *tenpo suno **ale** la mi lon tomo.* I have been home every day. (= for all of the days)"
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ale"
 eng = "all"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ilo **ale** li wile e wawa."

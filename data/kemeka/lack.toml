@@ -1,10 +1,11 @@
 keyword = "lack"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "v"
 tok = "jo ala, weka"
 eng = "to not have, to be missing"
-pos = "v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ilo ni li **jo ala** e ijo namako; taso, ona li ken tawa e mi li pona."

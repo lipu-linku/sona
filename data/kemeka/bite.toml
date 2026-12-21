@@ -1,20 +1,21 @@
 keyword = "bite"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "uta (pakala)"
 eng = "to use one's teeth to hurt or damage"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sona sin suli: jan li **uta pakala** e soweli."
 eng = "Breaking news: man **bites** dog."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "moku (lili)"
 eng = "a small amount of food, as much as fits in one's mouth"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **moku lili** e pan."

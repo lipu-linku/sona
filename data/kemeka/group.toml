@@ -1,10 +1,11 @@
 keyword = "group"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kulupu"
 eng = "collection of similar things"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "kulupu pi tomo moku o pali wawa e moku mute tawa **kulupu** mi suli."

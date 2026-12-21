@@ -1,20 +1,21 @@
 keyword = "choice"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "see [choose]"
 eng = "opportunity to choose"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "poki mute a li lon esun! mi **sona** ala **e** ona **pona** wan!"
 eng = "There's so many bags at the store! I'm struggling to make a **choice**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "nasin; ∅"
 eng = "the thing chosen; result of a choice"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ken la **nasin** len mi li ike lon kulupu ni."

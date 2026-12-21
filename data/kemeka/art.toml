@@ -1,30 +1,31 @@
 keyword = "art"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "(nasin, sona) sitelen"
 eng = "visual art; the practice of drawing, painting, sculpting, etc."
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "seme la ken mi pi pali **sitelen** li ken kama wawa?"
 eng = "How do I get better at (making) **art**?"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "sitelen"
 eng = "an instance of visual art; a drawing, painting, sculpture, etc."
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi pilin pona wawa tan **sitelen** sina!"
 eng = "I love your **art**!"
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "tan pilin"
 eng = "something subjective or inexact (as opposed to [science])"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "mama mi la, nasin pi seli moku li **tan pilin**."

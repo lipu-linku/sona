@@ -1,30 +1,31 @@
 keyword = "magnet"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "ilo (kama, awen, jo)"
 eng = "object capable of attracting iron and similar materials"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**ilo** ni li weka e kiwen walo tan ijo jaki ante."
 eng = "The **magnet** separates iron and steel from other waste."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "(kiwen, lili) awen"
 eng = "small magnetic object used to hold papers, etc. to a magnetic surface"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan sona li pana e lipu tawa sinpin sitelen li **awen** e ona kepeken **kiwen**."
 eng = "The teacher stuck a paper on the whiteboard with a **magnet**."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "li kama e (ijo)"
 eng = "object that attracts certain things like a magnet"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "jan Anselika li **kama e** pipi mute."

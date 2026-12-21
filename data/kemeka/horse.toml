@@ -1,10 +1,11 @@
 keyword = "horse"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "soweli"
 eng = "large mammal which humans ride on for travel or recreation"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "tenpo musi la mi tawa ma soweli li tawa lon monsi **soweli**!"

@@ -1,10 +1,11 @@
 keyword = "mess"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "jaki"
 eng = "a disorganized, chaotic place or situation"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "tomo sina li **jaki** a! len jaki li lon ale supa."

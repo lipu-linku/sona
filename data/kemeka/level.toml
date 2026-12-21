@@ -1,10 +1,11 @@
 keyword = "level"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "supa; sama"
 eng = "even, flat"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sike li kama tawa tan ni: supa ona li **supa** ale ala."
@@ -15,10 +16,10 @@ tok = "ilo pi poki tu la poki ale li sewi **sama**."
 eng = "The scale is **level**."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "ma"
 eng = "stage, area in a video game"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi ken ala kama lon pini pi **ma** ni a!"

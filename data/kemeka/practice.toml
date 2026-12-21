@@ -1,10 +1,11 @@
 keyword = "practice"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "v"
 tok = "(kama) (ken) wawa, sike"
 eng = "work towards improving one's skill"
-pos = "v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **wawa e ken** mi utala."

@@ -2,30 +2,30 @@ keyword = "low"
 notes = "English's metaphor of 'low' and 'high' tones is not universal, and may not be understood across languages. Descriptions of sound in Toki Pona may focus on other aspects of a sound, such as the presumed or actual size of the sound's producer, or a sound appearing 'muffled' when originating from behind a wall or from somewhere far away."
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "anpa"
 eng = "close to the ground"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi lon sewi a lon tomo la mi pilin nasa. mi wile lon supa **anpa**."
 eng = "I feel funny when I'm high up in a building. I'd rather be in the **low** floors."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "lili"
 eng = "small in quantity"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "linja li pana e wawa **lili**."
 eng = "**Low** voltage is coming from the cable."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "(tan ijo) suli; len, weka"
 eng = "of sound: with slow vibrations, like that of a large animal"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "mi kute e kalama nasa **tan weka**."
@@ -36,10 +36,10 @@ tok = "mi kalama e ilo lon kulupu. kalama pi ilo mi li len li lili tawa kalama u
 eng = "I perform in a band. My instrument makes **low** tones that blend into the vocals and other instruments."
 
 [[definitions]]
+enumeration = "4"
+pos = ""
 tok = "(pilin) ike, anpa"
 eng = "sad, depressed"
-pos = ""
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "mi sona ala e ni: **pilin anpa** mi li ken wawa ni."

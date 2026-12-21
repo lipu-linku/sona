@@ -1,10 +1,11 @@
 keyword = "beside"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "lon poka"
 eng = "next to"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "supa lili li **lon poka** pi supa lape."

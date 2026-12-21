@@ -1,30 +1,31 @@
 keyword = "set"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "kulupu (pi ijo sama), (ijo) sama"
 eng = "matching collection of things"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "supa moku mi li tan **kulupu sama**!"
 eng = "My dinnerware is from the same **set**!"
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "kulupu (pi ijo ante), poki"
 eng = "math concept, collection of unique items"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**kulupu** la ijo ale o ante."
 eng = "In a **set**, all objects must be different."
 
 [[definitions]]
+enumeration = "3"
+pos = "v"
 tok = "awen, pana"
 eng = "to place, to affix"
-pos = "v"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "o **awen** e poki sina lon supa noka."
@@ -35,10 +36,10 @@ tok = "mi **pana** e lipu ale tawa supa pali."
 eng = "I **set** all my documents on my workbench."
 
 [[definitions]]
+enumeration = "4"
+pos = "v"
 tok = "ante, kama (e)"
 eng = "to change a setting"
-pos = "v"
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "jan lawa li **ante** e wawa seli lon tomo."

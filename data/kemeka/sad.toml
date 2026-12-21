@@ -1,10 +1,11 @@
 keyword = "sad"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(pi) pilin ike"
 eng = "feeling sorrow, unhappy"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **pilin ike** tan moli."

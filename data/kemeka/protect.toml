@@ -1,10 +1,11 @@
 keyword = "protect"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "v"
 tok = "awen"
 eng = "to protect or guard"
-pos = "v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **awen** e kulupu mi."

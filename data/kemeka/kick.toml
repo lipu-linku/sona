@@ -1,10 +1,11 @@
 keyword = "kick"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "v"
 tok = "noka (e)"
 eng = "to hit with the foot"
-pos = "v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ona li **noka** e sike lon lupa la, kulupu ona li sewi."

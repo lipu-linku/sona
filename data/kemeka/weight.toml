@@ -1,10 +1,11 @@
 keyword = "weight"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "suli"
 eng = "the amount of force an object exerts on the earth or other body; compare [mass]"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**suli** pi mama sina li seme?"

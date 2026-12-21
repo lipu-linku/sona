@@ -1,10 +1,11 @@
 keyword = "gun"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ilo utala, ilo moli"
 eng = "lethal weapon"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi o jo ala e **ilo moli** tan ni: jo la mi moli e mi."

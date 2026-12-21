@@ -1,10 +1,11 @@
 keyword = "lost"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "weka; sona ala e ma [ijo]"
 eng = "the state of being accidentally missing"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "suno ni la, mi alasa e ilo weka mi. taso, awen la, mi **sona ala e ma ona**."

@@ -1,20 +1,21 @@
 keyword = "surprise"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "(pilin) nasa (tan sona sin)"
 eng = "emotion felt when something unexpected happens"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan tu pi kulupu mi li kama mama e jan la mi **pilin nasa a tan sona sin ni**."
 eng = "I was really **surprised** when my friends told me they were having a baby together."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "ijo ni: mi sona ala e kama ona"
 eng = "the unexpected thing"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "toki pi mama mi la **ona li pana ala** e ijo tawa mi lon suno mi. suno mi li kama la ona li **pana a** e kiwen luka suwi."

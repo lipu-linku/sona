@@ -1,10 +1,11 @@
 keyword = "organ"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "insa, ilo sijelo, ilo insa"
 eng = "internal body part with a specific purpose"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "insa sijelo la **ilo** li weka e ijo ni ale tan moku: ona li ken pakala e sijelo."

@@ -1,10 +1,11 @@
 keyword = "warm"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "seli lili, seli pona"
 eng = "of a somewhat high temperature"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "telo sina li awen **seli** pona."

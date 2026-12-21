@@ -1,10 +1,11 @@
 keyword = "myself"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "mi"
 eng = "the speaker referring to themselves"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "tenpo mute la mi toki tawa **mi**."

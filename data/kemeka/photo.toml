@@ -1,10 +1,11 @@
 keyword = "photo"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "sitelen"
 eng = "picture"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan o! o **sitelen** e mi."

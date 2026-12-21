@@ -1,30 +1,31 @@
 keyword = "one"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "wan"
 eng = "the number 1, single"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi jo e kili luka tu tu li weka e kili **wan** la, mi jo e kili pi mute seme?"
 eng = "If I have nine apples and I lose **one** apple, how many apples do I have?"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "nanpa wan"
 eng = "first"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "utala suli **nanpa wan**"
 eng = "World War **One**"
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "jan"
 eng = "anyone, (generic) you"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "pali suli ala la **jan** li ken ala kama lon ma Moto."

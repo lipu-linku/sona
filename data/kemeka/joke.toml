@@ -1,30 +1,31 @@
 keyword = "joke"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "toki musi"
 eng = "an amusing story"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**toki** mi li **musi** ala tawa kulupu."
 eng = "Nobody laughed at my **joke**."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "jan pi suli ala"
 eng = "a laughable, worthless person"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **suli ala** tawa sina anu seme!?"
 eng = "Am I a **joke** to you?"
 
 [[definitions]]
+enumeration = "3"
+pos = "v"
 tok = "toki pi lon ala, toki musi"
 eng = "to say untrue things for entertainment"
-pos = "v"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "**toki** ni mi li **lon ala** a! mi **musi** taso."

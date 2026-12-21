@@ -1,10 +1,11 @@
 keyword = "easy"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "wile e wawa lili, wile e pali lili"
 eng = "requiring little effort"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "pali nanpa wan li **wile e wawa lili**. pali nanpa pini li wile e wawa mute e tenpo mute."

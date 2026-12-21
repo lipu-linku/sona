@@ -1,10 +1,11 @@
 keyword = "seat"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "supa, supa monsi"
 eng = "furniture to sit on"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan pi soweli tomo o kepeken **supa monsi** ni."

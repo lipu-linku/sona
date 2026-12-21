@@ -1,20 +1,21 @@
 keyword = "funny"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "musi"
 eng = "amusing, humorous"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan mute a li kama lukin e sitelen **musi** soweli."
 eng = "The **funny** cat video went viral."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "nasa"
 eng = "unusual"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "telo li pana e kon pi jaki **nasa**."

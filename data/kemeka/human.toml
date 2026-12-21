@@ -1,10 +1,11 @@
 keyword = "human"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "jan"
 eng = "person"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "pini la mi ken kama **jan**."

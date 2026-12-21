@@ -2,10 +2,10 @@ keyword = "wear"
 notes = "The direct object is typically one's body part or self, whereas in English the direct object is typically a clothing item."
 
 [[definitions]]
+enumeration = ""
+pos = "v"
 tok = "len"
 eng = "to [cover] one's body with"
-pos = "v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "suno ni la ona li **len** meli e sijelo ona."

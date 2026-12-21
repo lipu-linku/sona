@@ -1,10 +1,11 @@
 keyword = "reality"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "lon"
 eng = "that which is [real], [real life]"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**lon** li jaki sama ala wile sina."

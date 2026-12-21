@@ -1,20 +1,21 @@
 keyword = "go"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "tawa"
 eng = "proceed to a destination"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "tomo ni li **tawa** ma Sinsinasi."
 eng = "This train is **going** to Cincinnati."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "weka, tawa"
 eng = "leave, move away"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "o **weka** ala tan mi."
@@ -25,20 +26,20 @@ tok = "mi **tawa**."
 eng = "I'm **going**."
 
 [[definitions]]
+enumeration = "3"
+pos = "v"
 tok = "pali"
 eng = "function properly"
-pos = "v"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "pakala la ilo li **pali** ala!"
 eng = "The engine just won't **go**!"
 
 [[definitions]]
+enumeration = "4"
+pos = "v"
 tok = "kama"
 eng = "proceed to begin a task"
-pos = "v"
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "mi wile pona e tomo mi. mi **kama** ni a."

@@ -1,0 +1,12 @@
+keyword = "have fun"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "musi"
+eng = "enjoy oneself"
+
+[[definitions.examples]]
+tok = "mi o pali. taso mi awen wile **musi**."
+eng = "I should work, but I continue to want to **have fun**."

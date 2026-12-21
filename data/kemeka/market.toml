@@ -1,10 +1,11 @@
 keyword = "market"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "esun, ma esun"
 eng = "a location of building designated for the exchange of goods"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "kon li kama lete la mi tawa **tomo esun** li esun e waso suli tawa moku."

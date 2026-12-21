@@ -1,10 +1,11 @@
 keyword = "sand"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ko"
 eng = "type of powder, typically light yellow, and often found in deserts or near bodies of water"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi tawa lon ma ko la **ko** li kama lon insa pi len noka mi."

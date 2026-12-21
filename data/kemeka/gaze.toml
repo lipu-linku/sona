@@ -1,20 +1,21 @@
 keyword = "gaze"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "lukin"
 eng = "to look"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ona li **lukin** e lukin mi la ale li kama pona..."
 eng = "When she **gazes** into my eyes, everything's right..."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "lukin"
 eng = "someone's line of attention"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sina pona e selo tawa sina, anu tawa **lukin** pi mije taso?"

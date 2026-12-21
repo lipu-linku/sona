@@ -1,30 +1,31 @@
 keyword = "border"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "selo, poki, linja"
 eng = "decorated edge of a page or part of a document"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "o **poki** e toki kepeken **linja** loje. ni li ken suwi."
 eng = "Line the edge with a red **border**. It'll probably look cute."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "selo"
 eng = "edge of a geopolitical territory"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ma lawa Elopa li awen wawa e **selo** ona, li lili e **selo** pi ma ona insa."
 eng = "The EU strongly protects its (outer) **borders** while diminishing its internal barriers."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "poka (tawa ...)"
 eng = "to be directly adjacent, to [touch]"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "ma jan li **poka tawa** ma kasi la soweli li kama lon nasin jan lon tenpo mute."

@@ -418,22 +418,26 @@ export const Language = z.object({
 
 export const KemekaEntry = z
   .object({
-    keyword: z.string().min(1),
-    notes: z.string().optional(),
+    keyword: z.string().min(1).describe("An English keyword."),
+    notes: z.string().describe("Freeform commentary about the entry. Markdown."),
     definitions: z
       .array(
         z.object({
-          tok: z.string().min(1),
-          eng: z.string().min(1),
-          pos: z.string(),
-          enumeration: z.string(),
-          examples: z.array(z.object({ tok: z.string().min(1), eng: z.string().min(1) })).min(1),
+          enumeration: z.string().describe("Enumeration of the sense. Typically integer + optional letter."),
+          pos: z.string().describe("Part of speech of the English sense."),
+          tok: z.string().min(1).describe("The Toki Pona translation matching the sense in English. Markdown."),
+          eng: z.string().min(1).describe("An explanation of the sense in English. Markdown."),
+          examples: z.array(
+            z.object({
+              tok: z.string().min(1).describe("A sentence in Toki Pona. Markdown."),
+              eng: z.string().min(1).describe("A sentence in English. Markdown.")
+            })).min(1).describe("The list of examples of how this meaning is used in a sentence."),
         }),
       )
-      .min(1),
+      .min(1).describe("The list of distinct meanings denoted by the keyword."),
   })
   .describe("An English keyword and its lipu Kemeka definitions. Text uses the source Markdown.");
-export const Kemeka = z.record(Id, KemekaEntry).describe("lipu Kemeka entries by keyword.");
+export const Kemeka = z.record(Id, KemekaEntry).describe("lipu Kemeka entries by normalized keyword ID.");
 
 export const Languages = z.record(Id, Language).describe("The languages offered by sona Linku.");
 export const Fonts = z

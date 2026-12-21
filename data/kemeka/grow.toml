@@ -1,10 +1,11 @@
 keyword = "grow"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kama suli"
 eng = "to become bigger"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "kasi linja li **kama suli** li selo e ale tomo."

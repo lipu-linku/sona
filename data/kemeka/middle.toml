@@ -1,20 +1,21 @@
 keyword = "middle"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "insa"
 eng = "a center, midpoint"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sina awen lon **insa** pi tomo ni, li moku ala e ko walo lon poka tomo, la mi kama sin li pana e ko walo kin tawa sina."
 eng = "If you stay in the **middle** of this room, and don't eat the marshmallow on the side of the room, I'll return and give you another marshmallow."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "insa"
 eng = "a point in time between the beginning and end"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "tenpo pimeja pini la lape mi li pakala lon **insa**."

@@ -1,10 +1,11 @@
 keyword = "ground"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "ma"
 eng = "a solid and walkable surface"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ilo waso li tawa anpa li kama lon **ma**."

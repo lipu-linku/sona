@@ -1,10 +1,11 @@
 keyword = "delete"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "v"
 tok = "weka"
 eng = "on a computer, to remove"
-pos = "v"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **weka** e toki pi jan ike."

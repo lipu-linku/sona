@@ -1,10 +1,11 @@
 keyword = "evil"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ike"
 eng = "morally [bad]"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "suno ni la mi wile **ike**. mi moli e soweli suwi luka luka."

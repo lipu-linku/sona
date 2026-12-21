@@ -1,10 +1,11 @@
 keyword = "call"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "nimi"
 eng = "use a name for"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**nimi** pi kasi ni li seme lon toki Inli?"
@@ -15,10 +16,10 @@ tok = "mi **nimi** Kapi e ona."
 eng = "I **call** them Kapi."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "toki (kepeken) ilo"
 eng = "talk using a telephone"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi alasa **toki ilo** tawa ona, taso ona li lukin ala e ilo."

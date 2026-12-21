@@ -1,10 +1,11 @@
 keyword = "often"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "tenpo mute (la)"
 eng = "many times"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina lon ala lon ni **lon tenpo mute**?"

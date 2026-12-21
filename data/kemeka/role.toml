@@ -1,10 +1,11 @@
 keyword = "role"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "∅"
 eng = "power or responsibility, often conveyed by a title and/or within an organization"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "kulupu mi li pana e musi pi supa suli la, mi jan alasa!"

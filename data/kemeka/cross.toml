@@ -1,60 +1,61 @@
 keyword = "cross"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "tawa (poka ante)"
 eng = "to go from one side to another (of a road, river)"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "seme la, waso li **tawa poka ante** nasin?"
 eng = "Why did the chicken **cross** the road?"
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "kama wan"
 eng = "to intersect, (of two paths) to meet up"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sina o tawa lon ni: nasin pi linja tawa li **kama** lon nasin sina."
 eng = "You should pass a railroad **crossing**."
 
 [[definitions]]
+enumeration = "3"
+pos = "v"
 tok = "pakala (e wile)"
 eng = "to interfere with the desires or plans of another"
-pos = "v"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "sina **pakala** sin **e wile** mi la, mi o pakala wawa e sina!"
 eng = "I will tear you to shreds if you ever **cross** me again!"
 
 [[definitions]]
+enumeration = "4"
+pos = "v"
 tok = "unpa"
 eng = "to breed (particularly of two markedly different organisms)"
-pos = "v"
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "jan Keko Mente li **unpa** e kasi li kama sona e ni: seme la, ijo mama li kama ijo pi kasi sin?"
 eng = "Gregor Mendel **crossed** peas to understand how traits from parents are passed on to children."
 
 [[definitions]]
+enumeration = "5"
+pos = "n"
 tok = "∅"
 eng = "a pair of intersecting lines, or a shape based on such lines"
-pos = "n"
-enumeration = "5"
 
 [[definitions.examples]]
 tok = "len pi ma Inli la, palisa tu loje li lon li kama wan lon insa."
 eng = "There is a red **cross** on the English flag."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "palisa moli"
 eng = "(Christianity) a T-shaped frame, upon which someone would be nailed to kill them slowly and painfully"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "nasin Kito la, jan Jesu li kama moli lon **palisa** tan ike pi jan ale."

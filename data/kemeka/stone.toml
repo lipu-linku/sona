@@ -1,20 +1,21 @@
 keyword = "stone"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "kiwen"
 eng = "a hard mineral"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sinpin **kiwen** li pini e nasin."
 eng = "A **stone** wall blocks the way."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "pana kiwen"
 eng = "to throw stones"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mije anu meli ale pi toki moli anu wawa nasa o moli. ona o kama moli tan **pana kiwen**. telo sijelo ona li lon ona."

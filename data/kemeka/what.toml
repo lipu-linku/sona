@@ -2,20 +2,20 @@ keyword = "what"
 notes = "Like other short subordinate clauses, sentences using \"what\" as a 'fused relative' can often be reworded to not use embedding: \"I don't know what I want\" → \"I don't know my wants\". Longer subordinate clauses will need to be split into two sentences, where one sentence uses *ni* to \"point at\" the other sentence.\n\nMore info about embedding can be found at the note for \"[that]\"."
 
 [[definitions]]
+enumeration = "1"
+pos = "pn"
 tok = "(ijo) seme"
 eng = "which thing"
-pos = "pn"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**ijo** ale la **seme** li pona nanpa wan?"
 eng = "**What** is the best thing?"
 
 [[definitions]]
+enumeration = "2"
+pos = "pn"
 tok = "∅; ni ... seme"
 eng = "(fused relative) the thing which"
-pos = "pn"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi sona ala e wile mi."
@@ -26,10 +26,10 @@ tok = "o toki e **ni**: nanpa **seme** li open e poki mani?"
 eng = "Please tell me **what** number opens the safe."
 
 [[definitions]]
+enumeration = "3"
+pos = "interj"
 tok = "seme"
 eng = "expression of confusion or surprise"
-pos = "interj"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "sina weka la mi laso e ale pi tomo sina! — **seme a**??"

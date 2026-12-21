@@ -1,10 +1,11 @@
 keyword = "agree"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "pilin sama"
 eng = "share the same opinion"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi ale li **pilin sama**. pini li pini."

@@ -1,10 +1,11 @@
 keyword = "rope"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "linja (suli)"
 eng = "sturdy kind of string"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "telo, anu **linja**, anu sike la, sina wile ala wile jo?"

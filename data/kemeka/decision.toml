@@ -1,10 +1,11 @@
 keyword = "decision"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "wile"
 eng = "a choice"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi pi tenpo pini li wile tawa ma Oseja. **wile** ni li awen pona tawa mi."

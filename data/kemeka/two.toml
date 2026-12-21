@@ -1,10 +1,11 @@
 keyword = "two"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "num"
 tok = "tu"
 eng = "(number)"
-pos = "num"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan **tu** li lon tomo ni."

@@ -1,10 +1,11 @@
 keyword = "morning"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "open suno; tenpo pi pini lape, lape li pini la..."
 eng = "time of day when the sun rises and most people wake up"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**lape mi li pini la** nanpa wan la mi weka e jaki tan uta."

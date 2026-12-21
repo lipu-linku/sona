@@ -1,20 +1,21 @@
 keyword = "imaginary"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "(pi insa) lawa"
 eng = "existing in a mind, as opposed to reality"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi en jan musi **pi lawa mi** li musi lon tenpo sin."
 eng = "Me and my **imaginary** friend are playing pretend again."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "kon, ante"
 eng = "(mathematics) being a real-number multiple of the imaginary unit (i.e. the square root of -1)"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sina mute e nanpa **kon** tu la, nanpa lon li kama."

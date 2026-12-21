@@ -1,10 +1,11 @@
 keyword = "frog"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "akesi"
 eng = "amphibian"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**akesi** li moku e pipi."

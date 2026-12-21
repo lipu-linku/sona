@@ -1,10 +1,11 @@
 keyword = "sky"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "sewi"
 eng = "the atmosphere above the Earth"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "kule **sewi** li wawa tawa sina anu seme?"

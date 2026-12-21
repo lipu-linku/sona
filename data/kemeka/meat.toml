@@ -1,10 +1,11 @@
 keyword = "meat"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "{soweli, waso, ...}; moku; (moku) sijelo"
 eng = "flesh of an animal used as food"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**soweli** li lon moku ale pi esun ni. mi o moku lon ona ala."
@@ -15,20 +16,20 @@ tok = "sina moku ala moku e **sijelo ijo**?"
 eng = "Do you eat **meat**?"
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "(sijelo) {soweli, waso, ...}"
 eng = "flesh of an animal, especially when dead"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "The flies are attracted to the rotting **meat**."
 eng = "pipi li kama tan **sijelo soweli** jaki."
 
 [[definitions]]
+enumeration = "3"
+pos = "n"
 tok = "(ijo) suli"
 eng = "core, crux, most substantial part"
-pos = "n"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "This is the **meat** of the discussion."

@@ -1,40 +1,41 @@
 keyword = "number"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "nanpa, sitelen"
 eng = "numeral, digit"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "o lukin: **nanpa** mute li lon sitelen ni."
 eng = "Take a look: there are lots of **numbers** in this picture."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "mute, nanpa"
 eng = "amount, quantity"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "kulupu musi la sina sona ala sona e **mute** pi jan kama?"
 eng = "Do you know the **number** of guests who will be in attendance at the party?"
 
 [[definitions]]
+enumeration = "3"
+pos = "v"
 tok = "pana e nanpa"
 eng = "assign an order"
-pos = "v"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "o **pana e nanpa** tawa supa ale."
 eng = "Please **number** the chairs."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "toki e mute, alasa e mute"
 eng = "count"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sina wile **alasa e nanpa** mun la ni li wile e wawa mute."

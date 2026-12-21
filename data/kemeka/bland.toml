@@ -1,10 +1,11 @@
 keyword = "bland"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "ala tawa uta"
 eng = "lacking flavor"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "moku ni li **ala tawa uta** mi."

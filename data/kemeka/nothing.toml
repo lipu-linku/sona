@@ -1,10 +1,11 @@
 keyword = "nothing"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "(ijo) ala"
 eng = "the absence of objects"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi sona e ijo wan taso: mi sona e **ala**."
@@ -15,10 +16,10 @@ tok = "mi pali e lipu ike. toki sina li pona ala e pilin. **ala** li ken pona e 
 eng = "I wrote a bad book. Your words don't make me feel better. **Nothing** can make me feel better."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "suli ala"
 eng = "something unimportant"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "a! ona li **suli ala**..."

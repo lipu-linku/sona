@@ -1,20 +1,21 @@
 keyword = "base"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "anpa"
 eng = "the bottom, supporting edge of something"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**anpa** pi sitelen jan kiwen li pakala la ona li ken ala awen sinpin li tawa anpa taso."
 eng = "The mannequin's **base** is broken so it just falls over."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "tomo"
 eng = "a strategically-located structure that holds resources"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "lon anpa pi nena Somolama la jan Masa li lape lon **tomo.**"

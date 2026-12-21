@@ -1,10 +1,11 @@
 keyword = "class"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "tenpo (sona), tenpo pali"
 eng = "school subject, learning session"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**tenpo** pi **sona** nanpa la jan sona li pana e nasin ni: mi pana e nanpa lon tenpo mute la mi wan seme e ona ale tawa nanpa sin."
@@ -19,10 +20,10 @@ tok = "mi **pana e sona** pi pali moku tawa kulupu."
 eng = "I give cooking **classes**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "kulupu"
 eng = "social group, often based on wealth"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "jan pi **kulupu** anpa li jo e mani pi mute ala."

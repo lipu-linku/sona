@@ -1,10 +1,11 @@
 keyword = "epidermis"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "selo"
 eng = "the outer layer of skin on an animal (including humans)"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ken ala lukin mi li tan ala pakala kin pi **selo** mi."

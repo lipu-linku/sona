@@ -1,10 +1,11 @@
 keyword = "cuck"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "anpa, ike"
 eng = "inferior, humiliated person or thing (originally from 4chan)"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan mute li ike a tan ni: ona li **anpa ale** tawa lawa."

@@ -1,20 +1,21 @@
 keyword = "submit"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "anpa"
 eng = "to give in to the will of another"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi **anpa** tawa wile pi akesi suli."
 eng = "I **submit** to the will of the great dragon."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "pana"
 eng = "to give or turn in something in response to a request or demand"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "awen la sina **pana** ala e pali sina tawa mi!"

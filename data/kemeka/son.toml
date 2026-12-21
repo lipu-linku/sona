@@ -1,10 +1,11 @@
 keyword = "son"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "jan (mije) ni: mi mama e ona"
 eng = "a masculine [child]"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**mi mama e** jan Kiso."

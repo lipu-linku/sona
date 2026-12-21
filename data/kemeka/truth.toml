@@ -1,10 +1,11 @@
 keyword = "truth"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "lon"
 eng = "that which is [true]"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi la, **ale ni** li **lon** li nasa ala tawa jan ale."

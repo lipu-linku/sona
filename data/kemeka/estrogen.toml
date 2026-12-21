@@ -2,10 +2,10 @@ keyword = "estrogen"
 notes = "Different words can be used for different modes of administration, like *kiwen* for pills or *telo* for injections."
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "{misikeke, kiwen, ko, ...} meli, moku meli"
 eng = "substance used in feminizing hormone therapy"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **moku** e **kiwen** lon tenpo mute la sijelo mi li kama **meli**."

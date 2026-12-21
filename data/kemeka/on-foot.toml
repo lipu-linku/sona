@@ -1,0 +1,12 @@
+keyword = "on foot"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "kepeken noka"
+eng = "by means of one's legs"
+
+[[definitions.examples]]
+tok = "**noka** anu soweli anu ilo la sina tawa ma Sikako **kepeken** seme?"
+eng = "Did you go to Chicago **on foot**, by horse, or by car?"

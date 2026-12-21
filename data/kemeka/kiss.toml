@@ -1,10 +1,11 @@
 keyword = "kiss"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "uta"
 eng = "to apply one's mouth to something (often another person's mouth)"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi wile **uta** e lawa soweli."

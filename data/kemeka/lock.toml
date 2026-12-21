@@ -1,10 +1,11 @@
 keyword = "lock"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "pini (e) ilo; pini e ken kama"
 eng = "to close with a tool"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina weka tan tomo la o **pini** e lupa kama!"

@@ -1,10 +1,11 @@
 keyword = "war"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "utala (suli)"
 eng = "a large scale conflict between two states"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mama mi li toki e **utala suli** lon ma Alansi."

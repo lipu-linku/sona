@@ -1,10 +1,11 @@
 keyword = "wheel"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "sike"
 eng = "a circular object often attatched to an axle or other mechanism"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**sike** ilo li tawa e ilo a."

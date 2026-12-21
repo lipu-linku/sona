@@ -1,10 +1,11 @@
 keyword = "sway"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "tawa"
 eng = "to [move] from one side to the other"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "lipu li lon sewi tomo li **tawa** lon kon."

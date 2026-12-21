@@ -1,10 +1,11 @@
 keyword = "card"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "lipu"
 eng = "a small, flat, and usually rectangular piece of paper or plastic"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi esun kepeken **lipu** mi."

@@ -1,10 +1,11 @@
 keyword = "tree"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kasi (suli)"
 eng = "a large plant with a trunk and leaves"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi lili la mi en jan poka mi li tawa lon **kasi suli** li alasa e ni: jan seme li ken kama sewi nanpa wan?"

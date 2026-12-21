@@ -1,10 +1,11 @@
 keyword = "hear"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kute"
 eng = "perceive as sound"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **kute** e mu suwi soweli."

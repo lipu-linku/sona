@@ -1,20 +1,21 @@
 keyword = "pray"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "toki tawa sewi"
 eng = "to call out to a god"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan pi nasin Isilan li **toki tawa sewi Ila** lon tenpo suno ale."
 eng = "Muslims **pray to Allah** every day."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "wile"
 eng = "to hope strongly"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "tenpo suli la, mi **wile** e jan ni lon musi utala Sumapo."

@@ -1,10 +1,11 @@
 keyword = "distant"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "weka"
 eng = "remote, far"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi kute e kalama tan **weka**."

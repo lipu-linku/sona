@@ -1,10 +1,11 @@
 keyword = "appropriate"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "pona"
 eng = "befitting, suited"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "nimi 'suwi' li toki **pona** e ona."

@@ -1,10 +1,11 @@
 keyword = "cuisine"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(nasin) moku (pi ma ...)"
 eng = "food or customs of making food, associated with a place"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**nasin pi ma Anku** la **moku** li ken namako kepeken ko pipi."

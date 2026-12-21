@@ -1,20 +1,21 @@
 keyword = "country"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "ma"
 eng = "place ruled by a government"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi lon **ma** Tosi."
 eng = "I'm in (the **country** of) Germany."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "(kulupu) lawa (ma)"
 eng = "the government itself"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "kulupu Katala li wile kama **lawa** e **ma** ona."

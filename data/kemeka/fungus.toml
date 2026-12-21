@@ -1,10 +1,11 @@
 keyword = "fungus"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "soko"
 eng = "any organism of the Fungi kingdom"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi pana e telo kili tawa tomo pimeja li weka tan tomo lon tenpo suli, la mi pilin e ni: mi kama sin, la ma **soko** wawa li lon."

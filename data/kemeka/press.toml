@@ -1,20 +1,21 @@
 keyword = "press"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "luka (e)"
 eng = "to apply one's finger/hand/arm"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "o **luka** e nena pi sitelen \"open\"."
 eng = "**Press** the \"Start\" button."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "noka (e)"
 eng = "to apply one's foot/leg"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sina **noka** e nena tawa la, ilo li tawa."

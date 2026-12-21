@@ -1,10 +1,11 @@
 keyword = "metal"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kiwen"
 eng = "hard material"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ilo moku li **kiwen** ni: ona o lon ala poki seli."

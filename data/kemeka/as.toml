@@ -1,30 +1,31 @@
 keyword = "as"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "la"
 eng = "in comparison to"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "tomo mi **la** ona li suli ala."
 eng = "It's not **as** large **as** my house."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "∅"
 eng = "from the position of"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi sona mama e toki Inli li pilin e ni: nasin toki ni li nasa."
 eng = "**As** a native English speaker, I find that an odd way to say it."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "sama"
 eng = "in the manner of, in the way of"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "mi ken e weka pi jan awen, **sama** wile sina."

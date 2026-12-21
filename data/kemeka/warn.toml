@@ -1,10 +1,11 @@
 keyword = "warn"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "toki"
 eng = "inform of [danger]"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi alasa **toki** e ken pakala pi nasin kama tawa ona."

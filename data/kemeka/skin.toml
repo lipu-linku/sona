@@ -1,10 +1,11 @@
 keyword = "skin"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "selo"
 eng = "the outer layer of an animal (including humans), fruit, or vegetable"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi wile weka e **selo** pi kili ni la mi wile e wawa mute."

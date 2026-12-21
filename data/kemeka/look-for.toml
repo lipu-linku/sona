@@ -1,0 +1,12 @@
+keyword = "look for"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "alasa"
+eng = "to search for, to attempt to find"
+
+[[definitions.examples]]
+tok = "jan Malijo li **alasa** e len suwi."
+eng = "Mario is **looking for** cute clothes."

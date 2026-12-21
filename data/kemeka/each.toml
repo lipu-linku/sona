@@ -1,10 +1,11 @@
 keyword = "each"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ale"
 eng = "every"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan **ale** o open e lipu ona."

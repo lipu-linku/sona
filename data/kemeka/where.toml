@@ -1,20 +1,21 @@
 keyword = "where"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "lon seme, lon (ijo) seme"
 eng = "at what place"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "nena li **lon seme**?"
 eng = "**Where** is the button?"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "(lon) ni"
 eng = "at which, in which"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ona li kama **lon** ma **ni**: jan li moli la kon ona li kama lon ona."
@@ -25,10 +26,10 @@ tok = "kulupu toki **ni** li pona tawa mi: jan ale a li toki."
 eng = "I like the kind of discussion rounds **where** everyone contributes something."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "tawa seme, tawa (ijo) seme"
 eng = "to what destination, whither"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "tomo telo ni li **tawa ma seme**?"

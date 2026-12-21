@@ -1,10 +1,11 @@
 keyword = "dog"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "soweli, soweli tomo"
 eng = "domesticated furry animal commonly kept as a pet"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**soweli** sina li suwi a."

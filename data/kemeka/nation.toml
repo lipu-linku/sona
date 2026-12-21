@@ -1,10 +1,11 @@
 keyword = "nation"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "ma"
 eng = "a state or country"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**ma** Epanja li **ma** nanpa wan."

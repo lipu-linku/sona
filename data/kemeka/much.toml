@@ -1,10 +1,11 @@
 keyword = "much"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "pron"
 tok = "ijo mute"
 eng = "many things"
-pos = "pron"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**ijo mute** li kama, taso sina awen sina."

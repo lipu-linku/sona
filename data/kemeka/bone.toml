@@ -1,10 +1,11 @@
 keyword = "bone"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kiwen, palisa, insa"
 eng = "rigid things inside the body, often elongated"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ma seli la mi lukin e **palisa insa** pi soweli moli a!"

@@ -1,10 +1,11 @@
 keyword = "favorite"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "(pona) nanpa wan"
 eng = "most-liked or preferred"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi la jelo li kule pi **pona nanpa wan**."

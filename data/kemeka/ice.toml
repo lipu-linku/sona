@@ -1,10 +1,11 @@
 keyword = "ice"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "kiwen lete"
 eng = "water that has been frozen into a solid"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**kiwen lete** li lon telo mi."

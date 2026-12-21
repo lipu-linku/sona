@@ -1,10 +1,11 @@
 keyword = "movie"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "sitelen tawa"
 eng = "a long-form motion-picture piece of media"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**sitelen tawa** sin li kama! ona la jan Mopiju li utala e jan ike mute mute a."

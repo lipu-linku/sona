@@ -1,30 +1,31 @@
 keyword = "high"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "sewi, weka"
 eng = "especially elevated above the ground"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "waso ni li **sewi** weka a!"
 eng = "That bird is really **high** up!"
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "suli"
 eng = "tall"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "selo pi ma ni li **suli** mute la jan li ken ala tawa sewi ona."
 eng = "The wall around this place is very **high**, so people can't go over it."
 
 [[definitions]]
+enumeration = "3"
+pos = "adj"
 tok = "mute, suli"
 eng = "large, great in quantity"
-pos = "adj"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "esun ni li wile e mani **mute** lon moku ona ale."
@@ -35,30 +36,30 @@ tok = "nanpa tu tu li **suli** ala **suli**?"
 eng = "Is 4 a **high** number?"
 
 [[definitions]]
+enumeration = "4"
+pos = "adj"
 tok = "sewi"
 eng = "having greater prestige"
-pos = "adj"
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "tomo ni la, toki pi lawa **sewi** o kama lon."
 eng = "In this establishment, the words of the **high** officials are absolute."
 
 [[definitions]]
+enumeration = "5"
+pos = "adj"
 tok = "nasa"
 eng = "under the influence of drugs"
-pos = "adj"
-enumeration = "5"
 
 [[definitions.examples]]
 tok = "ona li nena e ko walo pi mute ike li kama **nasa** a."
 eng = "He snorted too much white powder and got really **high**."
 
 [[definitions]]
+enumeration = "5a"
+pos = "adj"
 tok = "pilin wawa, pilin sewi"
 eng = "euphoric, as if having taken drugs"
-pos = "adj"
-enumeration = "5a"
 
 [[definitions.examples]]
 tok = "ona li toki pona e sijelo mi. mi alasa e **pilin sewi** sama tan tenpo ni."

@@ -1,10 +1,11 @@
 keyword = "vein"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "nasin"
 eng = "a (similar) category"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi wile e ilo sitelen suno sina anu ilo pi **nasin** sama."

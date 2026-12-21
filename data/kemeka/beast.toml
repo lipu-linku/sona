@@ -1,10 +1,11 @@
 keyword = "beast"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "soweli (suli), soweli (ike)"
 eng = "[animal] characterized as large and terrifying"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**soweli** wawa li alasa utala e kulupu."

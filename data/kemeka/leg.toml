@@ -1,20 +1,21 @@
 keyword = "leg"
+notes = ""
 
 [[definitions]]
+enumeration = "1a"
+pos = "n"
 tok = "noka"
 eng = "body part used for locomotion"
-pos = "n"
-enumeration = "1a"
 
 [[definitions.examples]]
 tok = "o weka ala e tenpo ni: sina wawa e **noka** sina."
 eng = "Never skip **leg** day."
 
 [[definitions]]
+enumeration = "1b"
+pos = "n"
 tok = "palisa (suli) noka, ale noka"
 eng = "distinguished from a foot or a toe"
-pos = "n"
-enumeration = "1b"
 
 [[definitions.examples]]
 tok = "soweli li suli sama **ale** pi **noka** mi."

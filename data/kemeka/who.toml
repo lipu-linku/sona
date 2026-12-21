@@ -1,10 +1,11 @@
 keyword = "who"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "pn"
 tok = "(jan) seme"
 eng = "what thing or person"
-pos = "pn"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**seme** li moku kepeken supa mi?"

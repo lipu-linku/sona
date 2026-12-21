@@ -1,20 +1,21 @@
 keyword = "chair"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "supa"
 eng = "a seat, a piece of furniture used for sitting"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi lon **supa.**"
 eng = "I'm sitting in a **chair.**"
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "jan lawa"
 eng = "short for chairperson, one who has control"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "kulupu li toki mute. taso **jan lawa** li pali e wile ona."

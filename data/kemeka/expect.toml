@@ -1,20 +1,21 @@
 keyword = "expect"
+notes = ""
 
 [[definitions]]
+enumeration = "1a"
+pos = "v"
 tok = "sona, wile, ∅"
 eng = "to believe that (something) will happen"
-pos = "v"
-enumeration = "1a"
 
 [[definitions.examples]]
 tok = "**sona** mi **la**, ona li kama lon tenpo poka."
 eng = "I **expect** them to be here soon."
 
 [[definitions]]
+enumeration = "1b"
+pos = ""
 tok = "wile"
 eng = "to believe that something is required (of someone)"
-pos = ""
-enumeration = "1b"
 
 [[definitions.examples]]
 tok = "jan lawa li **wile** e mute a tan mi."

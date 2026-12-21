@@ -1,10 +1,11 @@
 keyword = "enjoy"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "pilin pona tan; pona, musi"
 eng = "feel pleasure or entertainment from"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **pilin pona tan** suno."

@@ -1,10 +1,11 @@
 keyword = "doubt"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "{pilin, toki} la ... ala; ken ala"
 eng = "to feel or express disbelief about a fact or event"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**pilin mi** la ona **ala** li moli e jan."

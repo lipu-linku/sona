@@ -1,10 +1,11 @@
 keyword = "zero"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "num"
 tok = "ala"
 eng = "the number representing nothing"
-pos = "num"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "kili **ala** li lon poki lete."

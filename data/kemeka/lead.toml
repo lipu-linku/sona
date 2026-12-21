@@ -1,50 +1,51 @@
 keyword = "lead"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "lawa"
 eng = "to guide"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan Ki o **lawa** e kulupu!"
 eng = "You can **lead** the way, Kris!"
 
 [[definitions]]
+enumeration = "1a"
+pos = "n"
 tok = "lawa"
 eng = "guidance, course, command"
-pos = "n"
-enumeration = "1a"
 
 [[definitions.examples]]
 tok = "jan sin li kama **lawa** e kulupu la kulupu li kama ike."
 eng = "The company deteriorated under the **lead** of the new boss."
 
 [[definitions]]
+enumeration = "1b"
+pos = "n"
 tok = "sona"
 eng = "information or clue investigated by a sleuth"
-pos = "n"
-enumeration = "1b"
 
 [[definitions.examples]]
 tok = "jan seme li moli e ona? mi **sona** e jan wan ken."
 eng = "We have a **lead** on who the murderer could be."
 
 [[definitions]]
+enumeration = "2a"
+pos = "n"
 tok = "kiwen"
 eng = "a gray metal used in sculptures, batteries and bullets"
-pos = "n"
-enumeration = "2a"
 
 [[definitions.examples]]
 tok = "insa poki la **kiwen** li awen e wawa."
 eng = "The power in this battery is held by **lead** blocks on the inside."
 
 [[definitions]]
+enumeration = "2b"
+pos = "n"
 tok = "kiwen moli, sike moli"
 eng = "bullets"
-pos = "n"
-enumeration = "2b"
 
 [[definitions.examples]]
 tok = "mi pana e **sike moli** mute tawa ona."

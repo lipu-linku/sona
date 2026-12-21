@@ -1,20 +1,21 @@
 keyword = "bit"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "lili"
 eng = "slightly"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "\"musi li pona ala pona tawa sina?\" \"**lili**.\""
 eng = "\"Did you enjoy the show?\" \"A **bit**.\""
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "wan (sona), wan nanpa"
 eng = "unit of information"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ilo nanpa li sona e nanpa kepeken kulupu pi **wan** luka tu wan."

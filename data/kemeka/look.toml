@@ -1,20 +1,21 @@
 keyword = "look"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "lukin"
 eng = "to see, to direct one's vision towards"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "o **lukin** e mun!"
 eng = "**Look** at the stars!"
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "tawa lukin; lukin la"
 eng = "to seem, to appear"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ilo wan li pona tawa pilin, taso ilo ante li pona **tawa lukin**."
@@ -25,10 +26,10 @@ tok = "**lukin la** telo li kama kama tan sewi."
 eng = "**Looks like** it's gonna start raining."
 
 [[definitions]]
+enumeration = "3"
+pos = "interj"
 tok = "o kute"
 eng = "listen to me"
-pos = "interj"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "**o kute**. mije li lukin olin e sina la ni li suli ala tawa mi."

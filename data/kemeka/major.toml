@@ -1,20 +1,21 @@
 keyword = "major"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "suli"
 eng = "big, important"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi wile tawa sina; taso, jan lawa li wile e pali **suli** ni lon tenpo poka."
 eng = "I'd love to go see you, but I have a **major** project due soon."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "kama sona (e nasin)"
 eng = "primary focus of study in a university"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "tomo sona suli la mi **kama sona** e nasin pi lawa esun."

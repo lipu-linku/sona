@@ -1,10 +1,11 @@
 keyword = "far"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "weka"
 eng = "remote in space or time"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ona li tawa ma **weka**."
@@ -15,10 +16,10 @@ tok = "tenpo kama **weka** la ken la sijelo jan li pakala ala e pilin ona."
 eng = "In the **far** future, perhaps, diseases do not cause suffering."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "a, mute"
 eng = "emphatic, very much"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi kama sona e ni: ona li jo e mani mute **a**."

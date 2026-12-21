@@ -1,20 +1,21 @@
 keyword = "way"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "nasin"
 eng = "path, road"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi wile tawa lon **nasin** suwi."
 eng = "Let's take the scenic **way**."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "nasin"
 eng = "method, manner"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi sona ala e **nasin** pona tawa sitelen ni."
@@ -25,20 +26,20 @@ tok = "mi wile sona toki pona la **nasin** seme li wile e wawa pi lili nanpa wan
 eng = "What's the easiest **way** to learn Toki Pona?"
 
 [[definitions]]
+enumeration = "3"
+pos = "n"
 tok = "wile"
 eng = "wish, desire"
-pos = "n"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "mi utala mute, taso mama mi li ken ala e **wile** mi."
 eng = "I screamed and cried a lot, but my parents wouldn't let me have my **way**."
 
 [[definitions]]
+enumeration = "4"
+pos = "adv"
 tok = "mute"
 eng = "much, a lot"
-pos = "adv"
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "musi ike Twilight la musi Harry Potter li pona **mute** a."

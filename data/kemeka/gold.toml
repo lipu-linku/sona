@@ -1,10 +1,11 @@
 keyword = "gold"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "kiwen mani, kiwen jelo"
 eng = "an expensive yellow metal"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi lon ma nena la mi kama jo e **kiwen mani**."
@@ -15,20 +16,20 @@ tok = "kiwen walo li kama mani lili la **kiwen jelo** li awen mani suli."
 eng = "While the price of silver dropped, the price of **gold** stayed high."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "jelo"
 eng = "colored like metallic gold, gilded"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "lipu kule pi ma Wenesa la soweli **jelo** li lon."
 eng = "The flag of Venice features a **gold** lion."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "nanpa wan"
 eng = "first place"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ona li sewi **nanpa wan** lon utala Olinpija!"

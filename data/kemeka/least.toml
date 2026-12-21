@@ -1,10 +1,11 @@
 keyword = "least"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "lili nanpa wan"
 eng = "to the lowest degree"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "kili ale la kili jelo palisa li pona pi **lili nanpa wan** tawa mi."

@@ -1,10 +1,11 @@
 keyword = "its"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ona"
 eng = "(possessive of '[it]')"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ilo li kama pini a e sin **ona**!"

@@ -1,10 +1,11 @@
 keyword = "able"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "ken"
 eng = "having the capability, skill, strength, or power to do something"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi wile **ken** toki Nijon."

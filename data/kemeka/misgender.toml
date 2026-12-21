@@ -1,10 +1,11 @@
 keyword = "misgender"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kepeken nimi {meli/mije}; {meli/mije} e"
 eng = "use gendered words for someone that do not match their gender identity"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi len meli e noka la ni kin la jan li **mije** e mi."

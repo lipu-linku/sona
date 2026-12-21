@@ -1,10 +1,11 @@
 keyword = "anyway"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "taso, awen (as preverb)"
 eng = "[despite] of another option, [still]"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sina ken awen lon weka. **taso** sina kama a."
@@ -15,10 +16,10 @@ tok = "jan mute la moku ni li ike. taso mi **awen** wile moku e ona."
 eng = "I've heard this food tastes bad, but I want to try it **anyway**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "ante la"
 eng = "(discourse marker introducing a new conversation topic)"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi pali pona e moku. **ante la**, nasin sin sina kili li seme a."

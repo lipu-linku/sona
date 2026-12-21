@@ -1,20 +1,21 @@
 keyword = "work"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "pali"
 eng = "expenditure of energy, especially for a particular goal"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ni li wile e **pali** mute."
 eng = "This will require a lot of **work**."
 
 [[definitions]]
+enumeration = "1a"
+pos = "v"
 tok = "pona, pakala ala"
 eng = "to function as intended"
-pos = "v"
-enumeration = "1a"
 
 [[definitions.examples]]
 tok = "tomo mi li lete tan ni: ilo seli li **pakala**."
@@ -25,10 +26,10 @@ tok = "nasin ni li **pona** ala. mi o nasin ante."
 eng = "This plan isn't gonna **work**. Let's try something else."
 
 [[definitions]]
+enumeration = "1b"
+pos = "v"
 tok = "nasin li ..."
 eng = "to function a specific way"
-pos = "v"
-enumeration = "1b"
 
 [[definitions.examples]]
 tok = "ilo pi telo seli la **nasin** li seme?"

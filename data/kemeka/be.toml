@@ -1,10 +1,11 @@
 keyword = "be"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "∅"
 eng = "linking verb (copula)"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi wile moku."
@@ -15,10 +16,10 @@ tok = "sina o sina."
 eng = "Just **be** yourself."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "lon"
 eng = "exist (at a location)"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi pilin la mi **lon**."
@@ -29,10 +30,10 @@ tok = "mi wile **lon** supa pi jan majuna."
 eng = "I want **to be** at the grown up's table."
 
 [[definitions]]
+enumeration = "3"
+pos = "v"
 tok = "(wile e) mani"
 eng = "cost"
-pos = "v"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "sinpin ilo sin li **wile e mani** TWA taso!"

@@ -1,10 +1,11 @@
 keyword = "shitty"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "jaki, ike, pakala"
 eng = "horrible, of low quality"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "pan linja ni li kama jaki nanpa wan lon ale pi sona mi."

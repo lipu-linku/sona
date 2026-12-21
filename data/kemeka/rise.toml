@@ -1,40 +1,41 @@
 keyword = "rise"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "(tawa) sewi"
 eng = "to move upwards"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "telo li **kama sewi** lon tenpo poka."
 eng = "The sea has **risen** in recent times."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "(kama) suli"
 eng = "to increase (in quantity, price)"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "wile mani li **kama suli** lon tenpo ni."
 eng = "Prices are **rising** at this very moment."
 
 [[definitions]]
+enumeration = "3"
+pos = "v"
 tok = "weka (tan supa), (tawa) sewi"
 eng = "to stand up"
-pos = "v"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "mi **weka** tan supa monsi."
 eng = "I **rose** from the chair."
 
 [[definitions]]
+enumeration = "4"
+pos = "v"
 tok = "kama (ken)"
 eng = "to begin (to be able to do something)"
-pos = "v"
-enumeration = "4"
 
 [[definitions.examples]]
 tok = "pilin utala li **kama** lon mi."

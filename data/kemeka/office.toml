@@ -1,10 +1,11 @@
 keyword = "office"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "tomo (pali)"
 eng = "a room used for work"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan lili li pali ike la ona li tawa **tomo** pi jan lawa Tanpu."

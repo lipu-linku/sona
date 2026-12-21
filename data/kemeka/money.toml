@@ -1,10 +1,11 @@
 keyword = "money"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "mani"
 eng = "currency"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "pali mi li pona tawa sina la o pana e **mani** tawa mi lon ilo Pesijon."

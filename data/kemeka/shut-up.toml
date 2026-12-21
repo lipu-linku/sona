@@ -1,0 +1,16 @@
+keyword = "shut up"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "pini toki"
+eng = "stop talking"
+
+[[definitions.examples]]
+tok = "**o pini!**"
+eng = "**Shut up!**"
+
+[[definitions.examples]]
+tok = "ona li ken ala pini toki e sitelen Onsa."
+eng = "They will not **shut up** about Homestuck."

@@ -1,0 +1,12 @@
+keyword = "for some reason"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "nasa"
+eng = "for an uncertain or confusing reason; hence, unexpectedly, strangely"
+
+[[definitions.examples]]
+tok = "**nasa la** soweli mi li mu mute a."
+eng = "My cat meows so much **for some reason**."

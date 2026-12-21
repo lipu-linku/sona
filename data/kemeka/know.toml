@@ -2,10 +2,10 @@ keyword = "know"
 notes = "For knowing people, some toki pona speakers use sona by itself: \nmi **sona** e jan Emili. | I **know** Emily.\nBut other speakers use the same construction to mean knowing about someone instead. \nmi **sona** e jan Emili. | I **know of** Emily.\nSometimes this isn't a problem in practice, but it's good to be aware of."
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "sona"
 eng = "to have information concerning a certain topic"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi **sona** ale e pali ike sina."
@@ -20,20 +20,20 @@ tok = "**sona** mi la kili loje li kama tan anpa ma."
 eng = "I **know** that potatoes come from the soil."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "toki tawa ... lon tenpo pini"
 eng = "to be acquainted or familiar with a person, subject, method, etc."
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi sona e lon pi jan Telo Suwi, taso mi **toki ala** tawa ona **lon tenpo pini.**"
 eng = "I know of Taylor Swift, but I don't **know** her."
 
 [[definitions]]
+enumeration = "3"
+pos = "v"
 tok = "unpa"
 eng = "to have sex with someone (archaic, euphemistic)"
-pos = "v"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "jan Atan li **unpa** e meli ona, la ona meli li kama jo insa, li pana e jan Kajen, li toki e ni: mi kama jo e mije lon poka pi sewi Asen."

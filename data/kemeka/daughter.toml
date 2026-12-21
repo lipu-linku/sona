@@ -1,10 +1,11 @@
 keyword = "daughter"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "meli, jan, kama, lili, meli kama, etc"
 eng = "a female offspring (usually human)"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**kama** mi li nanpa wan lon sona nanpa."

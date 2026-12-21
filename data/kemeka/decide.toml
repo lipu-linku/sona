@@ -1,10 +1,11 @@
 keyword = "decide"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "alasa, sona e pona, sona e wile"
 eng = "to [choose], know which is best"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan mute li pana e sitelen tawa utala mi. mi awen **alasa** e sitelen nanpa wan."

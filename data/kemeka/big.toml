@@ -1,10 +1,11 @@
 keyword = "big"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "adj"
 tok = "suli"
 eng = "of great size or extent"
-pos = "adj"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "soweli **suli** ike li alasa moku e meli lili pi len lawa loje."

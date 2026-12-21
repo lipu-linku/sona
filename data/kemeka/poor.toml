@@ -1,10 +1,11 @@
 keyword = "poor"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "pi (jo) mani ala, li jo e mani ala"
 eng = "in possession of no or small amounts of money"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "o ike ala tawa jan **pi mani ala**. ona li jan!"
@@ -15,10 +16,10 @@ tok = "tenpo pini la mi **jo e mani ala**."
 eng = "I used to be **poor**."
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "jaki"
 eng = "of bad quality"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "tomo ni li **jaki** a."

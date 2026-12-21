@@ -1,10 +1,11 @@
 keyword = "opinion"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "pilin"
 eng = "a subjective thought or idea"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**pilin** mi la jan ala li ken toki pona."

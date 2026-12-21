@@ -1,10 +1,11 @@
 keyword = "drink"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "moku"
 eng = "to consume a liquid"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **moku** e telo pi kili jelo."

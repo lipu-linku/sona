@@ -1,20 +1,21 @@
 keyword = "might"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "ken"
 eng = "to possibly be"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ni li **ken** pona a!"
 eng = "This **might** be really good!"
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "wawa"
 eng = "power"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "kulupu li alasa pini e jan ike kepeken **wawa** ale ona."

@@ -1,10 +1,11 @@
 keyword = "confuse"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "nasa"
 eng = "to perplex (by being difficult to understand)"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "nasin musi li **nasa** wawa e lawa mi. mi sona ala a e pini."
@@ -15,10 +16,10 @@ tok = "ilo lukin mi li lon ala supa ona la ni li **nasa** tawa mi."
 eng = "It **confused** me when my glasses weren't in their usual spot."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "wan (pakala), {ijo} pakala (tan wile ala)"
 eng = "to mix up, be unable to keep separate in one's brain"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "nimi ni tu li sama ike la ona li **wan** lon lawa mi."

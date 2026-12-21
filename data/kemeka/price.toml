@@ -1,10 +1,11 @@
 keyword = "price"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "mani wile, mute mani"
 eng = "the amount of money required to buy something"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi wile esun e suwi ni. **mani wile** li seme?"

@@ -1,20 +1,21 @@
 keyword = "she"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "ona"
 eng = "(pronoun)"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**ona** li wile ala kama sona."
 eng = "**She** doesn't want to study."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "meli"
 eng = "specifically designating a woman"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**meli** li uta suwi e mije."

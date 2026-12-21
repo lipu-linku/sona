@@ -1,20 +1,21 @@
 keyword = "season"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "namako"
 eng = "apply spices to food"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "o pana e waso tawa poki, o **namako** e ona. ni o awen lon poki lete lon tenpo pimeja."
 eng = "Place the chicken in a container, then **season** it. This stays in the fridge over night."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "tenpo, kipisi pi tenpo sike"
 eng = "time of the year defined by similar temperature and/or natural phenomena"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**tenpo ni pi tenpo sike** la, kon li lete mute; ko lete li ken kama tan sewi."

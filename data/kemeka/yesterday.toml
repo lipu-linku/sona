@@ -1,10 +1,11 @@
 keyword = "yesterday"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(tenpo) suno pini"
 eng = "one day ago"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "tan seme la mi nasa mute e lawa mi lon **suno pini**?"

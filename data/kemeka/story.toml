@@ -1,10 +1,11 @@
 keyword = "story"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "toki"
 eng = "narrative"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi o pana e **toki**."

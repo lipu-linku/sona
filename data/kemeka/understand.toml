@@ -1,10 +1,11 @@
 keyword = "understand"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "sona"
 eng = "to know the meaning of"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi kute e nimi ale li awen **sona** ala e toki ona."

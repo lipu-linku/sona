@@ -1,30 +1,31 @@
 keyword = "cloud"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "kon sewi, kon walo"
 eng = "a mass of water vapor suspended in the air"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "o lukin e **sewi**! **kon** ni li sama sina tawa lukin."
 eng = "Look at the sky! That **cloud** looks like you."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "poki"
 eng = "(computing) [server] used for data storage"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi pana e lipu mi ale tawa **poki** li ken lukin e ona lon ilo ale."
 eng = "I put all my documents in the **cloud**, which I can access from any device."
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "soweli walo"
 eng = "white cat"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "mi lukin e sitelen suwi ni: **soweli walo** li lon insa pi soweli pimeja tu."

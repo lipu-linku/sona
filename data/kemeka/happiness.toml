@@ -1,10 +1,11 @@
 keyword = "happiness"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "(pilin) pona"
 eng = "positive emotion"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina lon ala poka la mi ken ala **pilin pona** anu seme?"

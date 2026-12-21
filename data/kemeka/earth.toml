@@ -1,20 +1,21 @@
 keyword = "earth"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "ma"
 eng = "land (as opposed to sky or sea)"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan li lawa e **ma** la sewi li lawa e sewi."
 eng = "Whereas mortals rule the **Earth**, the divine rules over heaven."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "(ko) ma"
 eng = "dirt, soil"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**ko** ni **ma** li pona tawa kasi."

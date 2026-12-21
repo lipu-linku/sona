@@ -1,10 +1,11 @@
 keyword = "bread"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "pan"
 eng = "a food made from flour and a leavening agent, usually yeast, mixed with water"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan Ena li lukin e **pan** mute lon tomo esun."

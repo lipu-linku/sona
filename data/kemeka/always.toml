@@ -1,10 +1,11 @@
 keyword = "always"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(tenpo) ale"
 eng = "at all times or circumstances"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**ale la** mi olin e sina."

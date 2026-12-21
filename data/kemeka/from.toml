@@ -1,10 +1,11 @@
 keyword = "from"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "prep"
 tok = "tan"
 eng = "originating in/at, because of"
-pos = "prep"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi kama **tan** ma Mewika."
@@ -15,10 +16,10 @@ tok = "jan mute li moli **tan** ike sijelo."
 eng = "Many people die **from** disease."
 
 [[definitions]]
+enumeration = "2"
+pos = "prep"
 tok = "en, ∅"
 eng = "indicating differentiation"
-pos = "prep"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "pilin mi **en** pilin sina li sama ala."

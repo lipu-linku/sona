@@ -1,10 +1,11 @@
 keyword = "yes"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "interj"
 tok = "(repeat the main verb), ni"
 eng = "affirmative answer to a question"
-pos = "interj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sina moku ala moku? **moku**."
@@ -15,10 +16,10 @@ tok = "sina pali e ilo lon ilo nanpa anu seme? **ni** a."
 eng = "So you write software? **Yes**, I do."
 
 [[definitions]]
+enumeration = "2"
+pos = "interj"
 tok = "wawa, pona, a"
 eng = "said in excitement"
-pos = "interj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**wawa**!!! mi awen alasa la mi kama nanpa wan a!!"

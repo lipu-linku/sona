@@ -1,10 +1,11 @@
 keyword = "him"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ona"
 eng = "(object form of [he])"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi olin suli e **ona**."

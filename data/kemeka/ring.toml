@@ -1,60 +1,61 @@
 keyword = "ring"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "sike"
 eng = "a circle or circular object"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**sike** wan li lawa e ale; **sike** wan li alasa e ona."
 eng = "One **ring** to rule them all, one **ring** to find them."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "kulupu"
 eng = "a group of people (typically for a secret or immoral purpose)"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi sona e pini pi **kulupu** ike."
 eng = "I know about the termination of the crime **ring**."
 
 [[definitions]]
+enumeration = "3"
+pos = "v"
 tok = "kalama, mu"
 eng = "to produce a sonorous sound"
-pos = "v"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "ilo kalama pi tomo sewi li **kalama** pona."
 eng = "The church bells **ring** pleasantly."
 
 [[definitions]]
+enumeration = "1a"
+pos = "v"
 tok = "kalama"
 eng = "to cause to produce such a sound"
-pos = "v"
-enumeration = "1a"
 
 [[definitions.examples]]
 tok = "jan li **kalama** pona e ilo kalama pi tomo sewi."
 eng = "The bellringer **rings** the church bells pleasantly."
 
 [[definitions]]
+enumeration = "1b"
+pos = "v"
 tok = "toki (ilo), see [phone], [call]"
 eng = "to call someone by phone"
-pos = "v"
-enumeration = "1b"
 
 [[definitions.examples]]
 tok = "mi wile **toki** tawa ona **kepeken ilo**."
 eng = "I want to **call** her."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "tawa pilin, pilin la"
 eng = "to seem"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**pilin** mi **la** ni li lon."

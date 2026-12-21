@@ -1,10 +1,11 @@
 keyword = "crack"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "lupa (palisa); pakala"
 eng = "elongated hole in a surface caused by damage"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "sina wile tawa sewi sinpin la o insa e luka lon **lupa** ona."
@@ -15,20 +16,20 @@ tok = "mi wan sin e poki pakala li awen ken lukin e **pakala**."
 eng = "I glued the mug back together, but the **cracks** are still visible."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "pakala; open"
 eng = "to destroy, open up"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **open wawa** e kili kepeken ilo."
 eng = "I used a hammer to **crack** the nut."
 
 [[definitions]]
+enumeration = "3"
+pos = "v"
 tok = "weka e wile"
 eng = "to remove software restrictions"
-pos = "v"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "mi kepeken ilo Potoso ni: jan li **weka e wile mani** ona."

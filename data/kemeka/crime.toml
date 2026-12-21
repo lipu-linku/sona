@@ -1,10 +1,11 @@
 keyword = "crime"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kute ala e lawa, ike tawa lawa, pakala lawa"
 eng = "act of breaking a law"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "lawa li ike, la jan pona o **pakala lawa.**"

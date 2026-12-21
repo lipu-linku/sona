@@ -1,10 +1,11 @@
 keyword = "orgasm"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "(unpa la) pilin wawa, pilin suli, pilin sewi"
 eng = "strong sensation during sex, typically pleasant"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ilo unpa mi sin li ken pana e **pilin unpa** pi wawa mute a."

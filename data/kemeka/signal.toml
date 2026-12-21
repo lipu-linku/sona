@@ -1,30 +1,31 @@
 keyword = "signal"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "suno toki, ilo toki"
 eng = "kind of lamp that is used to indicate information"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**suno toki** li pakala la ilo mi li ken ala toki e ni: mi tawa poka seme."
 eng = "My **signals** aren't working, so I can't communicate which way I'm turning."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "ken toki"
 eng = "ability of one device to communicate with others, [internet] access"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi lon lupa la ilo mi li **ken** ala **toki** tawa ilo ante."
 eng = "When I was in the cave, my phone didn't have any **signal**."
 
 [[definitions]]
+enumeration = "3"
+pos = "v"
 tok = "toki"
 eng = "to communicate, especially without using language"
-pos = "v"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "mu pi ilo ona li **toki** e ni: mi o pini."

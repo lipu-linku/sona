@@ -1,10 +1,11 @@
 keyword = "teach"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "pana e sona"
 eng = "to give knowledge"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi suli la mi wile **pana e sona** ilo."

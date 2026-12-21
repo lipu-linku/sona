@@ -1,10 +1,11 @@
 keyword = "translate"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "ante e toki, toki {language} e (ijo)"
 eng = "to alter a word, sentence, paragraph, or longer text such that it is presented in a new language, but maintains the meaning"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "lipu ni li **ante e toki** pi nimi mute."
@@ -15,10 +16,10 @@ tok = "mi **toki Epelanto** e lipu ni."
 eng = "I've **translated** that document **into Esperanto**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "tawa"
 eng = "(usually of a skill) to be helpful/useful in a different environment"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sina wawa lon toki pona la, ni li **pona tawa** sona pi toki ante."

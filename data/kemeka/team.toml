@@ -2,10 +2,10 @@ keyword = "team"
 notes = "*kulupu* is often followed by another word that specifies the type of team."
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "kulupu"
 eng = "group of people working together"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "jan li alasa unpa ike e sina la o toki tawa **kulupu** awen."

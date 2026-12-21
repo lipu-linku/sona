@@ -1,10 +1,11 @@
 keyword = "history"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "tenpo pini; tenpo ale"
 eng = "events that happened in the past, collectively"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**ijo ale pi tenpo pini** li kama sin lon sike."

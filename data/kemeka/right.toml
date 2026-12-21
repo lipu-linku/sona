@@ -2,30 +2,30 @@ keyword = "right"
 notes = "The subject is usually the information, not the person uttering it. Thus \"you're right\" becomes \"(sona) ni li lon\", not \"sina lon\".\n\nWhen translating *right* in contrast with *left*, it's often preferred to explain the property of a situation which makes the distinction necessary. For example, when referring to using one's *right* hand, consider whether it may be more effective to translate *dominant* hand:\n- *o jo e ilo kepeken **luka wawa** sina.* Hold the tool in your **dominant** hand."
 
 [[definitions]]
+enumeration = "1"
+pos = "adj"
 tok = "lon"
 eng = "true, correct"
-pos = "adj"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "\"tomo seme li suli sewi nanpa wan lon ma ale?\" \"tomo Pu Kalipa, anu seme?\" \"ni li... **lon!**\""
 eng = "\"What's the tallest building in the world?\" \"The Burj Khalifa?\" \"That's... **right!**\""
 
 [[definitions]]
+enumeration = "2"
+pos = "adj"
 tok = "pona"
 eng = "morally or ethically acceptable"
-pos = "adj"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "kiwen tawa li lon nasin li tawa jan luka. taso, sina open e ilo ni la, ona li pakala e jan wan taso. seme li **pona** tawa sina?"
 eng = "A trolley is hurtling down the tracks towards five people, but it will only hit one person if you flip this switch. What do you think is the **right** thing to do?"
 
 [[definitions]]
+enumeration = "3"
+pos = ""
 tok = "anu seme"
 eng = "confirming the listener's agreement"
-pos = ""
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "kulupu o toki e nasin mani lon tenpo suno kama. pona **anu seme**?"

@@ -1,10 +1,11 @@
 keyword = "blend"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "wan"
 eng = "to mix, merge"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "ilo li ko e kili li **wan** e ona."

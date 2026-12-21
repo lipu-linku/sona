@@ -1,20 +1,21 @@
 keyword = "wall"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "sinpin (tomo)"
 eng = "a surface that extends vertically and horizontally"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "jan meli li pilin nasa ike tan kule selo jelo pi **sinpin tomo**."
 eng = "The woman was put off by the yellow colour of the **walls**."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "selo"
 eng = "a barrier separating the inside of an area from the outside"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "tenpo pini la, tomo pi jan lawa li jo e **selo** kiwen wawa."

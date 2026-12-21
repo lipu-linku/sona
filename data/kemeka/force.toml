@@ -1,10 +1,11 @@
 keyword = "force"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "wawa"
 eng = "power, energy"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ona li lon tomo lili lon telo suli la ona li ken a pilin e **wawa** ona."
@@ -15,10 +16,10 @@ tok = "**wawa** li wawa ale, ala li ken pini e ona. sinpin li wawa ale li ken pi
 eng = "Who would win, an unstoppable **force** or an immovable object?"
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "{lon, tan} wile ala"
 eng = "make someone act against their will"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi pana e moku tawa jan mi **lon wile ala ona**."

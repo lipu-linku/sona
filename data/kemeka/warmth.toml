@@ -1,10 +1,11 @@
 keyword = "warmth"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "(pilin pi) seli pona, seli lili, seli suwi"
 eng = "the quality or feeling of pleasant heat"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "luka mi la mi pilin e **seli suwi** pi poki telo."

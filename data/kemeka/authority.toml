@@ -1,10 +1,11 @@
 keyword = "authority"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "ken, lawa"
 eng = "ability or permission to be in command"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sitelen li suno la wawa li tawa lon insa sina. sina **ken**."

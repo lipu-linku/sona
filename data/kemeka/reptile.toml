@@ -1,10 +1,11 @@
 keyword = "reptile"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "akesi"
 eng = "a grouping of terrestrial and semi-aquatic vertibrates that usually excludes birds, mammals, and amphibians"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**akesi** ni li jo e selo kiwen."

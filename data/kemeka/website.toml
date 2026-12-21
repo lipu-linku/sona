@@ -1,10 +1,11 @@
 keyword = "website"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "lipu, lipu ilo"
 eng = "online page, particularly involving reading"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**lipu** Wesi"
@@ -19,10 +20,10 @@ tok = "a, **lipu ilo** ni li musi a."
 eng = "Oh, this **website** is so much fun."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "ilo"
 eng = "online page with high interactivity, web app"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**ilo** Siko"
@@ -33,10 +34,10 @@ tok = "**ilo** Kuko"
 eng = "(the **website** called) Google"
 
 [[definitions]]
+enumeration = "3"
+pos = "n"
 tok = "ma, tomo"
 eng = "online page, especially as framed as a location"
-pos = "n"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "**ma** Siko"

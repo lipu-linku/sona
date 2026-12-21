@@ -1,10 +1,11 @@
 keyword = "soap"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "ko, ko pona, ko pi weka jaki"
 eng = "a thick substance used for cleaning"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "sina telo e luka sina la o kepeken **ko**."

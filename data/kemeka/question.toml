@@ -1,10 +1,11 @@
 keyword = "question"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "wile sona"
 eng = "a need for information"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi **wile sona** e ijo mute."

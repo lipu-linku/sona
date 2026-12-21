@@ -1,20 +1,21 @@
 keyword = "dress"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "len, len pi ale sijelo, len meli"
 eng = "clothing that covers the torso and legs (partially or fully), often considered feminine"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi **len** jelo e sewi sijelo e sewi noka."
 eng = "I'm wearing a yellow **dress** with a midi skirt."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "(kepeken) len; see also [wear]"
 eng = "to wear (a specific kind of) clothing"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "mi **kepeken len** mije."

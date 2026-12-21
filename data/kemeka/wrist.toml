@@ -1,10 +1,11 @@
 keyword = "wrist"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = ""
 tok = "luka"
 eng = "part of the arm that can rotate the hand freely"
-pos = ""
-enumeration = ""
 
 [[definitions.examples]]
 tok = "mi tawa ilo li anpa pakala lon ona li pakala e **luka** mi."

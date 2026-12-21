@@ -2,30 +2,30 @@ keyword = "name"
 notes = "When introducing oneself, speakers often simply use phrasings like *mi jan Ema*, \"I'm (someone called) Emma\", without a direct equivalent to the word 'name'."
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "nimi"
 eng = "a word or phrase someone or something is called"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "toki a! **nimi** sina li seme?"
 eng = "Hello! What is your **name**?"
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "nimi, pana e nimi"
 eng = "to give a name"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "sina wile **pana e nimi** seme tawa akesi sina?"
 eng = "What do you want to **name** your frog?"
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "toki, pana e nimi"
 eng = "to specify"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "kulupu Metelika li suli tawa sina anu seme? o alasa **toki** e kalama ona tu tu wan."

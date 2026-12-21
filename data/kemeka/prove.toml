@@ -1,20 +1,21 @@
 keyword = "prove"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "v"
 tok = "toki e nasin"
 eng = "to explain why something is true"
-pos = "v"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ni li lon la, o **toki e nasin** tawa mi."
 eng = "**Prove** it to me!"
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "pana e sona pona (pi lon ona)"
 eng = "to demonstrate the truth of a theorem or similar"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "toki ni pi sona nanpa li lon tan seme? ona li **pana e sona pona**."

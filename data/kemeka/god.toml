@@ -1,30 +1,31 @@
 keyword = "god"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "sewi"
 eng = "the divine"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "open la **sewi** li lon e sewi e ma."
 eng = "In the beginning **God** created the heavens and the Earth."
 
 [[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "jan sewi"
 eng = "the divine characterised in terms of personhood"
-pos = "n"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ma Elena pi tenpo weka la jan li toki mute e **jan sewi** ona."
 eng = "Ancient Greek texts share lots of stories about their **gods**."
 
 [[definitions]]
+enumeration = "3"
+pos = "interj"
 tok = "a"
 eng = "expression of emotions"
-pos = "interj"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "pona **a** la mi kama ken lape!"

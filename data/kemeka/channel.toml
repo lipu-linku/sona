@@ -1,10 +1,11 @@
 keyword = "channel"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "nasin telo, linja telo, cf. [river]"
 eng = "narrow passage for liquid"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "nasin pi tomo linja li lon anpa pi **nasin telo** Inli."
@@ -15,40 +16,40 @@ tok = "**linja** ni li telo e ma pan ona."
 eng = "This **channel** irrigates her farm fields."
 
 [[definitions]]
+enumeration = "2a"
+pos = "n"
 tok = "sitelen, kalama, toki"
 eng = "a specific radio or television broadcast"
-pos = "n"
-enumeration = "2a"
 
 [[definitions.examples]]
 tok = "open suno la, mi lukin e **sitelen** pi ijo sin."
 eng = "In the morning, I watch the news **channel**."
 
 [[definitions]]
+enumeration = "2b"
+pos = "n"
 tok = "nanpa"
 eng = "a number associated with such a broadcast"
-pos = "n"
-enumeration = "2b"
 
 [[definitions.examples]]
 tok = "seme li **nanpa** pi kulupu Sijenen?"
 eng = "Which one's for the CNN **channel**?"
 
 [[definitions]]
+enumeration = "2c"
+pos = "n"
 tok = "lipu, sijelo"
 eng = "(on video-based social media) an [account]"
-pos = "n"
-enumeration = "2c"
 
 [[definitions.examples]]
 tok = "kulupu Misupi li lawa e **lipu** suli nanpa wan lon ilo Jutu."
 eng = "Mr. Beast runs the biggest **channel** on YouTube."
 
 [[definitions]]
+enumeration = "3"
+pos = "v"
 tok = "wawa ale la, wile ... taso"
 eng = "to direct one's willpower or effort"
-pos = "v"
-enumeration = "3"
 
 [[definitions.examples]]
 tok = "**wawa ale la**, ona li alasa pini e lipu."

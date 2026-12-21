@@ -1,10 +1,11 @@
 keyword = "house"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "tomo"
 eng = "a dwelling or domicile, usually with walls and a roof"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**tomo** mi la sina ken ala kama lukin e ijo nasa."

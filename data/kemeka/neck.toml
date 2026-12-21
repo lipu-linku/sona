@@ -1,10 +1,11 @@
 keyword = "neck"
+notes = ""
 
 [[definitions]]
+enumeration = ""
+pos = "n"
 tok = "noka lawa, palisa lawa, anpa lawa"
 eng = "the part of the body connecting the head and torso"
-pos = "n"
-enumeration = ""
 
 [[definitions.examples]]
 tok = "**noka lawa** mi li sama palisa a."

@@ -1,10 +1,11 @@
 keyword = "difficult"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "wile e {pali, wawa} mute, pali suli"
 eng = "requires a lot of effort"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "mi wile sona toki Sonko la ni li **wile e pali mute**."
@@ -15,10 +16,10 @@ tok = "ni li **pali suli** ala, li pali nasa."
 eng = "This is not **difficult**, just confusing."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "(jan) ike, (jan) utala"
 eng = "\"difficult person\": uncooperative, troublesome"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "pali mi la mi o lon e wile pi jan mute ni: ona li **toki ike** tawa mi li **utala** e mi."

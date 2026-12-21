@@ -1,20 +1,21 @@
 keyword = "city"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = ""
 tok = "ma, ma tomo, kulupu tomo"
 eng = "group of houses"
-pos = ""
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "ike la mi en olin mi li lon ala **ma** sama."
 eng = "Unfortunately, me and my partner are not in the same **city**."
 
 [[definitions]]
+enumeration = "2"
+pos = ""
 tok = "ma pi {tomo, esun, ...} mute, insa ma"
 eng = "city center, rural area"
-pos = ""
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "**ma** mi la jan mute mi li lon **insa** ona. mi lon selo"

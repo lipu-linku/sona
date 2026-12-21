@@ -1,20 +1,21 @@
 keyword = "dawn"
+notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
 tok = "tenpo pi kama suno"
 eng = "the time of sunrise"
-pos = "n"
-enumeration = "1"
 
 [[definitions.examples]]
 tok = "**tenpo pi kama suno** la, mi kute e waso pi kasi suli"
 eng = "At **dawn**, I hear the birds in the trees."
 
 [[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "kama lon lawa"
 eng = "to come into mind or thoughts"
-pos = "v"
-enumeration = "2"
 
 [[definitions.examples]]
 tok = "ni li **kama lon lawa** ona: lon la monsuta Na li monsuta Pusan a"
