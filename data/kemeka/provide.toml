@@ -1,0 +1,11 @@
+keyword = "provide"
+
+[[definitions]]
+tok = "pana"
+eng = "to give something needed"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan pona li **pana** e tomo e moku."
+eng = "The benefactor **provides** board and lodging."

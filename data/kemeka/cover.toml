@@ -1,0 +1,11 @@
+keyword = "cover"
+
+[[definitions]]
+tok = "len"
+eng = "conceal, usually with fabric"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li **len** e jan lili."
+eng = "He **covered** the baby with a blanket."

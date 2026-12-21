@@ -1,0 +1,11 @@
+keyword = "ever"
+
+[[definitions]]
+tok = "(tenpo) ale la"
+eng = "at all times"
+pos = "adv"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**tenpo ale la** mi weka ala tan tomo mi."
+eng = "I don't **ever** leave my house."

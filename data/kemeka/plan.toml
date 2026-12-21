@@ -1,0 +1,31 @@
+keyword = "plan"
+
+[[definitions]]
+tok = "nasin, wile"
+eng = "set of actions to be carried out"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**nasin** pi tenpo kama li ni: mi pali e pan. pini la mi moku e ona li lukin e sitelen musi ilo."
+eng = "The **plan** for the evening is as follows: We're gonna make cookies and then eat them while watching a movie."
+
+[[definitions]]
+tok = "pali e nasin, alasa e nasin"
+eng = "make a plan or design"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi **pali** pona e **nasin pali** tawa ilo. mi alasa lon e nasin la ale li pakala."
+eng = "I carefully **planned** how to build the machine. When I tried to carry out the plan, everything fell apart."
+
+[[definitions]]
+tok = "wile"
+eng = "intend"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi **wile** tawa ma Mepan lon tenpo seli."
+eng = "I **plan** to visit Melbourne in the summer."

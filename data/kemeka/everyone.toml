@@ -1,0 +1,11 @@
+keyword = "everyone"
+
+[[definitions]]
+tok = "(jan) ale"
+eng = "all people (present)"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**jan ale** o! o kalama ala!"
+eng = "**Everyone!** Be quiet!"

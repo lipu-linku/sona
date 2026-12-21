@@ -1,0 +1,25 @@
+keyword = "hope"
+
+[[definitions]]
+tok = "wile, o"
+eng = "wish (for a good thing to happen)"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "noka sina pakala **o** kama pona!"
+eng = "**I hope** your broken leg gets better!"
+
+[[definitions.examples]]
+tok = "ona **o** ike sin sama ala."
+eng = "**I hope** she doesn't pull any more bullshit like that."
+
+[[definitions]]
+tok = "pilin ni: (ijo) li ken"
+eng = "confidence that something good can happen"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi **pilin a** e ni: mi awen alasa la mi **ken a** lukin sin e soweli mi."
+eng = "I still have **hope** that we **can** find our cat again."

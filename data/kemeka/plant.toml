@@ -1,0 +1,21 @@
+keyword = "plant"
+
+[[definitions]]
+tok = "kasi"
+eng = "organism, often with branches and leaves"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "toki Inli la **kasi** ni li lon nimi ni: \"palisa moku pi ma telo\"."
+eng = "In English, this type of **plant** is called a \"water sausage\"."
+
+[[definitions]]
+tok = "pana tawa (insa) ma, mama e kasi sin"
+eng = "place a seed in soil"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi **insa e** kili **sin lon ma**."
+eng = "I've **planted** some new potatoes."

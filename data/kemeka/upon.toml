@@ -1,0 +1,21 @@
+keyword = "upon"
+
+[[definitions]]
+tok = "lon sewi"
+eng = "on top of (an object)"
+pos = "prep"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "ona li awen **lon sewi** sinpin."
+eng = "They sat **upon** the wall."
+
+[[definitions]]
+tok = "lon"
+eng = "(of a time) coinciding with the existence of"
+pos = "prep"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi ale li **lon** tenpo pi ilo sona wawa."
+eng = "The age of artificial intelligence is **upon** us."

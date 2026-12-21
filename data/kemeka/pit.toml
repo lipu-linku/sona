@@ -1,0 +1,61 @@
+keyword = "pit"
+
+[[definitions]]
+tok = "lupa"
+eng = "a hole"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "sina nasin ala e jan lili la ona li wile pali e **lupa** taso lon weka tomo li wile ala e ijo ante."
+eng = "If you don't guide children, they'll decide to just dig a pit in the backyard and won't want to do anything else."
+
+[[definitions]]
+tok = "tomo, lupa, ma pi jan kalama"
+eng = "where musicians play during a show"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mama mi li sona pana e kon tawa palisa suli kalama. tenpo pi pali wile la ona li ken e ni: mi lon **ma pi kalama musi** lon pana suli musi."
+eng = "My uncle is a saxophone player. When I have free time, he lets me into the **pit** during big musical shows."
+
+[[definitions]]
+tok = "pilin"
+eng = "an negative emotional state (of despair, etc)"
+pos = "n"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "ona li **pilin** ike."
+eng = "He was in a **pit** of despair."
+
+[[definitions]]
+tok = "insa, kiwen"
+eng = "the single large seed of various fruits, such as olives, cherries, avocados, and mangoes"
+pos = "n"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "kili ni li suwi mute, taso o sona: **kiwen** li lon insa. sina sona ala e ni la kiwen li ken pini e esun kon sina!"
+eng = "These fruits are super sweet, but you should know that they have **pits.** If you didn't know that, maybe one would block your airway!"
+
+[[definitions]]
+tok = "weka e kiwen, weka e insa"
+eng = "to remove the single large seed from a fruit"
+pos = "v"
+enumeration = "5"
+
+[[definitions.examples]]
+tok = "taso mi **weka e insa** pi kili ni li pana e kiwen tawa lupa, la o pilin ike ala. ona li kama ala pini e uta kon."
+eng = "But if I **pit** these fruits and put the pits in a pit, don't enter a pit of despair. It won't block your windpipe."
+
+[[definitions]]
+tok = "kama e ni: ... li utala e ...; kama e utala lon ... lon ..."
+eng = "to cause two parties to fight (usually with \"against\")"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan Ana en jan Emi li ike tawa mi, taso mi wawa lili. ni la mi **kama e ni:** jan Ana li **utala e** jan Emi. ni la wawa li weka tan ona tu tan utala, la mi ken kama nanpa wan."
+eng = "I hate Anna and Amy, but I'm not very strong. Thus I will pit Anna against Amy. This way, when their energy has been sapped by the fight, I can win."

@@ -1,0 +1,11 @@
+keyword = "foot the bill"
+
+[[definitions]]
+tok = "pana e mani"
+eng = "to [pay] for something, especially if the cost is high"
+pos = "v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina tu li ken ala la mi ken **pana e mani**."
+eng = "If you two can't, I can **foot the bill**."

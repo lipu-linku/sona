@@ -1,0 +1,11 @@
+keyword = "i.e."
+
+[[definitions]]
+tok = "ni li ..."
+eng = "in other words..., that is..."
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "All books will be the set price, **i.e.** 10 dollars."
+eng = "lipu ale li wile e mani sama. **ni li** mani luka luka."

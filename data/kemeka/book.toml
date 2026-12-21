@@ -1,0 +1,21 @@
+keyword = "book"
+
+[[definitions]]
+tok = "lipu"
+eng = "a collection of sheets of paper bound at an edge"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**lipu** ni li pana e sona nanpa."
+eng = "This **book** is about math."
+
+[[definitions]]
+tok = "kama e"
+eng = "to make a reservation"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi **kama e** tenpo kulupu lon tomo kala."
+eng = "I'm **booking** a reservation at the sushi place."

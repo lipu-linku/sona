@@ -1,0 +1,21 @@
+keyword = "poop"
+
+[[definitions]]
+tok = "ko, jaki"
+eng = "feces, a brown solid or semi-solid bodily waste"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "kon li kama seli lili la, waso li kama la, **jaki** waso li lon ale."
+eng = "As the weather gets warmer and the geese come back, their **poop** gets everywhere."
+
+[[definitions]]
+tok = "weka e ko (jaki)"
+eng = "to defecate"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "o awen, mi wile weka e ko jaki!"
+eng = "Wait, I need to **poop**!"

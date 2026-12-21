@@ -1,0 +1,11 @@
+keyword = "stuff"
+
+[[definitions]]
+tok = "ijo"
+eng = "a mass of one or more objects or materials"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**ijo** mute li lon tomo mi la o kama ala."
+eng = "There's a lot of **stuff** in my apartment, so don't come over."

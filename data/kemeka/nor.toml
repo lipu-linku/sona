@@ -1,0 +1,11 @@
+keyword = "nor"
+
+[[definitions]]
+tok = "∅"
+eng = "(used to link two negative statements, usually as neither ... nor)"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li wile ala moku li wile ala lape."
+eng = "They wanted neither food **nor** sleep."

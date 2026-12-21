@@ -1,0 +1,11 @@
+keyword = "going to"
+
+[[definitions]]
+tok = "see [gonna]"
+eng = "(auxiliary verb expressing future tense)"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "seme li kama?"
+eng = "What's **going** to happen?"

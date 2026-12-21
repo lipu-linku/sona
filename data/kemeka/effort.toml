@@ -1,0 +1,11 @@
+keyword = "effort"
+
+[[definitions]]
+tok = "wawa"
+eng = "willpower or physical power required to do something"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina wile kama nanpa wan lon lipu nimi, la ni li wile e **wawa** mute."
+eng = "If you wanna win lexicography, that requires a lot of **effort.**"

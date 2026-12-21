@@ -1,0 +1,11 @@
+keyword = "anything"
+
+[[definitions]]
+tok = "ijo ale"
+eng = "of a set of objects, all possibilities are acceptable"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**ijo ale** li moku pona tawa mi."
+eng = "I'll eat **anything**."

@@ -1,0 +1,15 @@
+keyword = "tonight"
+
+[[definitions]]
+tok = "tenpo (pimeja) ni, tenpo (pimeja) kama"
+eng = "the current or upcoming [night]"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi wile kama e musi kulupu lon **pimeja kama**."
+eng = "I want to host a game night **tonight**."
+
+[[definitions.examples]]
+tok = "**tenpo pimeja** la sina wile ala wile moku lon tomo moku kulupu?"
+eng = "Do you wanna eat out **tonight**?"

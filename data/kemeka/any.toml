@@ -1,0 +1,29 @@
+keyword = "any"
+
+[[definitions]]
+tok = "ale"
+eng = "of a set, all possibilities are acceptable"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "jan **ale** li ken ni."
+eng = "**Any** person can do that."
+
+[[definitions.examples]]
+tok = "nasin **ale** li ken."
+eng = "**Any** approach will do."
+
+[[definitions]]
+tok = "∅"
+eng = "(determiner used in questions or negative statements)"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sina wile ala wile e sona namako?"
+eng = "Do you have **any** further questions?"
+
+[[definitions.examples]]
+tok = "mi sona ala a e tan."
+eng = "I don't have **any** clue why."

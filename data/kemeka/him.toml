@@ -1,0 +1,15 @@
+keyword = "him"
+
+[[definitions]]
+tok = "ona"
+eng = "(object form of [he])"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi olin suli e **ona**."
+eng = "I love **him** so much."
+
+[[definitions.examples]]
+tok = "sin la **ona** li toki tawa mi."
+eng = "I heard back from **him** again."

@@ -1,0 +1,30 @@
+keyword = "door"
+notes = "By metonymy, speakers may use the word *lupa* to the movable surface inside of the doorway, rather than the doorway itself. Other speakers consider this a misnomer or undue English influence, arguing that *lupa* may only refer to the doorway for consistency with its usual meaning of \"hole, passageway\"."
+
+[[definitions]]
+tok = "lupa (tomo)"
+eng = "doorway, entryway into a building"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "o pini e **lupa tomo**!"
+eng = "Please close the **door(way)**!"
+
+[[definitions.examples]]
+tok = "mi awen tawa kama sina lon poka pi **lupa** kama."
+eng = "I'll wait at the front **door** for your arrival."
+
+[[definitions]]
+tok = "sinpin"
+eng = "solid surface that can be moved to close the doorway"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "open pi tomo mi la mi sin e **sinpin** pi lupa kama."
+eng = "We installed a new front **door**."
+
+[[definitions.examples]]
+tok = "mi alasa pini e lupa la **sinpin** li kama weka tan lupa li utala e lawa mi a."
+eng = "When I tried to close the doorway, the **door** came unhinged and hit me squarely on the head."

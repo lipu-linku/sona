@@ -1,0 +1,11 @@
+keyword = "toilet"
+
+[[definitions]]
+tok = "poki jaki"
+eng = "a receptacle for stool removal"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan ale o pona telo e selo pi **poki jaki** ona lon mun ale."
+eng = "Everyone should clean their **toilet** once a month."

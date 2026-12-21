@@ -1,0 +1,41 @@
+keyword = "bottom"
+
+[[definitions]]
+tok = "anpa"
+eng = "underside, lower face"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "tenpo pi kama jaki li lon sitelen lon **anpa** poki."
+eng = "The expiration date is written on the **bottom** of the jar."
+
+[[definitions]]
+tok = "anpa, noka"
+eng = "lower section"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sona namako li lon **anpa** lipu."
+eng = "The footnotes are at the **bottom** of the page."
+
+[[definitions]]
+tok = "(anpa) monsi"
+eng = "the buttocks"
+pos = "n"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "o supa e **monsi** sina!"
+eng = "Sit your **bottom** down!"
+
+[[definitions]]
+tok = "(jan) anpa"
+eng = "(in a relationship) submissive"
+pos = "n"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "mi toki ike e **jan anpa** la ona li mu suwi."
+eng = "My **bottom** makes cute noises when I insult them."

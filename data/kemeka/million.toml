@@ -1,0 +1,22 @@
+keyword = "million"
+notes = "*wan ale ale ale* (abbreviated *WAAA*) follows the [nasin nanpa pona](https://sona.pona.la/wiki/nasin_nanpa_pona) principle, which is adopted by most proficient speakers. Before NNP the common principle would yield *ale* repeated ten thousand times, which is not documented in real use."
+
+[[definitions]]
+tok = "mute"
+eng = "a large amount"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "jan pi **mute** seme li moli la lawa li kama wile pini e utala?"
+eng = "How many **millions** must die before the powerful decide to end the war?"
+
+[[definitions]]
+tok = "(wan) ale ale ale"
+eng = "precisely a thousand thousands"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "utala musi la sina wawa! sina kama jo e mani **WAAA** pi ma Mewika."
+eng = "You have succeeded at the competition! You will be awarded 1 **million** USD."

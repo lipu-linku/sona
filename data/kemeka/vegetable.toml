@@ -1,0 +1,16 @@
+keyword = "vegetable"
+notes = "*kili* was originally defined to mean any edible part of a plant. However, some speakers use *kasi* to refer to green vegetables from the growing parts of plants (e.g. lettuce, broccoli, asparagus, bok choy)."
+
+[[definitions]]
+tok = "kili, kasi"
+eng = "edible part of a plant that isn't considered a fruit"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "o moku e **kili**; ona li pona e sijelo sina."
+eng = "Eat your **vegetables**, they're good for you."
+
+[[definitions.examples]]
+tok = "pimeja ni la, mi seli e **kasi** kepeken kon telo."
+eng = "I'll be steaming **vegetables** for tonight."

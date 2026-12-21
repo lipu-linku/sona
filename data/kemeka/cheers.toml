@@ -1,0 +1,12 @@
+keyword = "cheers"
+notes = "There is no one fixed expression for toasting, but many well-wishes can be improvised on the spot. The interaction listed here is just one of many options."
+
+[[definitions]]
+tok = "a, wawa, mu, pona ..."
+eng = "joyous expression said when drinking alcohol, a toast"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "pali mi li pona. o moku pona e telo ni! — **mu**!"
+eng = "Our project is going great. Let's enjoy this drink! — **Cheers**!"

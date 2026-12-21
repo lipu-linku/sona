@@ -1,0 +1,11 @@
+keyword = "photo"
+
+[[definitions]]
+tok = "sitelen"
+eng = "picture"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan o! o **sitelen** e mi."
+eng = "Hey, would you mind taking a **picture** of us?"

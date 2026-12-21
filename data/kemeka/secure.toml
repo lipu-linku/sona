@@ -1,0 +1,39 @@
+keyword = "secure"
+
+[[definitions]]
+tok = "awen"
+eng = "to hold in place"
+pos = "n, v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "o **awen** wawa e tomo lon ko."
+eng = "Go **secure** the tent on the beach."
+
+[[definitions.examples]]
+tok = "tomo li **awen** pona!"
+eng = "The tent is **secure**!"
+
+[[definitions]]
+tok = "awen"
+eng = "to protect, prevent from harm"
+pos = "n, v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi **awen** e mani ale mi lon poki pi kiwen wawa."
+eng = "I **secure** all my money in a safe."
+
+[[definitions.examples]]
+tok = "mani mi li **awen** pona lon poki."
+eng = "My money is **secure** in the safe."
+
+[[definitions]]
+tok = "∅, (kama) jo"
+eng = "to ensure, especially in obtaining something"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "mi o **kama jo** e lipu tawa waso!"
+eng = "I must **secure** airplane tickets!"

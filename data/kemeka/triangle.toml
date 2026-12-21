@@ -1,0 +1,26 @@
+keyword = "triangle"
+notes = "Much as for other musical instruments, you may want to discuss the traits of the triangle that set it apart. For example: It is shaped like a triangle; it is usually hit with a small metal rod; and it produces a somewhat harsh tinging sound."
+
+[[definitions]]
+tok = "selo pi linja tu wan, sijelo pi palisa tu wan"
+eng = "a shape with three sides"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "o sitelen e **selo pi linja tu wan**. linja ale o suli sama."
+eng = "Draw a **triangle** in which all the sides have the same length."
+
+[[definitions.examples]]
+tok = "nasin ni li wawa li ken awen lon sewi telo tan ni: jan li pali e noka ona kepeken sijelo mute pi palisa tu wan."
+eng = "This bridge is strong and able to stay above the river because its foundation was made of triangles."
+
+[[definitions]]
+tok = "kulupu (pi ijo tu wan)"
+eng = "a system with three interrelated objects or forces"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**kulupu** ni: jan tu li olin e jan nanpa tu wan li olin ala e ona ante"
+eng = "love **triangle**"

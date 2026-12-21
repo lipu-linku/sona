@@ -1,0 +1,20 @@
+keyword = "thank you"
+notes = "Toki Pona lacks a universal phrase for 'thank you' and instead expresses gratitude by complimenting the speaker (e.g. *sina pona*, 'you're awesome') or their actions (e.g. *sona ni li pona*, 'that's helpful information').\n\nLike in other languages, this is typically kept short (e.g. *pona*, '(that's) great') for minor assistance. Bigger favors will warrant larger displays of gratitude, which can involve naming the favor one received, reiterating how it was helpful, and (extralinguistically) offering a favor in return."
+
+[[definitions]]
+tok = "pona; sina pona; pona o tawa sina; ∅"
+eng = "grateful or polite response to someone doing or giving something"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina pana e sona pona!"
+eng = "**Thank you** for the great explanation!"
+
+[[definitions.examples]]
+tok = "esun moku la **sina pona** a."
+eng = "**Thank you** for buying me lunch."
+
+[[definitions.examples]]
+tok = "ale la sina suwi tawa jan ale pi kulupu sina! **ni li pona mute tawa mi**."
+eng = "**Thank you so much** for always being so kind to everyone around you!"

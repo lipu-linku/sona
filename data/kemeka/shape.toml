@@ -1,0 +1,41 @@
+keyword = "shape"
+
+[[definitions]]
+tok = "sijelo"
+eng = "the visual form of an object"
+pos = "n"
+enumeration = "1a"
+
+[[definitions.examples]]
+tok = "ma Sikako la, sitelen Pin li jo e **sijelo** sike nasa."
+eng = "The Bean in Chicago has this unique rounded **shape**."
+
+[[definitions]]
+tok = "sitelen, sijelo"
+eng = "a particular kind of geometric figure"
+pos = "n"
+enumeration = "1b"
+
+[[definitions.examples]]
+tok = "lipu ni la, linja ale li jo e **sitelen** lili ante."
+eng = "On this graph, each line is marked with different **shapes**."
+
+[[definitions]]
+tok = "pona"
+eng = "good condition (esp. of the body)"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sijelo sina li **pona ala** lon tenpo ni la, o pali ike ala."
+eng = "Don't push yourself too hard if you're not in **shape**."
+
+[[definitions]]
+tok = "pali, ante, sitelen"
+eng = "to form into a particular shape"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "ona li **pali** e poki tan ko."
+eng = "She **shapes** the clay into pots."

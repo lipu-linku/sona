@@ -1,0 +1,61 @@
+keyword = "place"
+
+[[definitions]]
+tok = "ma"
+eng = "a location; usually one outside"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "soweli li tawa **ma** pi kasi kili."
+eng = "The donkey went to the **place** with berry bushes."
+
+[[definitions]]
+tok = "tomo"
+eng = "a location (that is a building)"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "esun moku Asi? a, mi sona e **tomo** ni!"
+eng = "The grocery store Aldi's? Yeah, I know that **place**!"
+
+[[definitions]]
+tok = "pilin"
+eng = "a state of mind"
+pos = "n"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "mi **pilin** nasa."
+eng = "I'm in a strange **place** at the moment."
+
+[[definitions]]
+tok = "anpa, suli, lawa"
+eng = "a social role"
+pos = "n"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "o toki ala! sina **anpa**!"
+eng = "Don't speak up! Know your **place**!"
+
+[[definitions]]
+tok = "nanpa"
+eng = "(in a competition) a ranking"
+pos = "n"
+enumeration = "5"
+
+[[definitions.examples]]
+tok = "jan Jusen Po li wawa **nanpa** wan lon utala tawa."
+eng = "Usain Bolt won first **place** in the race."
+
+[[definitions]]
+tok = "pana"
+eng = "to put"
+pos = "v"
+enumeration = "6"
+
+[[definitions.examples]]
+tok = "ona li **pana** e ilo tawa supa."
+eng = "It **placed** the hammer on the counter."

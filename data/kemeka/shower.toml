@@ -1,0 +1,45 @@
+keyword = "shower"
+
+[[definitions]]
+tok = "telo e selo, kama kala"
+eng = "to clean one's body with running water, usually while standing or sitting. (cf. [bathe])"
+pos = "v"
+enumeration = "1a"
+
+[[definitions.examples]]
+tok = "jan Pasi li **telo e selo** ona."
+eng = "Patty **showered**."
+
+[[definitions.examples]]
+tok = "mi o **kama kala**. taso ni li pini la mi kama sin."
+eng = "I have to **take a shower** real quick, but after that's done I'll come back."
+
+[[definitions]]
+tok = "poki telo, poki kala"
+eng = "a receptacle for cleaning one's body (cf. [bath])"
+pos = "n"
+enumeration = "1b"
+
+[[definitions.examples]]
+tok = "mi lon **poki telo**."
+eng = "I'm in the **shower**."
+
+[[definitions]]
+tok = "(ijo) lili mute"
+eng = "a burst of something falling like a shower of rain"
+pos = "n"
+enumeration = "2b"
+
+[[definitions.examples]]
+tok = "kiwen pimeja li tawa wawa lon kiwen walo la, seli **lili mute** li kama."
+eng = "When the flint strikes the steel, it creates a **shower** of sparks."
+
+[[definitions]]
+tok = "pana e (ijo) mute"
+eng = "to [give] abundantly"
+pos = "v"
+enumeration = "2c"
+
+[[definitions.examples]]
+tok = "jan esun li **pana** e mani **mute** tawa ona."
+eng = "The investors **showered** them with money."

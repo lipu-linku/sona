@@ -1,0 +1,11 @@
+keyword = "gun"
+
+[[definitions]]
+tok = "ilo utala, ilo moli"
+eng = "lethal weapon"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi o jo ala e **ilo moli** tan ni: jo la mi moli e mi."
+eng = "I don't think a **gun** is personally right for me because I would kill myself."

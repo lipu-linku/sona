@@ -1,0 +1,45 @@
+keyword = "create"
+
+[[definitions]]
+tok = "pali"
+eng = "to make with effort"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "jan sona li **pali** e len sin."
+eng = "Skilled workers **create** new kinds of garments."
+
+[[definitions]]
+tok = "lon"
+eng = "to (usually effortlessly) will into existence"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sewi li **lon** e jan."
+eng = "The divine **created** a person."
+
+[[definitions.examples]]
+tok = "ma tomo mi la jan lawa li **lon** e ma luka wan."
+eng = "The mayor of my town **created** six wards."
+
+[[definitions]]
+tok = "kama"
+eng = "to cause"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "moli pan li **kama** e moli jan."
+eng = "Crop failures **created** famine."
+
+[[definitions]]
+tok = "musi"
+eng = "to engage in something creative, imaginative"
+pos = "v"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "**musi** li pona tawa jan lili. jan suli li ken ala kepeken ijo musi ona la ni li suli ala a."
+eng = "The children enjoy **creating**, never mind if it's of any use to grownups!"

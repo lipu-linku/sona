@@ -1,0 +1,29 @@
+keyword = "cool"
+
+[[definitions]]
+tok = "lete"
+eng = "slightly [cold]"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "o awen tawa ni: moku li kama **lete**."
+eng = "Wait for the dish to **cool**."
+
+[[definitions]]
+tok = "wawa, pona"
+eng = "good in a social context"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan Tawa li **wawa** a. mi wile sama ona."
+eng = "Thara is so **cool**. I wish I could be like her."
+
+[[definitions.examples]]
+tok = "len mi li **wawa** nanpa wan! seme la jan ala li wile toki tawa mi?"
+eng = "I have the **coolest** clothes! Why doesn't anyone want to talk to me?"
+
+[[definitions.examples]]
+tok = "mi lape lon tomo sina la ni li **pona** ala **pona** tawa sina?"
+eng = "Is it **cool** if I sleep at your place tonight?"

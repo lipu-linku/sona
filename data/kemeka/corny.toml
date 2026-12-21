@@ -1,0 +1,11 @@
+keyword = "corny"
+
+[[definitions]]
+tok = "nasa ike"
+eng = "eliciting a weak negative emotional reaction due to a cliche nature"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "toki ale pi mama mi li **nasa ike.** ona li toki e olin taso!"
+eng = "Everything my grandma says is so **corny**. She only talks about love!"

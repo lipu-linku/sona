@@ -1,0 +1,21 @@
+keyword = "sibling"
+
+[[definitions]]
+tok = "jan sama, jan poka"
+eng = "someone who shares at least one parent, usually two"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**jan sama** mi li sona e toki Epanja."
+eng = "My sibling knows Spanish."
+
+[[definitions]]
+tok = "tonsi sama, tonsi poka"
+eng = "someone who shares at least one parent, usually two, but is specified to be nonbinary"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi olin e **tonsi sama** mi."
+eng = "I love my **nonbinary sibling**."

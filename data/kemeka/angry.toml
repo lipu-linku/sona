@@ -1,0 +1,11 @@
+keyword = "angry"
+
+[[definitions]]
+tok = "pilin utala"
+eng = "in a hostile mood"
+pos = "adj"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "poki telo olin pi jan poka mi li weka la ona li **pilin utala** lili."
+eng = "My friend's favorite mug is gone, so they're a bit **angry**."

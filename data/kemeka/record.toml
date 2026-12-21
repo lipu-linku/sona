@@ -1,0 +1,35 @@
+keyword = "record"
+
+[[definitions]]
+tok = "lipu"
+eng = "to write down information"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "kulupu li **lipu** e jan ale ona."
+eng = "The club **records** all its members."
+
+[[definitions]]
+tok = "sitelen; poki, awen"
+eng = "to store video or audio of"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "o **sitelen** e tawa musi mi!"
+eng = "Can you **record** the two of us dancing?"
+
+[[definitions.examples]]
+tok = "o sona: mi **awen** e toki ale sina."
+eng = "Be aware that everything you say will be **recorded**."
+
+[[definitions]]
+tok = "lipu"
+eng = "written information"
+pos = "n"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "**lipu** mute pi tenpo pini li toki e tonsi."
+eng = "There are many **records** of third-gender people throughout human history."

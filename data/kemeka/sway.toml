@@ -1,0 +1,11 @@
+keyword = "sway"
+
+[[definitions]]
+tok = "tawa"
+eng = "to [move] from one side to the other"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "lipu li lon sewi tomo li **tawa** lon kon."
+eng = "A flag atop the building **sways** in the wind."

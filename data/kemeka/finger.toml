@@ -1,0 +1,11 @@
+keyword = "finger"
+
+[[definitions]]
+tok = "luka; palisa luka, luka lili"
+eng = "appendage on the hand"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi wile tu e kili la mi pakala e **luka** mi."
+eng = "I tried to cut tomatoes and ended up cutting my **finger**."

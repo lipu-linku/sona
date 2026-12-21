@@ -1,0 +1,35 @@
+keyword = "in"
+
+[[definitions]]
+tok = "lon, lon insa"
+eng = "inside of, within the bounds of"
+pos = "prep"
+enumeration = "1a"
+
+[[definitions.examples]]
+tok = "kili tu wan li **lon** poki ni."
+eng = "There are three pickles in this jar."
+
+[[definitions.examples]]
+tok = "ala li **lon insa** pi tomo ni."
+eng = "There's nothing **in** that house."
+
+[[definitions]]
+tok = "lon, la"
+eng = "within (a period of time)"
+pos = "prep"
+enumeration = "1b"
+
+[[definitions.examples]]
+tok = "musi pona sina li kama **lon** tenpo wan kama."
+eng = "That show you like will come on **in** the next hour."
+
+[[definitions]]
+tok = "lon, la, ∅"
+eng = "pertaining to"
+pos = "prep"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi lukin e lipu la mi ante e nasin mi."
+eng = "Reading the book has caused a change **in** my lifestyle."

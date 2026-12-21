@@ -1,0 +1,29 @@
+keyword = "fact"
+
+[[definitions]]
+tok = "sona, (ijo) lon"
+eng = "something grounded in truth"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "o pini e toki pilin. o open e toki pi **sona lon**."
+eng = "Let's move on from opinions and consider the **facts**."
+
+[[definitions.examples]]
+tok = "pilin sina la ona li jo e mani mute. taso **lon** la ona li jo e mani ala."
+eng = "You thought he's rich, but **in fact** he's penniless."
+
+[[definitions.examples]]
+tok = "**ijo lon** en pilin sina li ken sama ala."
+eng = "**Facts** don't care about your feelings."
+
+[[definitions]]
+tok = "∅, ni"
+eng = "\"the fact that ...\" — a relative clause cliché"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "toki Lusi li kepeken sitelen Kililisa. **ni** li ike e ken sona mi."
+eng = "**The fact that** Russian uses Cyrillic makes it hard for me to read."

@@ -1,0 +1,11 @@
+keyword = "money"
+
+[[definitions]]
+tok = "mani"
+eng = "currency"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "pali mi li pona tawa sina la o pana e **mani** tawa mi lon ilo Pesijon."
+eng = "If you enjoy my content, give me **money** on Patreon."

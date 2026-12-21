@@ -1,0 +1,11 @@
+keyword = "good"
+
+[[definitions]]
+tok = "pona"
+eng = "ethically moral, pleasant, effective, proper, reasonable, etc."
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "o **pona** tawa jan. jan o **pona** tawa sina."
+eng = "Do **good** to others and others will do **good** to you."

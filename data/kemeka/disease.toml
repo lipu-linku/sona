@@ -1,0 +1,11 @@
+keyword = "disease"
+
+[[definitions]]
+tok = "ike (sijelo), jaki (sijelo)"
+eng = "unhealthy condition, sickness"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan sona li ken ala sona e **ike** lon **sijelo** ona."
+eng = "The doctor could not diagnose their disease."

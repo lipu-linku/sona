@@ -1,0 +1,11 @@
+keyword = "warn"
+
+[[definitions]]
+tok = "toki"
+eng = "inform of [danger]"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi alasa **toki** e ken pakala pi nasin kama tawa ona."
+eng = "I tried to **warn** them of the danger of the road ahead."

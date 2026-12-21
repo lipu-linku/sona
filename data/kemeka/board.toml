@@ -1,0 +1,11 @@
+keyword = "board"
+
+[[definitions]]
+tok = "sinpin"
+eng = "a tall, wide, but thin piece of material, often wood"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "o sitelen e toki sina lon **sinpin**."
+eng = "Write your answer up on the **board**."

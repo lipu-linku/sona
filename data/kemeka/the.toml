@@ -1,0 +1,11 @@
+keyword = "the"
+
+[[definitions]]
+tok = "∅; ni"
+eng = "(definite article)"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "o lukin! mi lon tomo sama len tomo."
+eng = "Check it out, I'm in **the** house like carpet."

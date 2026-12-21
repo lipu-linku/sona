@@ -1,0 +1,21 @@
+keyword = "kind of"
+
+[[definitions]]
+tok = "lili"
+eng = "somewhat, a little"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi sona **lili** e nasin pi pali pan."
+eng = "I **kind of** know how to bake."
+
+[[definitions]]
+tok = "∅"
+eng = "(used as a hedge to be noncommittal)"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi kama wile lape. mi kama pali ala."
+eng = "I'm getting **kind of** tired. I'll stop working on this."

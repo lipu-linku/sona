@@ -1,0 +1,41 @@
+keyword = "die"
+
+[[definitions]]
+tok = "moli"
+eng = "to stop living"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "ona li **moli** tan jaki pipi."
+eng = "He **died** of malaria."
+
+[[definitions]]
+tok = "lape, pini, pi {wawa, sona, ...} ala"
+eng = "(of a machine) to stop functioning, chiefly due to battery having been depleted (see '[dead]')"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "a, ilo kalama mi li **kama jo ala e wawa**."
+eng = "Oh, my headphones **died** again."
+
+[[definitions]]
+tok = "wile (a)"
+eng = "to [want] intensely"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "mi **wile a** toki tawa ona."
+eng = "I'm **dying** to talk to her."
+
+[[definitions]]
+tok = "leko (musi)"
+eng = "a cube with numbers, used in games"
+pos = "n"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "**leko** li kama tawa."
+eng = "The **die** is cast."

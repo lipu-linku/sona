@@ -1,0 +1,15 @@
+keyword = "try"
+
+[[definitions]]
+tok = "alasa, lukin (as preverbs)"
+eng = "attempt, make an effort to do something, regardless of success"
+pos = "v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi **lukin** seli e pan, taso pilin mi la seli li lili ike."
+eng = "I'm **trying** to bake this bread, but I feel like heat may be too low."
+
+[[definitions.examples]]
+tok = "jan mute li **alasa** kama sona e toki Kanse, li kama sona pona!"
+eng = "A lot of people try to learn French and succeed."

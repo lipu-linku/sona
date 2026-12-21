@@ -1,0 +1,21 @@
+keyword = "notice"
+
+[[definitions]]
+tok = "(kama) lukin"
+eng = "to become aware of"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "aaa tenpo ale la, mi lukin e lipu mi la, mi **lukin** e pakala toki!!"
+eng = "Ughhh, every time I look at my thesis, I **notice** typos!!"
+
+[[definitions]]
+tok = "lipu"
+eng = "written announcement"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**lipu** li lon sinpin tomo li toki e ni: jan ona li wile esun e ona."
+eng = "A **notice** hung on the house's door, informing readers that it was up for sale."

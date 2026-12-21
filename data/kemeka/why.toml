@@ -1,0 +1,25 @@
+keyword = "why"
+
+[[definitions]]
+tok = "tan seme, seme la"
+eng = "for what reason or purpose"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "sewi li laso **tan seme**?"
+eng = "**Why** is the sky blue?"
+
+[[definitions.examples]]
+tok = "**seme la**, sina lukin ni e mi?"
+eng = "**Why** are you giving me that look?"
+
+[[definitions]]
+tok = "tan"
+eng = "reason"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi sona ala e **tan**."
+eng = "I don't know **why**."

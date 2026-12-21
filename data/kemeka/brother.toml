@@ -1,0 +1,15 @@
+keyword = "brother"
+
+[[definitions]]
+tok = "jan (mije pi mama) sama"
+eng = "a masculine person with whom one shares at least one parent"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**jan sama** sina o pana sin e mani tawa mama mi."
+eng = "Your **brother** ought to repay my father."
+
+[[definitions.examples]]
+tok = "mama pi jan Ilon Masu li pana e mani tawa ona tawa **jan sama mije** ona tawa jan sama meli ona."
+eng = "Elon Musk's parents gave money to him, to his brother, and to his sister."

@@ -1,0 +1,11 @@
+keyword = "battle"
+
+[[definitions]]
+tok = "utala (suli)"
+eng = "fight, especially at scale or in military contexts"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan li moli lon **utala** anu seme?"
+eng = "Did people die in the **battle**?"

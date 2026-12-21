@@ -1,0 +1,22 @@
+keyword = "past"
+notes = "It isn't always necessary to specify whether something is in the past, present, or future. For example, *mi pali* can mean \"I work\", \"I worked\", \"I'm working\", etc. See also the note at [gonna]."
+
+[[definitions]]
+tok = "tenpo pini"
+eng = "time that has already happened"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi o kama sin tawa pali mi pi **tenpo pini**."
+eng = "I should return to my **past** efforts."
+
+[[definitions]]
+tok = "tenpo (pini) weka"
+eng = "time long ago"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sona pi **tenpo weka** li kama sin lon lawa mi."
+eng = "I have remembered something from the remote **past**."

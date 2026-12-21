@@ -1,0 +1,11 @@
+keyword = "drown"
+
+[[definitions]]
+tok = "moli (lon, tan) telo"
+eng = "dying underwater due to lack of air"
+pos = "v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ilo tawa Titanic li kama pakala la, jan mute li **moli lon telo**."
+eng = "When the Titanic was struck, many people **drowned**."

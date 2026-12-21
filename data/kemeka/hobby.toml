@@ -1,0 +1,11 @@
+keyword = "hobby"
+
+[[definitions]]
+tok = "musi"
+eng = "activity that one enjoys"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi alasa e kiwen mani pi ma lawa ale tawa **musi**."
+eng = "I collect coins from all countries as a **hobby**."

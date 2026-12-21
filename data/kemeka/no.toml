@@ -1,0 +1,15 @@
+keyword = "no"
+
+[[definitions]]
+tok = "ala, (ijo) ala"
+eng = "answer to a negative question, not any"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "— sina sona ala sona toki Tosi? — **sona ala**."
+eng = "— Do you know how to speak German? — **No**, I don't."
+
+[[definitions.examples]]
+tok = "lipu **ala** li ken toki e ijo ale."
+eng = "**No** book can cover every topic."

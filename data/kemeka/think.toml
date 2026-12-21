@@ -1,0 +1,26 @@
+keyword = "think"
+notes = "Different translations may be more or less appropriate depending on the type of thinking (e.g. internal communication, imagining pictures or scenes, brainstorming)."
+
+[[definitions]]
+tok = "toki (insa), sitelen insa, pilin"
+eng = "to perceive within one's brain"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "jan Teka li **toki insa** e ni: mi **toki** la mi lon."
+eng = "Descartes **thought,** \"I **think,** therefore I am.\""
+
+[[definitions.examples]]
+tok = "o alasa **lukin insa** ala e soweli loje nasa!"
+eng = "Try not to **think** of a pink elephant!"
+
+[[definitions]]
+tok = "pilin"
+eng = "to be of an opinion, to believe"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**pilin mi** la kulupu mi o ante e nasin ona."
+eng = "**I think** society should change."

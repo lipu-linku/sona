@@ -1,0 +1,11 @@
+keyword = "rag on"
+
+[[definitions]]
+tok = "toki ike e"
+eng = "to criticize someone"
+pos = "v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li **toki ike e mi** li pini ala a!"
+eng = "She won't stop **ragging on** me!"

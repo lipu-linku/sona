@@ -1,0 +1,11 @@
+keyword = "pen"
+
+[[definitions]]
+tok = "ilo sitelen, palisa sitelen"
+eng = "a small plastic or metallic stick-shaped tool used to write or draw"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina jo luka pakala a e **ilo sitelen**!"
+eng = "You're not holding your **pen** correctly!"

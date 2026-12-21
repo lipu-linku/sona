@@ -1,0 +1,15 @@
+keyword = "endless"
+
+[[definitions]]
+tok = "pini ala"
+eng = "without an end, infinite"
+pos = "adj"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "nasin ni li **pini ala**"
+eng = "This road is **endless**"
+
+[[definitions.examples]]
+tok = "pali li pini! mi pilin pona a tan tenpo seli kama pi **pini ala**"
+eng = "Work is over! I'm excited about the **endless** summer ahead."

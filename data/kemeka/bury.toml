@@ -1,0 +1,11 @@
+keyword = "bury"
+
+[[definitions]]
+tok = "pana ma e, pana e ... tawa ma"
+eng = "to put something in the ground."
+pos = "v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "soweli li **pana ma** e kiwen pi jan moli."
+eng = "The dog **buried** a human bone."

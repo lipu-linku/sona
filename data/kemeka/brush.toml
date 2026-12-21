@@ -1,0 +1,101 @@
+keyword = "brush"
+
+[[definitions]]
+tok = "ilo (sitelen)"
+eng = "a tool used to draw or paint"
+pos = "n"
+enumeration = "1a"
+
+[[definitions.examples]]
+tok = "sina wile sitelen kepeken ko kule la, o jo e **ilo** mute ante."
+eng = "If you want to paint, you should have a variety of **brushes**."
+
+[[definitions]]
+tok = "ilo (sin, pi weka jaki)"
+eng = "a tool used to clean"
+pos = "n"
+enumeration = "1b"
+
+[[definitions.examples]]
+tok = "ona li weka e jaki tan kiwen majuna kepeken **ilo** lili."
+eng = "She swept the dust off the fossil with a small **brush**."
+
+[[definitions]]
+tok = "ilo (linja)"
+eng = "a tool used to untangle hair"
+pos = "n"
+enumeration = "1c"
+
+[[definitions.examples]]
+tok = "o pana e **ilo linja** mi."
+eng = "Pass me my hair **brush**, please."
+
+[[definitions]]
+tok = "kasi"
+eng = "tough, low-growing plants"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan li tawa ala lon nasin la, **kasi** mute li lon ona."
+eng = "People haven't travelled on this trail, so it's become overgrown with **brush**."
+
+[[definitions]]
+tok = "ilo, nasin"
+eng = "(digital art) a set of parameters defining how a stroke is drawn"
+pos = "n"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "mi sitelen e suno e pimeja kepeken **ilo** pi wawa lili."
+eng = "I draw shadows and highlights with a low-opacity **brush**."
+
+[[definitions]]
+tok = "sin, weka e jaki"
+eng = "to [clean] using a brush"
+pos = "v"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "tenpo suno ale la, o **sin** e uta sina."
+eng = "You should **brush** your teeth every day."
+
+[[definitions]]
+tok = "pona, nasin"
+eng = "to untangle or arrange using a brush"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "o awen; mi o **pona** e linja mi."
+eng = "Wait a bit, I need to **brush** my hair."
+
+[[definitions]]
+tok = "pana, sitelen, ∅"
+eng = "to apply (paint, etc.) with a brush"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "ona li **sitelen** e linja pi sinpin soweli **kepeken ilo lili**."
+eng = "They **brushed on** the cat's whiskers."
+
+[[definitions]]
+tok = "weka (e jaki)"
+eng = "to sweep (dust, etc.) off, not necessarily with a brush"
+pos = "v"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "mi weka e ko tan len mi kepeken luka."
+eng = "I brushed the sand off my shirt with my hand."
+
+[[definitions]]
+tok = "luka lili"
+eng = "to touch briefly with a sweeping motion"
+pos = "v"
+enumeration = "5"
+
+[[definitions.examples]]
+tok = "mi **luka lili** e lupa tomo; taso mi open ala e ona."
+eng = "I **brushed** my hand against the door, but did not open it."

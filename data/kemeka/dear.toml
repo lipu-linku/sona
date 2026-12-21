@@ -1,0 +1,25 @@
+keyword = "dear"
+
+[[definitions]]
+tok = "olin; suli; suwi"
+eng = "emotionally important"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi lape la mi jo e kala suwi ko. mi **olin** a e ona."
+eng = "I hug a shark plushie to fall asleep. It's very **dear** to me."
+
+[[definitions.examples]]
+tok = "sina **suwi** a tawa mi; sina sona e ni."
+eng = "You know you are very **dear** to me."
+
+[[definitions]]
+tok = "o"
+eng = "(salutation used in letters and emails)"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan Moli **o**! sin la mi pana e lipu tawa sina."
+eng = "**Dear** Molly! I'm writing to you again."

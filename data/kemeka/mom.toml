@@ -1,0 +1,11 @@
+keyword = "mom"
+
+[[definitions]]
+tok = "mama"
+eng = "feminine parent, [mother]"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**mama** o! mi lukin e musi nasa lon ilo. sina wile ala wile ni kin?"
+eng = "**Mom**! I'm looking at brainrot on my phone. Do you wanna join me?"

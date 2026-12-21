@@ -1,0 +1,21 @@
+keyword = "today"
+
+[[definitions]]
+tok = "(tenpo) suno ni, (tenpo) suno lon"
+eng = "the current day"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**suno ni** la mi lukin e akesi suli a."
+eng = "**Today** I spotted a large lizard!"
+
+[[definitions]]
+tok = "tenpo lon"
+eng = "nowadays"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**tenpo lon** la jan lili ale li lukin e ilo ona."
+eng = "Kids **today** are always on their phones."

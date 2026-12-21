@@ -1,0 +1,11 @@
+keyword = "sad"
+
+[[definitions]]
+tok = "(pi) pilin ike"
+eng = "feeling sorrow, unhappy"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi **pilin ike** tan moli."
+eng = "Death makes me feel **sad**."

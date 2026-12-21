@@ -1,0 +1,11 @@
+keyword = "build"
+
+[[definitions]]
+tok = "pali"
+eng = "create, construct"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "kulupu li **pali** e nasin."
+eng = "They were **building** a bridge."

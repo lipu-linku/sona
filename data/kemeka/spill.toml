@@ -1,0 +1,12 @@
+keyword = "spill"
+notes = "Translations like *telo li ...*, 'the liquid did ...', imply less agency on the part of the person, which might be useful for non-deliberate spilling."
+
+[[definitions]]
+tok = "pana; telo li kama lon ..."
+eng = "pour liquid from a container, often on accident"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "a ike! **telo** mi **li kama lon** len mi!"
+eng = "Ah, shit! I **spilled** my drink onto my shirt!"

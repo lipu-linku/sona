@@ -1,0 +1,21 @@
+keyword = "south"
+
+[[definitions]]
+tok = "ma seli"
+eng = "equatorial (in relation to the Northern hemisphere)"
+pos = "adj"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "ma Sonko la **ma seli** en ma lete la pan li ante."
+eng = "The **south** of China produces a different kind of grain than the north."
+
+[[definitions]]
+tok = "ma lete"
+eng = "polar (in relation to the Southern hemisphere)"
+pos = "adj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sina lon ma Oseja li tawa **lete** la sina kama lukin e waso nasa."
+eng = "If you travel **south** from Australia, you'll encounter penguins."

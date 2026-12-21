@@ -1,0 +1,50 @@
+keyword = "by"
+notes = "Toki Pona doesn't have a passive voice, so sentences must be rephrased in active voice before translating. If the original sentence doesn't indicate who or what is performing the action (the agent), one may either come up with a contextually appropriate agent (like *palisa*, 'a branch'), or insert something generic (like *ijo*, 'someone/something')."
+
+[[definitions]]
+tok = "lon poka"
+eng = "[near]"
+pos = "prep"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi toki tawa ona **lon poka** pi tomo lipu."
+eng = "I spoke with him **by** the bookstore."
+
+[[definitions]]
+tok = "tan, ∅; (ijo) li pali e ona"
+eng = "indicates authorship"
+pos = "prep"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi lukin e sitelen sin pi jan K Klein."
+eng = "I'm watching the new video **by** K Klein."
+
+[[definitions.examples]]
+tok = "o lukin e lipu ale ni: jan tonsi **li pali e ona.**"
+eng = "Check out all these books **by** nonbinary authors."
+
+[[definitions]]
+tok = "kepeken"
+eng = "using"
+pos = "prep"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "mi tawa tomo pali **kepeken** ilo."
+eng = "I go to school **by** bus."
+
+[[definitions.examples]]
+tok = "mi nasin e lipu mi **kepeken** kule ona."
+eng = "I sorted my books **by** color."
+
+[[definitions]]
+tok = "∅"
+eng = "(used in passive constructions in English)"
+pos = "prep"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "palisa kiwen li anpa li pakala e mi."
+eng = "I was injured **by** a falling tree branch."

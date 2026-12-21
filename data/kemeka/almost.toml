@@ -1,0 +1,16 @@
+keyword = "almost"
+notes = "One may choose to express it as two statements, contrasted by taso:\n- *jan **mute** a li tawa ni, **taso** jan pi **mute lili** li awen.* **Almost** all people went there."
+
+[[definitions]]
+tok = "poka (tawa)"
+eng = "close to, but not quite"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**tenpo poka kama la**, ona tu li awen olin lon sike tu wan."
+eng = "They've been together for **almost** three years."
+
+[[definitions.examples]]
+tok = "jan moli li pakala e mi la mi kama **poka tawa** moli!"
+eng = "When the zombie hurt me, I **almost** died!"

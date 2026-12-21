@@ -1,0 +1,11 @@
+keyword = "leader"
+
+[[definitions]]
+tok = "{jan} lawa"
+eng = "person that leads, ruler"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "soweli ale li kute e soweli **lawa**."
+eng = "All the sheep followed the **leader** sheep."

@@ -1,0 +1,11 @@
+keyword = "reset"
+
+[[definitions]]
+tok = "sin ale"
+eng = "to return to an initial state"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "o **sin** e nasin ilo **ale** la pakala o weka."
+eng = "**Reset** the device to factory settings, and hopefully the glitch will disappear."

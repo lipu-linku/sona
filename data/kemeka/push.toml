@@ -1,0 +1,11 @@
+keyword = "push"
+
+[[definitions]]
+tok = "tawa (tawa weka mi); pana"
+eng = "to move away from oneself, especially with force"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "supa li suli. mi wile tawa e ona la jan tu wan o **tawa wawa** e ona."
+eng = "The sofa is heavy. If we want to move it, we'll need three people to **push** it."

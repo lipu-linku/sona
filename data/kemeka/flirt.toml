@@ -1,0 +1,15 @@
+keyword = "flirt"
+
+[[definitions]]
+tok = "kama e pilin suwi (kepeken toki); toki suwi; suwi e ..."
+eng = "to flatter someone, typically by talking to them"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina sona a **kama e pilin suwi** lon jan **kepeken toki**."
+eng = "You really know how to **flirt** with people, huh?"
+
+[[definitions.examples]]
+tok = "jan ni li wile ala wile **suwi** e mi?"
+eng = "Was she actually trying to **flirt** with me or not?"

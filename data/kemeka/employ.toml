@@ -1,0 +1,21 @@
+keyword = "employ"
+
+[[definitions]]
+tok = "pana e mani tan pali"
+eng = "to pay someone for their work"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi **pali** tawa esun pan la ona li **pana e mani** tawa mi."
+eng = "I'm **employed** at a bakery."
+
+[[definitions]]
+tok = "kepeken"
+eng = "to [use]"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi pini e pali **kepeken** nasin sin."
+eng = "I **employed** a novel workflow to finish the task."

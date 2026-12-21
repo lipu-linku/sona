@@ -1,0 +1,25 @@
+keyword = "listen"
+
+[[definitions]]
+tok = "kute"
+eng = "to [hear] intently, to pay [attention]"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi wile ala **kute** e toki sike mije."
+eng = "I don't want to have to **listen** to dudes rambling."
+
+[[definitions.examples]]
+tok = "sina **kute** ala **kute** e kalama pi jan Antaso?"
+eng = "Do you **listen** to Underscores' music?"
+
+[[definitions]]
+tok = "kute"
+eng = "to obey"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "o **kute** e nasin. mi toki la, sina o **kute**."
+eng = "**Listen** up. When I speak, you have to **listen**."

@@ -1,0 +1,15 @@
+keyword = "ghost"
+
+[[definitions]]
+tok = "kon moli, jan moli"
+eng = "spirit of a dead person, sometimes considered frightening"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "pilin mi la jan li **moli** la ona li kama ala **kon**."
+eng = "I don't believe in **ghosts**."
+
+[[definitions.examples]]
+tok = "sinpin sina li kama walo a! sina lukin e **jan moli** anu seme?"
+eng = "Your face is so pale! Did you see a **ghost**?"

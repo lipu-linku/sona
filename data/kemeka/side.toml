@@ -1,0 +1,41 @@
+keyword = "side"
+
+[[definitions]]
+tok = "poka"
+eng = "a portion of a surface or volume"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi o pana e pan tawa **poka** seme supa?"
+eng = "What **side** of the tray should I put the cookie on?"
+
+[[definitions]]
+tok = "palisa, linja"
+eng = "an edge of a two-dimensional shape"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sitelen ni la **linja** tu tu li lon."
+eng = "This figure has four **sides**."
+
+[[definitions]]
+tok = "ken, ijo"
+eng = "an aspect"
+pos = ""
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "o sona e **ken** pona!"
+eng = "Look on the bright **side**!"
+
+[[definitions]]
+tok = "moku poka"
+eng = "part of a dish not the main entree"
+pos = ""
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "ona li pana e pan. **poka** la kasi en kili li lon."
+eng = "She served rice with vegetables and fruits on the **side**."

@@ -1,0 +1,32 @@
+keyword = "spring"
+notes = "For the time of year: keep in mind that seasons vary a lot depending on location. Many places do not have a \"spring,\" but they may still have a time of year where plants come up from the ground after a long period of that not happening, so the same description may work."
+
+[[definitions]]
+tok = "telo, nasin telo, telo lili"
+eng = "a small stream of water"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "jan lili li lape lon poka pi **nasin telo lili.** mi kama lukin e ni lon sinpin sina: ona li moku mute e telo."
+eng = "The child slept next to the **spring.** I saw all over their face that that they had drank a lot of the water."
+
+[[definitions]]
+tok = "tenpo pi kama kasi, tenpo pi kama seli, tenpo kasi"
+eng = "the time of year when warmth causes plants to sprout from the earth"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "tenpo lete li kama pini la **tenpo kasi** li kama a!"
+eng = "When the winter ends, the **spring** begins!"
+
+[[definitions]]
+tok = "(ilo) sike"
+eng = "a component used to hold and release energy, used in all sorts of contraptions"
+pos = "n"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "ilo sitelen mi li jo e **sike** lon insa. mi luka e sewi ilo la **sike** li esun e ni: ilo li ken ala ken sitelen?"
+eng = "My pen has a **spring** in it. When I press the top of the pen, the **spring** swaps out the pen's ability to write."

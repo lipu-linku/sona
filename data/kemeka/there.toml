@@ -1,0 +1,41 @@
+keyword = "there"
+
+[[definitions]]
+tok = "(ma) ni"
+eng = "that place"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "lipu sina li lon supa **ni**."
+eng = "Your book is on the table **there**."
+
+[[definitions]]
+tok = "ona"
+eng = "a previously named place"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi wile tawa sin tawa ma Sikako. ijo suwi mute li lon **ona**..."
+eng = "I wanna visit Chicago again. There's many lovely folks **there**..."
+
+[[definitions]]
+tok = "(ijo) li lon"
+eng = "\"there is\", something exists"
+pos = ""
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "ale la nasin mute **li lon**."
+eng = "**There are** many approaches to everything."
+
+[[definitions]]
+tok = "lon"
+eng = "present"
+pos = ""
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "soweli mi li **lon** ala la mi pilin ike."
+eng = "I get sad when my dog isn't **there**."

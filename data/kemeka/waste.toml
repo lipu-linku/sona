@@ -1,0 +1,35 @@
+keyword = "waste"
+
+[[definitions]]
+tok = "jaki, ike"
+eng = "garbage, trash; something that isn't useful"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi awen e **jaki** tan ma pi sinpin tomo lon poki suli."
+eng = "I keep my yard **waste** in large bags."
+
+[[definitions]]
+tok = "kama wawa ala"
+eng = "to become weak or frail"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan li lon sewi pimeja la, sijelo ona li ken **kama wawa ala** la, ona o tawa e sijelo."
+eng = "Astronauts' muscles will slowly **waste away** in space, so they must exercise."
+
+[[definitions]]
+tok = "weka (e ijo pona)"
+eng = "to use up something otherwise useful"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "tenpo ni li ken kama ala sin la, o **weka** ala e ona!"
+eng = "This opportunity may never come again, so don't **waste** it!"
+
+[[definitions.examples]]
+tok = "ike la, ona li **weka** e mani ale ona lon musi."
+eng = "He **wasted** all of his money gambling."

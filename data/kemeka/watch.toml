@@ -1,0 +1,31 @@
+keyword = "watch"
+
+[[definitions]]
+tok = "lukin"
+eng = "to observe, look at"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi **lukin** e sitelen musi lon tomo sitelen."
+eng = "We **watched** a funny movie at a theater."
+
+[[definitions]]
+tok = "awen"
+eng = "to observe in order to protect"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "o **awen** e poki mi lon weka mi."
+eng = "Please **watch** my bag while I'm away"
+
+[[definitions]]
+tok = "ilo tenpo"
+eng = "portable timetelling tool"
+pos = "n"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "**ilo** loje li lon luka mi li toki e **tenpo**."
+eng = "I'm wearing a golden wrist**watch**."

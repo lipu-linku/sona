@@ -1,0 +1,15 @@
+keyword = "cow"
+
+[[definitions]]
+tok = "soweli, soweli pimeja walo, soweli pi telo walo moku"
+eng = "a black and white mammal, often used by humans for its milk"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**soweli** tu li mu e mu mu."
+eng = "**Two** cows moo: moo, moo."
+
+[[definitions.examples]]
+tok = "suno ale la **soweli** li pana sin e **telo** pona tawa kulupu mi."
+eng = "A milk **cow** provides fresh, creamy milk for our family every day."

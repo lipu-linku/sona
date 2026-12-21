@@ -1,0 +1,21 @@
+keyword = "press"
+
+[[definitions]]
+tok = "luka (e)"
+eng = "to apply one's finger/hand/arm"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "o **luka** e nena pi sitelen \"open\"."
+eng = "**Press** the \"Start\" button."
+
+[[definitions]]
+tok = "noka (e)"
+eng = "to apply one's foot/leg"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sina **noka** e nena tawa la, ilo li tawa."
+eng = "The car will move when you **press** on the gas pedal."

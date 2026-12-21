@@ -1,0 +1,45 @@
+keyword = "hard"
+
+[[definitions]]
+tok = "kiwen"
+eng = "solid and brittle"
+pos = "adj"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "pan ni li kama **kiwen** la mi wile ala moku e ona."
+eng = "This bread has gone **hard**, so I don't want to have it."
+
+[[definitions]]
+tok = "wile e {pali, wawa} mute"
+eng = "[difficult], requiring a lot of effort"
+pos = "adj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "utala sona li **wile e pali** sona **mute** a."
+eng = "One had to study **hard** for the exams."
+
+[[definitions.examples]]
+tok = "mi tawa e kiwen la ni li **pali** pi **suli** ike a."
+eng = "Moving rocks around is too **hard**."
+
+[[definitions]]
+tok = "wawa"
+eng = "strongly intoxicating"
+pos = "adj"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "o moku ala e kasi nasa **wawa**. ona li ken moli e sina."
+eng = "Stay away from **hard** drugs, they are deadly."
+
+[[definitions]]
+tok = "wile unpa"
+eng = "sexually aroused"
+pos = "adj"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "mi **wile unpa,** taso mije suwi li lon ala tawa mi..."
+eng = "I'm **hard,** but there are no twinks for me..."

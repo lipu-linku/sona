@@ -1,0 +1,25 @@
+keyword = "special"
+
+[[definitions]]
+tok = "nasa"
+eng = "unusual"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "nimi 'mi' en nimi 'sina' li **nasa**: ona la nimi 'li' o weka."
+eng = "The words 'mi' and 'sina' are **special**: with them, the word 'li' gets dropped."
+
+[[definitions]]
+tok = "suli"
+eng = "particularly valued, dear, beloved"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sina **suli** a tawa mi."
+eng = "You're really **special** to me."
+
+[[definitions.examples]]
+tok = "pilin ona la len sin ona li **suli** e ona."
+eng = "That guy thinks he's **special** because of his new jeans."

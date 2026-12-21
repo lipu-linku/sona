@@ -1,0 +1,31 @@
+keyword = "chest"
+
+[[definitions]]
+tok = "(sewi) sijelo, sinpin"
+eng = "upper front part of the [torso]"
+pos = "1"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "pilin pakala li kama lon **sinpin pi sijelo** ona."
+eng = "Her **chest** started aching."
+
+[[definitions]]
+tok = "nena (sinpin)"
+eng = "[breasts]"
+pos = "1a"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan li awen lukin e **nena** mi la ona li suwi la ni li ike ala tawa mi."
+eng = "I don't mind someone staring at my **chest** as long as they're cute."
+
+[[definitions]]
+tok = "poki"
+eng = "container"
+pos = "2"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "mi pana e kiwen mani e ko e kiwen ma tawa **poki** suli."
+eng = "I put diamonds, dirt and cobblestone into a double **chest**."

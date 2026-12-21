@@ -1,0 +1,15 @@
+keyword = "near"
+
+[[definitions]]
+tok = "(lon) poka"
+eng = "close in space or time"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "tenpo ale la o awen **lon poka**."
+eng = "Stay **near** at all times."
+
+[[definitions.examples]]
+tok = "pini li kama **poka**."
+eng = "The end is **near**."

@@ -1,0 +1,11 @@
+keyword = "understand"
+
+[[definitions]]
+tok = "sona"
+eng = "to know the meaning of"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi kute e nimi ale li awen **sona** ala e toki ona."
+eng = "I heard her every word, and didn't **understand** her anyway."

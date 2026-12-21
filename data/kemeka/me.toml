@@ -1,0 +1,11 @@
+keyword = "me"
+
+[[definitions]]
+tok = "mi"
+eng = "the first person singular pronoun, as the object"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina olin ala olin e **mi**?"
+eng = "Do you love **me**?"

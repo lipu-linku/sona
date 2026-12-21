@@ -1,0 +1,21 @@
+keyword = "circle"
+
+[[definitions]]
+tok = "sike"
+eng = "a perfectly round shape (in two dimensions)"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "jan ale o kama **sike**!"
+eng = "Everyone, make a **circle**!"
+
+[[definitions]]
+tok = "tawa (sike) lon selo"
+eng = "to travel around"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "tenpo Asa la, jan li **tawa sike** lon selo pi leko Kapa."
+eng = "During the Hajj, Muslims **circle** the Kaaba."

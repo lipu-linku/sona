@@ -1,0 +1,31 @@
+keyword = "lift"
+
+[[definitions]]
+tok = "jo; sewi e; tawa e"
+eng = "to grasp something and move it upwards into the air, often in order to transport it"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "o **tawa** e supa ni lon poka mi."
+eng = "Can you help me **lift** this table?"
+
+[[definitions]]
+tok = "weka"
+eng = "(figuratively) to remove"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "pilin ike mi li kama **weka**. mi pilin a e ni."
+eng = "I felt my sadness being **lifted**."
+
+[[definitions]]
+tok = "wawa e sijelo"
+eng = "to lift weights, to work out"
+pos = ""
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "sina **wawa** ala **e sijelo** sina anu seme?"
+eng = "Bro, do you even **lift**?"

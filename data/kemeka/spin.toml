@@ -1,0 +1,21 @@
+keyword = "spin"
+
+[[definitions]]
+tok = "tawa sike"
+eng = "to [turn] about, usually rapidly"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "ilo musi ni li **tawa sike** wawa li utala e ilo ante."
+eng = "Beyblades **spin** around and battle other beyblades."
+
+[[definitions]]
+tok = "pali (e linja)"
+eng = "to twist fibers into thread or yarn, as by a spinning wheel"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan li ken **pali e linja** len tan kasi tan soweli kin."
+eng = "People **spin** thread from both plant and animal fibers."

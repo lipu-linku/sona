@@ -1,0 +1,15 @@
+keyword = "home"
+
+[[definitions]]
+tok = "tomo (mi)"
+eng = "the house one lives in"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**tomo** mi li mani mute ala. awen la ona li pana e pilin suwi."
+eng = "My **home** isn't very fancy. But it still gives me a homely feeling."
+
+[[definitions.examples]]
+tok = "ona li wile tawa **tomo ona**."
+eng = "He wants to go **home**."

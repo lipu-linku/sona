@@ -1,0 +1,11 @@
+keyword = "important"
+
+[[definitions]]
+tok = "suli"
+eng = "that heavily matters"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li **suli** tawa mi."
+eng = "It's **important** to me."

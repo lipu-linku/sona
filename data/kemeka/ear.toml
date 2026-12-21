@@ -1,0 +1,11 @@
+keyword = "ear"
+
+[[definitions]]
+tok = "kute"
+eng = "body part used for hearing"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "kiwen wawa li pakala lili taso e selo pi **kute** ona."
+eng = "The bullet only grazed his **ear**."

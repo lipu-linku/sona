@@ -1,0 +1,35 @@
+keyword = "ask"
+
+[[definitions]]
+tok = "wile (sona)"
+eng = "to request something, especially information"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "jan lawa li **wile sona** e ni: jan seme li pilin ike li pali ala?"
+eng = "The manager **asked** who was out sick."
+
+[[definitions.examples]]
+tok = "jan pakala li **wile** e telo."
+eng = "The injured person **asked** for a glass of water."
+
+[[definitions]]
+tok = "toki e wile"
+eng = "to express a need"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sina **toki e wile** la mi pana."
+eng = "**Ask** and you shall receive."
+
+[[definitions]]
+tok = "o"
+eng = "a polite command"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "**o** weka."
+eng = "I kindly **ask** you to leave."

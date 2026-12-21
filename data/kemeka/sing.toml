@@ -1,0 +1,11 @@
+keyword = "sing"
+
+[[definitions]]
+tok = "mu, kalama (kepeken uta)"
+eng = "to make [music] with the voice"
+pos = "v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi lon kulupu **mu.** kulupu ni la jan li nasin e kulupu kepeken luka."
+eng = "I'm in a **singing** group. In this group, the conductor conducts us with her hand."

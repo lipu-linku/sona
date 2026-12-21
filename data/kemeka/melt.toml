@@ -1,0 +1,15 @@
+keyword = "melt"
+
+[[definitions]]
+tok = "(kama) telo"
+eng = "to (cause to) become liquid from heat"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi **telo** e kiwen suwi kepeken seli li pana e ona tawa sewi pan."
+eng = "I **melted** the chocolate under heat and poured it over the cake."
+
+[[definitions.examples]]
+tok = "ko lete li **kama telo** jaki lon poki mi."
+eng = "The ice cream **melted** in my backpack and made a mess."

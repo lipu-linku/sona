@@ -1,0 +1,21 @@
+keyword = "finally"
+
+[[definitions]]
+tok = "pini la"
+eng = "at the end"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**pini la** mi pana e kili tawa sewi."
+eng = "**Finally**, I placed a cherry on top."
+
+[[definitions]]
+tok = "kama (as preverb)"
+eng = "successfully, after a lot of time or struggle"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi lape lon tenpo suli. taso mi **kama** pana e lipu mi sin."
+eng = "I procrastinated for a long time, but I **finally** published my new blogpost."

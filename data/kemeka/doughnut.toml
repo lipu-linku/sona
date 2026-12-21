@@ -1,0 +1,11 @@
+keyword = "doughnut"
+
+[[definitions]]
+tok = "pan; pan suwi sike, pan pi ko insa"
+eng = "deep-fried round pastry, often filled with jam"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ma Tosi la tenpo sike li pini la jan mute li moku e **pan suwi sike** li pana e seli kule lon weka tomo."
+eng = "In Germany, many people eat **donuts** and set off fireworks on New Year's Eve."

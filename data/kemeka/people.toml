@@ -1,0 +1,21 @@
+keyword = "people"
+
+[[definitions]]
+tok = "jan"
+eng = "(plural of '[person]')"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**jan** pi mute seme li lon tomo ni?"
+eng = "How many **people** are in the room right now?"
+
+[[definitions]]
+tok = "kulupu"
+eng = "nation, ethnic group"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**kulupu** Anisinape li pali e len linja li pana e ona lon sewi pi supa lape. ona li awen e jan lape."
+eng = "The Ojibwe **people** traditionally make dreamcatchers to hang over beds as protection."

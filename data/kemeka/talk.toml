@@ -1,0 +1,11 @@
+keyword = "talk"
+
+[[definitions]]
+tok = "toki"
+eng = "communicate with language"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "suno en mun li **toki** lon sewi."
+eng = "The Sun and the Moon were **talking** in the skies."

@@ -1,0 +1,11 @@
+keyword = "onto"
+
+[[definitions]]
+tok = "tawa"
+eng = "upon a destination"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi **tawa** sewi tomo li pini e lupa pakala ona."
+eng = "We're **climbing** onto the roof to patch a hole there."

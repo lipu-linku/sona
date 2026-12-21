@@ -1,0 +1,25 @@
+keyword = "other"
+
+[[definitions]]
+tok = "ante"
+eng = "different from surrounding things (often similar things)"
+pos = "adj"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi wile e telo nasa **ante.**"
+eng = "I want the **other** cocktail."
+
+[[definitions.examples]]
+tok = "jan Keli li sama ala meli **ante.**"
+eng = "Kelly isn't like **other** girls."
+
+[[definitions]]
+tok = "kulupu ante e"
+eng = "to define as different or separate, often in a negative way, in order to define the self"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan Pita li toki ike e len lawa ona la pilin ona la jan Pita li **kulupu ante** e ona."
+eng = "When Peter insulted his yarmulke, he felt **othered**."

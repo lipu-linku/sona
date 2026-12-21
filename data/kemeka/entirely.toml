@@ -1,0 +1,15 @@
+keyword = "entirely"
+
+[[definitions]]
+tok = "ale, ... e ale"
+eng = "[completely], to full extent"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan li kama ala moku e **ale** pan, la ona li poki e pan li moku lon tenpo kama."
+eng = "The cake hadn’t **entirely** been eaten, so some was saved for later."
+
+[[definitions.examples]]
+tok = "o lawa **ale** e tawa pi kulupu mi. mi ken tawa ma ale."
+eng = "It is **entirely** up to you where we go, as I’ll be happy with anywhere."

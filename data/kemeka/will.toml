@@ -1,0 +1,22 @@
+keyword = "will"
+notes = "Toki Pona doesn't indicate tense grammatically, and time markings are often left to context. In the bread example above, a listener could observe the speaker either leaving or arriving at the house, and thus infer whether the bread-buying has already happened. When recounting events, the timeframe of the story is also often indicated explicitly with phrases like \"Yesterday\" or \"A long time ago\", a strategy used by other tenseless languages like ASL."
+
+[[definitions]]
+tok = "lipu moli, lipu li toki e ni: moli la mani sina li tawa seme"
+eng = "a document that details who one's belongings are left to after they die"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mama mi li **lipu ala e wile ni: moli la ijo ona o tawa seme**. ni la lawa o pali e nasin tawa ni."
+eng = "My father didn't **write a will**, so now the government has to decide."
+
+[[definitions]]
+tok = "∅"
+eng = "(auxiliary verb that marks future tense)"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "pan ala li lon tomo mi. mi tawa esun li esun e ona sin."
+eng = "There's no more bread in my house. I**'ll** go the store and buy some more."

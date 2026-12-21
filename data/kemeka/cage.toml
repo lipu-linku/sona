@@ -1,0 +1,11 @@
+keyword = "cage"
+
+[[definitions]]
+tok = "poki, tomo"
+eng = "enclosure for animals made of bars"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "soweli li wile lape lon **poki**."
+eng = "The dog wants to sleep in the **cage**."

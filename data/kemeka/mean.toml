@@ -1,0 +1,61 @@
+keyword = "mean"
+
+[[definitions]]
+tok = "la"
+eng = "to cause"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi jo e mani ni **la** mi ken awen lon tomo mi!"
+eng = "Having this money **means** I'll be able to keep my home!"
+
+[[definitions]]
+tok = "wile"
+eng = "to intend"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sina **wile** weka tan toki uta, anu seme?"
+eng = "Did you **mean** to leave the voice chat?"
+
+[[definitions]]
+tok = "pana e sona, ken e sona"
+eng = "to indicate, convey"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "sitelen noka la mi **ken sona** e ni: soweli li lon ni lon tenpo poka."
+eng = "The footprints **mean** an animal was here recently."
+
+[[definitions]]
+tok = "sona, toki"
+eng = "to signify (of a word, symbol)"
+pos = "v"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "sitelen ni la sina wile **toki** e seme?"
+eng = "What did you **mean** by this symbol?"
+
+[[definitions]]
+tok = "utala, ike"
+eng = "antagonistic, cruel"
+pos = "adj"
+enumeration = "5"
+
+[[definitions.examples]]
+tok = "tomo sona la, jan li ken **ike** tawa sina."
+eng = "In school, some people can be **mean** to you."
+
+[[definitions]]
+tok = "insa, nanpa insa"
+eng = "mathematical average"
+pos = "n"
+enumeration = "6"
+
+[[definitions.examples]]
+tok = "sina wan e nanpa ni ale, li lili e ona kepeken mute nanpa la, sina kama sona e **nanpa insa**."
+eng = "If you sum all these numbers, then divide by how many there are, you'll learn the **mean**."

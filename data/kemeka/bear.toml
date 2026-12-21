@@ -1,0 +1,89 @@
+keyword = "bear"
+
+[[definitions]]
+tok = "soweli, soweli suli"
+eng = "a large mammal with shaggy fur, a small tail, and flat feet"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi kama alasa e **soweli**."
+eng = "We're going on a **bear** hunt."
+
+[[definitions.examples]]
+tok = "o luka ala e **soweli suli**."
+eng = "Don't touch the **bear**."
+
+[[definitions]]
+tok = "soweli pimeja (pi ma Amelika lete)"
+eng = "an American black bear"
+pos = "n"
+enumeration = "1a"
+
+[[definitions.examples]]
+tok = "lon ma Amelika lete la **soweli pimeja** li moku e kasi e soweli kin."
+eng = "In North America, **black bears** are omnivores."
+
+[[definitions]]
+tok = "soweli pimeja walo (pi ma Asija)"
+eng = "a panda bear"
+pos = "n"
+enumeration = "1b"
+
+[[definitions.examples]]
+tok = "**soweli pimeja walo** ni li moku ala e kasi palisa ona tan seme?"
+eng = "Why is the **panda** not eating its bamboo?"
+
+[[definitions]]
+tok = "soweli walo pi ma lete"
+eng = "a polar bear"
+pos = "n"
+enumeration = "1c"
+
+[[definitions.examples]]
+tok = "mi pilin monsuta mute tan **soweli walo pi ma lete**."
+eng = "I have a fear of **polar bears**."
+
+[[definitions]]
+tok = "soweli lape (pi ma Oseja)"
+eng = "koala bear, a tree-dwelling mammal native to Australia"
+pos = "n"
+enumeration = "1d"
+
+[[definitions.examples]]
+tok = "jan Minsen li jo e luka mi sama **soweli lape pi ma Oseja**."
+eng = "Minsin clasped my arm like a **koala**."
+
+[[definitions]]
+tok = "mije suli pi linja sijelo mute"
+eng = "a large, hairy, gay man"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi **mije suli pi linja sijelo mute** li wile unpa pi tenpo lili e mije ante mute."
+eng = "I'm a **bear** seeking hook-ups."
+
+[[definitions]]
+tok = "jo, lon, awen"
+eng = "to carry or withstand, literally"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "jan Santa li **jo** e ilo musi mute."
+eng = "Santa **bears** many presents."
+
+[[definitions.examples]]
+tok = "jan lili tu wan li **lon insa** pi jan mama."
+eng = "The expecting parent is **bearing** triplets."
+
+[[definitions]]
+tok = "jo, lon, awen"
+eng = "to carry or withstand, figuratively"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "noka ona li **awen** e linja kipisi pi tenpo ike pakala ona."
+eng = "Her legs **bear** the scars of her trauma."

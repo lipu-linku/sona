@@ -1,0 +1,25 @@
+keyword = "case"
+
+[[definitions]]
+tok = "poki"
+eng = "a container"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**poki** mi li jo e lupa telo."
+eng = "There's a water well in my suit**case**."
+
+[[definitions]]
+tok = "lon (tenpo)"
+eng = "situation"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ilo pi weka palisa li pona ala **lon** ni."
+eng = "The screwdriver is the wrong tool **in** this **case**."
+
+[[definitions.examples]]
+tok = "ni li kama **lon tenpo** mute."
+eng = "There are many such **cases**."

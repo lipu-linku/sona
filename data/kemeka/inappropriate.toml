@@ -1,0 +1,31 @@
+keyword = "inappropriate"
+
+[[definitions]]
+tok = "ken ala, ike"
+eng = "not allowed or accepted, taboo"
+pos = "adj"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "toki **ike** sina li ken ala lon kulupu ni."
+eng = "Your comments are **inappropriate** for this community."
+
+[[definitions]]
+tok = "ike, jaki"
+eng = "offensive, vulgar"
+pos = "adj"
+enumeration = "1a"
+
+[[definitions.examples]]
+tok = "o toki **jaki** ala!"
+eng = "Quit that **inappropriate** language!"
+
+[[definitions]]
+tok = "unpa"
+eng = "sexual"
+pos = "adj"
+enumeration = "1b"
+
+[[definitions.examples]]
+tok = "sina wile ala wile pilin **unpa** e sijelo mi?"
+eng = "Do you want to touch me **inappropriately**?"

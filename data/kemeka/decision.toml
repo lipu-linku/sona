@@ -1,0 +1,11 @@
+keyword = "decision"
+
+[[definitions]]
+tok = "wile"
+eng = "a choice"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi pi tenpo pini li wile tawa ma Oseja. **wile** ni li awen pona tawa mi."
+eng = "Past me decided to move to Australia. I still believe it was the right **decision**."

@@ -1,0 +1,21 @@
+keyword = "here"
+
+[[definitions]]
+tok = "lon"
+eng = "present, existing"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi **lon**!"
+eng = "I'm **here**!"
+
+[[definitions]]
+tok = "ma ni"
+eng = "this place"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi kama awen lon **ma ni** lon sike pini poka."
+eng = "We moved **here** last year."

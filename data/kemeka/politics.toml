@@ -1,0 +1,21 @@
+keyword = "politics"
+
+[[definitions]]
+tok = "nasin lawa, pali lawa"
+eng = "the process of government"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "pilin mi la, **pali** mute **pi lawa ma** li kama utala."
+eng = "In my opinion, a lot of **politics** has devolved into bickering."
+
+[[definitions]]
+tok = "pilin lawa, pilin ... tawa nasin lawa"
+eng = "attitude towards governmental policy"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sitelen ale la sina ken sona e ni: jan pali li **pilin seme tawa nasin lawa**?"
+eng = "You can learn someone's **politics** in all of their art."

@@ -1,0 +1,11 @@
+keyword = "elevator"
+
+[[definitions]]
+tok = "tomo tawa, poki tawa"
+eng = "small room that moves up and down, used for transport within a building"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan pi poki suli o ken kepeken **tomo tawa** lon open pi jan ante."
+eng = "Please give way to the **elevator** to people carrying large bags."

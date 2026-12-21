@@ -1,0 +1,15 @@
+keyword = "health"
+
+[[definitions]]
+tok = "(pona) sijelo"
+eng = "the condition of one's body"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan li moku e kon nasa la ni li **pona** ala tawa **sijelo**."
+eng = "Smoking isn't good for your **health**."
+
+[[definitions.examples]]
+tok = "**sijelo** pi mama mi li kama ike lon tenpo poka."
+eng = "My dad's been in poor **health** lately."

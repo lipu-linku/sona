@@ -1,0 +1,25 @@
+keyword = "such"
+
+[[definitions]]
+tok = "(sama) ni"
+eng = "like this"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "ilo pakala sina en ilo **sama** li ken ala lon tomo ni."
+eng = "Your slingshot and other **such** devices are not allowed at school."
+
+[[definitions.examples]]
+tok = "**ni** li nasin pipi."
+eng = "**Such** is the way of the worm."
+
+[[definitions]]
+tok = "wawa, a"
+eng = "(an intensifier)"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "a, pan ni li pona **wawa a**!"
+eng = "Mmh, this is **such** a good cake!"

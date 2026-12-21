@@ -1,0 +1,11 @@
+keyword = "arm"
+
+[[definitions]]
+tok = "luka"
+eng = "an appendage attached to the shoulders"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi pana **luka** e telo tawa uta sina."
+eng = "I shall pour water into your mouth by means of my **arms.**"

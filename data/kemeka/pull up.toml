@@ -1,0 +1,31 @@
+keyword = "pull up"
+
+[[definitions]]
+tok = "sewi"
+eng = "pull upwards, [raise]"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "o **sewi** e selo poki. pan li lon insa."
+eng = "**Pull up** the lid and you will find cookies inside."
+
+[[definitions]]
+tok = "pini e tawa, kama tawa ala"
+eng = "stop a vehicle"
+pos = "v"
+enumeration = "2a"
+
+[[definitions.examples]]
+tok = "o **pini e tawa** lon poka nasin."
+eng = "**Pull up** at the side of the road."
+
+[[definitions]]
+tok = "kama"
+eng = "arrive somewhere"
+pos = "v"
+enumeration = "2b"
+
+[[definitions.examples]]
+tok = "mi **kama** lon musi sina."
+eng = "I **pulled up** to your party."

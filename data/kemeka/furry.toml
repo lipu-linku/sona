@@ -1,0 +1,12 @@
+keyword = "furry"
+notes = "Other animal words may be appropriate depending on the furry's species: for example, *(jan) waso* for an avian furry."
+
+[[definitions]]
+tok = "jan soweli, soweli"
+eng = "member of the furry fandom"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "kulupu suli pi **jan soweli** li kama lon ma mi."
+eng = "There's a large **furry** convention happening in my city."

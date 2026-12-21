@@ -1,0 +1,11 @@
+keyword = "archipelago"
+
+[[definitions]]
+tok = "kulupu {ma, nena}"
+eng = "a chain of [islands]"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ma Awawi li **kulupu pi nena mute** li tan seli pi anpa ma."
+eng = "Hawaii is an **archipelago** formed by volcanic activity."

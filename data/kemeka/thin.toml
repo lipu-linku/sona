@@ -1,0 +1,15 @@
+keyword = "thin"
+
+[[definitions]]
+tok = "lili; wawa ala"
+eng = "narrow, small (in various senses); flimsy, subject to breaking"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "linja **lili** li awen e poki ale."
+eng = "Each box was secured with a **thin** rubber band."
+
+[[definitions.examples]]
+tok = "mi moku mute ala la sijelo mi li **lili**."
+eng = "I'm pretty **thin** because I don't eat a lot."

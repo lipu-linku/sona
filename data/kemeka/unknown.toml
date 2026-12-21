@@ -1,0 +1,15 @@
+keyword = "unknown"
+
+[[definitions]]
+tok = "sona ala"
+eng = "not known (by a specified person, or by everyone)"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan mute li awen **sona ala** e pali wawa pi jan ni wan."
+eng = "This one person's spectacular feats remain **unknown** to most people."
+
+[[definitions.examples]]
+tok = "awen la **ala** li **sona** a e ni: mun li mute seme lon sewi?"
+eng = "The true number of stars in the sky remains **unknown**."

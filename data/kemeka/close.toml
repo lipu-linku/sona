@@ -1,0 +1,43 @@
+keyword = "close"
+
+[[definitions]]
+tok = "pini"
+eng = "to block an opening"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "ona li **pini** e lupa."
+eng = "She **closed** the door."
+
+[[definitions.examples]]
+tok = "open pi sijelo ilo li **pini** lon tenpo ni."
+eng = "Registration is currently **closed**."
+
+[[definitions]]
+tok = "poka, lon poka (pi)"
+eng = "nearby, in the vicinity (of)"
+pos = "adj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi **poka** tawa tomo sewi."
+eng = "I'm **close** to the temple."
+
+[[definitions.examples]]
+tok = "ona li **lon poka** pi ma Ontula."
+eng = "It's **close** to Honduras."
+
+[[definitions.examples]]
+tok = "sina **poka** a tawa wile sina! o awen alasa!"
+eng = "You're so **close** to your goal! Keep trying!"
+
+[[definitions]]
+tok = "poka"
+eng = "emotionally connected, intimate"
+pos = "adj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi en jan Lusi li **poka** mute."
+eng = "I'm really **close** with Lucy."

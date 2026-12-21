@@ -1,0 +1,25 @@
+keyword = "hug"
+
+[[definitions]]
+tok = "jo, jo olin, luka olin"
+eng = "to lovingly touch and hold"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi **jo olin** e soweli ni la ona li pilin pona kin."
+eng = "When I **hug** my plush toy, they feel nice as well."
+
+[[definitions.examples]]
+tok = "jan olin li **luka olin** e mi li mu suwi."
+eng = "My partner **hugged** me and made a cute noise."
+
+[[definitions]]
+tok = "sike luka"
+eng = "to encircle with arms"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ona li **sike e luka** ona lon mi."
+eng = "They **hug** me with their arms around me."

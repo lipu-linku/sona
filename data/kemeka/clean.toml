@@ -1,0 +1,31 @@
+keyword = "clean"
+
+[[definitions]]
+tok = "weka e jaki"
+eng = "to remove dirt from an object"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "suno ni la o **weka e jaki** tan lupa suno."
+eng = "Could you **clean** the windows today?"
+
+[[definitions]]
+tok = "pona e nasin"
+eng = "to tidy up"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "tenpo pini la mi ken ala sona e ni: tomo moku la ijo seme li lon seme. ni la mi **pona e nasin** pi ijo insa."
+eng = "Previously, it was really difficult for me to pinpoint where anything was in the pantry, so I **cleaned** it up."
+
+[[definitions]]
+tok = "jaki ala, sin"
+eng = "free of dirtiness"
+pos = "adj"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "supa moku li **jaki ala** anu seme?"
+eng = "Are the dishes **clean** or not?"

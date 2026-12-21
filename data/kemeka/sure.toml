@@ -1,0 +1,15 @@
+keyword = "sure"
+
+[[definitions]]
+tok = "∅"
+eng = "[certain], absolutely confident"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ni li **pona ala pona** tawa sina?"
+eng = "Are you **sure** about that?"
+
+[[definitions.examples]]
+tok = "**sona mi** la, mama mi **o** tawa weka lon suno ni."
+eng = "I am sure my parents will be out today."

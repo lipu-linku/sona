@@ -1,0 +1,31 @@
+keyword = "head"
+
+[[definitions]]
+tok = "lawa"
+eng = "body part"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "monsuta li weka e **lawa** ona li pana e ona sama ilo utala."
+eng = "The monster ripped off its **head** and threw it like a missile."
+
+[[definitions]]
+tok = "sewi, lawa, pini"
+eng = "top or head-like end of a non-living thing"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi weka e **pini** kasi."
+eng = "I'm cutting off the flowers' **heads**."
+
+[[definitions]]
+tok = "unpa uta"
+eng = "oral sex"
+pos = ""
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "ona li **unpa** e mi kepeken **uta**."
+eng = "He gave me **head**."

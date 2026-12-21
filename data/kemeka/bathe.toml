@@ -1,0 +1,11 @@
+keyword = "bathe"
+
+[[definitions]]
+tok = "telo e"
+eng = "to [clean] one's body while reclined"
+pos = "v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi **telo e mi** la kon mi li pona tawa nena."
+eng = "When I **bathe**, I smell good."

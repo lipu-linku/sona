@@ -1,0 +1,11 @@
+keyword = "common"
+
+[[definitions]]
+tok = "(pi tenpo) mute"
+eng = "occurring in many situations"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**tenpo mute la** mi lukin e kala alasa lon selo telo."
+eng = "It's **common** to see sharks at the coastline."

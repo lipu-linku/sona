@@ -1,0 +1,15 @@
+keyword = "hey"
+
+[[definitions]]
+tok = "{sina} o; see also [hello]"
+eng = "(used to get someone's attention)"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan Pasi **o**! sina lon ma ni a tan seme!"
+eng = "**Hey** Fadi! How come you're here of all places!"
+
+[[definitions.examples]]
+tok = "**sina o**. mi alasa mute e pilin mi sina li wile kama toki lon e ona."
+eng = "**Hey**, I've been thinking a lot on how I feel about you and I just want to be honest with you."

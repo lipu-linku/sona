@@ -1,0 +1,21 @@
+keyword = "deck"
+
+[[definitions]]
+tok = "lipu, kulupu lipu"
+eng = "a pack of playing cards"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "o pana e **kulupu lipu** la mi ken musi!"
+eng = "Get the **deck** out so we can play!"
+
+[[definitions]]
+tok = "supa noka"
+eng = "the topmost walking surface of a ship, the raised surface in front of a house"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "telo li kama lon **supa noka** tan wawa pi telo suli."
+eng = "Water came onto the **deck** because of the ocean's strength."

@@ -1,0 +1,15 @@
+keyword = "gift"
+
+[[definitions]]
+tok = "(ijo) pana"
+eng = "an object given without a required reciprocation"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "a, **pana** mi li ike tawa sina. mi o weka e ona e mi tan poka sina. mi o awen weka tawa tenpo ale."
+eng = "Oh, you didn't like my **gift.** I should take it back and leave your side. I should stay away forever."
+
+[[definitions.examples]]
+tok = "mama mi li sike sin e suno la mi alasa **pana** e **ijo** tawa ona."
+eng = "I'm looking for a birthday **gift** for my mom."

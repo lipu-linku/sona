@@ -1,0 +1,45 @@
+keyword = "way"
+
+[[definitions]]
+tok = "nasin"
+eng = "path, road"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi wile tawa lon **nasin** suwi."
+eng = "Let's take the scenic **way**."
+
+[[definitions]]
+tok = "nasin"
+eng = "method, manner"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi sona ala e **nasin** pona tawa sitelen ni."
+eng = "I can't think of a good **way** to organize these stickers."
+
+[[definitions.examples]]
+tok = "mi wile sona toki pona la **nasin** seme li wile e wawa pi lili nanpa wan?"
+eng = "What's the easiest **way** to learn Toki Pona?"
+
+[[definitions]]
+tok = "wile"
+eng = "wish, desire"
+pos = "n"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "mi utala mute, taso mama mi li ken ala e **wile** mi."
+eng = "I screamed and cried a lot, but my parents wouldn't let me have my **way**."
+
+[[definitions]]
+tok = "mute"
+eng = "much, a lot"
+pos = "adv"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "musi ike Twilight la musi Harry Potter li pona **mute** a."
+eng = "Harry Potter is **way** better than Twilight."

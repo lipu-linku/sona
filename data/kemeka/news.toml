@@ -1,0 +1,11 @@
+keyword = "news"
+
+[[definitions]]
+tok = "sona sin"
+eng = "a piece of information about recent events or knowledge (at the time of creation)"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi sona e ni tan pana pi **sona sin**."
+eng = "I learned about it from the **news** broadcast."

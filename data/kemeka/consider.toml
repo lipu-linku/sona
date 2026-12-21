@@ -1,0 +1,11 @@
+keyword = "consider"
+
+[[definitions]]
+tok = "pilin"
+eng = "think about, especially to come to a decision"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina wile ala wile esun? o **pilin** lon ni, o kama sin lon tenpo suno kama."
+eng = "Do you want to buy? **Consider** it, and come back tomorrow."

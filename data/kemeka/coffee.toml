@@ -1,0 +1,11 @@
+keyword = "coffee"
+
+[[definitions]]
+tok = "telo, telo pi weka lape, telo pimeja, telo seli, telo wawa"
+eng = "hot black beverage that prevents tiredness"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "o toki ala tawa mi lon tenpo ni: mi moku ala e **telo wawa** mi a!"
+eng = "Don't talk to me until I've had my **coffee!**"

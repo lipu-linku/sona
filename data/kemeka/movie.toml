@@ -1,0 +1,11 @@
+keyword = "movie"
+
+[[definitions]]
+tok = "sitelen tawa"
+eng = "a long-form motion-picture piece of media"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**sitelen tawa** sin li kama! ona la jan Mopiju li utala e jan ike mute mute a."
+eng = "A new **movie** came out! In it, Morbius fights a million bad guys."

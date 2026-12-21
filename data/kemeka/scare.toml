@@ -1,0 +1,11 @@
+keyword = "scare"
+
+[[definitions]]
+tok = "monsuta e ..., monsuta tawa ..."
+eng = "to cause a feeling of fear"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "seme li **monsuta** e soweli lili?"
+eng = "What **has scared** the little bunny?"

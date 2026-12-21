@@ -1,0 +1,15 @@
+keyword = "learn"
+
+[[definitions]]
+tok = "kama sona"
+eng = "gain knowledge, find out"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi wile **kama sona** e toki Epelanto."
+eng = "I would like to **learn** Esperanto."
+
+[[definitions.examples]]
+tok = "tenpo li **kama** e **sona**."
+eng = "You live and **learn**."

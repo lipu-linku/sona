@@ -1,0 +1,11 @@
+keyword = "group"
+
+[[definitions]]
+tok = "kulupu"
+eng = "collection of similar things"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "kulupu pi tomo moku o pali wawa e moku mute tawa **kulupu** mi suli."
+eng = "The restaurant staff had to work hard accommodate our large **group**."

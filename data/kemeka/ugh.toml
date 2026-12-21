@@ -1,0 +1,11 @@
+keyword = "ugh"
+
+[[definitions]]
+tok = "a"
+eng = "(exclamation/interjection of annoyance)"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**a**, mi o weka tan tomo."
+eng = "**Ugh**, I need to get out of the house."

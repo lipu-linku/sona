@@ -1,0 +1,11 @@
+keyword = "synchronize"
+
+[[definitions]]
+tok = "kama e sama tenpo"
+eng = "cause things to happen at the same time"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi alasa **kama** e ni: ijo li kama lon sitelen kalama pi ijo ni o kama lon **tenpo sama**."
+eng = "I'm trying to **synchronize** the video and audio."

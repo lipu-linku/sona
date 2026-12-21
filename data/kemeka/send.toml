@@ -1,0 +1,11 @@
+keyword = "send"
+
+[[definitions]]
+tok = "pana"
+eng = "to emit one object outwards or to something or someone"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi **pana** e sitelen tawa tawa sina."
+eng = "I **sent** you the video."

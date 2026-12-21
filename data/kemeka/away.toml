@@ -1,0 +1,21 @@
+keyword = "away"
+
+[[definitions]]
+tok = "(tawa) weka"
+eng = "to a remote destination"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "o **weka**! weka ala la mi toki utala sin e sina."
+eng = "Now go **away**, or I shall taunt you a second time."
+
+[[definitions]]
+tok = "lon weka"
+eng = "at a remote location"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ilo tawa li wile e telo wawa la tomo telo li lon **weka** ike."
+eng = "If we need to refuel, the nearest gas station is miles **away**."

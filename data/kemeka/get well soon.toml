@@ -1,0 +1,12 @@
+keyword = "get well soon"
+notes = "In absence of a fixed expression, Toki Pona speakers can express sympathy for a sick person in many unique ways."
+
+[[definitions]]
+tok = "o kama pona; or many others"
+eng = "(said to a sick person)"
+pos = "interj"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jaki li lon sijelo mi la mi wawa ala. — ike a! **tenpo jaki sina o lili taso**!"
+eng = "I'm sick and have no energy. — Oh no! **I hope you won't stay sick for long**!"

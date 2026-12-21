@@ -1,0 +1,11 @@
+keyword = "sin"
+
+[[definitions]]
+tok = "ike, pona ala"
+eng = "a bad deed, particularly within the context of a religion"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "nasin Kito la, jan li toki e ni: jan ale li **ike** lon tenpo."
+eng = "Christians say that all people **sin**."

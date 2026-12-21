@@ -1,0 +1,55 @@
+keyword = "fuck"
+
+[[definitions]]
+tok = "a, ike"
+eng = "(expression of frustration)"
+pos = "interj"
+enumeration = "1a"
+
+[[definitions.examples]]
+tok = "tomo kama la tenpo kama li weka suli. — **ike a**."
+eng = "The next bus only comes in 30 minutes. — **Fuck**."
+
+[[definitions.examples]]
+tok = "**aaaaa**, noka mi a!!"
+eng = "**Fuck**, my toe!!"
+
+[[definitions]]
+tok = "a, mute"
+eng = "(used for emphasis)"
+pos = "interj"
+enumeration = "1b"
+
+[[definitions.examples]]
+tok = "a! moku ni li wawa **a**!"
+eng = "Oh! **Fuck**, this stuff tastes good!"
+
+[[definitions]]
+tok = "... li ike, ... o anpa"
+eng = "(used to belittle someone)"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "kulupu la mi o len nasa ala. taso **ona li ike**. mi kute ala."
+eng = "The guys at work keep saying I dress weird. But **fuck them**, I'll do whatever I want."
+
+[[definitions]]
+tok = "unpa"
+eng = "to have sex"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi en ona li **unpa** lon ale pi tenpo pimeja."
+eng = "Me and them were **fucking** all night."
+
+[[definitions]]
+tok = "pakala, ike, anpa"
+eng = "to exploit, to ruin (also \"fuck over\", \"fuck up\")"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "lawa suli li weka e mani tan kulupu mi la, ona li **pakala wawa** e mi ale."
+eng = "The execs are **fucking** us all over by cutting our funding."

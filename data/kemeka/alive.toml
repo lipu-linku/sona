@@ -1,0 +1,25 @@
+keyword = "alive"
+
+[[definitions]]
+tok = "moli ala; pilin, tawa, unpa, etc."
+eng = "not dead; having the ability to feel, move, reproduce, etc."
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "pilin mi li pona ala. taso mi awen **moli ala**."
+eng = "I'm not okay, but I'm **alive**."
+
+[[definitions]]
+tok = "pona, wawa, musi"
+eng = "invigorated, high-spirited, brisk"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mama mi li majuna. taso ona li awen **pilin pona**."
+eng = "My grandparents are getting on in the years, but they remain **alive and well**."
+
+[[definitions.examples]]
+tok = "**pilin wawa** li lon kulupu lon tenpo musi."
+eng = "The gathering was full of joy and felt **alive**."

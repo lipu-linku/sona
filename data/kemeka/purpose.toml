@@ -1,0 +1,11 @@
+keyword = "purpose"
+
+[[definitions]]
+tok = "tan"
+eng = "reason"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan ale sina li awen lon ma sina li jo ala a e **tan!**"
+eng = "All of your people sit around your camp and have no **purpose!**"

@@ -1,0 +1,11 @@
+keyword = "shoe"
+
+[[definitions]]
+tok = "len noka, poki noka"
+eng = "receptacle or apparel for the foot"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "o esun: **poki noka** tawa lili. sin ale."
+eng = "For sale: baby **shoes.** Never worn."

@@ -1,0 +1,11 @@
+keyword = "clay"
+
+[[definitions]]
+tok = "ko (ma)"
+eng = "semisolid substance found in the earth and used for sculptures, modeling, and construction of houses"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi pali e poki telo kepeken **ko ma** li seli e ona la ona li kama kiwen."
+eng = "We're sculpting mugs with **clay** and firing them."

@@ -1,0 +1,21 @@
+keyword = "rain"
+
+[[definitions]]
+tok = "telo sewi"
+eng = "water droplets that have fallen from condensed clouds"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "len ale mi li kama jo e **telo** tan **sewi** a..."
+eng = "All of my clothes were soaked from the **rain**..."
+
+[[definitions]]
+tok = "pana e telo"
+eng = "to have rain fall"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "suno ni la sewi li **pana e telo** mute."
+eng = "**It's raining** a lot today."

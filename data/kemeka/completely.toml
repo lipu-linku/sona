@@ -1,0 +1,15 @@
+keyword = "completely"
+
+[[definitions]]
+tok = "ale, ... e ale ..."
+eng = "entirely, to full extent"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi moku **ale** e kasi."
+eng = "I **completely** ate the cabbage."
+
+[[definitions.examples]]
+tok = "o pimeja e **ale** poki."
+eng = "Please **completely** fill in the checkbox."

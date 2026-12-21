@@ -1,0 +1,20 @@
+keyword = "location"
+notes = "Sentences with the word 'location' can often be reworded using *lon* as a preposition, though there are also situations where *lon* is best used as a noun. More specific words can be used if the type of location is known: like *tomo* for a patient's location within a hospital, or *supa* for a book located on a specific shelf."
+
+[[definitions]]
+tok = "lon (as preposition), ma"
+eng = "a place (where a stated thing is)"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ilo li toki e ni: soweli li **lon** seme?"
+eng = "The device reports the dog's **location**."
+
+[[definitions.examples]]
+tok = "kama la jan li lukin e ona lon **ma** pi weka mani."
+eng = "He was later spotted at the **location** of the robbery."
+
+[[definitions.examples]]
+tok = "lukin la lipu mi li weka tan **supa** ona..."
+eng = "Looks like the book is gone from its usual **location**..."

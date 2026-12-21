@@ -1,0 +1,31 @@
+keyword = "brown"
+
+[[definitions]]
+tok = "pimeja"
+eng = "a dark color"
+pos = "adj"
+enumeration = "1a"
+
+[[definitions.examples]]
+tok = "tenpo sike pini mute luka anu poka la musi ilo ale li pana e utala suli li **pimeja** taso."
+eng = "In the early 2000s, all video games were about war and were strictly held **brown**."
+
+[[definitions]]
+tok = "jelo pimeja, pimeja jelo"
+eng = "a dark shade of [orange]"
+pos = "adj"
+enumeration = "1b"
+
+[[definitions.examples]]
+tok = "ma anpa li **jelo pimeja** lon ma mute la, len pi jan utala li **jelo pimeja** kin."
+eng = "Since dirt is **brown** in most places, military uniforms are also **brown**."
+
+[[definitions]]
+tok = "seli"
+eng = "to cook something until it turns brown"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "o **seli** e kili walo lon supa tawa tenpo ni: ona li kama **jelo** lili."
+eng = "**Brown** the onions in the pan."

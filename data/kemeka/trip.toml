@@ -1,0 +1,21 @@
+keyword = "trip"
+
+[[definitions]]
+tok = "tawa"
+eng = "a journey"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi lukin e lipu tu wan lon **tawa** suli mi."
+eng = "On my long **trip**, I read three books."
+
+[[definitions]]
+tok = "(kama) pakala"
+eng = "to fall or stumble"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "nasin la, mi **kama pakala** tan kiwen lili."
+eng = "I **tripped** on a little rock on the path."

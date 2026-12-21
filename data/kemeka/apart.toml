@@ -1,0 +1,29 @@
+keyword = "apart"
+
+[[definitions]]
+tok = "weka, poka ala"
+eng = "separated"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "jan utala o lon **ala** supa **poka**."
+eng = "**Set** the two squabblers **apart**."
+
+[[definitions.examples]]
+tok = "mi en sina li **weka** mute. jan li ken ala sona e **weka** pi suli ni. taso a, mi pilin e ni: awen la mi ken kama pona."
+eng = "We might be thousands, if not millions of miles **apart**. But, I think we're going to be okay."
+
+[[definitions]]
+tok = "tu; open; pakala"
+eng = "into [part]s; opened, destroyed"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi **open** e ilo li pona e insa li wan sin e ona."
+eng = "We **took** the computer **apart**, fixed it, and put it back together."
+
+[[definitions.examples]]
+tok = "len mi li kama lon palisa la ona li **tu pakala** e ona."
+eng = "My shirt got caught on a pole, which **tore** it **apart**."

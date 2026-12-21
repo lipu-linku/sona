@@ -1,0 +1,11 @@
+keyword = "finish"
+
+[[definitions]]
+tok = "pini"
+eng = "to complete (a task)"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "o kama lape lon ni taso: sina **pini** e pali sina!"
+eng = "Be sure to **finish** your homework before you go to sleep!"

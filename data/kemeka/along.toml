@@ -1,0 +1,21 @@
+keyword = "along"
+
+[[definitions]]
+tok = "lon (poka)"
+eng = "on the edge of, lengthwise next to"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi tawa **lon** ma jelo pi poka telo."
+eng = "We're taking a walk **along** the beach."
+
+[[definitions]]
+tok = "kin"
+eng = "[together] with, [also]"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi kute e kalama musi la mi kalama **kin** e toki."
+eng = "When I'm listening to a fun song, I sing **along** to the lyrics."

@@ -1,0 +1,11 @@
+keyword = "proud"
+
+[[definitions]]
+tok = "(pilin) pona, (pilin) wawa"
+eng = "happy, satisfied"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi **pilin wawa** tan pali mi."
+eng = "I'm **proud** of my work."

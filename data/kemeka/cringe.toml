@@ -1,0 +1,25 @@
+keyword = "cringe"
+
+[[definitions]]
+tok = "pilin nasa ike (pi wile weka)"
+eng = "disgust and aversion to a stimulus"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi kama lukin e sijelo pini mi pi ilo Jutu la mi **pilin nasa ike** li **wile weka** tan lukin."
+eng = "When I come upon my old Youtube account, I **cringe**."
+
+[[definitions]]
+tok = "nasa ike, wile/alasa musi ... musi ala"
+eng = "someone or something that is embarrassing, perhaps because of the awkardness it causes in its attempt to please"
+pos = "adj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "The movie I saw was really **cringe**."
+eng = "mi lukin e sitelen tawa; ona li **nasa ike**."
+
+[[definitions.examples]]
+tok = "The way he talked to us was **cringe**."
+eng = "toki ona la, ona li **alasa musi**. taso ona li **musi ala**, li pana e pilin **nasa ike**."

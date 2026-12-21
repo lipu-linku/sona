@@ -1,0 +1,26 @@
+keyword = "nature"
+notes = "In Toki Pona, it may be easier to focus on a specific aspect of \"nature\", rather than reaching for a word that captures all of the English meaning."
+
+[[definitions]]
+tok = "ale; ma, kasi, kiwen, telo, ..."
+eng = "the world, viewed as distinct from human interaction"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**kasi** pi ma Atejalowa li suwi a."
+eng = "The **nature** of New Zealand is beautiful."
+
+[[definitions.examples]]
+tok = "poka telo la mi pilin a e wawa **telo**."
+eng = "At the shorelines, you really feel the power of **nature**."
+
+[[definitions]]
+tok = "nasin"
+eng = "a person's behavior or character"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**nasin** mi la mi utala ala e jan."
+eng = "It's not in my **nature** to lash out at people."

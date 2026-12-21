@@ -1,0 +1,21 @@
+keyword = "marry"
+
+[[definitions]]
+tok = "kama wan"
+eng = "to enter in marriage with one another"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mun pini nanpa tu la ona tu li **kama wan**."
+eng = "They got **married** two months ago."
+
+[[definitions]]
+tok = "wan lawa, wan"
+eng = "to be recognized as a couple legally"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi en meli mi li **wan lawa** la mi jo e supa lon sewi pi lawa mi."
+eng = "When my wife and I **married,** there was a canopy over our heads."

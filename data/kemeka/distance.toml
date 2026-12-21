@@ -1,0 +1,11 @@
+keyword = "distance"
+
+[[definitions]]
+tok = "weka"
+eng = "measure of remoteness"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ma Lanten en ma Paki li **weka** seme?"
+eng = "How large is the **distance** between London and Paris?"

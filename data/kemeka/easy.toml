@@ -1,0 +1,11 @@
+keyword = "easy"
+
+[[definitions]]
+tok = "wile e wawa lili, wile e pali lili"
+eng = "requiring little effort"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "pali nanpa wan li **wile e wawa lili**. pali nanpa pini li wile e wawa mute e tenpo mute."
+eng = "The first task was **easy**. The final task was [difficult] and required a lot of time."

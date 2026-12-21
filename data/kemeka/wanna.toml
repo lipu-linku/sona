@@ -1,0 +1,11 @@
+keyword = "wanna"
+
+[[definitions]]
+tok = "wile"
+eng = "contraction of \"[want] to\""
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi **wile** kama a!!"
+eng = "I really **wanna** go!!"

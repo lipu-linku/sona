@@ -1,0 +1,11 @@
+keyword = "come out"
+
+[[definitions]]
+tok = "toki e, (kama) len ala"
+eng = "to disclose identity or orientation"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li **toki e** tonsi ona tawa mi."
+eng = "They **came out** to me as trans."

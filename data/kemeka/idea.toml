@@ -1,0 +1,21 @@
+keyword = "idea"
+
+[[definitions]]
+tok = "nasin (ken)"
+eng = "[plan] to be carried out"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "seme o pona e len mi pakala? — mi sona e **nasin ken**! o toki tawa jan Emisi pi pali len."
+eng = "Who's gonna fix my torn shirt? — I have an **idea**! Talk to Amity, she's a tailor."
+
+[[definitions]]
+tok = "(ijo) pi lawa mi"
+eng = "mental concept, contrasted to a real thing"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "olin mi **pi lawa mi** li pona. taso lon la jan ni li ike tawa mi."
+eng = "I like the **idea** of us dating. But in reality, she's mean to me."

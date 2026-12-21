@@ -1,0 +1,21 @@
+keyword = "appear"
+
+[[definitions]]
+tok = "kama (lon)"
+eng = "to show up, to become present or visible"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "ni la jan moli li **kama** a!!"
+eng = "And then a skeleton **appeared**!!"
+
+[[definitions]]
+tok = "tawa lukin"
+eng = "to [seem], [look]"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**lukin la** mi ken ala pini e musi ni."
+eng = "This puzzle **appears** impossible."

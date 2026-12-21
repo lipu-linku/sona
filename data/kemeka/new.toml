@@ -1,0 +1,25 @@
+keyword = "new"
+
+[[definitions]]
+tok = "sin"
+eng = "recent, additional"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "tomo mi pini li lili ike. tomo mi **sin** li pona."
+eng = "My **new** house is just the right size, unlike the old one which was too small."
+
+[[definitions.examples]]
+tok = "kulupu li **sin** e nasin ona."
+eng = "The company pursued a **new** policy."
+
+[[definitions]]
+tok = "wawa ala"
+eng = "inexperienced or unaccustomed"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi **wawa ala** lon toki pona."
+eng = "I'm **new** to Toki Pona."

@@ -1,0 +1,11 @@
+keyword = "both"
+
+[[definitions]]
+tok = "ale"
+eng = "every one of two options"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "kili loje en kili jelo la sina wile e seme? — ona **ale** li ken."
+eng = "Do you want the apple or the pear? — **Both** are good."

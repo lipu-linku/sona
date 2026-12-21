@@ -1,0 +1,21 @@
+keyword = "itch"
+
+[[definitions]]
+tok = "wile luka e selo"
+eng = "sensation of wanting to scratch skin"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "selo mi li kama loje. mi kama **wile luka mute e ona**."
+eng = "My skin became red and **itchy**."
+
+[[definitions]]
+tok = "wile"
+eng = "a desire"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ale la mi **wile** moku e suwi."
+eng = "I've got a constant **itch** for candy."

@@ -1,0 +1,45 @@
+keyword = "corner"
+
+[[definitions]]
+tok = "nena"
+eng = "pointy spot on a shape, where several [edge]s meet"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi weka e **nena** kiwen. ni li lili e ken pakala."
+eng = "I rounded the **corners** of the cube to reduce the chance of injury."
+
+[[definitions]]
+tok = "ma, insa, nasin"
+eng = "place where two streets meet, intersection"
+pos = "n"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "mi tu o kulupu lon **ma** ni: nasin Wepe en nasin pi ken suli li kama wan."
+eng = "Let's meet at the **corner** where Reeperbahn and Große Freiheit intersect."
+
+[[definitions.examples]]
+tok = "kulupu li toki li musi lon **nasin**."
+eng = "The bunch were chatting and laughing at a **street corner**."
+
+[[definitions]]
+tok = "selo; poka weka"
+eng = "area away from the center, remote area"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ilo mi li lon seme? mi kepeken ala ona lon tenpo suli. ona li ken lon **poka weka nasa** pi tomo mi."
+eng = "Where're my keys? I haven't used them in ages. They must be hidden away in some **corner** somewhere."
+
+[[definitions]]
+tok = "poki; ... li lon poka ale"
+eng = "to surround, force into an inescapable position"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "jan **li lon poka ale**. mi ken ala weka. anpa a."
+eng = "They've got us **cornered**. We can't escape. We're doomed."

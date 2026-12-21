@@ -1,0 +1,63 @@
+keyword = "old"
+
+[[definitions]]
+tok = "tenpo pini, tenpo weka"
+eng = "that which no longer exists, ancient"
+pos = "adj"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi toki Inli li ken ala sona e toki Inli pi **tenpo weka**."
+eng = "I speak English, but I cannot understand **Old** English."
+
+[[definitions]]
+tok = "suli, majuna"
+eng = "having lived for a long time"
+pos = "adj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan **suli** taso li ken lon kulupu ni."
+eng = "You have to be **old** enough to join this community."
+
+[[definitions.examples]]
+tok = "jan **majuna** li moli a, sina lukin ala!<br />len ona li len suli li tawa lon ma anpa."
+eng = "**Old** Abram Brown is dead and gone, You'll never see him more;<br />He used to wear a long brown coat, That button'd down before."
+
+[[definitions]]
+tok = "lon (tenpo) sike ...; suli ...; sike ... e suno; see also [year]"
+eng = "having lived for a specified amount of time, often [year]s"
+pos = "adj"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "sina **sike** pi mute seme **e suno**?"
+eng = "How **old** are you?"
+
+[[definitions.examples]]
+tok = "mi **lon** sike luka luka la mi lukin e lipu pi nasin sama."
+eng = "When I was ten years **old**, I read a book like this."
+
+[[definitions]]
+tok = "tenpo suli"
+eng = "having existed for a long time"
+pos = "adj"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "**tenpo suli** la mi en ona li poka pona."
+eng = "He is my **old** friend."
+
+[[definitions]]
+tok = "sin ala"
+eng = "no longer fresh or current"
+pos = "adj"
+enumeration = "5"
+
+[[definitions.examples]]
+tok = "sona ni li **sin ala** a!"
+eng = "Those are some **old** news!"
+
+[[definitions.examples]]
+tok = "o weka e ko wan **pi sin ala** o pana e ko sin."
+eng = "Remove the **old** glue and dispense new glue."

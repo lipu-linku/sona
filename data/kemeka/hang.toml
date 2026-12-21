@@ -1,0 +1,31 @@
+keyword = "hang"
+
+[[definitions]]
+tok = "moli e ... kepeken linja"
+eng = "to kill someone with a noose"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "jan li pali ike lon ma ni la jan ni li kama **moli** tan **linja.**"
+eng = "If someone breaks the law here, they will be **hanged.**"
+
+[[definitions]]
+tok = "pana"
+eng = "to place an object such that it is supported from above"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi **pana** e len mi tawa sinpin tomo."
+eng = "I'll **hang** my coat on the wall."
+
+[[definitions]]
+tok = "sona"
+eng = "an understanding or familiarity (to get the hang of)"
+pos = "n"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "mi **kama sona** e nasin pona pi lawa ilo."
+eng = "I'm **getting the hang** of driving."

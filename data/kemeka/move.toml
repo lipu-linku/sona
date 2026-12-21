@@ -1,0 +1,25 @@
+keyword = "move"
+
+[[definitions]]
+tok = "tawa"
+eng = "to change location"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "sina wile sona e nasin musi Wakapela la o awen **tawa**."
+eng = "Keep **moving** if you want to know what Rockefeller groove is."
+
+[[definitions.examples]]
+tok = "mi **tawa** e supa luka luka tawa ma weka."
+eng = "We're **moving** ten sofas to far away."
+
+[[definitions]]
+tok = "kama (awen) lon tomo sin"
+eng = "to change houses or residence"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi **kama awen lon tomo** mi **sin** pi ma Nujo lon tenpo poka."
+eng = "I'm **moving** to New York soon."

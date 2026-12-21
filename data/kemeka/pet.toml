@@ -1,0 +1,21 @@
+keyword = "pet"
+
+[[definitions]]
+tok = "soweli, soweli poka"
+eng = "domesticated animal, typically for companionship, and not for food or monetary gain"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**soweli suwi** mi li lon poka mi lon tenpo ale."
+eng = "My **pet** is always at my side."
+
+[[definitions]]
+tok = "luka"
+eng = "stroke; apply one's hand to"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "o alasa ala **luka** e soweli."
+eng = "Do not attempt to **pet** the dog."

@@ -1,0 +1,11 @@
+keyword = "business"
+
+[[definitions]]
+tok = "esun, kulupu esun, kulupu pali"
+eng = "commercial establishment"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**kulupu** mi li **esun** e linja kiwen lili."
+eng = "We run a paperclip **business**."

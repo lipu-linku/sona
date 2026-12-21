@@ -1,0 +1,11 @@
+keyword = "final"
+
+[[definitions]]
+tok = "nanpa pini"
+eng = "the last item in a series"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi kulupu li kalama musi mute lon suno **nanpa pini**."
+eng = "Everyone sang songs together on the **final** day."

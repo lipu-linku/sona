@@ -1,0 +1,11 @@
+keyword = "motion"
+
+[[definitions]]
+tok = "tawa"
+eng = "the act of moving"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ijo li ken **tawa** tan seme a!?"
+eng = "How is **motion** possible at all!?"

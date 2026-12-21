@@ -1,0 +1,31 @@
+keyword = "fair"
+
+[[definitions]]
+tok = "∅, pona (tawa ale)"
+eng = "not favouring one party over another"
+pos = ""
+enumeration = "1a"
+
+[[definitions.examples]]
+tok = "sina wile e poka wan la, mi o tawa sewi e sike mani. ni li **pona sama tawa mi tu**."
+eng = "Pick a side and I'll flip this coin. I think that's **fair**."
+
+[[definitions]]
+tok = "pona"
+eng = "reasonable, acceptable"
+pos = ""
+enumeration = "1b"
+
+[[definitions.examples]]
+tok = "tenpo pini la, ona taso li jo e ken wawa. taso, jan ante li kama jo e ken wawa la, ni li **pona** ala tawa ona."
+eng = "They used to be the only ones with privilege. Now that others have that privilege, it seems **unfair** to them."
+
+[[definitions]]
+tok = "suwi, pona"
+eng = "beautiful"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan Pijona li meli **suwi nanpa wan** lon ma ni."
+eng = "Fiona was the **fairest** maiden in all the land."

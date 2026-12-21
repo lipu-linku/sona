@@ -1,0 +1,25 @@
+keyword = "prune"
+
+[[definitions]]
+tok = "kili, kili pi weka telo"
+eng = "A dried plum"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi majuna mute la mi o moku e **kili** ni mute: ona li pona tawa insa mi."
+eng = "I'm really old, so I have to eat lots of **prunes** that support my digestive health."
+
+[[definitions]]
+tok = "weka"
+eng = "To remove a portion of a countable set"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan Alison li **weka** e palisa tan kasi."
+eng = "Alison **pruned** the tree."
+
+[[definitions.examples]]
+tok = "jan Alison li **weka** e lipu pi wile ala tan kulupu lipu lon ilo."
+eng = "Alison **pruned** unwanted files from her database."

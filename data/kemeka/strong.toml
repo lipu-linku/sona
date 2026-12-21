@@ -1,0 +1,21 @@
+keyword = "strong"
+
+[[definitions]]
+tok = "wawa"
+eng = "powerful"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "jan **wawa** o jo e supa ni o tawa e ona."
+eng = "We need a **strong** person to pick up this cupboard and carry it."
+
+[[definitions]]
+tok = "wawa"
+eng = "intense"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi pilin e suwi **wawa** lon kon."
+eng = "The air had a **strong** sweet scent."

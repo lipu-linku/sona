@@ -1,0 +1,15 @@
+keyword = "again"
+
+[[definitions]]
+tok = "sin"
+eng = "anew, once more, back"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi weka lili li kama **sin**."
+eng = "I went away for a little bit and came back **again**."
+
+[[definitions.examples]]
+tok = "**sin** la mi wile toki e ni: mi utala ala. mi wile sona taso."
+eng = "Once **again**, I'd like to make it clear I'm not picking a fight, I just want to understand."

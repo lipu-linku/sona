@@ -1,0 +1,21 @@
+keyword = "sentence"
+
+[[definitions]]
+tok = "toki"
+eng = "statement, series of words"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**toki** ni li pakala ala."
+eng = "There are no errors in this **sentence**."
+
+[[definitions]]
+tok = "∅"
+eng = "punishment"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sina ike la mi pana e kili jaki tawa sina."
+eng = "I **sentence** you to rotten tomatoes for your crimes."

@@ -1,0 +1,11 @@
+keyword = "tooth"
+
+[[definitions]]
+tok = "kiwen uta"
+eng = "a hard structure in the mouths of many animals"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan li weka e **kiwen** tu tu tan **uta** mi."
+eng = "The surgeon removed four **teeth** from my mouth."

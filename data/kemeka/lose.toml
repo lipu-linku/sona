@@ -1,0 +1,25 @@
+keyword = "lose"
+
+[[definitions]]
+tok = "(li) weka"
+eng = "to no longer be in possession or company of"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "len mi li **weka**."
+eng = "I **lost** my hat."
+
+[[definitions.examples]]
+tok = "**weka** pi mama sina la mi wile e pilin pona lon sina."
+eng = "My condolences on the **loss** of your mother."
+
+[[definitions]]
+tok = "anpa"
+eng = "to fail or not succeed in a game"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "kulupu mi li **anpa** tawa kulupu ante."
+eng = "My team **lost** to the other team."

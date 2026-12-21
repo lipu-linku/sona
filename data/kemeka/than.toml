@@ -1,0 +1,11 @@
+keyword = "than"
+
+[[definitions]]
+tok = "tawa"
+eng = "(used in comparisons)"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sijelo mi li suli **tawa** sijelo sina."
+eng = "I'm taller **than** you."

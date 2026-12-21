@@ -1,0 +1,11 @@
+keyword = "former"
+
+[[definitions]]
+tok = "tenpo weka, tenpo pini"
+eng = "of the past"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**tenpo weka la** mi lawa e kulupu ni: ona li pilin pona tan jan!"
+eng = "I'm the **former** president of the Human Appreciation Society!"

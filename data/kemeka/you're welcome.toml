@@ -1,0 +1,12 @@
+keyword = "you're welcome"
+notes = "Much like for [thank you], Toki Pona has no fixed expression to respond to appreciation. If desired, one may return a compliment (*sina pona kin*, \"you're cool too\"), or compliment them for asking (*wile sina li pona*, \"it's great you asked\").\n\nNote that returning appreciation isn't universally expected across other languages, and as such, isn't usually expected in Toki Pona."
+
+[[definitions]]
+tok = "sina pona kin, ∅"
+eng = "response to \"[thank you]\""
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "\"lon la, wawa sina li pona!\" \"...a, **sina pona kin**\""
+eng = "\"Seriously, thanks for helping me carry that!\" \"Oh, **you're welcome**.\""

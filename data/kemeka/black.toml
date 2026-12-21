@@ -1,0 +1,11 @@
+keyword = "black"
+
+[[definitions]]
+tok = "pimeja"
+eng = "a dark color/shade"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina luka e mun lon open pi lipu ni la lipu li kama **pimeja**."
+eng = "If you click the moon at the top of this page, it becomes **black**."

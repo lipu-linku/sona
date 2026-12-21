@@ -1,0 +1,31 @@
+keyword = "light"
+
+[[definitions]]
+tok = "walo"
+eng = "of a color: pale, close to white"
+pos = "adj"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "selo pi waso lili li jelo **walo**."
+eng = "The ducklings' feathers are a **light** yellow."
+
+[[definitions]]
+tok = "suno"
+eng = "visible light or a source of it"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sewi li lukin e **suno**. **suno** li pona."
+eng = "God saw that the **light** was good."
+
+[[definitions]]
+tok = "lili (tawa luka)"
+eng = "lacking in weight, easy to lift"
+pos = "adj"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "ona li suli tawa lukin; taso, nasa la, ona li **lili tawa luka**."
+eng = "It may look big, but it is surprisingly **light**."

@@ -1,0 +1,15 @@
+keyword = "best friend"
+
+[[definitions]]
+tok = "(jan) suli, (jan) poka (suli, wawa)"
+eng = "an emotionally close person deemed important; an especially important [friend]"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan Wansin en jan Ili li **poka wawa**, li ijo mute lon poka."
+eng = "Wenjing and Yili are **best friends** and do many things together."
+
+[[definitions.examples]]
+tok = "sina sona ala sona e ni: sina **suli mute tawa** mi?"
+eng = "Do you know that you're my **best friend**?"

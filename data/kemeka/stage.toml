@@ -1,0 +1,11 @@
+keyword = "stage"
+
+[[definitions]]
+tok = "supa"
+eng = "raised surface for performances"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan li tawa wawa musi e sijelo tan kalama la jan pi pana kalama li kama pilin e ni: **supa** pi anpa ona li tawa."
+eng = "The audience was going so wild over the music that the performer could feel the **stage** rattle beneath them."

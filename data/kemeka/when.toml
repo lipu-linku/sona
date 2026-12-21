@@ -1,0 +1,31 @@
+keyword = "when"
+
+[[definitions]]
+tok = "lon tenpo seme"
+eng = "at what time"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**tenpo seme** la soweli lili li kama lon?"
+eng = "**When** were the kittens born?"
+
+[[definitions]]
+tok = "lon seme"
+eng = "in what circumstance"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "nimi 'li' o weka **lon seme**?"
+eng = "**When** does the word 'li' get dropped?"
+
+[[definitions]]
+tok = "la"
+eng = "in the situation that, if"
+pos = ""
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "sina tawa lon nasin **la** o awen lukin pona e ale."
+eng = "Be careful **when** crossing the street."

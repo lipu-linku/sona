@@ -1,0 +1,15 @@
+keyword = "recent"
+
+[[definitions]]
+tok = "sin, pi tenpo poka"
+eng = "[new], temporally [close]"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "lipu ona **sin** la ona li toki e nasin ni: sona len pi kulupu Kita li kama len ala."
+eng = "They detailed the GitHub vulnerability in a **recent** blog post."
+
+[[definitions.examples]]
+tok = "musi Manka la ijo sin **pi tenpo poka** li pona mute ala."
+eng = "**Recent** Minecraft updates haven't been great."

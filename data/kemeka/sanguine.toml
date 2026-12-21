@@ -1,0 +1,15 @@
+keyword = "sanguine"
+
+[[definitions]]
+tok = "pi telo sijelo, pi telo loje"
+eng = "of or relating to [blood]"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "monsuta **pi telo loje** li moku e telo loje mute."
+eng = "The **sanguine** horror consumed vast amounts of blood."
+
+[[definitions.examples]]
+tok = "mi moku e moku **pi telo sijelo** li pilin pona."
+eng = "I savored the **sanguine** delicacy."

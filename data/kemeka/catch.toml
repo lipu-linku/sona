@@ -1,0 +1,25 @@
+keyword = "catch"
+
+[[definitions]]
+tok = "jo, pini"
+eng = "to grasp and stop an object moving through the air"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "jan li pana e kili tawa mi. mi alasa **jo** e ona li ken ala."
+eng = "Someone threw an apple my way. I tried to catch it, but I couldn't."
+
+[[definitions.examples]]
+tok = "mi ken ala **pini** e sike. ona li kama lon poki pi monsi mi."
+eng = "I couldn't **catch** the ball. It landed in the goal behind me."
+
+[[definitions]]
+tok = "kute"
+eng = "to understand (spoken language)"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "a. mi **kute** ala e sina."
+eng = "Sorry, I didn't **catch** that."

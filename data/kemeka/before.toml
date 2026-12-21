@@ -1,0 +1,15 @@
+keyword = "before"
+
+[[definitions]]
+tok = "… la (ijo) li (awen) kama ala"
+eng = "occuring when something else hasn't happened yet"
+pos = "prep"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi kama la jan **li awen pali ala**."
+eng = "I arrived **before** people started working."
+
+[[definitions.examples]]
+tok = "o weka lon **tenpo** ni: sewi li **pimeja ala**."
+eng = "Leave **before** it gets dark."

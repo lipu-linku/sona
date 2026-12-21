@@ -1,0 +1,49 @@
+keyword = "live"
+
+[[definitions]]
+tok = "lon {ma} (lon tenpo mute), awen lon"
+eng = "to settle in a place"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**tenpo mute la** mi **lon** ma Anpu."
+eng = "I **live** in Hamburg."
+
+[[definitions.examples]]
+tok = "mi **awen lon** ma Lipelata lon tenpo sike tu."
+eng = "I have **lived** in Riberalta for two years."
+
+[[definitions]]
+tok = "nasin, {mi, sina, ona}"
+eng = "to spend one's [life] a certain way"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "a... **nasin** ni anu seme la sina **sina**?"
+eng = "Oh... do you really **live** like this?"
+
+[[definitions.examples]]
+tok = "mi lon **nasin** wawa sama jan sewi."
+eng = "We were **living** like kings."
+
+[[definitions]]
+tok = "musi, pona"
+eng = "to have a fulfilling, enjoyable life"
+pos = ""
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "tenpo mute la mi tawa ala tenpo musi li toki ala tawa kulupu. **nasin** mi li **musi** ala."
+eng = "I rarely go out to events or talk to people. I'm not really **living my life**."
+
+[[definitions]]
+tok = "pana (lon tenpo ni)"
+eng = "currently active and transmitting, of various media forms"
+pos = ""
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "o toki nasa ala! mi **pana lon tenpo** poka!"
+eng = "Don't say anything strange, we're **live** in a moment!"

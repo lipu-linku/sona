@@ -1,0 +1,11 @@
+keyword = "town"
+
+[[definitions]]
+tok = "ma (tomo)"
+eng = "a small, permanently inhabited, named, built-up region"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li weka tan **ma tomo** ona li tawa tomo sona."
+eng = "They left their home**town** to go to university."

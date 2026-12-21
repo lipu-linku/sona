@@ -1,0 +1,15 @@
+keyword = "a"
+
+[[definitions]]
+tok = "∅, wan"
+eng = "one thing"
+pos = "art"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi moku e pan."
+eng = "I ate **a** cookie."
+
+[[definitions.examples]]
+tok = "mi moku e pan **wan** taso."
+eng = "I only ate **a** cookie."

@@ -1,0 +1,41 @@
+keyword = "yeah"
+
+[[definitions]]
+tok = "(repeat the main verb)"
+eng = "(affirmative answer to a question); [yes]"
+pos = "interj"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "sina wile ala wile tawa musi lon ma kasi? — **wile a**!"
+eng = "Do you want to take a walk at the park? — **Yeah**!"
+
+[[definitions]]
+tok = "wawa, pona, a"
+eng = "(said in excitement)"
+pos = "interj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "poki mi li kama ala kama? ... **pona a**!! lipu la ona li kama lon tomo mi lon tenpo poka."
+eng = "Has my package arrived yet? ... **Yeah**!! The website says it'll arrive today."
+
+[[definitions]]
+tok = "a"
+eng = "(acknowledgement); [okay]"
+pos = "interj"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "nasin ni li pakala. — **a**, ni li ken lon."
+eng = "That idea won't work. — **Yeah**, you're probably right."
+
+[[definitions]]
+tok = "a, mu"
+eng = "(filler syllable used in singing)"
+pos = "interj"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "mi tawa li tawa la mi pilin **a** akesi."
+eng = "I'm walking and walking, feeling like a reptile, **yeah**."

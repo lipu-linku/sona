@@ -1,0 +1,21 @@
+keyword = "power"
+
+[[definitions]]
+tok = "wawa"
+eng = "energy produced under electrical or mechanical form, that can make a device operational"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**wawa** ilo li poka ala."
+eng = "Its **power** is low."
+
+[[definitions]]
+tok = "wawa, lawa (ken)"
+eng = "the ability to influence one or multiple events"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ike la jan mute **wawa** li ike."
+eng = "Unfortunately, many people in **power** are cruel."

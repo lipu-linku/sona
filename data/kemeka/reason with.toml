@@ -1,0 +1,11 @@
+keyword = "reason with"
+
+[[definitions]]
+tok = "kama e pilin sama lon"
+eng = "to convince"
+pos = "v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi sona ala e nasin ni: mi ken **kama e pilin sama lon** mama mi."
+eng = "I don't know how to **reason with** my dad."

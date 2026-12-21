@@ -1,0 +1,21 @@
+keyword = "which"
+
+[[definitions]]
+tok = "seme"
+eng = "what out of a set of options"
+pos = "pn"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "sina la poki ni **seme** li suwi nanpa wan lon noka mi?"
+eng = "**Which** of these shoes do you think suit me best?"
+
+[[definitions]]
+tok = "nanpa seme"
+eng = "what number, what position"
+pos = "pn"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mama sewi Lejo nanpa luka luka tu tu li mama **nanpa seme**? — nanpa TAMMMLT."
+eng = "**Which** pope is Pope Leo XIV? — The 267th."

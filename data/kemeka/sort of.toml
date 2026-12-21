@@ -1,0 +1,31 @@
+keyword = "sort of"
+
+[[definitions]]
+tok = "lili"
+eng = "to some extent but not entirely; partially, somewhat"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi ken sona **lili** e toki ni."
+eng = "I **sort of** understand that comment."
+
+[[definitions]]
+tok = "sama, lili la … sama"
+eng = "somewhat similar to something else"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**lili la** kili loje li ken **sama** kiwen"
+eng = "Apples can be **sort of** like rocks."
+
+[[definitions]]
+tok = "nasin; seme"
+eng = "type of; kind of"
+pos = ""
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "sina jan pi **nasin** seme / sina jan **seme**"
+eng = "What **sort of** person are you?"

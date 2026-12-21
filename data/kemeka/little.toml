@@ -1,0 +1,21 @@
+keyword = "little"
+
+[[definitions]]
+tok = "lili"
+eng = "small in quantity or size"
+pos = "adj"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "tenpo kama **lili** la, ma li lukin ala e mi. taso sina lukin e mi. mi lon la, sina lon kin."
+eng = "In a **little** while the world will no longer see me, but you will see me; because I live, you also will live."
+
+[[definitions]]
+tok = "suli ala"
+eng = "unimportant, insignificant"
+pos = "adj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "o kute a! sina jaki pi **suli ala** o!"
+eng = "Listen up, you **little** shit!"

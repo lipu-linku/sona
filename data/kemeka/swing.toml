@@ -1,0 +1,11 @@
+keyword = "swing"
+
+[[definitions]]
+tok = "ilo tawa musi, supa tawa"
+eng = "swing set; hanging seat that can swing back and forth, used as a toy"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi tawa musi lon **supa** li pilin musi tan ni."
+eng = "I was delighted when using the **swing**."

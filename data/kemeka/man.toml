@@ -1,0 +1,31 @@
+keyword = "man"
+
+[[definitions]]
+tok = "mije, mije suli"
+eng = "a masculine adult"
+pos = "n"
+enumeration = "1a"
+
+[[definitions.examples]]
+tok = "mi olin e **mije**."
+eng = "I love **men**."
+
+[[definitions]]
+tok = "jan"
+eng = "a person"
+pos = "n"
+enumeration = "1b"
+
+[[definitions.examples]]
+tok = "**jan** li tawa nasin telo."
+eng = "A **man** has fallen into the river."
+
+[[definitions]]
+tok = "jan (ale)"
+eng = "humanity (especially as opposed to other species)"
+pos = "n"
+enumeration = "1c"
+
+[[definitions.examples]]
+tok = "tawa ni li lili tawa jan wan, li suli tawa **jan ale**."
+eng = "That's one small step for a man, but one giant leap for **mankind**."

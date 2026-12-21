@@ -1,0 +1,55 @@
+keyword = "just"
+
+[[definitions]]
+tok = "taso"
+eng = "only"
+pos = "adv"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "sitelen li musi **taso** li toki ala e ijo suli."
+eng = "It was **just** a funny movie without any deeper themes."
+
+[[definitions]]
+tok = "(o) ∅"
+eng = "(used in polite commands)"
+pos = "adv"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi o tawa seme? **o** toki e nasin."
+eng = "**Just** tell me where I need to go."
+
+[[definitions]]
+tok = "a"
+eng = "(used for emphasis)"
+pos = "adv"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "mi sona ala e nasin pona **a**..."
+eng = "I **just** don't know what to do..."
+
+[[definitions]]
+tok = "tenpo poka a; ∅"
+eng = "in the immediate past"
+pos = "adv"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "mi esun e pan luka tu lon **tenpo poka**."
+eng = "I **just** bought seven bread rolls."
+
+[[definitions.examples]]
+tok = "a! ona li pana e toki!"
+eng = "Oh! She **just** sent me a message!"
+
+[[definitions]]
+tok = "(lawa la) pona"
+eng = "moral, fair, ethical"
+pos = "adj"
+enumeration = "5"
+
+[[definitions.examples]]
+tok = "nasin lawa **pona** la jan o pana e ike sama tawa jan ale."
+eng = "A **just** system is one that hands the same punishment to everyone."

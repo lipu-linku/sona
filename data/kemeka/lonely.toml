@@ -1,0 +1,11 @@
+keyword = "lonely"
+
+[[definitions]]
+tok = "taso; pilin ike tan taso"
+eng = "dejected due to being [alone]"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina weka li poka ala lon sijelo mi la mi **pilin ike** a."
+eng = "It just gets **lonely** when you're far away and not in my lap."

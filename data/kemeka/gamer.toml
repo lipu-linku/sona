@@ -1,0 +1,11 @@
+keyword = "gamer"
+
+[[definitions]]
+tok = "jan musi, jan pi musi ilo"
+eng = "someone who plays enjoyable programs on computers"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi toki ala tawa **jan pi musi ilo** tan ni: mi lili, la musi ilo li moli e mama mama mi."
+eng = "I don't talk to **gamers** because gaming killed my grandma."

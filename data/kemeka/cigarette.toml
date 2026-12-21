@@ -1,0 +1,11 @@
+keyword = "cigarette"
+
+[[definitions]]
+tok = "palisa pi kon nasa"
+eng = "small stick that produces intoxicating smoke when burned"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li seli e **palisa** li moku e kon nasa ona."
+eng = "She lit the **cigarette** and took a drag of its smoke."

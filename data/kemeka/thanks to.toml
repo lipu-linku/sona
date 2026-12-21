@@ -1,0 +1,11 @@
+keyword = "thanks to"
+
+[[definitions]]
+tok = "tan"
+eng = "[because of]"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "wawa!! tomo mi li kama pona sin! ni li ken **tan** pali sina taso."
+eng = "Amazing!! My house is clean again! And it's all **thanks to** your help."

@@ -1,0 +1,11 @@
+keyword = "its"
+
+[[definitions]]
+tok = "ona"
+eng = "(possessive of '[it]')"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ilo li kama pini a e sin **ona**!"
+eng = "It finally finished **its** updates!"

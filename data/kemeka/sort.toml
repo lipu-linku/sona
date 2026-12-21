@@ -1,0 +1,11 @@
+keyword = "sort"
+
+[[definitions]]
+tok = "nasin"
+eng = "to put into an order"
+pos = "v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "o **nasin** e lipu kepeken nimi ona."
+eng = "Please **sort** the books by name."

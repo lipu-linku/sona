@@ -1,0 +1,11 @@
+keyword = "must"
+
+[[definitions]]
+tok = "o"
+eng = "required to"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi **o** kama sin lon tomo mi, o lape."
+eng = "I **must** go home and sleep."

@@ -1,0 +1,11 @@
+keyword = "blush"
+
+[[definitions]]
+tok = "(kama) loje"
+eng = "to turn red in the face out of emotion"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "toki suwi la **sinpin** ona li **kama loje**."
+eng = "They **blushed** at the compliment."

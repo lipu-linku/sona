@@ -1,0 +1,11 @@
+keyword = "lost"
+
+[[definitions]]
+tok = "weka; sona ala e ma [ijo]"
+eng = "the state of being accidentally missing"
+pos = "adj"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "suno ni la, mi alasa e ilo weka mi. taso, awen la, mi **sona ala e ma ona**."
+eng = "Today I looked for my **lost** phone, but I still don't know where it is."

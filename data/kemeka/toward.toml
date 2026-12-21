@@ -1,0 +1,21 @@
+keyword = "toward"
+
+[[definitions]]
+tok = "tawa"
+eng = "approaching"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi o **tawa** tomo."
+eng = "Let's head **towards** the lighthouse."
+
+[[definitions]]
+tok = "lon (poka)"
+eng = "in the vicinity of"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi pilin e pakala **lon** sewi noka."
+eng = "I'm feeling a bit of pain **toward** the top of my thigh."

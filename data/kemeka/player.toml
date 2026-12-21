@@ -1,0 +1,25 @@
+keyword = "player"
+
+[[definitions]]
+tok = "jan musi"
+eng = "participant in a game"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**jan** wawa a **pi utala musi** kin li wawa ala lon open."
+eng = "Even the best sports **players** were inept when they started."
+
+[[definitions.examples]]
+tok = "**jan musi** tu tu li kama la musi li open."
+eng = "The game starts once four **players** have joined."
+
+[[definitions]]
+tok = "jan ike, wile ala e olin"
+eng = "person seeking a less deep relationship than their partner but hiding this fact for their own gain"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sina wile ala e ona. ona li **wile ala e olin** li wile e sijelo sina taso."
+eng = "You don't need him. He's a **player**."

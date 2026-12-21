@@ -1,0 +1,16 @@
+keyword = "all"
+notes = "Be careful with the meanings of \"entire\" vs \"every\", which are often distinct but both expressed through ale:\n\n- ***ale** pi tenpo suno la mi lon tomo.* I have been home all day. (= the entire day)\n- *tenpo suno **ale** la mi lon tomo.* I have been home every day. (= for all of the days)"
+
+[[definitions]]
+tok = "ale"
+eng = "all"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ilo **ale** li wile e wawa."
+eng = "**All** implements require some kind of energy."
+
+[[definitions.examples]]
+tok = "mi **ale** li pilin pona tan sitelen musi."
+eng = "We **all** enjoyed the movie."

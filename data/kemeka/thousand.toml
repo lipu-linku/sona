@@ -1,0 +1,22 @@
+keyword = "thousand"
+notes = "*luka luka ale* (abbreviated *LLA*) follows the [nasin nanpa pona](https://sona.pona.la/wiki/nasin_nanpa_pona) principle, which is adopted by most proficient speakers. Before NNP the common principle would yield *ale ale ale ale ale ale ale ale ale ale*.  \n\nExpressing numbers in the thousands can feel counterintuitive. For example, 8 = LTW and 1000 = LLA, but 8000 = MMMMA, not LTWLLA. This is because nasin nanpa pona relies on integer powers of 100. It helps to think of numbers such as 8000 not as *eight thousand*, but as *eighty hundred*."
+
+[[definitions]]
+tok = "mute"
+eng = "a large amount"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "ma Mewika la jan pi **mute** ike li moli tan ilo utala."
+eng = "**Thousands** of people in the US die every month from firearms."
+
+[[definitions]]
+tok = "luka luka ale"
+eng = "precisely ten [hundred]"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "tenpo sike pini **LLA** anu poka la jan Wilijan li kama lon ma Inli li anpa e ona li kama lawa e ona."
+eng = "A **thousand** years ago or so, William invaded and conquered England."

@@ -1,0 +1,15 @@
+keyword = "overt"
+
+[[definitions]]
+tok = "len ala"
+eng = "able to be seen by others, open, without hiding"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li **len ala** e pilin ike ona pi kulupu Jejusi."
+eng = "He is **overt** about his anti-Semitism."
+
+[[definitions.examples]]
+tok = "mi luka e lawa sina la pilin pona sina pi **len ala** li suwi a."
+eng = "When I pat you on the head, your **overt** enjoyment is delightful."

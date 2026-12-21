@@ -1,0 +1,22 @@
+keyword = "doctor"
+notes = "in English, the title \"doctor\" is typically earned by someone after years of study in a medical or non-medical field, and describes a very high level of expertise. Keep in mind that conveying this level of expertise may not come automatically with any of the phrasing provided in these examples. If important, it may be necessary to explain or describe someone's background in their field, acknowledge their authority in it, and mention how other members of their field feel about them (like some who were previously doctors may have their medical license revoked, and a description of their background that omits that would be misleading in toki pona, where in English it would be implicit within \"disgraced\")"
+
+[[definitions]]
+tok = "jan, jan sijelo, jan pi pona sijelo"
+eng = "a medical professional"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**jan ni** li pona e insa mi ni: **ona li kama e telo tan moku**."
+eng = "This is my **gastrointestinologist**."
+
+[[definitions]]
+tok = "jan, jan sona, jan pi {field of expertise}"
+eng = "an expert in a field who graduated with a PhD or equivalent"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**jan pi sona toki** li utala mute a."
+eng = "**Doctors of linguistics** very frequently debate."

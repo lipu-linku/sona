@@ -1,0 +1,21 @@
+keyword = "complete"
+
+[[definitions]]
+tok = "pini"
+eng = "finished"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi awen **pini** ala e pali mi."
+eng = "My work still isn't **complete**."
+
+[[definitions]]
+tok = "ale"
+eng = "full, entire"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "toki **ale** pi jan Sepi li lon lipu ni."
+eng = "This book consists a **complete** collection of Shakespeare's works."

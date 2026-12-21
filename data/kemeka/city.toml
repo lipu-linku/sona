@@ -1,0 +1,25 @@
+keyword = "city"
+
+[[definitions]]
+tok = "ma, ma tomo, kulupu tomo"
+eng = "group of houses"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "ike la mi en olin mi li lon ala **ma** sama."
+eng = "Unfortunately, me and my partner are not in the same **city**."
+
+[[definitions]]
+tok = "ma pi {tomo, esun, ...} mute, insa ma"
+eng = "city center, rural area"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**ma** mi la jan mute mi li lon **insa** ona. mi lon selo"
+eng = "Many of my friends live in the **city**. I live on the outskirts."
+
+[[definitions.examples]]
+tok = "mi tawa **ma esun** li esun e len."
+eng = "I'm going to the **city** to shop for clothes."

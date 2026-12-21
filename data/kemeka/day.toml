@@ -1,0 +1,11 @@
+keyword = "day"
+
+[[definitions]]
+tok = "(tenpo) suno"
+eng = "a unit of time made up of 24 hours"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**suno** tu wan la mi awen, taso ona li awen toki ala tawa mi."
+eng = "I've waiting for three days, but she still hasn't spoken to me."

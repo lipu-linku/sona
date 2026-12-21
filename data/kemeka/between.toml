@@ -1,0 +1,11 @@
+keyword = "between"
+
+[[definitions]]
+tok = "lon insa"
+eng = "in the middle of"
+pos = "prep"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi **lon insa** pi kasi walo pi kasi loje."
+eng = "I'm **between** the white bush and the pink bush."

@@ -1,0 +1,21 @@
+keyword = "beneath"
+
+[[definitions]]
+tok = "lon anpa"
+eng = "on the underside of"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "kule wawa li **lon anpa** pi suno suli."
+eng = "Colors glowed vividly **beneath** the chandelier."
+
+[[definitions]]
+tok = "anpa, ∅"
+eng = "lower in social status"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi wile ala pali jaki. mi jan anpa ala."
+eng = "That sort of cleaning work is **beneath** me."

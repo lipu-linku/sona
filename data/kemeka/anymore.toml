@@ -1,0 +1,15 @@
+keyword = "anymore"
+
+[[definitions]]
+tok = "kama ... ala; ... li weka"
+eng = "no longer"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi **kama** olin **ala** e sina. mi weka."
+eng = "I don't love you **anymore**. Goodbye."
+
+[[definitions.examples]]
+tok = "ijo li ante lon insa mi. pilin monsuta mi **li weka**."
+eng = "Something must have changed in me. I don't fear it **anymore**."

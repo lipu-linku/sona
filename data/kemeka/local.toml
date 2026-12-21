@@ -1,0 +1,15 @@
+keyword = "local"
+
+[[definitions]]
+tok = "ma ni, ma {mi}, poka"
+eng = "[nearby]"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi esun e sitelen sin. jan **pi ma ni** li sitelen e ona."
+eng = "I bought a new painting from a **local** artist."
+
+[[definitions.examples]]
+tok = "mi tawa **ma** Ansetan li kama sona e ni ike: esun moku pona ala li lon **ona**."
+eng = "When I went to Amsterdam, I was disappointed by the lack of good **local** restaurants."

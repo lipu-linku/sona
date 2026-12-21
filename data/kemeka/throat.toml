@@ -1,0 +1,11 @@
+keyword = "throat"
+
+[[definitions]]
+tok = "(anpa) uta, (insa) uta"
+eng = "gullet, oesophagus"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ike, kili li pini e **uta** mi!! o pona e mi!!"
+eng = "Crap, something's stuck in my **throat**!! Help me!!"

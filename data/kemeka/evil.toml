@@ -1,0 +1,11 @@
+keyword = "evil"
+
+[[definitions]]
+tok = "ike"
+eng = "morally [bad]"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "suno ni la mi wile **ike**. mi moli e soweli suwi luka luka."
+eng = "Today I will be **evil** and kill ten puppies."

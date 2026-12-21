@@ -1,0 +1,15 @@
+keyword = "trick"
+
+[[definitions]]
+tok = "nasin (nasa)"
+eng = "a method, especially one that is surprising or unexpected"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**nasin** pona la o jo e ona sama ni: sewi li lon poka."
+eng = "The **trick** is to hold it sideways."
+
+[[definitions.examples]]
+tok = "jan wawa ale li wile utala e **nasin nasa** ni!"
+eng = "Experts hate this simple **trick**!"

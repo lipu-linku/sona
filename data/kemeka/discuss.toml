@@ -1,0 +1,11 @@
+keyword = "discuss"
+
+[[definitions]]
+tok = "toki"
+eng = "to talk about"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li **toki** e tenpo ken taso."
+eng = "They were **discussing** merely hypothetical scenarios."

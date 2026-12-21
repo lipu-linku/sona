@@ -1,0 +1,21 @@
+keyword = "lover"
+
+[[definitions]]
+tok = "jan olin"
+eng = "someone [love]d, romantic partner"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi pakala e mi ante lon nasin pi **jan olin** a."
+eng = "We hurt each other like **lovers** do."
+
+[[definitions]]
+tok = "jan unpa"
+eng = "sexual partner"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "tenpo pimeja la sina kama **unpa** e **jan** sin anu seme?"
+eng = "Looks like you have a new **lover** for the nights?"

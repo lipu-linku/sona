@@ -1,0 +1,11 @@
+keyword = "medical"
+
+[[definitions]]
+tok = "misikeke, (tawa) pona sijelo"
+eng = "pertaining to medicine"
+pos = "adj"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li kama sona lon tomo pi sona **misikeke**."
+eng = "She's going to **medical** school."

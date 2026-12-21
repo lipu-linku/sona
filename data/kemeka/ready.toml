@@ -1,0 +1,11 @@
+keyword = "ready"
+
+[[definitions]]
+tok = "pali"
+eng = "prepared, to prepare"
+pos = "adj, v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan ale pi ma tomo ni li **pali** mute la ma tomo li awen pona lon ni: lete wawa li kama."
+eng = "Everyone in the city got **ready** for the incoming freezing weather."

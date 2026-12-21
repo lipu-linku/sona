@@ -1,0 +1,11 @@
+keyword = "although"
+
+[[definitions]]
+tok = "taso"
+eng = "despite"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sewi li pimeja ike. **taso** mi awen musi."
+eng = "**Although** the sky is a dismal gray, I'm still having fun."

@@ -1,0 +1,21 @@
+keyword = "might"
+
+[[definitions]]
+tok = "ken"
+eng = "to possibly be"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "ni li **ken** pona a!"
+eng = "This **might** be really good!"
+
+[[definitions]]
+tok = "wawa"
+eng = "power"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "kulupu li alasa pini e jan ike kepeken **wawa** ale ona."
+eng = "The army tried to stop the villain with all their **might**."

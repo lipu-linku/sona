@@ -1,0 +1,11 @@
+keyword = "allow"
+
+[[definitions]]
+tok = "ken"
+eng = "to give permission or make possible"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mama li **ken e** len noka pi jaki ala taso lon insa tomo."
+eng = "The parents only **allow** clean shoes inside the house."

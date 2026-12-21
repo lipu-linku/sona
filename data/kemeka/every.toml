@@ -1,0 +1,11 @@
+keyword = "every"
+
+[[definitions]]
+tok = "ale"
+eng = "all"
+pos = "adj"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi lukin e lipu **ale** lon ni."
+eng = "I've read **every** book here."

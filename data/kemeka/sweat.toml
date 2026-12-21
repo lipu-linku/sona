@@ -1,0 +1,11 @@
+keyword = "sweat"
+
+[[definitions]]
+tok = "telo selo"
+eng = "bodily fluid expelled by the skin to cool one's body"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi pali wawa la **selo** mi li kama pana e **telo**."
+eng = "I've worked up a **sweat**."

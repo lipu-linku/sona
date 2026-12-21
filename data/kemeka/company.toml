@@ -1,0 +1,21 @@
+keyword = "company"
+
+[[definitions]]
+tok = "kulupu"
+eng = "a group of people working together under a legal entity"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mama mi li open e **kulupu** lili pi meli taso."
+eng = "My mother started a small **company** of only women."
+
+[[definitions]]
+tok = "lawa"
+eng = "a legal entity"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi toki tawa **lawa** la ona li wile weka e mi tan ni: nanpa mi li lili ike."
+eng = "When I talked to the **company,** they told me that they're firing me because my number is too low."

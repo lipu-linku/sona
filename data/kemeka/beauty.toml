@@ -1,0 +1,15 @@
+keyword = "beauty"
+
+[[definitions]]
+tok = "(pilin) suwi, ijo suwi"
+eng = "pleasantness, prettiness"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "poka ale la mi lukin e **ijo suwi**."
+eng = "I saw **beauty** all around me."
+
+[[definitions.examples]]
+tok = "jan li lukin e toki **suwi** wawa la tenpo la ona li sona ala toki e suwi ona tawa jan ante."
+eng = "It can be difficult to explain the **beauty** of a poem to others."

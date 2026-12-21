@@ -1,0 +1,15 @@
+keyword = "insert"
+
+[[definitions]]
+tok = "insa e ..., pana (tawa insa)"
+eng = "to put on the inside"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "o **pana** e mani la musi li open."
+eng = "**Insert** a coin to begin the game."
+
+[[definitions.examples]]
+tok = "mi wile ike musi e jan li **pana** e toki nasa **tawa insa** pi toki ona."
+eng = "I **inserted** a bizarre sentence into his speech as a prank."

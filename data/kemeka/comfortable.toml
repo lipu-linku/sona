@@ -1,0 +1,25 @@
+keyword = "comfortable"
+
+[[definitions]]
+tok = "suwi, pona"
+eng = "pleasant"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "jan li ken jo **pona** e ilo."
+eng = "The tool is **comfortable** to hold."
+
+[[definitions.examples]]
+tok = "mi wile lon supa ko **suwi**."
+eng = "I want to sit in the **comfortable** chair."
+
+[[definitions]]
+tok = "pona, ike ala"
+eng = "(of a person) at ease"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan li toki e moli la ni li **pona** ala tawa mi."
+eng = "I'm not **comfortable** with discussions around death."

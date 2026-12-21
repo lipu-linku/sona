@@ -1,0 +1,11 @@
+keyword = "revive"
+
+[[definitions]]
+tok = "{lon, kama} sin (e jan moli)"
+eng = "to undo someone's death"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi lon sin, li **kama sin**, li moli ala."
+eng = "I'm alive, I'm **revived**, I survived."

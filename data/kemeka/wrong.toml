@@ -1,0 +1,29 @@
+keyword = "wrong"
+
+[[definitions]]
+tok = "ike, lon ala, pakala"
+eng = "incorrect"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "toki sina li **pakala**. o kute e tan."
+eng = "Your explanation is **wrong**, and here's why."
+
+[[definitions.examples]]
+tok = "ijo pi toki ona li **lon ala**."
+eng = "The things he said are **wrong**."
+
+[[definitions.examples]]
+tok = "mi pana e nanpa **ike** la ilo li toki sama ni: \"jan pi nanpa sina li lon ala.\""
+eng = "I entered the **wrong** number, so the answerphone was all like \"Number not registered\"."
+
+[[definitions]]
+tok = "ike"
+eng = "morally or ethically unacceptable"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi weka e ijo tan jan pi mani lili la mi **ike** a!"
+eng = "It's **wrong** to steal from a poor person!"

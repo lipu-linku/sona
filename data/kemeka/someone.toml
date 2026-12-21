@@ -1,0 +1,11 @@
+keyword = "someone"
+
+[[definitions]]
+tok = "jan"
+eng = "an unspecified person"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**jan** li lanpan ala lanpan e ni?"
+eng = "Did **someone** take this?"

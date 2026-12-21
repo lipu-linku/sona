@@ -1,0 +1,31 @@
+keyword = "late"
+
+[[definitions]]
+tok = "lon pini suno, lon kama pimeja"
+eng = "towards the end of a day"
+pos = "adj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**pimeja li kama**. mi o tawa tomo mi."
+eng = "**It's getting late**. Let's go home."
+
+[[definitions]]
+tok = "kama lon tenpo ike"
+eng = "arriving after an expected time"
+pos = "adj"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "ilo tawa mi li **kama lon ala tenpo wile**."
+eng = "My train **arrived late**."
+
+[[definitions]]
+tok = "moli"
+eng = "euphemistically about death"
+pos = "adj"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "tenpo weka la mama mi li **moli** ala la ona li lon tomo ni."
+eng = "This was the home of my **late** grandfather."

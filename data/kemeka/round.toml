@@ -1,0 +1,11 @@
+keyword = "round"
+
+[[definitions]]
+tok = "sike"
+eng = "in the approximate shape of a circle or sphere"
+pos = "adj"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sitelen O li **sike**. kalama ona la o **sike** e uta sina."
+eng = "The letter O is **round**. To pronounce its sound, make your mouth **round**."

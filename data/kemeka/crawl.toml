@@ -1,0 +1,15 @@
+keyword = "crawl"
+
+[[definitions]]
+tok = "tawa"
+eng = "to move slowly with the body close to the ground"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "pipi li **tawa** lon ma li alasa e kasi moku."
+eng = "The bug **crawled** across the ground in search of a leaf to eat."
+
+[[definitions.examples]]
+tok = "kulupu li **tawa** lon lupa lili."
+eng = "They **crawled** through a narrow cave."

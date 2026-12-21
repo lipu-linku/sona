@@ -1,0 +1,12 @@
+keyword = "folder"
+notes = "*poki* may be followed by a word describing its contents. A folder of physical documents is likely to be called *poki lipu*, but other words are possible, like *poki kalama* for a digital folder of audio files."
+
+[[definitions]]
+tok = "poki (lipu)"
+eng = "container for documents, physical or metaphorical"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi pana e sitelen ale pi tawa mi tawa **poki** wan."
+eng = "I put all our travel pictures into one **folder**."

@@ -1,0 +1,25 @@
+keyword = "nothing"
+
+[[definitions]]
+tok = "(ijo) ala"
+eng = "the absence of objects"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi sona e ijo wan taso: mi sona e **ala**."
+eng = "I know one thing, and that is that I know **nothing**."
+
+[[definitions.examples]]
+tok = "mi pali e lipu ike. toki sina li pona ala e pilin. **ala** li ken pona e pilin."
+eng = "I wrote a bad book. Your words don't make me feel better. **Nothing** can make me feel better."
+
+[[definitions]]
+tok = "suli ala"
+eng = "something unimportant"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "a! ona li **suli ala**..."
+eng = "Oh! It's **nothing**."

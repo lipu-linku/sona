@@ -1,0 +1,15 @@
+keyword = "authority"
+
+[[definitions]]
+tok = "ken, lawa"
+eng = "ability or permission to be in command"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sitelen li suno la wawa li tawa lon insa sina. sina **ken**."
+eng = "As the symbol glows, power courses through you. **Authority**."
+
+[[definitions.examples]]
+tok = "open la ona li toki utala e ni: ona a li **lawa** e kulupu."
+eng = "He asserted his **authority** over the team right from the start."

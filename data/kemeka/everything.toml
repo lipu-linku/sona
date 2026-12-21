@@ -1,0 +1,11 @@
+keyword = "everything"
+
+[[definitions]]
+tok = "(ijo) ale"
+eng = "all things"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**ijo ale** li ken lon."
+eng = "**Everything** is possible."

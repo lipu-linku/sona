@@ -1,0 +1,11 @@
+keyword = "hidden"
+
+[[definitions]]
+tok = "len"
+eng = "concealed, kept from view"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "lipu mi **len** li weka."
+eng = "My **hidden** book is missing."

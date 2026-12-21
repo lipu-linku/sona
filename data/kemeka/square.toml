@@ -1,0 +1,21 @@
+keyword = "square"
+
+[[definitions]]
+tok = "leko"
+eng = "four-sided regular polygon"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "ni li palisa sike. ona o lon... lupa **leko**!"
+eng = "This is a cylinder. It goes in... the **square** hole!"
+
+[[definitions]]
+tok = "supa, ma (musi, kulupu)"
+eng = "a large, open gathering place in a city"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan li kalama suwi lon **ma musi**."
+eng = "Someone is busking at the **square**."

@@ -1,0 +1,31 @@
+keyword = "present"
+
+[[definitions]]
+tok = "tenpo ni, tenpo lon"
+eng = "the current time"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**tenpo lon** la akesi suli ale li weka."
+eng = "In the **present**, all the dinosaurs are gone."
+
+[[definitions]]
+tok = "(ijo) pana, pana (e ijo)"
+eng = "a gift"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sina kama suli tenpo la mi **pana e ijo** tawa sina!"
+eng = "Since it's your birthday, I'm giving you a **gift**!"
+
+[[definitions]]
+tok = "pana, pana (tawa lukin)"
+eng = "to show"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "o **pana** e sitelen tawa ona."
+eng = "**Show** them the photo."

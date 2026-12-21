@@ -1,0 +1,25 @@
+keyword = "bare"
+
+[[definitions]]
+tok = "taso"
+eng = "mere, [only]"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi pali e tomo suli kepeken luka mi **taso**!"
+eng = "I built a house with my **bare** hands!"
+
+[[definitions]]
+tok = "len ala"
+eng = "naked, uncovered"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ona li **len ala** e sijelo ona lon ma jelo pi poka telo."
+eng = "He showed off his **bare** chest at the beach."
+
+[[definitions.examples]]
+tok = "sona lon li kama **len ala** tawa mi la mi pilin nasa wawa."
+eng = "With the truth laid **bare** before my eyes, I was mortified."

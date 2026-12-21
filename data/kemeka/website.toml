@@ -1,0 +1,47 @@
+keyword = "website"
+
+[[definitions]]
+tok = "lipu, lipu ilo"
+eng = "online page, particularly involving reading"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**lipu** Wesi"
+eng = "(the **website** called) Reddit"
+
+[[definitions.examples]]
+tok = "**lipu** Wikipesija"
+eng = "(the **website** called) Wikipedia"
+
+[[definitions.examples]]
+tok = "a, **lipu ilo** ni li musi a."
+eng = "Oh, this **website** is so much fun."
+
+[[definitions]]
+tok = "ilo"
+eng = "online page with high interactivity, web app"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**ilo** Siko"
+eng = "(the **website** called) Discord"
+
+[[definitions.examples]]
+tok = "**ilo** Kuko"
+eng = "(the **website** called) Google"
+
+[[definitions]]
+tok = "ma, tomo"
+eng = "online page, especially as framed as a location"
+pos = "n"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "**ma** Siko"
+eng = "(the **\"place\"** called) Discord"
+
+[[definitions.examples]]
+tok = "mi lawa e lipu lon **ma** Nijosite."
+eng = "I control a page on (the **website** called) Neocities."

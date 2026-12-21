@@ -1,0 +1,15 @@
+keyword = "decide"
+
+[[definitions]]
+tok = "alasa, sona e pona, sona e wile"
+eng = "to [choose], know which is best"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan mute li pana e sitelen tawa utala mi. mi awen **alasa** e sitelen nanpa wan."
+eng = "Many people submitted drawings to our contest, and we're still **deciding** a winner."
+
+[[definitions.examples]]
+tok = "sinpin tomo o kule ni seme? mi **sona** ala **e wile** mi a!"
+eng = "Which of these colors should I paint my room in? I can't **decide**!"

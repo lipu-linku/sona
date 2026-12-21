@@ -1,0 +1,43 @@
+keyword = "accept"
+
+[[definitions]]
+tok = "ken (e)"
+eng = "to [approve]"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "wawa, ona li **ken** e pana mi lon utala!"
+eng = "Wow, they **accepted** my submission for the contest!"
+
+[[definitions.examples]]
+tok = "mi **ken** e sina lon kulupu mi."
+eng = "We shall **accept** you into our group."
+
+[[definitions]]
+tok = "kama jo"
+eng = "to [recieve] willingly and by choice"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi **kama jo** e pan sina, lon supa pan mi."
+eng = "I will **accept** your cake onto my table of cakes."
+
+[[definitions]]
+tok = "kute, sona, pona; ike ala, utala ala"
+eng = "to take something as true without rejecting it"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "wile mi la ona li kama kin. taso ona li wile ala la mi **kute e wile** ona li tawa lon taso."
+eng = "I wanted her to come with, but she didn't want to, so I **accepted** it and just went on my own."
+
+[[definitions.examples]]
+tok = "ona li awen ken ala **sona** e ni: mani ale ona li weka."
+eng = "He still can't **accept** that he lost all of his money."
+
+[[definitions.examples]]
+tok = "pona la mi mije la ni li **ike ala** tawa mama mi."
+eng = "Luckily, my grandparents **accept** me as a guy."

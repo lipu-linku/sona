@@ -1,0 +1,11 @@
+keyword = "government"
+
+[[definitions]]
+tok = "lawa, lawa ma"
+eng = "an organisation that rules a state"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "pilin pi jan mute la **lawa ma** li pali sama ala wile mi."
+eng = "According to the people, the **government** is not doing what we want it to."

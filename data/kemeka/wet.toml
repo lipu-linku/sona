@@ -1,0 +1,31 @@
+keyword = "wet"
+
+[[definitions]]
+tok = "telo li lon ... (selo)"
+eng = "having liquid on its surface"
+pos = "adj"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**telo li lon** linja soweli."
+eng = "The cat is **wet**."
+
+[[definitions]]
+tok = "jo e telo"
+eng = "having absorbed liquid"
+pos = "adj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "len ale mi li **jo e telo** mute."
+eng = "All my clothes are sopping **wet**."
+
+[[definitions]]
+tok = "telo e, pana e telo lon"
+eng = "to make wet; to soak"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "sina sin e supa la, o **telo** e len."
+eng = "If you're going to bus the table, **wet** the tablecloth first."

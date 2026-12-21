@@ -1,0 +1,12 @@
+keyword = "better"
+notes = "Comparisons can be phrased in many ways, including, but not limited to:\n- \"(ijo A) la, (ijo B) li pona\" → \"Relative to A, B is good\"\n- \"(ijo A) li pona tawa (ijo B)\" → \"A is good relative to B\"\n- \"(ijo A) li pona lili. (ijo A) li pona wawa.\" → \"A is a bit good. B is very good.\"\n\nSee the [sona pona article](https://sona.pona.la/wiki/Comparisons) for more info."
+
+[[definitions]]
+tok = "pona tawa ..."
+eng = "of higher quality, more [good]"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "nasin sina li pona; taso, nasin mi li **pona** wawa **tawa** nasin sina."
+eng = "Your method is good, but my method is much **better** (**than** yours)."

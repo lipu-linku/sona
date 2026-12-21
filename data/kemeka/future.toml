@@ -1,0 +1,21 @@
+keyword = "future"
+
+[[definitions]]
+tok = "tenpo kama"
+eng = "a time yet to be experienced"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**tenpo kama** la mi wile kama sona e toki mute."
+eng = "In the **future**, I want to learn many languages."
+
+[[definitions]]
+tok = "kama, tenpo kama"
+eng = "occurring in the future"
+pos = "adj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "pali pi jan lon li weka e ken pi jan pi **tenpo kama**."
+eng = "The actions of people of the present are harming the opportunities of **future** generations."

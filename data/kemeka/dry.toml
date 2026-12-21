@@ -1,0 +1,11 @@
+keyword = "dry"
+
+[[definitions]]
+tok = "∅, weka e telo"
+eng = "to remove moisture from"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "o awen e len lon linja. ni la, **telo** li ken **kama weka** tan ona."
+eng = "Hang up the clothes on the clothesline so they can **dry**."

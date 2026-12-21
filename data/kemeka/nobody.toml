@@ -1,0 +1,11 @@
+keyword = "nobody"
+
+[[definitions]]
+tok = "(jan) ala"
+eng = "no person"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**jan ala** li sona. a, ni li wile sina."
+eng = "**Nobody** knows. Oh, that's just what you want."

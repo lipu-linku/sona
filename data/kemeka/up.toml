@@ -1,0 +1,72 @@
+keyword = "up"
+notes = "The preposition \"up\" frequently occurs in phrasal verbs. Seek translations of those as a unit."
+
+[[definitions]]
+tok = "(tawa) sewi"
+eng = "at or toward the top"
+pos = "adv"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "o lukin e **sewi**!"
+eng = "Look **up**!"
+
+[[definitions]]
+tok = "tawa sewi (pi)"
+eng = "toward the top of (something)"
+pos = "prep"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi **tawa sewi** pi kasi suli."
+eng = "I am going **up** a tall tree."
+
+[[definitions]]
+tok = "suli (e)"
+eng = "to increase"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "mi o **suli** e mute sina pi moku meli."
+eng = "We're going to need to **up** your estrogen dose."
+
+[[definitions]]
+tok = "(lon) sewi"
+eng = "above, on the top"
+pos = "adj"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "poka pi nimi mute o **sewi**."
+eng = "The side with all the words on it should be **up**."
+
+[[definitions]]
+tok = "open"
+eng = "(of a server, application, or website) running, working, functioning"
+pos = "adj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan Luna o, ma pi musi Manka li **open** ala **open**?"
+eng = "Hey Luna, is the Minecraft server **up**?"
+
+[[definitions]]
+tok = "kama suli"
+eng = "having increased"
+pos = "adj"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "mute esun pi ilo lili li **kama suli**."
+eng = "Phone sales are **up**."
+
+[[definitions]]
+tok = "tenpo ... li kama"
+eng = "at one's turn to do something"
+pos = "adj"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "**tenpo** sina **li kama**!"
+eng = "You're **up**!"

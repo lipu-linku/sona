@@ -1,0 +1,29 @@
+keyword = "breath"
+
+[[definitions]]
+tok = "kon"
+eng = "air from one's lungs"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "ona li awen insa e **kon** lon tawa telo."
+eng = "She was holding her **breath** while diving."
+
+[[definitions.examples]]
+tok = "mi poka mute la mi wan li ken pilin e **kon** ona seli lon selo mi."
+eng = "We were so close that I could feel his warm **breath** on my skin."
+
+[[definitions.examples]]
+tok = "mi pali e telo wawa kepeken **kon** ni: akesi wawa li pana e ona."
+eng = "I'm making strong potions with dragon's **breath**."
+
+[[definitions]]
+tok = "(nasin) pana kon"
+eng = "way someone breathes"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ona li **pana** nasa **e kon** tan utala pi pilin ona."
+eng = "His **breath** was shaky from internal turmoil."

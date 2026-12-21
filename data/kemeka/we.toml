@@ -1,0 +1,35 @@
+keyword = "we"
+
+[[definitions]]
+tok = "mi (ale, mute)"
+eng = "multiple people, including the speaker(s)"
+pos = "pn"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**mi ale** li wile ala utala!"
+eng = "**We** come in peace!"
+
+[[definitions.examples]]
+tok = "ale o kute! **mi** tawa ma weka lon tenpo poka. sina wile poki e ijo sina la o kama ni a."
+eng = "Everybody please listen! **We**'re getting going in a few moments. If you want to pack your stuff, do it now!"
+
+[[definitions]]
+tok = "jan"
+eng = "people in general"
+pos = "pn"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**jan** li ni ala lon ma ni."
+eng = "**We** don't do that here."
+
+[[definitions]]
+tok = "(kulupu) mi"
+eng = "the speaker, on behalf of an organization"
+pos = "pn"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "**kulupu mi** la, nasin ona li pona ala."
+eng = "**We** do not condone their behaviour."

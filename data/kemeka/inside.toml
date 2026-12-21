@@ -1,0 +1,11 @@
+keyword = "inside"
+
+[[definitions]]
+tok = "lon insa (pi)"
+eng = "within, contained by"
+pos = "adj"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "o sona: pipi jelo pimeja li **lon insa** pi tomo ni"
+eng = "Caution: There are bees **inside** this building."

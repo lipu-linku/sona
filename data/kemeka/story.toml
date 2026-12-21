@@ -1,0 +1,11 @@
+keyword = "story"
+
+[[definitions]]
+tok = "toki"
+eng = "narrative"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi o pana e **toki**."
+eng = "Let me tell you a **story**."

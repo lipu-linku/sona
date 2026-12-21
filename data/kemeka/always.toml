@@ -1,0 +1,11 @@
+keyword = "always"
+
+[[definitions]]
+tok = "(tenpo) ale"
+eng = "at all times or circumstances"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**ale la** mi olin e sina."
+eng = "I will **always** love you."

@@ -1,0 +1,11 @@
+keyword = "themselves"
+
+[[definitions]]
+tok = "ona; see also [self]"
+eng = "(reflexive form of [they])"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan ale o awen e **ona**."
+eng = "Everyone should look out for **themselves**."

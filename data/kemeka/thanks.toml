@@ -1,0 +1,15 @@
+keyword = "thanks"
+
+[[definitions]]
+tok = "pona; see also [thank you]"
+eng = "short for 'thank you'"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi wile weka e jaki lon ilo moku la len li lon poki seme tawa ni? — ona li lon anpa pi poki telo. — **pona**."
+eng = "I want to do the dishes, where can I find a towel? — They're under the sink. — **Thanks**."
+
+[[definitions.examples]]
+tok = "sina pali e moku **pona**."
+eng = "**Thanks** for cooking."

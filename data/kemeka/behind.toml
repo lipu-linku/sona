@@ -1,0 +1,41 @@
+keyword = "behind"
+
+[[definitions]]
+tok = "lon monsi, lon pini"
+eng = "at the back of"
+pos = "prep"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi lon pini pi kulupu wile li awen **lon monsi** pi jan mute a."
+eng = "I'm at the back of the queue, waiting **behind** a staggering amount of people."
+
+[[definitions]]
+tok = "lon weka"
+eng = "in the absence of"
+pos = "prep"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "o toki ike ala e mi **lon weka** mi!"
+eng = "Quit talking **behind** my back!"
+
+[[definitions]]
+tok = "tan, kama e"
+eng = "indicating origin"
+pos = "prep"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "seme a li **kama e** nasin ike ni?"
+eng = "Who the hell is **behind** this botched idea?"
+
+[[definitions]]
+tok = "pali (sin) ala"
+eng = "overdue"
+pos = "adj"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "mi **kama ala pali** tomo ale."
+eng = "I'm a bit **behind** on housework."

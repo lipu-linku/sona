@@ -1,0 +1,45 @@
+keyword = "miss"
+
+[[definitions]]
+tok = "pana ike, pana pakala"
+eng = "to fail to hit a target"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi alasa utala e jan kepeken kili, taso mi **pana ike** e ona."
+eng = "I tried to throw fruit at her, but I **missed**."
+
+[[definitions]]
+tok = "lukin ala"
+eng = "to overlook"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "a! mi **lukin** ala e pakala ni."
+eng = "Ope! I totally **missed** that typo."
+
+[[definitions]]
+tok = "jan, meli"
+eng = "honorific used for a woman"
+pos = ""
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "**jan** Miwa li lon ala lon?"
+eng = "Is **Miss** Miwa present?"
+
+[[definitions]]
+tok = "pilin e weka, pilin ike tan weka"
+eng = "to be affected by someone's absence"
+pos = "v"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "mi tawa tomo moku la, mi **pilin e weka** ona"
+eng = "I **missed** her when I went to the restaurant"
+
+[[definitions.examples]]
+tok = "mi **pilin ike tan weka** sina!"
+eng = "I **miss** you!"

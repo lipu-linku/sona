@@ -1,0 +1,21 @@
+keyword = "angel"
+
+[[definitions]]
+tok = "sewi, jan (sewi)"
+eng = "divine figure sent by a deity"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**jan** Kapike li toki e wile sewi tawa kulupu jan."
+eng = "The **angel** Gabriel announces God's will to humanity."
+
+[[definitions]]
+tok = "jan suwi"
+eng = "someone who is cute, innocent or kind"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "lape mi li pini la sina pana e moku tawa mi la sina **suwi mute** a."
+eng = "Thanks for making me breakfast in bed, you little **angel**."

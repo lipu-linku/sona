@@ -1,0 +1,21 @@
+keyword = "steal"
+
+[[definitions]]
+tok = "weka"
+eng = "to take without consent"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi lon ma Paki la, jan ni li wile **weka** e ilo toki mi."
+eng = "When I was in Paris, there was this guy who wanted to **steal** my phone."
+
+[[definitions]]
+tok = "{toki, kepeken, etc.} lon ala wile"
+eng = "to reuse without consent, often to the thief's benefit"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "tan ilo suli la, esun Openeja li **kepeken** pali pi jan mute **lon ala wile ona**."
+eng = "OpenAI **stole** the works of many people to train their model."

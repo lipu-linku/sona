@@ -1,0 +1,11 @@
+keyword = "four"
+
+[[definitions]]
+tok = "tu tu"
+eng = "one more than three"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan **tu tu** li lon kulupu olin mi."
+eng = "**Four** people are in my friend group."

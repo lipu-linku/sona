@@ -1,0 +1,25 @@
+keyword = "lot"
+
+[[definitions]]
+tok = "mute"
+eng = "a large amount of"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "jan Umeko li ike tan ijo **mute**."
+eng = "There's a **lot** of reasons to hate Umeko."
+
+[[definitions.examples]]
+tok = "ona li moku e pan **mute**."
+eng = "She ate a **lot** of pancakes."
+
+[[definitions]]
+tok = "ma (supa)"
+eng = "a large, open [field]"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi awen e ilo mi lon **ma** ilo."
+eng = "We parked our car in the parking **lot**."

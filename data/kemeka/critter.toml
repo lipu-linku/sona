@@ -1,0 +1,11 @@
+keyword = "critter"
+
+[[definitions]]
+tok = "{soweli, waso, pipi ...} suwi"
+eng = "cute [animal]"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi lukin e **soweli** suwi lon nasin! o lukin e sitelen a."
+eng = "Look, I saw this cute **critter** on the street!"

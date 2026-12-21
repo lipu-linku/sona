@@ -1,0 +1,25 @@
+keyword = "cable"
+
+[[definitions]]
+tok = "linja (ilo)"
+eng = "string plugged into two devices that can send power or data between them"
+pos = "n"
+enumeration = "1a"
+
+[[definitions.examples]]
+tok = "**linja** ni li wawa e ilo seme?"
+eng = "What kind of device does this **cable** charge?"
+
+[[definitions.examples]]
+tok = "**linja ilo** li pana pi e sitelen tawa sinpin suli kepeken nasin HDMI."
+eng = "The **cable** sends a video signal to the big screen using HDMI."
+
+[[definitions]]
+tok = "linja"
+eng = "thick rope twisted from many metal wires"
+pos = "n"
+enumeration = "1b"
+
+[[definitions.examples]]
+tok = "nasin li awen sewi tan **linja suli** mute."
+eng = "The bridge is held up by a series of **cables**."

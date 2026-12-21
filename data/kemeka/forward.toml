@@ -1,0 +1,21 @@
+keyword = "forward"
+
+[[definitions]]
+tok = "(tawa) sinpin"
+eng = "towards the front"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "ale o tawa **sinpin** tomo!"
+eng = "Everybody move **forward** within the room!"
+
+[[definitions]]
+tok = "pana (sin)"
+eng = "to send to another person"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "o **pana** e toki ni tawa jan luka luka. sina ni ala la jan ike li kama lon tomo sina lon tenpo lape li moli e sina."
+eng = "**Forward** this message to ten people, or an evil person will come to your room at 3 AM and murder you."

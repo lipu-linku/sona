@@ -1,0 +1,11 @@
+keyword = "lmao"
+
+[[definitions]]
+tok = "musi"
+eng = "that's funny"
+pos = "interj"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "la ona li kama kili a! — **musi a**."
+eng = "And then he turned himself into a pickle! — **LMAO**."

@@ -1,0 +1,31 @@
+keyword = "orange"
+
+[[definitions]]
+tok = "kili"
+eng = "fruit"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi weka e selo **kili** li moku e insa."
+eng = "I peel the **orange** and eat it."
+
+[[definitions]]
+tok = "loje, jelo"
+eng = "colour similar to both red and yellow"
+pos = ""
+enumeration = "2a"
+
+[[definitions.examples]]
+tok = "suno li weka lon tenpo kama poka li kama **loje**."
+eng = "The setting sun has turned an **orange** hue."
+
+[[definitions]]
+tok = "loje jelo, jelo loje"
+eng = "colour distinct from red and yellow"
+pos = ""
+enumeration = "2b"
+
+[[definitions.examples]]
+tok = "ma Netelan la **loje jelo** li kule suli."
+eng = "The colour **orange** has cultural significance for the Netherlands."

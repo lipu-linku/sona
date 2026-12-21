@@ -1,0 +1,15 @@
+keyword = "somewhere"
+
+[[definitions]]
+tok = "ma"
+eng = "in an unspecified place"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li alasa e tomo sin **lon ma** pona."
+eng = "She's looking for a new home **somewhere** nice."
+
+[[definitions.examples]]
+tok = "mi pana len e kiwen suwi lon tomo ni."
+eng = "I've hidden candy **somewhere** in this room."

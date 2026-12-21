@@ -1,0 +1,31 @@
+keyword = "private"
+
+[[definitions]]
+tok = "jan"
+eng = "belonging to a particular person"
+pos = "adj"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "lipu linluwi o lanpan ala e sona **jan** tan ona pi kepeken lipu."
+eng = "Websites shouldn't gather **private** information from users."
+
+[[definitions]]
+tok = "len"
+eng = "secretive or not publicly known"
+pos = "adj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ona li **len** la mi wile ala toki e ona."
+eng = "It's something **private**, so I don't want to discuss."
+
+[[definitions]]
+tok = "jan utala"
+eng = "the lowest rank in the army"
+pos = "n"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "**jan utala** Pa li jo e ilo moli ni tan seme?"
+eng = "Why is **Private** Pyle holding that weapon?"

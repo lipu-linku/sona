@@ -1,0 +1,11 @@
+keyword = "throw out"
+
+[[definitions]]
+tok = "weka"
+eng = "to discard, to throw away as trash"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina jo e poki ni lon tenpo suli. o **weka** e ona."
+eng = "You've had those boxes for a while now. Please **throw** them **out**."

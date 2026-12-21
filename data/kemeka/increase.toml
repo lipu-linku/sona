@@ -1,0 +1,21 @@
+keyword = "increase"
+
+[[definitions]]
+tok = "suli"
+eng = "to become or make of greater size or amount"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "pan li lon ilo seli la ona li **kama suli**."
+eng = "Once in the oven, the dough will **increase** in size."
+
+[[definitions]]
+tok = "kama suli"
+eng = "the result of increasing"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**kama suli** pi ma tomo li ike e kasi."
+eng = "The **increase** of the city will damage the flora."

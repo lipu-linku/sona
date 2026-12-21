@@ -1,0 +1,31 @@
+keyword = "game"
+
+[[definitions]]
+tok = "musi"
+eng = "an enjoyable system of rules"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi wile **musi** supa lon poka sina tan ni: sina suwi."
+eng = "I want to play a board **game** with you because you're so sweet."
+
+[[definitions]]
+tok = "musi (lon ilo)"
+eng = "to play with enjoyable programs on computers"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi wile **musi** mute **lon ilo,** taso mama li ken ala e ni."
+eng = "I want to **game** a lot, but my parents don't allow it."
+
+[[definitions]]
+tok = "utala, nasa"
+eng = "to mess with or exploit a system"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "mi **nasa** e nasin mani pi ma Tosi."
+eng = "I'm **gaming** the German bank system."

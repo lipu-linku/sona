@@ -1,0 +1,15 @@
+keyword = "bless"
+
+[[definitions]]
+tok = "pana e pona (tawa), pana e pona sewi (tawa)"
+eng = "to confer favor upon something, usually relating to a god or religion"
+pos = "v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mama mi li **pana e pona** tawa nasin mi."
+eng = "My parents **blessed** my journey."
+
+[[definitions.examples]]
+tok = "jan pi toki sewi li **pana e pona sewi** tawa pan."
+eng = "The priest **blessed** the bread."

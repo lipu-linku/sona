@@ -1,0 +1,15 @@
+keyword = "cuck"
+
+[[definitions]]
+tok = "anpa, ike"
+eng = "inferior, humiliated person or thing (originally from 4chan)"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan mute li ike a tan ni: ona li **anpa ale** tawa lawa."
+eng = "Normal people are weird! How are they so **cucked** to authority?"
+
+[[definitions.examples]]
+tok = "ilo Edge li **ike taso** la mi kepeken ona lon ala."
+eng = "Microsoft Edge is the **cuck** browser, so I never use it."

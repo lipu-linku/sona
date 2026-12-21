@@ -1,0 +1,11 @@
+keyword = "true"
+
+[[definitions]]
+tok = "lon"
+eng = "factual, conforming with reality"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li toki e ijo tu wan. ijo wan taso li **lon**."
+eng = "She spoke three things, but only one was **true**."

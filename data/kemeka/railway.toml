@@ -1,0 +1,21 @@
+keyword = "railway"
+
+[[definitions]]
+tok = "nasin (pi) kiwen (linja tu)"
+eng = "a track built for trains"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "ilo tawa linja li tawa lon **nasin kiwen**."
+eng = "The train travels on the **railway**."
+
+[[definitions]]
+tok = "ilo tawa linja"
+eng = "a train"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi wile tawa telo suil kepeken **ilo tawa linja**."
+eng = "I'd like to go to the seaside by **railway**."

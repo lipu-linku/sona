@@ -1,0 +1,41 @@
+keyword = "party"
+
+[[definitions]]
+tok = "musi, tenpo musi"
+eng = "event, time of amusement"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "sina tawa ala tawa **tenpo musi** pi mama mi?"
+eng = "Are you coming to my parents' **party**?"
+
+[[definitions]]
+tok = "kulupu"
+eng = "small group, generally convened with some purpose"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**kulupu** mi li alasa e poki sewi."
+eng = "Our **party** seeks the Holy Grail."
+
+[[definitions]]
+tok = "lon"
+eng = "to be present or involved, especially in legal proceedings"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "ona li **lon** toki esun li lawa e toki."
+eng = "She was **party** to the deal, and in charge of discussion."
+
+[[definitions]]
+tok = "musi"
+eng = "to enjoy oneself, especially at an event"
+pos = "v"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "mi kama suli tenpo lon suno ni la mi **musi**!"
+eng = "Today is my birthday, so I'm **partying**!"

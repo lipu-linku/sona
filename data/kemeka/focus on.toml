@@ -1,0 +1,15 @@
+keyword = "focus on"
+
+[[definitions]]
+tok = "(awen) {lukin, kute} (wawa, pona, taso, ...)"
+eng = "to perceive strongly or solely, often for an extended duration"
+pos = "v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi ken ala **kute pona** e toki sina. lawa mi li ken ala weka e kalama poka pi toki ala."
+eng = "I'm struggling to **focus** on your speech. My brain can't filter out the background noise."
+
+[[definitions.examples]]
+tok = "mi ken ala **awen lukin** e lipu lon tenpo suli. lawa mi li kama pilin e ijo ante."
+eng = "I can't **focus** on reading for a long time. I always get distracted."

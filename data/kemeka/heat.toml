@@ -1,0 +1,11 @@
+keyword = "heat"
+
+[[definitions]]
+tok = "seli"
+eng = "thermal energy or the sensation caused by it"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sijelo sina li kama **seli** tan jaki la o awen lon supa lape o moku mute e telo."
+eng = "When your body **heat** is high due to sickness, stay in bed and drink a lot."

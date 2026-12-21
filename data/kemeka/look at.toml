@@ -1,0 +1,11 @@
+keyword = "look at"
+
+[[definitions]]
+tok = "kama sona"
+eng = "to consider, to learn about"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi **kama sona** e esun pi tomo sin."
+eng = "I'm **looking at** buying a new house."

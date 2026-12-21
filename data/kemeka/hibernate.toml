@@ -1,0 +1,21 @@
+keyword = "hibernate"
+
+[[definitions]]
+tok = "lape tan lete"
+eng = "a weeks-long winter sleep"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "soweli suli li **lape** lon tenpo suli **tan lete**."
+eng = "Bears **hibernate** in the winter."
+
+[[definitions]]
+tok = "(ilo la) lape lili"
+eng = "(of an electronic device) to enter a low-power state while saving data"
+pos = ""
+enumeration = "2a"
+
+[[definitions.examples]]
+tok = "**ilo** mi li **lape lili** la pini lape ona li wile e tenpo lili."
+eng = "Whenever my laptop **hibernates**, it takes a little bit of time to kick back in."

@@ -1,0 +1,11 @@
+keyword = "shitty"
+
+[[definitions]]
+tok = "jaki, ike, pakala"
+eng = "horrible, of low quality"
+pos = "adj"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "pan linja ni li kama jaki nanpa wan lon ale pi sona mi."
+eng = "This has to be the **shittiest** spaghetti I've ever eaten."

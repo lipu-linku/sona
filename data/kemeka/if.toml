@@ -1,0 +1,15 @@
+keyword = "if"
+
+[[definitions]]
+tok = "la"
+eng = "supposing that, when"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina seli e telo **la** ona li weka."
+eng = "**If** you boil water, it evaporates."
+
+[[definitions.examples]]
+tok = "kiwen li ken toki **la** seme?"
+eng = "What **if** rocks could talk?"

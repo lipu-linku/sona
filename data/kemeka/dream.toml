@@ -1,0 +1,35 @@
+keyword = "dream"
+
+[[definitions]]
+tok = "lape la ..."
+eng = "to experience imaginary events in the mind while sleeping"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**lape** la mi ken tawa lon kon sama waso."
+eng = "I **dreamed** that I could fly like a bird."
+
+[[definitions.examples]]
+tok = "**lape la** mi **lukin** e tomo nasa pi suli mute. lipu ale pi jan ale pi tenpo ale li lon ona."
+eng = "I **dreamt** of a huge building that contained every book anyone had ever written."
+
+[[definitions]]
+tok = "sitelen lape, musi lape"
+eng = "the events experienced"
+pos = "n"
+enumeration = "1a"
+
+[[definitions.examples]]
+tok = "sijelo li utala e jaki insa la **sitelen lape** sina li ken nasa tan ni."
+eng = "You may experience strange **dreams** while under a fever."
+
+[[definitions]]
+tok = "wile"
+eng = "a goal, wish"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**wile** mi la ala la jan li pakala e jan ante."
+eng = "I have a **dream** that people will never hurt others."

@@ -1,0 +1,11 @@
+keyword = "wound"
+
+[[definitions]]
+tok = "pakala (selo)"
+eng = "an injury of the skin, often discolored or bumpy"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi len e **pakala** pi luka mi."
+eng = "I put a bandage over the **wound** on my finger."

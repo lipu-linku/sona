@@ -1,0 +1,15 @@
+keyword = "attack"
+
+[[definitions]]
+tok = "(kama) utala"
+eng = "to take a violent or aggressive action against another being or entity"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "suno ni la ma Juwese li **kama utala** e ma Kanata."
+eng = "The United States **attacked** Canada today."
+
+[[definitions.examples]]
+tok = "jan li toki ike e tonsi la mi **utala** e ona."
+eng = "If someone says something transphobic, I'll **attack** them."

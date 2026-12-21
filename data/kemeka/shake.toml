@@ -1,0 +1,15 @@
+keyword = "shake"
+
+[[definitions]]
+tok = "tawa"
+eng = "to move back and forth"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi **tawa** e kasi la kili li anpa tan sewi ona!"
+eng = "I **shook** the tree and an apple fell out of its crown!"
+
+[[definitions.examples]]
+tok = "ale pi sijelo mi li **tawa** tan pilin wawa."
+eng = "My whole body was **shaking** with excitement."

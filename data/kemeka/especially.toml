@@ -1,0 +1,21 @@
+keyword = "especially"
+
+[[definitions]]
+tok = "nasa, namako"
+eng = "particularly, unusually, more than normal"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "pilin mi la sina suwi **namako** tawa mi lon tenpo poka."
+eng = "It feels like you've been **especially** nice to me lately."
+
+[[definitions]]
+tok = "suli la"
+eng = "(places emphasis)"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "o kama e jan ale. **suli a la** jan Teno."
+eng = "Make sure to invite everyone, **especially** Tenoch."

@@ -1,0 +1,11 @@
+keyword = "holy"
+
+[[definitions]]
+tok = "sewi"
+eng = "(with religious belief) sacred"
+pos = "adj"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan Jowane Kutenpe la jan mute li kama ken lukin e lipu **sewi**."
+eng = "Thanks to Johannes Gutenberg, many people got the opportunity to read the **holy** texts."

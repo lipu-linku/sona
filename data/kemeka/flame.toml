@@ -1,0 +1,11 @@
+keyword = "flame"
+
+[[definitions]]
+tok = "(sijelo) seli"
+eng = "the visible body of a [fire], made of glowing, rising gases"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "kiwen pimeja ni li ken seli wawa. taso, seli ni li jo ala e **sijelo**"
+eng = "Charcoal burns quite well, but produces no **flame**."

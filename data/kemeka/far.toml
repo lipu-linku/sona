@@ -1,0 +1,25 @@
+keyword = "far"
+
+[[definitions]]
+tok = "weka"
+eng = "remote in space or time"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "ona li tawa ma **weka**."
+eng = "She travelled to a **far** land."
+
+[[definitions.examples]]
+tok = "tenpo kama **weka** la ken la sijelo jan li pakala ala e pilin ona."
+eng = "In the **far** future, perhaps, diseases do not cause suffering."
+
+[[definitions]]
+tok = "a, mute"
+eng = "emphatic, very much"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi kama sona e ni: ona li jo e mani mute **a**."
+eng = "He turned out to be **far** richer than I'd thought."

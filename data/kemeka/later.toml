@@ -1,0 +1,11 @@
+keyword = "later"
+
+[[definitions]]
+tok = "lon tenpo {kama, ante}"
+eng = "at another time in the future"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi tu o toki **lon tenpo kama**."
+eng = "We should talk **later**."

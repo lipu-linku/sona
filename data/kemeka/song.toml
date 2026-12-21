@@ -1,0 +1,11 @@
+keyword = "song"
+
+[[definitions]]
+tok = "kalama (uta)"
+eng = "[music] performed with voice"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi alasa **kalama** kepeken **uta** mi la mi pana e kalama ike."
+eng = "When I try to **sing**, it comes out wrong."

@@ -1,0 +1,11 @@
+keyword = "seek"
+
+[[definitions]]
+tok = "alasa"
+eng = "search for, attempt to find (somewhat formal in eng)"
+pos = "v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "\"sina lon tan seme?\" \"mi **alasa** e poki sewi suli!\""
+eng = "\"What is your quest?\" \"To **seek** the Holy Grail!\""

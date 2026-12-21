@@ -1,0 +1,21 @@
+keyword = "plane"
+
+[[definitions]]
+tok = "ilo (pi tawa) sewi, (ilo) waso"
+eng = "an airplane; a vehicle that travels in the sky"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi tawa ma Nujo kepeken **waso**."
+eng = "I traveled to New York by **plane**."
+
+[[definitions]]
+tok = "lipu"
+eng = "two-dimensional space"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan li sama pipi lon **lipu**."
+eng = "Humanity is like a bunch of ants on a **plane**."

@@ -1,0 +1,15 @@
+keyword = "cry"
+
+[[definitions]]
+tok = "pana e telo lukin, telo li kama tan lukin"
+eng = "to shed [tear]s, usually out of a strong emotion"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mama pi jan Sola li **pana e telo tan lukin** li mu pi pilin ike."
+eng = "Sora's father **cried** and moaned in agony."
+
+[[definitions.examples]]
+tok = "sijelo mi li mu mute a tan pilin musi suli la **telo li kama tan lukin** mi."
+eng = "I'm laughing so hard that I'm **crying.**"

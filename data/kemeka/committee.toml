@@ -1,0 +1,11 @@
+keyword = "committee"
+
+[[definitions]]
+tok = "kulupu"
+eng = "a group appointed to make a decision in tandem"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**kulupu** li toki e ni: pali sina li pini la sina o tawa lupa seli."
+eng = "The **committee** has spoken: when you finish working, you shall go to the fire pit."

@@ -1,0 +1,21 @@
+keyword = "pour"
+
+[[definitions]]
+tok = "pana (e telo)"
+eng = "to release liquid from a container by tipping it over"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "o **pana** e telo jelo lon poki."
+eng = "**Pour** some oil into the pan."
+
+[[definitions]]
+tok = "∅"
+eng = "(of rain) to fall in great quantity"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "telo **mute** li **kama** tan sewi la, mi wile ala lon weka tomo."
+eng = "I don't want to be outside when it's **pouring**."

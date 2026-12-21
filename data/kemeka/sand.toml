@@ -1,0 +1,15 @@
+keyword = "sand"
+
+[[definitions]]
+tok = "ko"
+eng = "type of powder, typically light yellow, and often found in deserts or near bodies of water"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi tawa lon ma ko la **ko** li kama lon insa pi len noka mi."
+eng = "We walked through the sand and a bunch of **sand** got into my shoes."
+
+[[definitions.examples]]
+tok = "ken la jan li ike tan pali ni: **ko** li kama ken sona."
+eng = "Maybe humanity is evil for teaching **sand** how to think."

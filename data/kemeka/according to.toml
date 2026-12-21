@@ -1,0 +1,15 @@
+keyword = "according to"
+
+[[definitions]]
+tok = "(toki) {ijo} la"
+eng = "based on what is said by"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**toki** pi jan sona **la** mi ale li moli lon suno kama."
+eng = "**According to** scientists, we'll all die tomorrow."
+
+[[definitions.examples]]
+tok = "jan Sewa li **toki** e ni: ma ale li supa."
+eng = "**According to** Sarah, the world is flat."

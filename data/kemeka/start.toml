@@ -1,0 +1,35 @@
+keyword = "start"
+
+[[definitions]]
+tok = "(tenpo) open"
+eng = "the beginning"
+pos = "n"
+enumeration = "1a"
+
+[[definitions.examples]]
+tok = "lon **tenpo open** pi pali mi ni la mi sona e ala a."
+eng = "At the **start** of my career, I knew jack squat."
+
+[[definitions]]
+tok = "kama (as preverb), open"
+eng = "to begin"
+pos = "v"
+enumeration = "1b"
+
+[[definitions.examples]]
+tok = "mi o **kama** pali e moku!"
+eng = "Let's get **started** with cooking!"
+
+[[definitions.examples]]
+tok = "sina wile ala wile **kama** kalama lon kulupu tawa musi?"
+eng = "Do you want to **start** a band?"
+
+[[definitions]]
+tok = "open"
+eng = "to turn on a machine or program"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi **open** e musi Manka la ale la ona li pini tan pakala."
+eng = "Every time I **start** Minecraft, it ends up crashing."

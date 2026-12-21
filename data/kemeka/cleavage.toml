@@ -1,0 +1,11 @@
+keyword = "cleavage"
+
+[[definitions]]
+tok = "lupa pi insa nena, insa nena"
+eng = "the cavity between two breasts"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "len meli li lili la mi ken lukin e **lupa pi insa nena**."
+eng = "The woman's clothes were so small that I could see her cleavage."

@@ -1,0 +1,31 @@
+keyword = "green"
+
+[[definitions]]
+tok = "laso"
+eng = "a shade of turquoise/grue; the color of many plants"
+pos = ""
+enumeration = "1a"
+
+[[definitions.examples]]
+tok = "open sike la, kasi li kama **laso** sin."
+eng = "At the beginning of the year, plants turn **green** again."
+
+[[definitions]]
+tok = "laso kasi"
+eng = "a shade of turquoise/grue as opposed to [blue]"
+pos = ""
+enumeration = "1b"
+
+[[definitions.examples]]
+tok = "nasa la telo ni li **laso** sama **kasi**."
+eng = "Strangely, this water is **green**."
+
+[[definitions]]
+tok = "pona tawa ma"
+eng = "having a positive impact on the environment"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ilo mute sin li **pona tawa ma**, taso kulupu mute li pana ala e mani tawa ona."
+eng = "Lots of new technologies are **green**, but many organizations don't invest in them."

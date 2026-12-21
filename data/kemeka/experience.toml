@@ -1,0 +1,31 @@
+keyword = "experience"
+
+[[definitions]]
+tok = "{pilin, lukin, kute, ...} e {tenpo, ijo}"
+eng = "to feel with the senses"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi en sina li **lukin** e musi sin lon poka. ni li suli tawa mi."
+eng = "I'm glad we **experienced** that movie together."
+
+[[definitions]]
+tok = "∅"
+eng = "an activity one has performed"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "tenpo poka la mi o weka e soweli moli tan tomo mi. ni li jaki a tawa mi."
+eng = "I had to get a dead rat out of my flat recently. It was a horrible **experience**."
+
+[[definitions]]
+tok = "sona"
+eng = "knowledge gathered from past events"
+pos = "n"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "sina **sona ala sona** pali lon ilo ni?"
+eng = "Do you have **experience** working this machine?"

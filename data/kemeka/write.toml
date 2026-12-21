@@ -1,0 +1,31 @@
+keyword = "write"
+
+[[definitions]]
+tok = "toki (sitelen)"
+eng = "to communicate (using symbols)"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi **toki** tawa ona lon tenpo mute."
+eng = "I've **written** to him often."
+
+[[definitions]]
+tok = "sitelen"
+eng = "to make symbols"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi **sitelen** e nimi mi."
+eng = "I **am writing** my name."
+
+[[definitions]]
+tok = "pali (e lipu)"
+eng = "to produce a text"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "jan Pilon li **pali** e lipu mute kepeken toki Epelanto."
+eng = "Piron **wrote** multiple books in Esperanto."

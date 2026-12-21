@@ -1,0 +1,11 @@
+keyword = "tongue"
+
+[[definitions]]
+tok = "uta, palisa uta"
+eng = "organ in the mouth"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**palisa pi uta mi** li suli nanpa wan lon nasin ni pi tomo jan."
+eng = "I have the longest **tongue** on this residential block."

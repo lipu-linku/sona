@@ -1,0 +1,21 @@
+keyword = "hurt"
+
+[[definitions]]
+tok = "pakala"
+eng = "injure"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi pana pi wile ala e kiwen tawa luka li **pakala** e ona!"
+eng = "I accidentally hit my thumb with a hammer and **hurt** it!"
+
+[[definitions]]
+tok = "(pana e pilin) pakala"
+eng = "feel the sensation caused by injury"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "a, luka mi li **pilin pakala**."
+eng = "Yeeowch, my arm **hurts**."

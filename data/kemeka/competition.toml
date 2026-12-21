@@ -1,0 +1,11 @@
+keyword = "competition"
+
+[[definitions]]
+tok = "utala"
+eng = "a contest"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi en jan poka mi li lon **utala** ni: jan seme li ken mu pi wawa nanpa wan?"
+eng = "My friend and I are in a **competition** to see who can yell the loudest."

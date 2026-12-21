@@ -1,0 +1,45 @@
+keyword = "bright"
+
+[[definitions]]
+tok = "wawa"
+eng = "of light: strong, intense"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "suno pi tomo ni li **wawa** ike!! mi wile weka!"
+eng = "It's way too **bright** in here!! I want to leave!"
+
+[[definitions]]
+tok = "walo; wawa"
+eng = "of a color: pale, whitish; vibrant, intense"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sinpin pi tomo ona li loje **walo**."
+eng = "Her room was painted a **bright** red."
+
+[[definitions.examples]]
+tok = "len pi sijelo ona li laso pi **wawa** nasa."
+eng = "She was wearing a garish, **bright** green shirt."
+
+[[definitions]]
+tok = "pona"
+eng = "in good spirit, optimistic"
+pos = ""
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "wawa a! ale li kama pana e **pilin pona** tawa mi!"
+eng = "Good grief, the world never seemed so **bright**!"
+
+[[definitions]]
+tok = "(wawa) sona"
+eng = "smart, clever"
+pos = ""
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "ale la **sona** mi li **wawa** ala."
+eng = "I was never particularly **bright**."

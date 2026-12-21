@@ -1,0 +1,11 @@
+keyword = "pure"
+
+[[definitions]]
+tok = "(pi) jaki ala, (pi) ike ala"
+eng = "free from pollution or flaws"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "telo li kama **jaki** la o moku ala e ona."
+eng = "You shouldn't drink im**pure** water."

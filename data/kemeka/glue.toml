@@ -1,0 +1,21 @@
+keyword = "glue"
+
+[[definitions]]
+tok = "ko (wan)"
+eng = "a wet material that can bind two objects together once dried"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**ko** ni li ken **wan** wawa e ale!"
+eng = "This **glue** can fix anything!"
+
+[[definitions]]
+tok = "wan (kepeken ko)"
+eng = "to join or attach (usually, but not necessarily with such a material)"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi pakala e suno tomo, taso mi ken **wan** sin e anpa e sewi **kepeken ko**!"
+eng = "I broke my chandelier, but I can **glue** the bottom and the top together!"

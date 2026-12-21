@@ -1,0 +1,15 @@
+keyword = "advice"
+
+[[definitions]]
+tok = "toki, nasin, sona"
+eng = "instructions, recommendations"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**toki** ona la mi o kute ala e jan ike."
+eng = "Her **advice** was to ignore the haters."
+
+[[definitions.examples]]
+tok = "mi alasa pali e lipu suwi li pakala e pali lon sike. o pana e **nasin** tawa mi."
+eng = "I'm trying to make origami, but I keep failing. Could you give me **advice**?"

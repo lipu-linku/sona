@@ -1,0 +1,15 @@
+keyword = "year"
+
+[[definitions]]
+tok = "(tenpo) sike"
+eng = "period of the Earth's orbit, about 365 days"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**tenpo sike** ale la ona li kama lon kulupu mama ona."
+eng = "Every **year** she visits her family."
+
+[[definitions.examples]]
+tok = "jan li lon **tenpo sike** luka luka luka tu wan la ona li kama ken esun e telo nasa."
+eng = "People who have lived for 18 **years** become able to purchase alcoholic beverages."

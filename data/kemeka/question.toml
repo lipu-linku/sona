@@ -1,0 +1,11 @@
+keyword = "question"
+
+[[definitions]]
+tok = "wile sona"
+eng = "a need for information"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi **wile sona** e ijo mute."
+eng = "I have a lot of **questions**."

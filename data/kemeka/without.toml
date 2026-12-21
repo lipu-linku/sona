@@ -1,0 +1,21 @@
+keyword = "without"
+
+[[definitions]]
+tok = "(ijo) ala"
+eng = "not having (in most senses of \"have\")"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi moku **ala** e telo wawa lon open suno la mi pilin ike lon ale suno."
+eng = "Without my morning coffee, I feel bad the whole day."
+
+[[definitions]]
+tok = "ala"
+eng = "not doing, not having done"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "o alasa kama e nanpa kepeken **ala** ilo."
+eng = "Try solving this **without** using a calculator."

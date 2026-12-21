@@ -1,0 +1,21 @@
+keyword = "festival"
+
+[[definitions]]
+tok = "(kulupu) musi, kulupu"
+eng = "gathering or event centred around celebration"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "sina tawa ala tawa **kulupu musi**?"
+eng = "Are you attending the **festival**?"
+
+[[definitions]]
+tok = "(tenpo) musi"
+eng = "instance or duration of a festival"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**tenpo musi** la, mi o pana e moku suwi anu seme?"
+eng = "During the **festival**, should I bring snacks?"

@@ -1,0 +1,21 @@
+keyword = "bother"
+
+[[definitions]]
+tok = "ike tawa ..."
+eng = "to be annoying to"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi pini e lape sina la ni o **ike** ala **tawa** sina."
+eng = "I hope it doesn't **bother** you that I woke you up."
+
+[[definitions]]
+tok = "∅, kama (as preverb)"
+eng = "to make an effort to do (something annoying)"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi awen weka ala e jaki tan tomo mi a..."
+eng = "I still haven't **bothered** to take the trash out of my room..."

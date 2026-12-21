@@ -1,0 +1,15 @@
+keyword = "public"
+
+[[definitions]]
+tok = "(pi, tawa) jan ale"
+eng = "accessible and free for all"
+pos = "adj"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ni li ma kasi **pi jan ale**."
+eng = "This is a **public** park."
+
+[[definitions.examples]]
+tok = "kulupu lawa li awen pona e nasin la, ni li pali pona **tawa jan ale**."
+eng = "The government maintaining the roads is a **public** good."

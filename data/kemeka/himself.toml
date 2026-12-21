@@ -1,0 +1,11 @@
+keyword = "himself"
+
+[[definitions]]
+tok = "ona; see also [self]"
+eng = "(reflexive form of [he])"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan Mewi li pilin pona tawa **ona**."
+eng = "Mary likes **himself**."

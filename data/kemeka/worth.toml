@@ -1,0 +1,11 @@
+keyword = "worth"
+
+[[definitions]]
+tok = "(wile e) mani"
+eng = "having a specified monetary value, [expensive]"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina esun e tomo sina la sina pana e **mani** pi mute seme? — a, lon la **mani** ona li kama lili tan tenpo. mi alasa pana e sin e ona la jan li ken **wile pana e mani** lili taso tan ona."
+eng = "How much is your house **worth**? — Eh, it's actually **worth** less now these days. If I tried to sell it today, people would say it's **worth** very little."

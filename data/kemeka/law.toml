@@ -1,0 +1,15 @@
+keyword = "law"
+
+[[definitions]]
+tok = "nasin, lawa"
+eng = "set of rules enforced by a government"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**lawa** pi ma mute la jan o moku ala e kon pi kasi nasa."
+eng = "Smoking is against the **law** in many countries."
+
+[[definitions.examples]]
+tok = "mi ante e nimi mi pi kulupu lawa kepeken **nasin** ona sin."
+eng = "I changed my legal name using the new **law**."

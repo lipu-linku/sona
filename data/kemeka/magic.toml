@@ -1,0 +1,12 @@
+keyword = "magic"
+notes = "Some magic abilities may need to be described with whole sentences, for example:\n- I'm sweeping with the broom that's moving over there. I have the ability to move objects without touching them.\n- The humans used a barrier to seal the monsters underground. Only a human's power could reopen the barrier."
+
+[[definitions]]
+tok = "ken (nasa), wawa (sewi)"
+eng = "a supernatural ability or force"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi utala e jan ike kepeken **wawa** suno mi."
+eng = "I fight bad guys with my light **magic**."

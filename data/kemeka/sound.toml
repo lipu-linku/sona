@@ -1,0 +1,51 @@
+keyword = "sound"
+
+[[definitions]]
+tok = "ken ala pakala"
+eng = "solid, secure"
+pos = "adj"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "nasin ni li **ken ala pakala**."
+eng = "This method is sound."
+
+[[definitions]]
+tok = "pona, pona sijelo"
+eng = "healthy, as in *safe and sound*"
+pos = "adj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ona li awen **pona** lon pini utala."
+eng = "She remained safe and **sound** after the conflict."
+
+[[definitions]]
+tok = "kalama"
+eng = "an auditory sensation caused by vibrations in the air"
+pos = "n"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "ona li kute e **kalama** la ona li alasa e tan."
+eng = "When he heard the **sound**, he searched for the source."
+
+[[definitions]]
+tok = "tawa kute"
+eng = "to seem, auditorily"
+pos = "v"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "kalama ona li suwi a **tawa kute**."
+eng = "His music **sounds** beautiful."
+
+[[definitions]]
+tok = "kalama"
+eng = "to produce a sound"
+pos = "v"
+enumeration = "5"
+
+[[definitions.examples]]
+tok = "seli li lon la, ilo li **kalama**."
+eng = "The alarm **sounds** when there is fire."

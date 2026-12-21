@@ -1,0 +1,11 @@
+keyword = "sun"
+
+[[definitions]]
+tok = "suno"
+eng = "the star closest to Earth; sunshine, sunlight"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**suno** li kama pini la mute suno li kama lili."
+eng = "When the **sun** starts setting, the daylight will run out."

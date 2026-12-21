@@ -1,0 +1,21 @@
+keyword = "wander"
+
+[[definitions]]
+tok = "tawa (pi {nasin, wile} ala)"
+eng = "walk or move, often without a purpose"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi **tawa** lon ma li alasa e tomo lape."
+eng = "We're **wandering** the hills and looking for a hut to sleep in."
+
+[[definitions]]
+tok = "weka"
+eng = "stray, wander off"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "soweli li lon ala linja la ona li kama **weka** tan sina."
+eng = "If your dog isn't leashed, it'll start to **wander**."

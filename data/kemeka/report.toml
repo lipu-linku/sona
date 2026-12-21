@@ -1,0 +1,21 @@
+keyword = "report"
+
+[[definitions]]
+tok = "toki"
+eng = "to discuss, disclose"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "jan li **toki** e ni: akesi mute li lon nasin ale."
+eng = "They **reported** thousands of turtles invading every street."
+
+[[definitions]]
+tok = "lipu"
+eng = "a document discussing something"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**lipu** li **toki** e ijo ale ni: sike ni la mi esun e ona kepeken mani."
+eng = "The **report** listed everything we'd spent money on this year."

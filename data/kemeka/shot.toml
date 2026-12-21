@@ -1,0 +1,22 @@
+keyword = "shot"
+notes = "Describe the projectile being fired, for example: an arrow, a bullet, a laser."
+
+[[definitions]]
+tok = "palisa, kiwen, etc."
+eng = "a firing of a projectile from a ranged weapon"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "ilo wawa li ken moli e jan kepeken **kiwen** wan taso."
+eng = "A gun can kill a person in just one **shot**."
+
+[[definitions]]
+tok = "ken"
+eng = "a chance, an opportunity"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi weka ala e **ken** ni!"
+eng = "I am not throwing away my **shot**!"

@@ -1,0 +1,11 @@
+keyword = "ups and downs"
+
+[[definitions]]
+tok = "(ijo) pona en (ijo) ike"
+eng = "positive and negative things or events"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sike ni la **ijo pona en ijo ike** li lon."
+eng = "This year, we've had **ups and downs**."

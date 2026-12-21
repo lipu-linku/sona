@@ -1,0 +1,11 @@
+keyword = "paradox"
+
+[[definitions]]
+tok = "ken ala, pakala"
+eng = "impossible statement or situation"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina **ken ala** pona e sona ni: \"toki ni li lon ala.\""
+eng = "This statement is a **paradox**: \"This sentence is false.\""

@@ -1,0 +1,35 @@
+keyword = "god"
+
+[[definitions]]
+tok = "sewi"
+eng = "the divine"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "open la **sewi** li lon e sewi e ma."
+eng = "In the beginning **God** created the heavens and the Earth."
+
+[[definitions]]
+tok = "jan sewi"
+eng = "the divine characterised in terms of personhood"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ma Elena pi tenpo weka la jan li toki mute e **jan sewi** ona."
+eng = "Ancient Greek texts share lots of stories about their **gods**."
+
+[[definitions]]
+tok = "a"
+eng = "expression of emotions"
+pos = "interj"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "pona **a** la mi kama ken lape!"
+eng = "Oh my **god**, finally I can sleep!"
+
+[[definitions.examples]]
+tok = "sina tawa lon ma pi ilo moli tan seme **a**?"
+eng = "**God**, what were you thinking just walking across the shooting range?"

@@ -1,0 +1,38 @@
+keyword = "forget"
+notes = "The distinction between \"I don't know X\" and \"I forgot X\" is whether the given thing was known previously. In context, this detail may not always be necessary to communicate."
+
+[[definitions]]
+tok = "weka, weka sona, (kama) sona ala"
+eng = "to lose knowledge of something"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi **weka e sona** mute pi tenpo ni: mi jan lili."
+eng = "I **forget** a lot of my childhood."
+
+[[definitions.examples]]
+tok = "**sona** pi lipu ni **li weka** tan lawa mi."
+eng = "I **forgot** about that book."
+
+[[definitions.examples]]
+tok = "sina **weka** ala **weka** e ilo sina lon poka pi poki telo suli?"
+eng = "Did you **forget** your phone at the poolside?"
+
+[[definitions.examples]]
+tok = "mi **kama sona ala** e ni: mi lon ni tan seme."
+eng = "I **forgot** why I came here."
+
+[[definitions.examples]]
+tok = "tenpo pini la jan Nansi li sona pali e moku ante mute. tenpo ni la ona li **sona ala**."
+eng = "Previously, Nancy knew how to prepare many different dishes. Now, she has **forgotten**."
+
+[[definitions]]
+tok = "kama ala (pali)"
+eng = "to neglect to do something"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi **kama ala** pana e namako tawa kala."
+eng = "I **forgot** to add salt to the fish."

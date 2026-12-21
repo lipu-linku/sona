@@ -1,0 +1,75 @@
+keyword = "code"
+
+[[definitions]]
+tok = "nasin, ilo, toki"
+eng = "written instructions for a computer"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "a, seme la **ilo** mi li pakala?"
+eng = "Ugh, why isn't my **code** working?"
+
+[[definitions.examples]]
+tok = "mi pali e **nasin** ni: tenpo pimeja li kama la sinpin ilo li kama jelo."
+eng = "I'm writing the **code** for a blue-light filter."
+
+[[definitions]]
+tok = "nanpa, nimi"
+eng = "ID number"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "kulupu ISO li pana e **nanpa** 'tok' tawa toki pona."
+eng = "The ISO assigned the **code** 'tok' to Toki Pona."
+
+[[definitions]]
+tok = "nanpa"
+eng = "number or password used for access control"
+pos = "n"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "jan li pana e **nanpa** pona la poki li open."
+eng = "When someone enters the correct **code**, the box opens."
+
+[[definitions]]
+tok = "toki len"
+eng = "secret communication"
+pos = "n"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "**toki len** li ken lon nanpa ni."
+eng = "There might be a **code** among these numbers."
+
+[[definitions]]
+tok = "nasin"
+eng = "rule, principle"
+pos = "n"
+enumeration = "5"
+
+[[definitions.examples]]
+tok = "**nasin** pi kulupu utala la mi ike ala e jan."
+eng = "Not hurting anyone is part of the gang's **code**."
+
+[[definitions]]
+tok = "pali e ilo"
+eng = "to write computer instructions"
+pos = "v"
+enumeration = "6"
+
+[[definitions.examples]]
+tok = "mi **pali e ilo** ni: ona li ken wan e nanpa."
+eng = "I'm **coding** a calculator."
+
+[[definitions]]
+tok = "len"
+eng = "to encode, conceal with a cipher"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ona li toki **len**. mi ken ala sona e ona."
+eng = "They're sending **coded** messages that we can't decipher."

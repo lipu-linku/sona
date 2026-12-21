@@ -1,0 +1,11 @@
+keyword = "permission"
+
+[[definitions]]
+tok = "ken"
+eng = "being allowed to do something"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi **ken** e sina la sina ken pali lawa ale."
+eng = "I've given you **permission**, so now you can do any administrative action."

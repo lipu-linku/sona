@@ -1,0 +1,31 @@
+keyword = "cup"
+
+[[definitions]]
+tok = "poki (telo)"
+eng = "container for beverages"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "ona li sewi e **poki** ona pi **telo** wawa li toki e pona."
+eng = "She raised her **cup** of mead in a toast to friendship."
+
+[[definitions]]
+tok = "len nena"
+eng = "concave covering for breasts"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**len** ni li ike a tawa selo **nena** mi."
+eng = "The **cups** are made of a particularly uncomfortable material."
+
+[[definitions]]
+tok = "utala (musi)"
+eng = "a contest"
+pos = ""
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "kulupu mi li utala pona. **utala musi** tu la mi wawa nanpa wan."
+eng = "Our team went one better this year, winning both the league and the **cup**."

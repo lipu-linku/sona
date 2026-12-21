@@ -1,0 +1,45 @@
+keyword = "serve"
+
+[[definitions]]
+tok = "∅, lon"
+eng = "to perform some purpose or role"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "sinpin ni li awen e ma la ma li tawa ala tomo mi."
+eng = "This wall **serves** to hold the ground up, so it doesn't slide toward my house."
+
+[[definitions.examples]]
+tok = "ona li **lon** kulupu utala lon tenpo sike tu tu."
+eng = "They **served** in the military for four years."
+
+[[definitions]]
+tok = "pana"
+eng = "strike a ball to initiate a round of a sport"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ona li **pana** wawa e sike la jan ante li lukin ala e ona!"
+eng = "He **served** the ball so hard, the other guy didn't even see it!"
+
+[[definitions]]
+tok = "pana"
+eng = "give, provide"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "o **pana** e moku ni tawa supa lon poka pi open tomo."
+eng = "**Serve** this food to the table near the front."
+
+[[definitions]]
+tok = "anpa"
+eng = "defeat, be outperformed"
+pos = "v"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "pilin mi la mi wawa lon musi ni. taso ona li **anpa** wawa e mi."
+eng = "I thought I was good at this game, but I got **served**."

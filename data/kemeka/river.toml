@@ -1,0 +1,11 @@
+keyword = "river"
+
+[[definitions]]
+tok = "nasin telo"
+eng = "a large stream of water"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "tenpo la telo pi mute ike li kama lon **nasin telo**, li pakala e ijo poka."
+eng = "Occasionally, too much water flows in a **river**, causing a flood."

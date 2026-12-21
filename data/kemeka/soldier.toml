@@ -1,0 +1,11 @@
+keyword = "soldier"
+
+[[definitions]]
+tok = "jan utala"
+eng = "someone who fights a war on the ground"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**jan utala** mute li moli tan utala pi wile ala."
+eng = "Many **soldiers** die in unwanted wars."

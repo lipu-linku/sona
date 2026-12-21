@@ -1,0 +1,35 @@
+keyword = "form"
+
+[[definitions]]
+tok = "∅; sijelo"
+eng = "[shape] of one's body"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "musi Patun la jan li kama **kala** la ona li ken tawa lon insa telo."
+eng = "In Splatoon, when players are in **fish form**, they can swim through ink."
+
+[[definitions]]
+tok = "kama"
+eng = "to appear, manifest"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ko walo li **kama** lon selo telo."
+eng = "A white foam **formed** on the edge of the ocean."
+
+[[definitions]]
+tok = "pali (e sijelo); ∅"
+eng = "to shape, create a specified shape"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "mi **pali** e poki tan ko."
+eng = "I **formed** the clay into a mug."
+
+[[definitions.examples]]
+tok = "mi ken ala sona pona tan nasa lawa."
+eng = "I am unable to **form** clear thoughts."

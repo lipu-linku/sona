@@ -1,0 +1,11 @@
+keyword = "possible"
+
+[[definitions]]
+tok = "ken"
+eng = "that could realistically happen"
+pos = "adj"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina wile jan suli anu seme? ni li **ken**!"
+eng = "You want to be a star? It's **possible**!"

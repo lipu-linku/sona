@@ -1,0 +1,25 @@
+keyword = "mask"
+
+[[definitions]]
+tok = "len, sinpin"
+eng = "partial or full covering of the face"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi len e sinpin mi kepeken **sinpin** monsuta li alasa pana e pilin monsuta tawa jan."
+eng = "I covered my face with a horrible **mask** and attempted to scare people."
+
+[[definitions.examples]]
+tok = "o **len** e uta lon tomo ni."
+eng = "Please wear a **mask** within the building."
+
+[[definitions]]
+tok = "len"
+eng = "to hide one's intentions or personality"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi lon kulupu sin la mi lon li ken ike tawa kulupu la mi **len** e ona."
+eng = "I **mask** around new folks for fear of rejection."

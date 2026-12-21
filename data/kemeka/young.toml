@@ -1,0 +1,11 @@
+keyword = "young"
+
+[[definitions]]
+tok = "lili"
+eng = "(someone) that still has important things to learn, that has not reached maturity"
+pos = "adj"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan **lili** li kama lon sinpin mi li toki e: \"tan ale li seme?\""
+eng = "A **young** child came up to me and asked: \"What's the meaning of life?\""

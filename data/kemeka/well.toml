@@ -1,0 +1,35 @@
+keyword = "well"
+
+[[definitions]]
+tok = "∅, a, n"
+eng = "(a discourse marker used at the beginning of a phrase)"
+pos = "adv"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "a, sina a o kama utala ni, o pana e sona pona sina tawa lukin!"
+eng = "**Well**, why don't you give it a try, since you seem to know it so well!"
+
+[[definitions.examples]]
+tok = "kalama ni li jaki anu seme? — **n**, mi la ona li pona."
+eng = "That song sucked, right? — **Well**, I thought it was good."
+
+[[definitions]]
+tok = "lupa (telo)"
+eng = "a pit that links into an underground water reserve"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan pi wawa nasa li awen pakala lon anpa pi **lupa telo**."
+eng = "There is a wizard stuck at the bottom of the **well**."
+
+[[definitions]]
+tok = "pona"
+eng = "done in a good way"
+pos = "adv"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "sina toki **pona** e wile pi kulupu esun mi."
+eng = "You presented our company's case **well.**"

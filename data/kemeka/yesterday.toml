@@ -1,0 +1,11 @@
+keyword = "yesterday"
+
+[[definitions]]
+tok = "(tenpo) suno pini"
+eng = "one day ago"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "tan seme la mi nasa mute e lawa mi lon **suno pini**?"
+eng = "Why did I drink so much **yesterday**?"

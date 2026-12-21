@@ -1,0 +1,51 @@
+keyword = "feel"
+
+[[definitions]]
+tok = "pilin"
+eng = "to experience an emotion"
+pos = ""
+enumeration = "1a"
+
+[[definitions.examples]]
+tok = "suno la mi **pilin** pona, suno ante la pona ala."
+eng = "Some days I feel well. On other days, not so much."
+
+[[definitions]]
+tok = "pilin la, pilin e ni"
+eng = "to believe"
+pos = ""
+enumeration = "1b"
+
+[[definitions.examples]]
+tok = "**pilin** mi **la** pali ni li ken ike a."
+eng = "I **feel** that this is not a good idea."
+
+[[definitions]]
+tok = "pilin"
+eng = "to sense through touch"
+pos = ""
+enumeration = "2a"
+
+[[definitions.examples]]
+tok = "ona li sama kiwen tawa lukin, taso mi **pilin** e ona la ona li ko."
+eng = "I looked like it was hard, but when I **felt** it, it was like goo."
+
+[[definitions]]
+tok = "... tawa luka, ... tawa pilin"
+eng = "to be to the touch"
+pos = ""
+enumeration = "2b"
+
+[[definitions.examples]]
+tok = "kiwen li seli **tawa luka**."
+eng = "The stone **feels** hot."
+
+[[definitions]]
+tok = "∅"
+eng = "to seem"
+pos = ""
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "sina wile kama jo e telo wawa la mani luka luka li mute ike a."
+eng = "If you're buying an energy drink, ten dollars **feels** like too much."

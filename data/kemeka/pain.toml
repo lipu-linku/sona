@@ -1,0 +1,11 @@
+keyword = "pain"
+
+[[definitions]]
+tok = "pilin ike"
+eng = "sensation caused by injury (cf [hurt])"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina pakala e luka jan la jan li kama **pilin ike.**"
+eng = "If you demolish someone's hand, they'll **feel pain.**"

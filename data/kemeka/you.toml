@@ -1,0 +1,29 @@
+keyword = "you"
+
+[[definitions]]
+tok = "sina"
+eng = "the second person pronoun, the addressee of a given statement"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**sina** a li lukin e toki ni!"
+eng = "**You**'re reading this sentence!"
+
+[[definitions]]
+tok = "jan, mi, sina"
+eng = "the indefinite pronoun, a person"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**jan** o pona tawa jan ante."
+eng = "**You** should be good to others."
+
+[[definitions.examples]]
+tok = "seme la **mi** ken toki e nimi 'you'?"
+eng = "How do **you** say 'you'?"
+
+[[definitions.examples]]
+tok = "kulupu li kama pali e ilo sin tawa ni: **sina** ken pilin ike!"
+eng = "The company made a new machine that lets **you** suffer!"

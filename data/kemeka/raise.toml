@@ -1,0 +1,25 @@
+keyword = "raise"
+
+[[definitions]]
+tok = "sewi"
+eng = "move upwards, lift"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi sike e palisa la supa li **kama sewi**."
+eng = "When I turn the lever, the platform is **raised**."
+
+[[definitions]]
+tok = "mama"
+eng = "do parenting, bring up, nurture"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "nasin **mama** pona li wile e kulupu."
+eng = "It takes a village to **raise** a child."
+
+[[definitions.examples]]
+tok = "**mama** mi li nasin Katoliko e mi."
+eng = "I was **raised** Catholic."

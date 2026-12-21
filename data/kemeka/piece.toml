@@ -1,0 +1,76 @@
+keyword = "piece"
+notes = "Many people use kipisi to mean \"piece\" (as in \"a part of a whole\"), but there exists a vocal and small minority of people who avoid it entirely. kipisi works for all meanings of the \"a part of a whole\" sense of \"piece.\" Be aware that kipisi does not work as a translation of any of the other listed senses of \"piece.\" \n\nIn addition to the listed subsenses (outer part, inner component, one of many subdivisions of a mass), many pieces of wholes can be described with other words. For example, a circular piece of a car, like a wheel, could be \"sike.\" A piece of a computer that circulates air, like a fan, could be \"ilo pi tawa kon.\" While kipisi works for all of these, it's also possible to not bring attention to the relationship between the piece and the whole. \n\nlikewise, the fourth sense of piece (a piece in a board game) can also be any other toki pona word, depending on what it is. A token representing a person could be \"jan.\""
+
+[[definitions]]
+tok = "depends, see below; kipisi"
+eng = "one of many parts of a whole"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi moku e **kipisi** kili."
+eng = "I'm eating a **piece** of apple."
+
+[[definitions]]
+tok = "selo"
+eng = "the outer layer of a whole"
+pos = "n"
+enumeration = "1a"
+
+[[definitions.examples]]
+tok = "**selo** pi ilo tawa mi li pakala, taso ante li pona, la ilo li awen ken tawa."
+eng = "The outer **piece** of my car is broken, but the rest is fine, so the car can still drive."
+
+[[definitions]]
+tok = "insa"
+eng = "an inside component of a whole"
+pos = "n"
+enumeration = "1b"
+
+[[definitions.examples]]
+tok = "a, mi sona e pakala! **insa** ni li suli ike."
+eng = "Oh, I understand the problem! This **piece** is too big."
+
+[[definitions]]
+tok = "use the same word as the mass"
+eng = "one of many subdivisions of a mass"
+pos = "n"
+enumeration = "1c"
+
+[[definitions.examples]]
+tok = "**pan**"
+eng = "**A piece of bread**"
+
+[[definitions.examples]]
+tok = "o kama e **kili mute** lili tan kili suli. o pana e **kili wan** tawa jan lili ale."
+eng = "Separate the orange into smaller **pieces.** Give every child a **piece** of the orange."
+
+[[definitions]]
+tok = "leko"
+eng = "of a puzzle"
+pos = "n"
+enumeration = "1d"
+
+[[definitions.examples]]
+tok = "jan Oka li wan e **leko** ale la ona li kama lukin e sitelen pona."
+eng = "Olga put together the **puzzle pieces** and saw a beautiful image."
+
+[[definitions]]
+tok = "∅, wan"
+eng = "a single unit of something"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi toki e wile lipu tawa jan mi pi pana sona la ona li pana e **lipu** tu tu tawa mi."
+eng = "When I told my teacher I wanted paper, he gave me four **pieces of paper.**"
+
+[[definitions]]
+tok = "kiwen, jan, etc"
+eng = "a physical object used in a game, such as chess"
+pos = "n"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "**kiwen** tu tu pi kule sina li poka la sina sewi."
+eng = "You win when four **pieces** with your color are together."

@@ -1,0 +1,21 @@
+keyword = "remember"
+
+[[definitions]]
+tok = "(awen) sona"
+eng = "retain knowledge, continue to know"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi **awen sona** e ijo sama ni pi tenpo majuna."
+eng = "I still **remember** similar things from the past."
+
+[[definitions]]
+tok = "sona sin"
+eng = "forget but regain the knowledge"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi alasa **sona sin** e ni: lipu suli mi li lon seme?"
+eng = "I'm trying to **remember** where I put my documents."

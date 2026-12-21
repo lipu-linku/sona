@@ -1,0 +1,63 @@
+keyword = "beat"
+
+[[definitions]]
+tok = "luka (pakala), utala (luka)"
+eng = "to hit, strike with the intent to hurt"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "pilin wawa a li lon mi la mi kama **utala luka** e sinpin pi tomo mi."
+eng = "I was so filled with anger that I started **beating** the walls of my room."
+
+[[definitions]]
+tok = "anpa, wawa tawa ..."
+eng = "to defeat"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi alasa mute la mi ken ala a **anpa** e jan mi lon musi Mesi."
+eng = "Try as I might, I just can't **beat** my sister in Smash."
+
+[[definitions.examples]]
+tok = "mi pini e musi la nanpa mute mute luka tu li kama. sina ken ala ken **wawa tawa** ni a?"
+eng = "I finished the game with 47 points. I bet you can't **beat** THAT!"
+
+[[definitions]]
+tok = "moli"
+eng = "to defeat by killing"
+pos = "v"
+enumeration = "2a"
+
+[[definitions.examples]]
+tok = "mi ken ala **moli** e jan Ejaman!"
+eng = "I can't **beat** Airman!"
+
+[[definitions]]
+tok = "tawa, tawa e telo; mu"
+eng = "(of a heart) to expand and contract, transporting blood and producing faint noises"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "mi poka tawa jan olin mi la mi ken kute e **mu lili** pi insa ona."
+eng = "When I held my partner close, I could hear their heart **beating**."
+
+[[definitions.examples]]
+tok = "pilin mi li **tawa** sama kalama wawa."
+eng = "My heart is **beating** like a drum."
+
+[[definitions]]
+tok = "kalama; (nasin) tenpo, (pilin) tenpo"
+eng = "rhythmic [music]; the part of music that provides a sense of rhythm"
+pos = "n"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "aa. **kalama** ni li musi a."
+eng = "Ahh, this **beat** is funky!"
+
+[[definitions.examples]]
+tok = "**pilin tenpo** li wawa lon kalama ni la ona li pona a tawa ni: mi tawa e sijelo mi lon nasin tenpo ona."
+eng = "That song has a very strong **beat**, which makes it great to dance to."

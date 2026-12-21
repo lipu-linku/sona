@@ -1,0 +1,21 @@
+keyword = "update"
+
+[[definitions]]
+tok = "sin"
+eng = "to publish a revision"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "jan pali li **sin** ala e ilo lon tenpo suli."
+eng = "The creator has not **updated** the software in a long time."
+
+[[definitions]]
+tok = "sin"
+eng = "to install a new version of a software"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "a, mi o **sin** e ilo mi. ken sin mute li lon ala ona."
+eng = "Ugh, I've gotta **update** my phone. It's lacking all the new features."

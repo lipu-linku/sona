@@ -1,0 +1,35 @@
+keyword = "mind"
+
+[[definitions]]
+tok = "pilin, lawa, sona, insa"
+eng = "the brain or its ability to think, feel, focus, or remember"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**lawa** mi li pilin e ijo nasa lon tenpo."
+eng = "My **mind** goes strange places sometimes."
+
+[[definitions.examples]]
+tok = "o kama **pilin** ala e unpa lon toki mi!"
+eng = "Get your **mind** out of the gutter!"
+
+[[definitions]]
+tok = "(awen) sona"
+eng = "to observe, to notice"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "lupa li lon nasin noka. o **awen sona** e ona."
+eng = "**Mind** the gap!"
+
+[[definitions]]
+tok = "(pilin) suli"
+eng = "have an [opinion] about, feel strongly"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "sina la nasin len ona sin li nasa. mi la mi **pilin suli** ala tan ona."
+eng = "You say you find it weird how he dresses now, but I don't really **mind**."

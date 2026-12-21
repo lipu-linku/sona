@@ -1,0 +1,11 @@
+keyword = "enough"
+
+[[definitions]]
+tok = "mute pona, mute wile"
+eng = "having a sufficient amount"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ni o supa pi **mute pona**."
+eng = "That should be **enough** chairs."

@@ -1,0 +1,22 @@
+keyword = "goodbye"
+notes = "The usual \"mi tawa\" and \"(o) tawa pona\" can be varied. Generally, the person leaving states why they are leaving, and others wish them well in that future activity. For example: \"mi weka, mi o lape.\" \"o lape pona!\""
+
+[[definitions]]
+tok = "mi tawa, mi weka"
+eng = "i'm leaving (the conversation)"
+pos = "interj"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "\"o sona: nasin mi la sina ken pali ale wile-\" \"a, pakala, jan, a, pi tomo mi li wile e mi, **mi weka.\"**"
+eng = "\"As you can see, with my method you can do anything you want-\" \"Oh, fuck, someone, uh, in my house wants me, **goodbye.\"**"
+
+[[definitions]]
+tok = "tawa pona, o tawa pona, weka pona, o weka pona"
+eng = "(farewell said to someone who is leaving)"
+pos = "interj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "a sina tawa. **o tawa pona**"
+eng = "Oh, you need to go. **Goodbye**."

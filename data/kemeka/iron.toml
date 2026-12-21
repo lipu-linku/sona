@@ -1,0 +1,15 @@
+keyword = "iron"
+
+[[definitions]]
+tok = "(supa e ... kepeken) kiwen (len) seli"
+eng = "a device used to flatten clothes with heat; to use that device"
+pos = "n, v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi esun e **kiwen len seli**."
+eng = "I bought an **iron**."
+
+[[definitions.examples]]
+tok = "open pi suno ni la, mi wile **supa e len mi kepeken kiwen seli**."
+eng = "I need to **iron** my shirts this morning."

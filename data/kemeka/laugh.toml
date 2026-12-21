@@ -1,0 +1,11 @@
+keyword = "laugh"
+
+[[definitions]]
+tok = "mu musi, kalama musi"
+eng = "verbal reaction to humor"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "musi ante ala li ken kama e **mu** pi wawa ni tan mi."
+eng = "There's no other joke that can make me **laugh** this hard."

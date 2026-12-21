@@ -1,0 +1,11 @@
+keyword = "boy"
+
+[[definitions]]
+tok = "(jan) mije"
+eng = "a masculine person, especially a younger one"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "tenpo pini la ona li **mije**."
+eng = "They used to be a **boy*."

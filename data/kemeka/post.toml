@@ -1,0 +1,26 @@
+keyword = "post"
+notes = "Different types of internet posts may be described with different words: *toki* for text posts, *sitelen* for posts consisting of images or videos, etc."
+
+[[definitions]]
+tok = "pana"
+eng = "to upload or share (something) to social media"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "o **pana** e soweli ni lon tenpo pi nasa ale."
+eng = "**Post** this cat when they least expect it."
+
+[[definitions]]
+tok = "ijo; sitelen, toki, lipu, musi, ..."
+eng = "something thus shared"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**ijo** ale pi lipu mi la tenpo pana li kama weka pi suno luka tu la ilo li weka e ona."
+eng = "All **posts** on my profile are automatically deleted once they become older than a week."
+
+[[definitions.examples]]
+tok = "ike la mi pana ala e **sitelen** pi tenpo tawa mi lon lipu Insakan."
+eng = "I sadly didn't make any **posts** about my travels on Instagram."

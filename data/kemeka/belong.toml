@@ -1,0 +1,25 @@
+keyword = "belong"
+
+[[definitions]]
+tok = "∅"
+eng = "to be [own]ed by"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "ni li ilo pi jan Lili."
+eng = "That laptop **belongs** to Lilit."
+
+[[definitions]]
+tok = "o lon, pona tawa"
+eng = "to be welcome (in a community)"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi o **lon ala** kulupu musi ni."
+eng = "I don't **belong** here, in all these festivities."
+
+[[definitions.examples]]
+tok = "sina ale li pana wawa e pilin ni: mi **pona tawa** sina."
+eng = "Y'all really make me feel like I **belong**."

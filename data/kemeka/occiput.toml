@@ -1,0 +1,11 @@
+keyword = "occiput"
+
+[[definitions]]
+tok = "monsi lawa"
+eng = "the backside of the head or skull"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li ken lukin tan **monsi** pi **lawa** ona!"
+eng = "She's got eyes on her **occiput**!"

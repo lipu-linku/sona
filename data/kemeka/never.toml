@@ -1,0 +1,11 @@
+keyword = "never"
+
+[[definitions]]
+tok = "tenpo ala"
+eng = "at no point in time"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi wile lukin sin e ni lon **tenpo ala**."
+eng = "I **never** want to see that again."

@@ -1,0 +1,31 @@
+keyword = "blue"
+
+[[definitions]]
+tok = "laso"
+eng = "a shade of turquoise/grue; the color of the sky and of most water"
+pos = "adj"
+enumeration = "1a"
+
+[[definitions.examples]]
+tok = "luka mi li kama **laso** tan lete."
+eng = "My hands are turning **blue** from the cold."
+
+[[definitions]]
+tok = "laso sewi, laso telo"
+eng = "a shade of turquoise/grue as opposed to [green]"
+pos = "adj"
+enumeration = "1b"
+
+[[definitions.examples]]
+tok = "nasa la kasi ni li **laso sewi**."
+eng = "Strangely, this plant has a **blue** tint."
+
+[[definitions]]
+tok = "pilin ike"
+eng = "melancholic, sad"
+pos = "adj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sina **pilin ike** tawa seme?"
+eng = "What's the point of feeling **blue**?"

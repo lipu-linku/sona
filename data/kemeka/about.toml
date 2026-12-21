@@ -1,0 +1,33 @@
+keyword = "about"
+
+[[definitions]]
+tok = "toki e, toki lon, lon"
+eng = "on the topic of"
+pos = "prep"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "lipu ni li **toki e** kala."
+eng = "This is a book **about** fish."
+
+[[definitions.examples]]
+tok = "mi **toki lon** kili **lon** nasin moku ona."
+eng = "I'm presenting **about** fruits and vegetables and how they're eaten."
+
+[[definitions.examples]]
+tok = "mi pilin ike **tawa** kama ni."
+eng = "I'm mad **about** what happened."
+
+[[definitions]]
+tok = "anu poka, sama (lili)"
+eng = "or so, nearly, approximately"
+pos = "adv"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi kute e ona tan sike nanpa 2006 **anu poka**."
+eng = "I've been listening to it since **about** 2006."
+
+[[definitions.examples]]
+tok = "lete pi tenpo lon en lete pi tenpo sike pini li **sama** lili."
+eng = "It’s **about** as cold as it was last winter."

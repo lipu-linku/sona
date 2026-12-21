@@ -1,0 +1,11 @@
+keyword = "rock"
+
+[[definitions]]
+tok = "kiwen"
+eng = "a stone made of a formation of minerals"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi wan wawa e **kiwen** tu la kalama suli li kama."
+eng = "If I powerfully strike two **rocks** together, it'll produce a loud sound."

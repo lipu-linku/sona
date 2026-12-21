@@ -1,0 +1,11 @@
+keyword = "win"
+
+[[definitions]]
+tok = "kama nanpa wan"
+eng = "to come first place in a competition or battle"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "utala lili la sina anpa e mi. taso utala suli la mi **kama nanpa wan**!"
+eng = "You may have won the battle, but I will **win** the war!"

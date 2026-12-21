@@ -1,0 +1,25 @@
+keyword = "air"
+
+[[definitions]]
+tok = "kon"
+eng = "gas of the atmosphere"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "tenpo mute la mi pilin ala e ni lon insa: **kon** en telo li jaki ala lon ma mi."
+eng = "We often take for granted the clean **air** and water in our city."
+
+[[definitions.examples]]
+tok = "kulupu waso li open e tawa **kon** ona."
+eng = "The flock of birds took to the **air**."
+
+[[definitions]]
+tok = "pilin"
+eng = "feeling, sense"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**pilin** la ona li wawa tan sijelo suli ona."
+eng = "His broad shoulders gave him an **air** of strength and reliability."

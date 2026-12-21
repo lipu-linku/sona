@@ -1,0 +1,11 @@
+keyword = "society"
+
+[[definitions]]
+tok = "kulupu"
+eng = "a large network of humans"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan Soka li toki e ni: \"mi lon **kulupu.**\""
+eng = "The Joker says that we live in a **society.**"

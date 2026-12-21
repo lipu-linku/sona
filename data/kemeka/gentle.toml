@@ -1,0 +1,11 @@
+keyword = "gentle"
+
+[[definitions]]
+tok = "suwi"
+eng = "with little force"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi open **suwi** e lupa."
+eng = "I **gently** open the door."

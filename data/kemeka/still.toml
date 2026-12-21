@@ -1,0 +1,31 @@
+keyword = "still"
+
+[[definitions]]
+tok = "awen"
+eng = "continuing past an expected endpoint"
+pos = "adv"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "sina **awen** a pali anu seme?"
+eng = "Are you **still** working?"
+
+[[definitions]]
+tok = "awen"
+eng = "nevertheless"
+pos = "adv"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi sona ala e toki ni, taso mi **awen** sona e toki ante."
+eng = "I don't know this language, but I **still** know other languages."
+
+[[definitions]]
+tok = "tawa ala"
+eng = "unmoving"
+pos = "adj"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "anpa nena la sike li kama **tawa ala**."
+eng = "At the bottom of the hill, the ball became **still**."

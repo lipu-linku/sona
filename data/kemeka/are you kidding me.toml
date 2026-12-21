@@ -1,0 +1,21 @@
+keyword = "are you kidding me"
+
+[[definitions]]
+tok = "ike a, seme a, pakala a"
+eng = "(expressing exasperation)"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**seme a**? kiwen lili li weka ike tawa insa pi ilo suli a!"
+eng = "**Are you kidding me**? Now I've dropped the screw into the machine!"
+
+[[definitions]]
+tok = "seme a, sina toki e seme"
+eng = "(expressing confusion for what was just said)"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**sina toki e seme?** suwi mi li ken ala ni."
+eng = "**Are you kidding me?** My baby would never do that."

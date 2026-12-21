@@ -1,0 +1,11 @@
+keyword = "among"
+
+[[definitions]]
+tok = "lon (kulupu)"
+eng = "mingling with"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sike li **lon** kulupu pi lipu kasi."
+eng = "The ball was **among** the leaves."

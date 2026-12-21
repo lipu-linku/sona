@@ -1,0 +1,11 @@
+keyword = "kick"
+
+[[definitions]]
+tok = "noka (e)"
+eng = "to hit with the foot"
+pos = "v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li **noka** e sike lon lupa la, kulupu ona li sewi."
+eng = "He **kicked** the ball into the goal, winning the game."

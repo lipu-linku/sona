@@ -1,0 +1,11 @@
+keyword = "keyboard"
+
+[[definitions]]
+tok = "ilo luka, ilo nena"
+eng = "a device with buttons on it, usually each associated with individual letters"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**ilo luka** pi majuna mute li pona kalama."
+eng = "Really old **keyboards** make pleasant sounds."

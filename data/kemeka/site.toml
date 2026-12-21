@@ -1,0 +1,11 @@
+keyword = "site"
+
+[[definitions]]
+tok = "ma"
+eng = "[location]"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan ale li weka wawa tan **ma** pi pakala suli."
+eng = "Everyone fled from the **site** of the explosion."

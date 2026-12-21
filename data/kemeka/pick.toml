@@ -1,0 +1,21 @@
+keyword = "pick"
+
+[[definitions]]
+tok = "wile; cf. [choose]"
+eng = "to choose"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "tenpo suno suli mi la mi a li ken **wile** e moku."
+eng = "It's my birthday and I get to **pick** the food."
+
+[[definitions]]
+tok = "palisa"
+eng = "small stick"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi weka e jaki tan insa uta kepeken **palisa**."
+eng = "I got grime out of my mouth with tooth**picks**."

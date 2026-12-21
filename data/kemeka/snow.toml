@@ -1,0 +1,21 @@
+keyword = "snow"
+
+[[definitions]]
+tok = "ko, ko lete, ko walo"
+eng = "atmospheric water that froze into ice crystals forming small white flakes"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**ko lete** li kama la jan ale li pilin pona."
+eng = "Everyone is happy when **snow** comes."
+
+[[definitions]]
+tok = "pana e ko"
+eng = "to have snow fall"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sewi li **pana e ko** suwi."
+eng = "It's **snowing** prettily."

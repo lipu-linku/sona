@@ -1,0 +1,15 @@
+keyword = "history"
+
+[[definitions]]
+tok = "tenpo pini; tenpo ale"
+eng = "events that happened in the past, collectively"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**ijo ale pi tenpo pini** li kama sin lon sike."
+eng = "**History** always repeats itself."
+
+[[definitions.examples]]
+tok = "mi lukin e sitelen. ona li toki e **tenpo ale ni**: jan li alasa kama lon pini pi musi Malijo kepeken tenpo pi lili nanpa wan."
+eng = "I'm watching a video on the **history** of Mario speedruns."

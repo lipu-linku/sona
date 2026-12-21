@@ -1,0 +1,21 @@
+keyword = "penis"
+
+[[definitions]]
+tok = "linja sijelo, linja pi insa noka; linja jaki, linja unpa"
+eng = "flexible body part used primarily for urination and sex"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**linja sijelo** li pona tan ni: sijelo mi li sewi la mi awen ken pana poka e telo jaki jelo."
+eng = "Having a **penis** is useful because I can stand up and still pee properly."
+
+[[definitions]]
+tok = "palisa, palisa unpa"
+eng = "the same body part when erect due to sexual arousal"
+pos = ""
+enumeration = "1a"
+
+[[definitions.examples]]
+tok = "**palisa** ona li kama kiwen tan toki unpa, li kama e nena lon len noka ona."
+eng = "Their **penis** got hard from the lewd story, and formed a bulge in their briefs."

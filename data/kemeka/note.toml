@@ -1,0 +1,31 @@
+keyword = "note"
+
+[[definitions]]
+tok = "lipu (sitelen)"
+eng = "small paper or document"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi **lipu** e wile li ona lon tenpo kama."
+eng = "I'll make a **note** of that and do it later."
+
+[[definitions]]
+tok = "kalama (lili)"
+eng = "sound or tone, often musical"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan pona li sona wan suwi e **kalama lili** mute."
+eng = "An artisan knows how to weave many **notes** into something beautiful."
+
+[[definitions]]
+tok = "sona, lukin, kute"
+eng = "pay [attention] to, [mind]"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "o **sona** e ni: linja pan sike en linja pan lupa li ante."
+eng = "**Note** that spirelli and fettucine are different."

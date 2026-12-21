@@ -1,0 +1,15 @@
+keyword = "cold"
+
+[[definitions]]
+tok = "lete"
+eng = "with little thermal energy"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "kon li **lete** a lon weka tomo! o len seli e sina."
+eng = "It's very **cold** outside! Make sure to wear warm clothes."
+
+[[definitions.examples]]
+tok = "**lete** li ken pakala e ilo."
+eng = "The **cold** can cause machines to malfunction."

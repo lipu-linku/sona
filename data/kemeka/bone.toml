@@ -1,0 +1,11 @@
+keyword = "bone"
+
+[[definitions]]
+tok = "kiwen, palisa, insa"
+eng = "rigid things inside the body, often elongated"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ma seli la mi lukin e **palisa insa** pi soweli moli a!"
+eng = "In the desert, I saw the **bones** of a dead coyote!"

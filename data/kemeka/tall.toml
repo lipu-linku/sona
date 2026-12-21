@@ -1,0 +1,11 @@
+keyword = "tall"
+
+[[definitions]]
+tok = "suli (sijelo), sewi"
+eng = "large with regard to height"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "esun pi mute ala li pana e len tawa jan **pi sijelo suli**."
+eng = "Few stores sell clothes for **tall** people."

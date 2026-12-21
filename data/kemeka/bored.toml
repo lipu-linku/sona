@@ -1,0 +1,11 @@
+keyword = "bored"
+
+[[definitions]]
+tok = "wile musi, pilin pi musi ala"
+eng = "a need for mental stimulation"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li **wile musi** la ona li open e musi Manka."
+eng = "They were **bored**, so they decided to play Minecraft."

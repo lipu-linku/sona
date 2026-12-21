@@ -1,0 +1,16 @@
+keyword = "trans"
+notes = "Not every transgender tokiponist identifies as *tonsi*, with some people using it to refer to any type of gender nonconformity while others use it for only the non-binary. When in doubt, ask the person being talked about."
+
+[[definitions]]
+tok = "tonsi; kama {meli, mije, tonsi}"
+eng = "transgender, identifying with a gender that differs from one's gender assigned at birth"
+pos = "adj"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi mije **tonsi**."
+eng = "I'm a **trans** man."
+
+[[definitions.examples]]
+tok = "tenpo ale la mi meli lon pilin. ni la mi ante e sijelo mi li **kama meli** lon sijelo kin."
+eng = "I've always felt like a woman. Because of this, I'm changing my body to **become a woman** in body as well."

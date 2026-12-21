@@ -1,0 +1,15 @@
+keyword = "blend"
+
+[[definitions]]
+tok = "wan"
+eng = "to mix, merge"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ilo li ko e kili li **wan** e ona."
+eng = "The smoothie zhoozhed and **blended** the fruits."
+
+[[definitions.examples]]
+tok = "sina ken **wan** pona e nasin sitelen pi ante mute."
+eng = "You're good at **blending** very different visual styles."

@@ -1,0 +1,15 @@
+keyword = "often"
+
+[[definitions]]
+tok = "tenpo mute (la)"
+eng = "many times"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina lon ala lon ni **lon tenpo mute**?"
+eng = "Do you come here **often**?"
+
+[[definitions.examples]]
+tok = "**tenpo mute la** jan li ken toki kepeken nimi mute ala."
+eng = "Complex sentences are **often** not needed."

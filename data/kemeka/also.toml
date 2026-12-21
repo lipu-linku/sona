@@ -1,0 +1,21 @@
+keyword = "also"
+
+[[definitions]]
+tok = "kin"
+eng = "as well, too"
+pos = "adv"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi **kin** li tawa."
+eng = "I'm **also** leaving."
+
+[[definitions]]
+tok = "kin la, namako la, sama la"
+eng = "and in addition"
+pos = "conj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ona li pona tawa lukin mi. **kin** la soweli ona li suwi."
+eng = "I find him handsome, **and also** his cat is adorable."

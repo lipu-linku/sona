@@ -1,0 +1,11 @@
+keyword = "bell"
+
+[[definitions]]
+tok = "ilo mu, ilo kalama"
+eng = "an percussive instrument that makes a high pitched sound"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ma la tomo sewi suli la jan li tawa e **ilo mu.**"
+eng = "Somewhere, in some cathedral, someone's ringing **bells.**"

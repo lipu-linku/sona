@@ -1,0 +1,21 @@
+keyword = "hair"
+
+[[definitions]]
+tok = "linja (lawa)"
+eng = "filaments that grow out from scalp"
+pos = "n"
+enumeration = "1a"
+
+[[definitions.examples]]
+tok = "**linja** mi li nasa jaki la o lukin ala e mi."
+eng = "My **hair** is unkempt, so avert your gaze."
+
+[[definitions]]
+tok = "linja (sijelo)"
+eng = "filaments that grow out of skin"
+pos = "n"
+enumeration = "1b"
+
+[[definitions.examples]]
+tok = "tonsi la pali mije pi ante sijelo li ken suli e **linja sijelo** sina."
+eng = "Undergoing masculine gender transition may thicken your body **hair**."

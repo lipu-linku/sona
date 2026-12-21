@@ -1,0 +1,21 @@
+keyword = "object"
+
+[[definitions]]
+tok = "ijo"
+eng = "thing"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**ijo** pi mute lili li jo e wawa nasa ni."
+eng = "Very few **objects** possess this power."
+
+[[definitions]]
+tok = "pilin ante"
+eng = "deny, express dissent"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "tenpo pi kama wan la, mama weka li toki wawa e **pilin ante** ona."
+eng = "A distant relative **objected** at the wedding."

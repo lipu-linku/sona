@@ -1,0 +1,21 @@
+keyword = "knife"
+
+[[definitions]]
+tok = "ilo {tu, kipisi} (moku)"
+eng = "a tool used for cutting food"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "o **tu** e kili kepeken **ilo**."
+eng = "**Cut** the tomatoes with a **knife**."
+
+[[definitions]]
+tok = "ilo {utala, moli}"
+eng = "a weapon"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sina ken ala jo e **ilo utala** lon ma musi."
+eng = "Carrying **knives** at the fun fair is not permitted."

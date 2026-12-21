@@ -1,0 +1,11 @@
+keyword = "may"
+
+[[definitions]]
+tok = "ken"
+eng = "have permission to"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan sona o. mi **ken ala ken** weka lili tan kute sina?"
+eng = "Teach, **may** I go to the bathroom?"

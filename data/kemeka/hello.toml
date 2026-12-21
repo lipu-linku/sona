@@ -1,0 +1,21 @@
+keyword = "hello"
+
+[[definitions]]
+tok = "toki, mi lon"
+eng = "acknowledging presence, especially if intending to converse"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**toki** a, ale o!"
+eng = "**Hello**, everyone!"
+
+[[definitions]]
+tok = "mu"
+eng = "acknowledging presence without intending to converse"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan sin li kama lon musi. jan musi li **mu** tawa ona."
+eng = "Another player joined the game. Players said **hello** to them."

@@ -1,0 +1,21 @@
+keyword = "specific"
+
+[[definitions]]
+tok = "ni a"
+eng = "referring to a particular thing"
+pos = "adj"
+enumeration = "1a"
+
+[[definitions.examples]]
+tok = "mi wile tawa tomo moku **ni a** pi ma Palata."
+eng = "I want to go to this **specific** Indian restaurant."
+
+[[definitions]]
+tok = "toki mute"
+eng = "elaborated description"
+pos = "adj"
+enumeration = "1b"
+
+[[definitions.examples]]
+tok = "mi sona ala. o **toki mute** e ona."
+eng = "I don't understand, be more **specific**."

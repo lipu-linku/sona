@@ -1,0 +1,57 @@
+keyword = "do"
+
+[[definitions]]
+tok = "∅"
+eng = "placeholder verb"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "sina seme?"
+eng = "What are you **doing**?"
+
+[[definitions.examples]]
+tok = "kon li pona e mi."
+eng = "The fresh air **did** me some good."
+
+[[definitions.examples]]
+tok = "o pali!"
+eng = "**Do** your job!"
+
+[[definitions.examples]]
+tok = "open pi suno ni la mi moku ala."
+eng = "I **did** not eat this morning."
+
+[[definitions.examples]]
+tok = "ona li pona ala pona tawa sina?"
+eng = "**Do** you like it?"
+
+[[definitions]]
+tok = "ni"
+eng = "the same verb as before"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ona li weka e jaki kepeken telo. mi **ni** kin."
+eng = "They washed the floor, and I **did** too."
+
+[[definitions]]
+tok = "a"
+eng = "(emphatic)"
+pos = ""
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "mi sona **a** e ni."
+eng = "I **do** know that."
+
+[[definitions]]
+tok = "pona, ken"
+eng = "be sufficient"
+pos = ""
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "nasin li ken a pakala sin lon tenpo poka. taso tenpo lon la **ale li pona**."
+eng = "The pipe will probably be leaking again soon, but **it'll do** for now."

@@ -1,0 +1,15 @@
+keyword = "fold"
+
+[[definitions]]
+tok = "lili, pini, len"
+eng = "to bend a sheet in order to make it compact"
+pos = "v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "o **lili** e len o poki e ona."
+eng = "**Fold up** the bedsheets and put them in the drawer."
+
+[[definitions.examples]]
+tok = "mi open e lipu ona, li lukin e toki ona ale, li **pini** sin e ona."
+eng = "I unfolded their letter, read what it said, and **folded** it back **up**."

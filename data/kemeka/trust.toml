@@ -1,0 +1,11 @@
+keyword = "trust"
+
+[[definitions]]
+tok = "pilin e ni: ... li {pona, lon, ...}"
+eng = "to believe that something is correct or good"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan li lukin e toki nasa lon ilo, li **pilin pona** tawa **lon** ona."
+eng = "People see strange things on the internet and **trust** them."

@@ -1,0 +1,21 @@
+keyword = "innocent"
+
+[[definitions]]
+tok = "∅ (see [do])"
+eng = "not having done something, usually something evil"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "sina weka ala weka e pan? — ala a! mi ala li ni!"
+eng = "Did you take the cookie? — Nuh uh! I'm **innocent**!"
+
+[[definitions]]
+tok = "suwi"
+eng = "without evil intentions"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan lili li lape la ona li **suwi** tawa lukin."
+eng = "Children look so **innocent** when they sleep."

@@ -1,0 +1,21 @@
+keyword = "letter"
+
+[[definitions]]
+tok = "sitelen"
+eng = "a symbol in an alphabet"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "toki ni li jo e **sitelen** mute luka luka."
+eng = "This sentence has thirty **letters**."
+
+[[definitions]]
+tok = "lipu"
+eng = "written communication"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mama mi li lon ma weka la mi toki tawa ona kepeken **lipu**."
+eng = "My parents live far away, so I write **letters** to them."

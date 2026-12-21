@@ -1,0 +1,11 @@
+keyword = "swim"
+
+[[definitions]]
+tok = "tawa lon telo, kala"
+eng = "move through water"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina wile tawa lon supa telo la, sina o sona **tawa lon insa telo**."
+eng = "If you want to go surfing, you should know how to **swim**."

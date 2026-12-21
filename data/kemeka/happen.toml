@@ -1,0 +1,29 @@
+keyword = "happen"
+
+[[definitions]]
+tok = "kama, lon; ∅"
+eng = "to occur"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "seme a!? seme li **kama**!"
+eng = "Help! What is **happening**?"
+
+[[definitions.examples]]
+tok = "ijo ike li **kama** lon mi la mi ken e ona li utala ala."
+eng = "When something bad **happens**, I let it **happen** and don't put up a fight."
+
+[[definitions]]
+tok = "∅"
+eng = "to occur by chance"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "pona la mi lon ma Nujo sama sina. mi tu o kama wan a."
+eng = "I **happen** to be in New York as well. Let's meet up!"
+
+[[definitions.examples]]
+tok = "len pi weka telo li lon ala lon sina?"
+eng = "Do you **happen** to have a tissue?"

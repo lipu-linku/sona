@@ -1,0 +1,11 @@
+keyword = "focus"
+
+[[definitions]]
+tok = "wawa lawa"
+eng = "attention, concentration"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "musi Osu en musi sama li wile e **wawa lawa** mute."
+eng = "Games like osu! require a lot of **focus**."

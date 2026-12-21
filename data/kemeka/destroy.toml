@@ -1,0 +1,11 @@
+keyword = "destroy"
+
+[[definitions]]
+tok = "pakala (ale)"
+eng = "to damage utterly and beyond repair"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi **pakala** e ale pi ma ni ike!"
+eng = "I'm going to **destroy** this damn planet!"

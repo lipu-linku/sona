@@ -1,0 +1,11 @@
+keyword = "numeral"
+
+[[definitions]]
+tok = "nanpa"
+eng = "number"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina sona ala sona e nasin **nanpa** pi kulupu Loma?"
+eng = "Do you know Roman **numerals**?"

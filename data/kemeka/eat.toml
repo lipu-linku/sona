@@ -1,0 +1,11 @@
+keyword = "eat"
+
+[[definitions]]
+tok = "moku"
+eng = "to consume or ingest"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li **moku e** ijo jaki."
+eng = "He's **eating** something nasty."

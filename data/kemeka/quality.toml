@@ -1,0 +1,25 @@
+keyword = "quality"
+
+[[definitions]]
+tok = "pona; ∅"
+eng = "[property] of something, typically positive"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**pona** mute li lon mi. sinpin suwi mi li ona wan."
+eng = "My handsome face is one of my many **qualities**."
+
+[[definitions.examples]]
+tok = "kalama li nasa tawa kute."
+eng = "The sound had an uncanny **quality**."
+
+[[definitions]]
+tok = "pona"
+eng = "good"
+pos = "adj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi moku e moku **pona** taso."
+eng = "I only eat **quality** food."

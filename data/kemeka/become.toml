@@ -1,0 +1,12 @@
+keyword = "become"
+notes = "As a preverb, *kama* is often translated as \"become\", which is indeed often a good translation: \"mi kama loje\" could be translated as \"I *became* red\". However, the word \"become\" can be misleading, because preverb *kama* can describe the beginning of states that English \"become\" cannot. In particular, English doesn't use \"become\" for starting actions. So you might \"*become* a parent\", but you \"*begin* to move\". In toki pona, *kama* can express both of these transitions. For example, \"mi kama tawa\" (I begin to move) and \"mi kama mama\" (I become a parent) are both sensible in toki pona. One way to explain this is to simply say that *kama* preverb means both \"become\" and also \"begin\". A another approach to understanding this is to note that the distinction between states of being and actions isn't one that is made in toki pona. In this approach:\n- \"ni li ilo\" means something like \"this is doing/being the state of being a tool\" (this is a tool)\n- \"ni li loje\" means something like \"this is doing/being the state of being red\" (this is red)\n- \"ni li tawa\" means something like \"this is doing/being the state of moving\" (this is moving)\n- \"ni li tawa mi\" means \"this is doing/being the state of towards me\" (this is moving towards me)\n\nIn this sense, anything the subject does or is can be thought of as a state of being (\"being red\", \"being a tool\", \"being in the state of movement\") and *kama* preverb refers to arriving or becoming in such a state."
+
+[[definitions]]
+tok = "kama"
+eng = "turn into, change"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi wile ala **kama** sama mama mi."
+eng = "I don't want to **become** like my father."

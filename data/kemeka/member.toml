@@ -1,0 +1,11 @@
+keyword = "member"
+
+[[definitions]]
+tok = "jan kulupu"
+eng = "person in a group"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**jan** pi mute seme li lon **kulupu** sina pi mama kasi?"
+eng = "How many **members** does your gardening club have?"

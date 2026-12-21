@@ -1,0 +1,11 @@
+keyword = "teach"
+
+[[definitions]]
+tok = "pana e sona"
+eng = "to give knowledge"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi suli la mi wile **pana e sona** ilo."
+eng = "When I'm older, I want to **teach** Computer Science."

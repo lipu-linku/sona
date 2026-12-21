@@ -1,0 +1,11 @@
+keyword = "epidermis"
+
+[[definitions]]
+tok = "selo"
+eng = "the outer layer of skin on an animal (including humans)"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ken ala lukin mi li tan ala pakala kin pi **selo** mi."
+eng = "Nor is my invisibility exactly a matter of a biochemical accident to my **epidermis**."

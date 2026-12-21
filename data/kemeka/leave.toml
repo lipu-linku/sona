@@ -1,0 +1,15 @@
+keyword = "leave"
+
+[[definitions]]
+tok = "weka"
+eng = "to depart from somewhere"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "soweli alasa li **weka** la soweli lili li musi."
+eng = "The cat has **left** and the mice are playing."
+
+[[definitions.examples]]
+tok = "mi **weka** tan tomo mi. ale li pini."
+eng = "I **left** my house. It's so over."

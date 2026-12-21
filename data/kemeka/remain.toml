@@ -1,0 +1,15 @@
+keyword = "remain"
+
+[[definitions]]
+tok = "awen [lon]"
+eng = "to stay"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi pini e pali tu wan. pali tu li **awen lon**."
+eng = "I finished three tasks. Two tasks are **remaining**."
+
+[[definitions.examples]]
+tok = "sina **awen** pilin ala e lon pi toki mi anu seme."
+eng = "So you **remain** unconvinced, eh?"

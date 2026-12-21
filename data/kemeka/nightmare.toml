@@ -1,0 +1,11 @@
+keyword = "nightmare"
+
+[[definitions]]
+tok = "lape ike; see also [dream]"
+eng = "a dream in which unpleasant things happen"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**lape** la mi lukin e ijo pi **ike** mute. pimeja jan li kama li moku a e mi."
+eng = "I had a horrible **nightmare**. A shadowy person came to me and started devouring me."

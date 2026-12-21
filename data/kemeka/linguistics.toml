@@ -1,0 +1,11 @@
+keyword = "linguistics"
+
+[[definitions]]
+tok = "nasin toki, sona toki"
+eng = "the scientific study of language"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi kama sona e **nasin toki** tan jan pi sona pona. ona li pana poka e toki li toki e ante."
+eng = "I learn **linguistics** from very smart people. They compare languages and discuss their differences."

@@ -1,0 +1,21 @@
+keyword = "memory"
+
+[[definitions]]
+tok = "sona (tenpo)"
+eng = "mental recollection of an event"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**tenpo** musi suli li pini, taso sina awen **sona** e pona ona."
+eng = "The big convention may be over, but you still have fond **memories** of it."
+
+[[definitions]]
+tok = "ken awen (sona)"
+eng = "ability to recall past events"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "lawa mi li **ken ala awen sona** e tenpo."
+eng = "I have a bad **memory**."

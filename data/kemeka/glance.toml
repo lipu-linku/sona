@@ -1,0 +1,11 @@
+keyword = "glance"
+
+[[definitions]]
+tok = "lukin lili"
+eng = "to look briefly"
+pos = "v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi **lukin lili** taso e kulupu la mi awen ala sona e sinpin jan."
+eng = "I only **glanced** at the group, so I don't remember their faces."

@@ -1,0 +1,11 @@
+keyword = "bath"
+
+[[definitions]]
+tok = "poki telo"
+eng = "a receptacle for cleaning one's body, typically while reclined"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi lon **poki telo** la mi ken ala toki uta tan nasa."
+eng = "I'm in the **bath,** so I won't join voice chat because that would be weird."

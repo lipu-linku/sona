@@ -1,0 +1,11 @@
+keyword = "awake"
+
+[[definitions]]
+tok = "(li) lape ala"
+eng = "not sleeping or in a coma, conscious"
+pos = "adj"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sewi li pimeja. taso ona **li lape ala**."
+eng = "It is nighttime, but she is **awake**."

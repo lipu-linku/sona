@@ -1,0 +1,15 @@
+keyword = "point to"
+
+[[definitions]]
+tok = "toki e"
+eng = "to indicate the effect or cause of an action"
+pos = "v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi sona e ni: jan Sali li mu ike mute. ni li **toki e** ni: ona li pilin ike."
+eng = "We know that Sally is screaming. This **points to** her feeling sad."
+
+[[definitions.examples]]
+tok = "o lukin e sitelen nanpa ni. nanpa ni li **toki e ni:** mi kama jo ala e mani."
+eng = "Look at these graphs. These data **point to** the fact that we're losing money."

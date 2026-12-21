@@ -1,0 +1,11 @@
+keyword = "itself"
+
+[[definitions]]
+tok = "ona (sama)"
+eng = "(reflexive of [it])"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi pilin suli ala tawa sitelen Kopota. ona li awen e wile **ona** taso."
+eng = "I did not care for The Godfather. It insists upon **itself**."

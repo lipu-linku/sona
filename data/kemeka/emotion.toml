@@ -1,0 +1,11 @@
+keyword = "emotion"
+
+[[definitions]]
+tok = "pilin"
+eng = "a feeling"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li kama weka la, **pilin** mute li kama lon."
+eng = "Many **emotions** arose when she left."

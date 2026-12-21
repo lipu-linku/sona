@@ -1,0 +1,11 @@
+keyword = "poem"
+
+[[definitions]]
+tok = "{toki, sitelen, lipu} musi"
+eng = "an artistic kind of writing, often following a rhythm"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "lipu Wikipesija li sitelen e nasin pi toki pona kepeken **toki musi.**"
+eng = "Wikipedia gives a **poem** as an example of Toki Pona."

@@ -1,0 +1,15 @@
+keyword = "but"
+
+[[definitions]]
+tok = "taso"
+eng = "however, apart from, only"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "pali li wile e mi. **taso** mi wile ala pali."
+eng = "My work needs me, **but** I don't want to work."
+
+[[definitions.examples]]
+tok = "ale li pona tawa mi. ni **taso** li pona ala."
+eng = "I like everything **but** that."

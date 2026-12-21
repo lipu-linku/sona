@@ -1,0 +1,11 @@
+keyword = "red"
+
+[[definitions]]
+tok = "loje"
+eng = "a color"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sijelo jan li jo e telo **loje**. sijelo kala pi noka mute li jo e telo laso."
+eng = "Humans have **red** blood, and squids have blue blood."

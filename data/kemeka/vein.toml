@@ -1,0 +1,11 @@
+keyword = "vein"
+
+[[definitions]]
+tok = "nasin"
+eng = "a (similar) category"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi wile e ilo sitelen suno sina anu ilo pi **nasin** sama."
+eng = "I want to have *your* projector, or something in that **vein**."

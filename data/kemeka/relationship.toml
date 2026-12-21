@@ -1,0 +1,21 @@
+keyword = "relationship"
+
+[[definitions]]
+tok = "olin"
+eng = "romantic partnership"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "sina en ona li **olin ala olin** a?"
+eng = "Oh my gosh, are you and her in a **relationship**?"
+
+[[definitions]]
+tok = "sama"
+eng = "state of being similar, having something in common"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan li lukin e nimi mute pi tenpo pini la ona li ken kama e sona e nimi ni: ona li ante mute tawa lukin **li** awen **tan** nimi **mama sama**."
+eng = "Historical linguistics uncovers the **relationships** between seemingly disparate words."

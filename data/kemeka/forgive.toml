@@ -1,0 +1,11 @@
+keyword = "forgive"
+
+[[definitions]]
+tok = "kama (pilin) ike ala tawa"
+eng = "to move past one's negative feelings toward another"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina weka e mani mi lon tenpo weka. ni li **kama ike ala tawa** mi."
+eng = "I **forgive** you for stealing my money long ago."

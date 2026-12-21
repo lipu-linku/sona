@@ -1,0 +1,15 @@
+keyword = "useful"
+
+[[definitions]]
+tok = "pona"
+eng = "beneficial, fit for a certain task"
+pos = "adj"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "poki li ken supa kin. ona li **pona** mute a!"
+eng = "The crate doubles as a table. It's so **useful**!"
+
+[[definitions.examples]]
+tok = "ilo ni li ken **pona** tawa pali sina."
+eng = "This tool might be **useful** for your project."

@@ -1,0 +1,11 @@
+keyword = "fate"
+
+[[definitions]]
+tok = "tenpo kama"
+eng = "a predetermined future"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina wile ala wile sona e **tenpo kama** sina? lipu li pana e sona ni."
+eng = "Do you want to know your **fate?** The cards will tell you."

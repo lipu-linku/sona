@@ -1,0 +1,15 @@
+keyword = "hat"
+
+[[definitions]]
+tok = "len (lawa)"
+eng = "headwear"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "tenpo ale la mi weka ala e **len lawa** mi."
+eng = "I never remove my **hat**."
+
+[[definitions.examples]]
+tok = "a, ni li **len** sina anu seme?"
+eng = "Oh, is this your **hat**?"

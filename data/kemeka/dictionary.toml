@@ -1,0 +1,11 @@
+keyword = "dictionary"
+
+[[definitions]]
+tok = "lipu nimi"
+eng = "a written work on words"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**lipu** Kemeka li pana e **nimi** mute e toki poka ona kin."
+eng = "The Kemeka **dictionary** shows words as well as the context they are used in."

@@ -1,0 +1,21 @@
+keyword = "pray"
+
+[[definitions]]
+tok = "toki tawa sewi"
+eng = "to call out to a god"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "jan pi nasin Isilan li **toki tawa sewi Ila** lon tenpo suno ale."
+eng = "Muslims **pray to Allah** every day."
+
+[[definitions]]
+tok = "wile"
+eng = "to hope strongly"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "tenpo suli la, mi **wile** e jan ni lon musi utala Sumapo."
+eng = "I have been **praying** for this character to get into Smash Bros for a long time."

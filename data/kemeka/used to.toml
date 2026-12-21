@@ -1,0 +1,21 @@
+keyword = "used to"
+
+[[definitions]]
+tok = "tenpo pini la"
+eng = "formerly"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**tenpo pini** la ma ni li suli li kasi. tenpo ni la ni li esun taso."
+eng = "There **used to** be open fields here. Now it's a shopping mall."
+
+[[definitions]]
+tok = "tenpo mute la, ike ala"
+eng = "to be accustomed to, to be accepting of"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi weka e jaki pi jan ante lon **tenpo mute**. ni li **ike ala** tawa mi."
+eng = "I **am** very **used to** cleaning up other people’s mess."

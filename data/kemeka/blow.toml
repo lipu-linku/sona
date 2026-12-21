@@ -1,0 +1,21 @@
+keyword = "blow"
+
+[[definitions]]
+tok = "pana e kon"
+eng = "to emit air from the mouth"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "o **pana e kon lete** tawa pakala noka. ni li lili e pilin pakala."
+eng = "**Blow** on the leg wound to numb the pain."
+
+[[definitions]]
+tok = "ike"
+eng = "to be bad, to [suck]"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "musi ni li **ike a**!!!"
+eng = "This game **blows**!!!"

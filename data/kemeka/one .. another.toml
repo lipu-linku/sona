@@ -1,0 +1,15 @@
+keyword = "one .. another"
+
+[[definitions]]
+tok = "wan ... ante"
+eng = "a particular"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "pipi waso walo li tawa kasi kule **wan** tawa kasi kule **ante**"
+eng = "The butterfly flits from **one** flower to **another**"
+
+[[definitions.examples]]
+tok = "mi tawa noka tan poka **wan** pi ma nena tawa poka **ante**"
+eng = "I hike from **one** side of the mountainous country to the **other**"

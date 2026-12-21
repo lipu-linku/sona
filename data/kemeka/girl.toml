@@ -1,0 +1,11 @@
+keyword = "girl"
+
+[[definitions]]
+tok = "meli (lili)"
+eng = "feminine young person"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**meli** li pona la ona li kama lon ma sewi ike lon moli ona."
+eng = "All the good **girls** go to hell."

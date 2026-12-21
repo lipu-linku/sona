@@ -1,0 +1,15 @@
+keyword = "these"
+
+[[definitions]]
+tok = "ni (poka)"
+eng = "(proximal determiner or pronoun)"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "kili **poka ni** li pona tawa mi. ona weka li ike."
+eng = "I like **these** fruits better than the ones over there."
+
+[[definitions.examples]]
+tok = "pilin **ni** mi li seme?"
+eng = "What are **these** emotions I'm feeling?"

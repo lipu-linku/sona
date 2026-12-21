@@ -1,0 +1,11 @@
+keyword = "our"
+
+[[definitions]]
+tok = "(pi) mi (mute, ale)"
+eng = "(possessive form of [we])"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li ken moli e mi ale. taso ona li ken ala weka e ken pi **mi ale** a!"
+eng = "They may take our lives, but they'll never take **our** freedom!"

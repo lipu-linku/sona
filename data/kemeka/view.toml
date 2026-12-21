@@ -1,0 +1,31 @@
+keyword = "view"
+
+[[definitions]]
+tok = "lukin"
+eng = "to [look] at"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "sina **lukin** tu wan e sitelen ni."
+eng = "You have **viewed** that video three times."
+
+[[definitions]]
+tok = "ken lukin"
+eng = "sight, vista, the opportunity to see (something impressive)"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ma sewi la mi **ken lukin** pona e ma poka ale."
+eng = "From the vantage point, we had a great **view** of the surrounding area."
+
+[[definitions]]
+tok = "lukin"
+eng = "instance of an online post being viewed"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan pi mute lili taso li **lukin** e pali mi sin."
+eng = "My new video got fairly few **views**."

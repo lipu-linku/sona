@@ -1,0 +1,19 @@
+keyword = "bagpipe"
+
+[[definitions]]
+tok = "selo palisa kon, ilo kalama kon, etc."
+eng = "a large instrument composed of a skin that is filled with air and squeezed into usually four pipes: three drones and one chanter"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li sona e nasin pi **selo palisa kon**"
+eng = "They know how to play **the bagpipes**."
+
+[[definitions.examples]]
+tok = "**selo pi palisa luka** li ken tan ma Tuki."
+eng = "**Bagpipes** could be from Türkiye."
+
+[[definitions.examples]]
+tok = "jan li kalama e **ilo kalama kon selo** lon nena"
+eng = "Someone is playing **the bagpipes** on the hill."

@@ -1,0 +1,11 @@
+keyword = "early"
+
+[[definitions]]
+tok = "lon open a, lon tenpo pi {ijo} ala"
+eng = "happening [before] an expected time"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi kama lon tomo kulupu **lon tenpo ni**: jan ale ante li awen **lon ala**."
+eng = "I arrived **early** at work."

@@ -1,0 +1,19 @@
+keyword = "headnoun"
+
+[[definitions]]
+tok = "nimi open, nimi lawa"
+eng = "(in toki pona) the word used before a proper name, usually indicating the type or nature of the named object"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**nimi open** pi nimi jan li suli tan seme?"
+eng = "Why is the **headnoun** capitalised?"
+
+[[definitions.examples]]
+tok = "sina kepeken **nimi lawa** seme?"
+eng = "Which **headnoun** do you use?"
+
+[[definitions.examples]]
+tok = "nimi \"soweli Una\" la, **nimi open** li nimi \"soweli\"."
+eng = "In the name \"soweli Una\", the **headnoun** is \"soweli\"."

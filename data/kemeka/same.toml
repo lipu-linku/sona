@@ -1,0 +1,21 @@
+keyword = "same"
+
+[[definitions]]
+tok = "sama"
+eng = "alike, without differences"
+pos = "adj"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "n kalama ni tu li **sama** tawa kute mi."
+eng = "Those two clips sound the **same** to me."
+
+[[definitions]]
+tok = "mi sama, mi pilin sama"
+eng = "indicating agreement with an opinion"
+pos = "interj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "telo ni li pona tawa mi. / **mi pilin kin e ni!**"
+eng = "I like this drink a lot. / **Same**!"

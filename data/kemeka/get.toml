@@ -1,0 +1,66 @@
+keyword = "get"
+notes = "Receiving something may be expressed using *pana* with reverse roles. For example, \"I got a gift from you\" may rather be expressed as *sina pana e ijo tawa mi*, \"you gave a gift to me.\""
+
+[[definitions]]
+tok = "kama jo"
+eng = "become in possession of"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi en jan olin mi li **kama jo** e soweli lili suwi a!"
+eng = "Me and my partner **got** a pet!"
+
+[[definitions]]
+tok = "jo"
+eng = "be in possession of"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sina **jo** ala **jo** e lipu ken?"
+eng = "Have you **got** a ticket?"
+
+[[definitions]]
+tok = "kama e (ijo)"
+eng = "fetch"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "o **kama** e supa tan tomo ante. jan kama li wile e ona."
+eng = "Please **get** a chair from the other room for our guest."
+
+[[definitions]]
+tok = "kama"
+eng = "become, turn, begin"
+pos = "v"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "mi **kama** wile moku."
+eng = "I'm **getting** hungry."
+
+[[definitions.examples]]
+tok = "ona li **kama** pona tawa mi."
+eng = "I'm **getting** to like him."
+
+[[definitions]]
+tok = "sona"
+eng = "understand, dig"
+pos = "v"
+enumeration = "5"
+
+[[definitions.examples]]
+tok = "mi **sona** a."
+eng = "Yeah, I **get** it."
+
+[[definitions]]
+tok = "∅; see [by]"
+eng = "(used in passive constructions in English)"
+pos = "v"
+enumeration = "6"
+
+[[definitions.examples]]
+tok = "a, kulupu li pakala a e sina lon utala!"
+eng = "Whoa, you really **got** wrecked in the fight!"

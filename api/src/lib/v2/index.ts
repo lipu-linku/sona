@@ -416,6 +416,25 @@ export const Language = z.object({
   // we also care about completion within usage categories, since the most important words are core+widespread+common
 });
 
+export const KemekaEntry = z
+  .object({
+    keyword: z.string().min(1),
+    notes: z.string().optional(),
+    definitions: z
+      .array(
+        z.object({
+          tok: z.string().min(1),
+          eng: z.string().min(1),
+          pos: z.string(),
+          enumeration: z.string(),
+          examples: z.array(z.object({ tok: z.string().min(1), eng: z.string().min(1) })).min(1),
+        }),
+      )
+      .min(1),
+  })
+  .describe("An English keyword and its lipu Kemeka definitions. Text uses the source Markdown.");
+export const Kemeka = z.record(Id, KemekaEntry).describe("lipu Kemeka entries by keyword.");
+
 export const Languages = z.record(Id, Language).describe("The languages offered by sona Linku.");
 export const Fonts = z
   .record(Id, Font)
@@ -445,3 +464,5 @@ export type Font = z.infer<typeof Font>;
 export type Fonts = z.infer<typeof Fonts>;
 export type Language = z.infer<typeof Language>;
 export type Languages = z.infer<typeof Languages>;
+export type KemekaEntry = z.infer<typeof KemekaEntry>;
+export type Kemeka = z.infer<typeof Kemeka>;

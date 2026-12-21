@@ -1,0 +1,15 @@
+keyword = "probably"
+
+[[definitions]]
+tok = "ken, ken (suli) la"
+eng = "with considerable likelihood"
+pos = "adv"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li **ken** wile e len sin."
+eng = "They **probably** want new clothes."
+
+[[definitions.examples]]
+tok = "**ken suli la**, ni li ike tawa jan lawa."
+eng = "The queen **probably** won't like that."

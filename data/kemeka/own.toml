@@ -1,0 +1,29 @@
+keyword = "own"
+
+[[definitions]]
+tok = "∅, a"
+eng = "(emphasizes possession of the object it modifies)"
+pos = "adj"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi wile ala kepeken ilo sina. mi wile kepeken ilo **mi**."
+eng = "I don't want to use your phone; I'd rather use **my own** phone."
+
+[[definitions.examples]]
+tok = "o lon supa pi sina **a**."
+eng = "Get in your **own** seat."
+
+[[definitions]]
+tok = "mi, lawa"
+eng = "to possess or hold rights over"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ni li ilo tawa **mi**."
+eng = "I **own** that automobile."
+
+[[definitions.examples]]
+tok = "mi **lawa** ala e tomo."
+eng = "I don't **own** a house."

@@ -1,0 +1,11 @@
+keyword = "bookshelf"
+
+[[definitions]]
+tok = "poki lipu, supa lipu"
+eng = "container for books"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "musi Manka la **poki lipu** li ken wawa e pali pi supa nasa pimeja."
+eng = "In Minecraft, **bookshelves** can power up enchanting tables."

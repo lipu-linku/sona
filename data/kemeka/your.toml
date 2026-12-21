@@ -1,0 +1,11 @@
+keyword = "your"
+
+[[definitions]]
+tok = "sina"
+eng = "(possessive form of [you])"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina o! len **sina** li weka tan sina."
+eng = "Hey you! You dropped **your** tutu."

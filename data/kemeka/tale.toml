@@ -1,0 +1,11 @@
+keyword = "tale"
+
+[[definitions]]
+tok = "toki"
+eng = "[story]"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "o kama poka. mi **toki** e tenpo pimeja sama tenpo pimeja pi poka mi."
+eng = "Come gather round, and I'll **tell you a tale** of a night very much like the one tonight."

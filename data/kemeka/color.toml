@@ -1,0 +1,11 @@
+keyword = "color"
+
+[[definitions]]
+tok = "kule"
+eng = "spectral composition of visible light"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan lukin li sona pona ala e ni: **kule** seme li lon selo pi ilo tawa."
+eng = "The witness couldn't say for a fact what **color** the car was."

@@ -1,0 +1,21 @@
+keyword = "add"
+
+[[definitions]]
+tok = "pana e"
+eng = "to put a thing with another, increasing the amount, or improving the whole"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "o **pana e** telo mama tawa pan."
+eng = "**Add** milk to the cereal."
+
+[[definitions]]
+tok = "wan e"
+eng = "in arithmetic"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sina **wan e** nanpa luka tu tu e nanpa luka luka la seme li kama?"
+eng = "When you **add** 9 and 10, what do you get?"

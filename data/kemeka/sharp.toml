@@ -1,0 +1,11 @@
+keyword = "sharp"
+
+[[definitions]]
+tok = "(jo e) nena (ike)"
+eng = "spiky, piercing"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "o sona: kasi ni li **jo e nena** mute ni: ona li ken open e selo sina!"
+eng = "Beware, this plant is very **sharp,** and can pierce your skin!"

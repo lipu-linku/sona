@@ -1,0 +1,11 @@
+keyword = "for example"
+
+[[definitions]]
+tok = "sama ni"
+eng = "providing an instance demonstrating a pattern or rule"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina wile toki e ken la, nimi 'sama' li ken pona, **sama ni**: \"nimi 'sama' li ken pona, sama ni.\""
+eng = "If you want to discuss possibilities, the word 'sama' may be effective; **for example**, \"nimi 'sama' li ken pona, sama ni.\""

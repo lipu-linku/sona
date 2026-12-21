@@ -1,0 +1,11 @@
+keyword = "house"
+
+[[definitions]]
+tok = "tomo"
+eng = "a dwelling or domicile, usually with walls and a roof"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "**tomo** mi la sina ken ala kama lukin e ijo nasa."
+eng = "In my **house** you won't be able to find any drugs."

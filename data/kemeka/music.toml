@@ -1,0 +1,15 @@
+keyword = "music"
+
+[[definitions]]
+tok = "kalama, kalama musi"
+eng = "artistically arranged sound"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi wile **musi** e **kalama** ni."
+eng = "I want to remix these sounds into **music**."
+
+[[definitions.examples]]
+tok = "suno pi toki pona la mi **kalama musi!**"
+eng = "On Toki Pona day, I will perform **music**!"

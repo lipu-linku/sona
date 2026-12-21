@@ -1,0 +1,25 @@
+keyword = "attention"
+
+[[definitions]]
+tok = "(ken) kute"
+eng = "mental focus"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi **kute** ala e toki pi jan sona."
+eng = "I wasn't **paying attention** to the lecturer."
+
+[[definitions.examples]]
+tok = "mi **ken** ala awen **kute** e ijo lon tenpo suli."
+eng = "I have a short **attention** span."
+
+[[definitions]]
+tok = "o kute"
+eng = "call for someone's attention"
+pos = "interj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**o kute a**! sona ni li suli."
+eng = "**Attention** please! This is really important."

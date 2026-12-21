@@ -1,0 +1,15 @@
+keyword = "satisfy"
+
+[[definitions]]
+tok = "pini e wile; pona"
+eng = "to fulfill one's desire, to be sufficient"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "pilin mi la moku li **pini** pona **e wile** mi moku."
+eng = "I feel like the food **satisfied** my hunger well."
+
+[[definitions.examples]]
+tok = "pali mi li **pona ale** ala tawa jan. wile ona la mi o ante e ona."
+eng = "The client wasn't **satisfied** with my work, and he requested changes."

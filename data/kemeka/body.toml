@@ -1,0 +1,31 @@
+keyword = "body"
+
+[[definitions]]
+tok = "sijelo"
+eng = "the physical structure of a living organism or inanimate object"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "taso kon toki pi jan Jesu li ni: tomo sewi li **sijelo** ona."
+eng = "But Jesus was speaking of the temple of his **body**."
+
+[[definitions]]
+tok = "insa"
+eng = "something's main or most important part"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**insa** sitelen li toki e pilin ona pi suli nanpa wan."
+eng = "The text's **body** states its most important ideas."
+
+[[definitions]]
+tok = "kulupu"
+eng = "a collection or group"
+pos = "n"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "**kulupu** jan pi kama sona li pali e tenpo pi utala musi."
+eng = "The student **body** organizes sports events."

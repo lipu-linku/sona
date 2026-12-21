@@ -1,0 +1,65 @@
+keyword = "crash"
+
+[[definitions]]
+tok = "pakala, sijelo e"
+eng = "to collide (of a physical object) with something"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "ilo tawa sina li **pakala** e mi, la ona li ilo tawa ala li kiwen pakala."
+eng = "When your car hit me, it wasn't a vehicle, it was a bludgeoning projectile."
+
+[[definitions.examples]]
+tok = "jan lili mute li lukin ala e poka ona la ona li **sijelo e** jan ante mute."
+eng = "Some children don't pay attention to their surroundings, so they **crash into** a lot of other people."
+
+[[definitions]]
+tok = "kalama (wawa)"
+eng = "to create a loud noise due to physical impact"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sike jelo tu li **kalama wawa** lon kulupu pi ilo kalama."
+eng = "The cymbals **crashed** in the orchestra."
+
+[[definitions]]
+tok = "pakala, pini, pali ala"
+eng = "to cease working in unplanned fashion (of a computer)"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "a, musi Manka li **kama pakala** lon tenpo ni: mi kama e ijo tawa mute."
+eng = "Ugh, Minecraft **crashed** when I spawned in too many entities."
+
+[[definitions]]
+tok = "kama lon, utala"
+eng = "to show up uninvited to a party or event (often to distrupt it in some way)"
+pos = "v"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "mi wile ala e ni: jan Makame li sona e kulupu musi. ona li sona, la ona li **kama lon** li **utala.**"
+eng = "I don't want Muhamad to know about the party because if he does, he'll **crash** it."
+
+[[definitions]]
+tok = "kama lape"
+eng = "to immediately fall asleep or otherwise enter a relative state of rest after either a lot of activity or recreational drug use (of a person)"
+pos = "v"
+enumeration = "5"
+
+[[definitions.examples]]
+tok = "olin o, mi olin mute sewi wawa pi pona epiku nanpa wan e sina, taso mi pali lon tenpo suli li wile **kama lape.**"
+eng = "My love. I love you so much above all with passion epicly the best. But I worked so much today and I really just need to **crash.**"
+
+[[definitions]]
+tok = "kama lili nanpa"
+eng = "to trend low in number (of a stock or the stock market)"
+pos = "v"
+enumeration = "6"
+
+[[definitions.examples]]
+tok = "jan ike li kama nasin e esun la mani ale li **kama lili nanpa.**"
+eng = "If a bad person is put in charge of the market, all the stocks will **crash.**"

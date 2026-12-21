@@ -1,0 +1,51 @@
+keyword = "world"
+
+[[definitions]]
+tok = "ma (ale)"
+eng = "everywhere on Earth"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "sina ken tawa **ma ale**. taso sina ken ala tawa mun."
+eng = "You can travel **the world**, but will never go to another planet."
+
+[[definitions]]
+tok = "ale"
+eng = "the entire existence"
+pos = "n"
+enumeration = "2a"
+
+[[definitions.examples]]
+tok = "**ale** pi sona mi li kama pini."
+eng = "It's the end of the **world** as we know it."
+
+[[definitions]]
+tok = "ma, ale, mun"
+eng = "planet, plane of existence, or all-encompassing place"
+pos = "n"
+enumeration = "2b"
+
+[[definitions.examples]]
+tok = "tenpo ale la mi wile tawa **mun** ante."
+eng = "I've always dreamed of visiting other **worlds**."
+
+[[definitions]]
+tok = "ale (pona), (ijo pi) suli ale"
+eng = "(figuratively) something of utmost importance"
+pos = "n"
+enumeration = "2c"
+
+[[definitions.examples]]
+tok = "jan Mapuju la, pali pi kalama musi li **ale pona**."
+eng = "Making music meant **the world** to Mafuyu."
+
+[[definitions]]
+tok = "ma"
+eng = "area in a video game, usually with a consistent environment"
+pos = "n"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "**ma** lete la palisa lete li lon sewi. ona li ken kama anpa li ken moli e sina."
+eng = "In the ice **world**, there are icicles on the ceilings which can fall and kill you."

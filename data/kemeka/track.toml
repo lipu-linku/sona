@@ -1,0 +1,21 @@
+keyword = "track"
+
+[[definitions]]
+tok = "lukin, alasa"
+eng = "to observe the changes of state of something"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi **lukin** e soweli wawa."
+eng = "I'm **tracking** the lion."
+
+[[definitions]]
+tok = "nasin"
+eng = "a path"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ilo tawa li lon **nasin**."
+eng = "The train is on the **tracks**."

@@ -1,0 +1,11 @@
+keyword = "tiny"
+
+[[definitions]]
+tok = "lili"
+eng = "very small"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ijo ale pi ma ale li kama poka mute lon ma pi **lili mute a**."
+eng = "We have infinity smushed into this **tiny**, **tiny** space."

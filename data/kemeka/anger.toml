@@ -1,0 +1,11 @@
+keyword = "anger"
+
+[[definitions]]
+tok = "(pilin) utala, (wile) utala"
+eng = "to cause to be hostile"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi weka e moku soweli la ona li wile **utala** e mi..."
+eng = "I **angered** the dog by taking their food..."

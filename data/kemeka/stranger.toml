@@ -1,0 +1,11 @@
+keyword = "stranger"
+
+[[definitions]]
+tok = "jan pi sona ala"
+eng = "person one does not know"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi toki tawa **jan pi sona mi ala** lon tomo kulupu tawa. nasa la ona li suwi a."
+eng = "I talked to a **stranger** on the train. Surprisingly, she was quite nice."

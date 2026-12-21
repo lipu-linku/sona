@@ -1,0 +1,11 @@
+keyword = "many"
+
+[[definitions]]
+tok = "mute"
+eng = "a large number of"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "kala **mute** li lon telo."
+eng = "There were **many** fish in the water."

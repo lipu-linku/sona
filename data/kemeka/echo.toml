@@ -1,0 +1,21 @@
+keyword = "echo"
+
+[[definitions]]
+tok = "kalama tu"
+eng = "a sound heard twice due to reflection"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "sina kute e **kalama** lon tenpo **tu** tan nena suli weka."
+eng = "You'll hear the **echo** from the far-off mountains."
+
+[[definitions]]
+tok = "tu (e) kalama, kalama sama"
+eng = "producing a sound a second time, manually or by reflection"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi kalama la o **kalama sama** mi lon pini."
+eng = "**Echo** my voice after I'm done."

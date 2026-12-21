@@ -1,0 +1,15 @@
+keyword = "beg"
+
+[[definitions]]
+tok = "(toki e) wile (wawa)"
+eng = "to request, ask for something in desperation, especially money"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi **wile wawa** e ni: jan li moli ala e mi."
+eng = "I was **begging** for my life."
+
+[[definitions.examples]]
+tok = "sin la mi o **toki e wile mani** tawa kulupu."
+eng = "Looks like I'll have to start **begging** again."

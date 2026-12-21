@@ -1,0 +1,25 @@
+keyword = "date"
+
+[[definitions]]
+tok = "nanpa tenpo"
+eng = "number that identifies a [day] in a calendar system"
+pos = "1a"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**nanpa** li lon open lipu li toki e ni: jan li pali e ona lon **tenpo** seme?"
+eng = "The **date** of creation is listed at the top of the page."
+
+[[definitions]]
+tok = "tenpo, suno"
+eng = "the day itself or its events"
+pos = "1b"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**suno** ni a la mi kama sona e jan mi pi suli mute."
+eng = "And that was the **date** I met my best friend."
+
+[[definitions.examples]]
+tok = "mi toki tawa jan pi sona sijelo tan ni: ona o lukin e sijelo mi o alasa e jaki insa. mi toki e **tenpo** tu wan ken tawa ni."
+eng = "I emailed my doctor for a health checkup and suggested three **dates**."

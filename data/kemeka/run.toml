@@ -1,0 +1,81 @@
+keyword = "run"
+
+[[definitions]]
+tok = "tawa wawa"
+eng = "move with great force"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi wile pona e sijelo mi. mi kama **tawa** kepeken **wawa**."
+eng = "I decided to get back into shape. I have gotten into **running**."
+
+[[definitions]]
+tok = "weka"
+eng = "flee"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ona li jo wawa e poki mi li **weka**."
+eng = "He snatched my purse and **ran**."
+
+[[definitions]]
+tok = "tawa"
+eng = "flow in the manner of a liquid"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "telo li tan ma nena li **tawa** ma anpa."
+eng = "Rivers originate in the highlands and **run** to the lowlands."
+
+[[definitions]]
+tok = "awen"
+eng = "persist across time or space"
+pos = "v"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "kulupu ni li **awen** lon sike mute a!"
+eng = "This community has been **running** for years!"
+
+[[definitions]]
+tok = "kepeken"
+eng = "make use of software"
+pos = "v"
+enumeration = "5"
+
+[[definitions.examples]]
+tok = "mi **kepeken** ilo Winto."
+eng = "I'm **running** Windows."
+
+[[definitions]]
+tok = "lawa"
+eng = "be in charge of"
+pos = "v"
+enumeration = "6"
+
+[[definitions.examples]]
+tok = "jan seme li **lawa** e kulupu ni?"
+eng = "Who **runs** this community?"
+
+[[definitions]]
+tok = "utala (tawa)"
+eng = "compete in a race"
+pos = "v"
+enumeration = "7"
+
+[[definitions.examples]]
+tok = "jan luka luka tu li **utala tawa**."
+eng = "12 people **ran** the marathon."
+
+[[definitions]]
+tok = "wile (kama) lawa"
+eng = "nominate oneself for an election"
+pos = "v"
+enumeration = "8"
+
+[[definitions.examples]]
+tok = "jan li **wile kama jan lawa** la, ona li kepeken mani mute tawa sitelen."
+eng = "When people **run** for election, they spend a lot of money on advertising."

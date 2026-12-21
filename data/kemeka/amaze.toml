@@ -1,0 +1,11 @@
+keyword = "amaze"
+
+[[definitions]]
+tok = "pilin wawa (tan)"
+eng = "impress someone, generally by a difficult act"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi tawa sike e sijelo mi la jan lukin li **pilin wawa**!"
+eng = "When I do cartwheels, everyone is **amazed**!"

@@ -1,0 +1,11 @@
+keyword = "shirt"
+
+[[definitions]]
+tok = "len"
+eng = "article of clothing that is worn on the upper part of the body"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi jo e **len** mute."
+eng = "I own many **shirts**."

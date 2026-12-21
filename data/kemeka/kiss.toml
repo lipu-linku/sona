@@ -1,0 +1,11 @@
+keyword = "kiss"
+
+[[definitions]]
+tok = "uta"
+eng = "to apply one's mouth to something (often another person's mouth)"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi wile **uta** e lawa soweli."
+eng = "I want to **kiss** the cat's head."

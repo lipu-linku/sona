@@ -1,0 +1,107 @@
+keyword = "have"
+
+[[definitions]]
+tok = "jo, lon, lawa"
+eng = "possess, own, hold, include"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi **jo** e tomo e soweli."
+eng = "I **have** a house and a dog."
+
+[[definitions.examples]]
+tok = "sina **jo** ala **jo** e ilo open?"
+eng = "Do you **have** the key?"
+
+[[definitions.examples]]
+tok = "poki la len mute li **lon**."
+eng = "The drawer **has** a lot of clothes."
+
+[[definitions.examples]]
+tok = "ilo lili li **lon** mi."
+eng = "I **have** a mobile phone."
+
+[[definitions.examples]]
+tok = "mi **lawa** e tomo lili lon ma Sanpansiko."
+eng = "I **have** an apartment in San Francisco."
+
+[[definitions]]
+tok = "∅"
+eng = "perform an action"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi telo e mi li moku."
+eng = "I **had** a bath and then **had** dinner."
+
+[[definitions.examples]]
+tok = "mi ken ala ken lukin e ni?"
+eng = "Can I **have** a look at that?"
+
+[[definitions]]
+tok = "lon, ∅"
+eng = "be scheduled to attend"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "open suno la mi **o lon** tomo sona. ni la mi o kama lape."
+eng = "I **have** classes in the morning, so I have to go to sleep."
+
+[[definitions.examples]]
+tok = "suno kama nanpa tu wan la jan li lukin e luka mi pakala."
+eng = "I **have** a doctor's appointment for my injured wrist in three days."
+
+[[definitions]]
+tok = "∅"
+eng = "experience"
+pos = "v"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "lawa mi li pakala."
+eng = "I'm **having** a headache."
+
+[[definitions.examples]]
+tok = "suno o pona!"
+eng = "**Have** a nice day!"
+
+[[definitions.examples]]
+tok = "ijo pilin li wile awen pilin."
+eng = "Living beings **have** a will to live."
+
+[[definitions]]
+tok = "o"
+eng = "have to, must, should"
+pos = "v"
+enumeration = "5"
+
+[[definitions.examples]]
+tok = "mi **o** tawa."
+eng = "Sorry, I **have to** go."
+
+[[definitions]]
+tok = "ken ... ala"
+eng = "(in negative sentences) not be obliged to"
+pos = "v"
+enumeration = "5a"
+
+[[definitions.examples]]
+tok = "sina **ken** toki **ala** tawa jan ike."
+eng = "You **don't have to** talk to assholes, you know."
+
+[[definitions.examples]]
+tok = "pali ni li namako. sina **ken** ona **ala**."
+eng = "That's an additional task. You **don't have to** do it."
+
+[[definitions]]
+tok = "(kama) mama"
+eng = "give birth to"
+pos = "v"
+enumeration = "6"
+
+[[definitions.examples]]
+tok = "mi en olin mi li **kama mama** e jan!"
+eng = "Me and my partner are **having** a kid!"

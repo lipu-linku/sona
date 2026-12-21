@@ -1,0 +1,21 @@
+keyword = "actually"
+
+[[definitions]]
+tok = "lon (la)"
+eng = "in reality"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "toki ona li sama ala pali ona **lon**."
+eng = "What he said is different from what he **actually** did."
+
+[[definitions]]
+tok = "mute, a"
+eng = "(used for emphasis)"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "moku ni li pona mute **a**!"
+eng = "This food is **actually** so good!"

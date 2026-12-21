@@ -1,0 +1,11 @@
+keyword = "explain"
+
+[[definitions]]
+tok = "pana e sona"
+eng = "to provide information"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "tenpo kulupu la mi **pana e sona** pi nasin moku kasi."
+eng = "When class is in session, I'll **explain** how plants get nutrients."

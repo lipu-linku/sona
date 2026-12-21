@@ -1,0 +1,11 @@
+keyword = "distant"
+
+[[definitions]]
+tok = "weka"
+eng = "remote, far"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi kute e kalama tan **weka**."
+eng = "We heard a **distant** rumbling."

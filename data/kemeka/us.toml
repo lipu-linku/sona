@@ -1,0 +1,11 @@
+keyword = "us"
+
+[[definitions]]
+tok = "mi"
+eng = "(object form of [us])"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li sike luka e **mi** ale."
+eng = "She gave a hug to both of **us**."

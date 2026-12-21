@@ -1,0 +1,41 @@
+keyword = "cause"
+
+[[definitions]]
+tok = "tan"
+eng = "a reason for something's existence or occurence"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**tan** ala li lon tawa pilin monsuta!"
+eng = "There's no **cause** for alarm!"
+
+[[definitions]]
+tok = "wile"
+eng = "a principle, aim, or goal"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "tenpo ni la mi o kama sona e lon pi **wile** pona mi."
+eng = "It is time we recognized that ours was, in truth, a noble **cause**."
+
+[[definitions]]
+tok = "kama e"
+eng = "to bring about"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "wawa sewi li **kama e** kalama suli."
+eng = "Lightning **causes** thunder."
+
+[[definitions]]
+tok = "tan"
+eng = "a shortening of \"[because]\""
+pos = "conj"
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "ale li **tan** ona a!"
+eng = "It's all **'cause** of him!"

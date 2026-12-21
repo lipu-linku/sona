@@ -1,0 +1,32 @@
+keyword = "foot"
+notes = "There are no fixed expressions for units of distance in Toki Pona. If you need to specify that a measurement is in feet, describe what sets it apart from other units: for example, it is larger than the inch, and it is commonly used in the United States."
+
+[[definitions]]
+tok = "noka"
+eng = "an organ used by animals to support oneself on the ground"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi tawa pi mute ike la **noka** mi li kama pakala."
+eng = "I ran too much, so my **foot** was injured."
+
+[[definitions]]
+tok = "suli noka (pi ma Juwese)"
+eng = "a unit of measurement equal to 12 inches, most commonly used in the United States"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "nanpa pi **ma Juwese** la, suli mi li sama **suli noka** luka wan."
+eng = "(In American units) I am about six **feet** tall."
+
+[[definitions]]
+tok = "anpa, noka"
+eng = "the base of something, which supports it"
+pos = "n"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "mi kama lon **anpa** nena li lukin tawa sewi nena la, mi pilin monsuta."
+eng = "When I arrived at the **foot** of the mountain and looked up at how high it was, I felt scared."

@@ -1,0 +1,25 @@
+keyword = "fit"
+
+[[definitions]]
+tok = "ken"
+eng = "to be on the inside of a container"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "kiwen mani li **ken** ala lon poki tan ni: ona li suli ike."
+eng = "The trophy would not **fit** in the suitcase because it was too big."
+
+[[definitions.examples]]
+tok = "wile pali sina li wile e tenpo mi mute la ona li **ken** ala."
+eng = "Your request wouldn't **fit** in my schedule."
+
+[[definitions]]
+tok = "pona"
+eng = "suited, appropriate"
+pos = "adj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "nasin ni li **pona** ala lon ni."
+eng = "That solution is not **fit** for the problem."

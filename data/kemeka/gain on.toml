@@ -1,0 +1,11 @@
+keyword = "gain on"
+
+[[definitions]]
+tok = "kama lon poka, kama poka lon monsi"
+eng = "to follow closely behind and close the gap over time"
+pos = "v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ona li **kama poka lon monsi** mi la mi suli e wawa tawa."
+eng = "When she started **gaining on** me, I ran faster."

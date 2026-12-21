@@ -1,0 +1,31 @@
+keyword = "page"
+
+[[definitions]]
+tok = "lipu"
+eng = "a piece of paper or digital rectangle of information in sequence"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "o open e lipu sina tawa **lipu** nanpa luka luka tu."
+eng = "Please open your textbooks to **page** twelve."
+
+[[definitions]]
+tok = "jan poka, jan pali"
+eng = "someone who works in favor of a knight"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**jan pali** li pana e telo tawa jan lawa."
+eng = "The **page** brought the king some water."
+
+[[definitions]]
+tok = "lipu ilo, ma ilo"
+eng = "clipping of \"webpage\""
+pos = "n"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "mi tawa **lipu ilo** sina li lukin e ni: sina toki mute e pan."
+eng = "I went to your **page** and saw that you talk about bread a lot."

@@ -1,0 +1,21 @@
+keyword = "sell"
+
+[[definitions]]
+tok = "pana (esun), esun"
+eng = "to provide in exchange for monetary compensation"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "tenpo suno pali la mi tawa tomo ni li **pana esun** e kili mute."
+eng = "Every day I work, I come to this market stall and **sell** fruits and vegetables."
+
+[[definitions]]
+tok = "toki (e) wawa, pana wawa"
+eng = "to promote, especially via speech"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan poka li **toki e wawa** pi lipu ni tawa mi."
+eng = "A friend **sold** me on this book."

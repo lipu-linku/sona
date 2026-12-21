@@ -1,0 +1,21 @@
+keyword = "fast"
+
+[[definitions]]
+tok = "(kepeken) tenpo lili"
+eng = "using little time"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi moku **kepeken tenpo lili**."
+eng = "I am a **fast** eater."
+
+[[definitions]]
+tok = "wawa"
+eng = "same as 1, but emphasizing power needed to perform the task quickly"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sina pali **wawa** a!!"
+eng = "You worked **fast**!!"

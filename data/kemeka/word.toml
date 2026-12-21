@@ -1,0 +1,21 @@
+keyword = "word"
+
+[[definitions]]
+tok = "nimi"
+eng = "a unit or group of morphemes often separated from other units or groups with a space, pause, or other language-specific word boundary marker, or by context."
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "sina sona ala e **nimi** la o lukin e lipu nimi!"
+eng = "If you don't know a **word**, you can look it up on the dictionary!"
+
+[[definitions]]
+tok = "toki"
+eng = "(in the plural) communication"
+pos = "n"
+enumeration = "1a"
+
+[[definitions.examples]]
+tok = "**toki** sina li pakala e pilin mi sama kiwen utala."
+eng = "Your **words** hurt me like bullets."

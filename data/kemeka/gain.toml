@@ -1,0 +1,21 @@
+keyword = "gain"
+
+[[definitions]]
+tok = "kama jo"
+eng = "to acquire"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "sina **kama jo** e jan ni: ona li wile pona tawa sina."
+eng = "You've **gained** a friend."
+
+[[definitions]]
+tok = "sijelo, luka, noka, monsi, etc; pona, wawa, suli"
+eng = "muscles toned from working out"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "o lukin e **luka wawa** ni a!!"
+eng = "Look at these bicep **gains!!**"

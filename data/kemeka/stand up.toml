@@ -1,0 +1,11 @@
+keyword = "stand up"
+
+[[definitions]]
+tok = "sewi e sijelo"
+eng = "to enter an upright position"
+pos = "v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "o **sewi e sijelo** sina."
+eng = "Would you please **stand up**."

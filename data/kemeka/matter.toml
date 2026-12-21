@@ -1,0 +1,21 @@
+keyword = "matter"
+
+[[definitions]]
+tok = "ijo"
+eng = "substance, topic"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi toki e **ijo** lon tenpo suli a."
+eng = "We discussed the **matter** for hours."
+
+[[definitions]]
+tok = "suli"
+eng = "to be important"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "jan pi selo pimeja li **suli**!"
+eng = "Black lives **matter**!"

@@ -1,0 +1,25 @@
+keyword = "tell"
+
+[[definitions]]
+tok = "toki"
+eng = "talk"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi wile **toki** e tenpo ni: mi kama poka tawa moli."
+eng = "I want to **tell** you about the time I almost died."
+
+[[definitions.examples]]
+tok = "o **toki** e nasin tawa mi."
+eng = "**Tell** me how it works."
+
+[[definitions]]
+tok = "sona"
+eng = "notice, recognize, discern"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi ken **sona** e wile lon sina tan sinpin sina!"
+eng = "I can **tell** your true intentions from your face!"

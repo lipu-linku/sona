@@ -1,0 +1,11 @@
+keyword = "mouth"
+
+[[definitions]]
+tok = "uta"
+eng = "body part used for eating"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "telo li lon luka mi li lon **uta** mi."
+eng = "Liquid is in my hands and in my **mouth**."

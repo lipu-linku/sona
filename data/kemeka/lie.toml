@@ -1,0 +1,25 @@
+keyword = "lie"
+
+[[definitions]]
+tok = "(toki pi) lon ala"
+eng = "to say untrue things"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi **toki** e ni **pi lon ala**: suno li laso."
+eng = "I **lied** and said that the sun was blue."
+
+[[definitions.examples]]
+tok = "mi **toki pi lon ala ** e ni: ilo li pakala."
+eng = "I **lied** that the machine was broken."
+
+[[definitions]]
+tok = "lape, lon supa"
+eng = "to rest in a horizontal position"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ale suno la mi **lape** lon supa mi li lukin e ilo. mi ike a!"
+eng = "I've been **lying** in bed and looking at my phone all day. I'm so useless!"

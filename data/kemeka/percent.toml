@@ -1,0 +1,11 @@
+keyword = "percent"
+
+[[definitions]]
+tok = "kipisi"
+eng = "a portion, indicated with a decimal number often from 0 to 100"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan luka luka la, jan tu tu li wile ala e ni."
+eng = "About forty **percent** of people do not want this."

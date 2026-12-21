@@ -1,0 +1,31 @@
+keyword = "tea"
+
+[[definitions]]
+tok = "kasi"
+eng = "a plant"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi mama e **kasi** lon ma suli."
+eng = "We own a **tea** plantation."
+
+[[definitions]]
+tok = "ko (pi telo seli)"
+eng = "the dried and crushed leaves of this plant"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi wile ken pali e telo seli la mi o esun e **ko** sin."
+eng = "I've gotta buy some new **tea** if I wanna keep making it."
+
+[[definitions]]
+tok = "telo seli kasi"
+eng = "hot liquid made with the leaves"
+pos = ""
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "mi pali e **telo seli** tawa mi. sina wile ala wile moku kin?"
+eng = "I'm making myself **tea**. Do you want some too?"

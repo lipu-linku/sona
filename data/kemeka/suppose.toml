@@ -1,0 +1,11 @@
+keyword = "suppose"
+
+[[definitions]]
+tok = "pilin, sona, ∅"
+eng = "to guess to be [true]"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ni la, ilo open mi li ken ala lon ni."
+eng = "Well, I **suppose** my keys aren't here."

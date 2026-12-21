@@ -1,0 +1,15 @@
+keyword = "meaning"
+
+[[definitions]]
+tok = "toki, sona, wile"
+eng = "information expressed by a word, phrase, or text"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "nimi 'kala' li **toki e** seme?"
+eng = "What does the word 'kala' **mean**?"
+
+[[definitions.examples]]
+tok = "mi kute e ale pi toki ona li sona ala e **wile toki** ona."
+eng = "I listened to everything he said, but I still didn't get the **meaning**."

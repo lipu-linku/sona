@@ -1,0 +1,15 @@
+keyword = "after"
+
+[[definitions]]
+tok = "ni li pini la, pini ni la"
+eng = "occurring at a point of time following a reference"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi moku e kili. **ni li pini, la** sijelo li pilin pona."
+eng = "I ate some fruit. **After,** I was full."
+
+[[definitions.examples]]
+tok = "mi tawa kulupu sona nanpa. **pini ni la** mi ken weka tan ma sona ni."
+eng = "I'm going to math class. **After** that I'll be able to leave this school."

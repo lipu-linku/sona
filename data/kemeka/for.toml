@@ -1,0 +1,49 @@
+keyword = "for"
+
+[[definitions]]
+tok = "tawa"
+eng = "towards; for the benefit of"
+pos = "prep"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "o **tawa** nena ma!"
+eng = "Run **for** the hills!"
+
+[[definitions.examples]]
+tok = "mi pali e pan suwi **tawa** sina."
+eng = "I made cookies **for** you."
+
+[[definitions]]
+tok = "tan"
+eng = "[because of]"
+pos = "prep"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ona li pona tawa mi **tan** ijo mute."
+eng = "I like her **for** lots of reasons."
+
+[[definitions]]
+tok = "lon; la"
+eng = "(expressing amounts of time)"
+pos = "prep"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "suno tu a **la** mi awen lon ni."
+eng = "We've been waiting here **for** two days."
+
+[[definitions.examples]]
+tok = "mi len e mi lon **lon** tenpo suli."
+eng = "I've been masking my true self **for** a long time."
+
+[[definitions]]
+tok = "pona"
+eng = "in favour"
+pos = ""
+enumeration = "4"
+
+[[definitions.examples]]
+tok = "jan luka luka la **pona**. jan tu la pona ala."
+eng = "Ten people voted **for**, two against."

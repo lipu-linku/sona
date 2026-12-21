@@ -1,0 +1,11 @@
+keyword = "regret"
+
+[[definitions]]
+tok = "mi ..., taso wile (mi) la, (mi) ... ala"
+eng = "to wish that you hadn't done something"
+pos = "v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi moku e pan sike ale ni; taso **wile mi la, mi ni ala**."
+eng = "I **regret** eating this entire pizza."

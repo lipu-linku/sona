@@ -1,0 +1,11 @@
+keyword = "blind"
+
+[[definitions]]
+tok = "ken lukin {lili, ala}"
+eng = "having limited or no vision"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan li **ken ala lukin** la ona li ken wile pilin e ma pi sinpin ona kepeken palisa."
+eng = "Some **blind** people use a probing cane."

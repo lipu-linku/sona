@@ -1,0 +1,11 @@
+keyword = "size up"
+
+[[definitions]]
+tok = "alasa e wawa"
+eng = "to assesss the efficacy or power of something or someone"
+pos = "v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "weka tomo la jan pi pali ike li **alasa e wawa** pi jan noka."
+eng = "Outside, criminals **size up** pedestrians."

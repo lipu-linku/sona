@@ -1,0 +1,21 @@
+keyword = "perfect"
+
+[[definitions]]
+tok = "pona (ale)"
+eng = "without flaws or mistakes"
+pos = "adj"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "**ale** pi pali ona li **pona**."
+eng = "Their craftsmanship is **perfect**."
+
+[[definitions]]
+tok = "pona (suli, wawa)"
+eng = "exceedingly good"
+pos = "adj"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi ale li tawa lon tenpo musi la, ma ni li **pona wawa a** tawa mi."
+eng = "If we're going somewhere for vacation, this place seems **perfect** to me."

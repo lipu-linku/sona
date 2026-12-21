@@ -1,0 +1,25 @@
+keyword = "till"
+
+[[definitions]]
+tok = "lupa e"
+eng = "to dig strips in farmland"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi **lupa** e ma li pana e sike pan tawa ona."
+eng = "I **tilled** the farmland and sowed some seeds."
+
+[[definitions]]
+tok = "poki/ilo mani"
+eng = "a machine used in shops to store money and account for sales, a cash register"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ike a! mani li weka tan **poki mani**!"
+eng = "Oh no, there is some money missing from the **till**!"
+
+[[definitions.examples]]
+tok = "mi esun e pan suwi la, jan li pana e mani tawa **ilo mani**."
+eng = "I bought a cake and the man put the money in the **till**."

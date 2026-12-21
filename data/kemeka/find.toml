@@ -1,0 +1,21 @@
+keyword = "find"
+
+[[definitions]]
+tok = "kama lukin e, kama kute e, etc"
+eng = "to come across something after searching for it"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi alasa mute e soweli la mi **kama lukin** e ona."
+eng = "After searching for the beast, I finally **found** it."
+
+[[definitions]]
+tok = "pilin e ni:"
+eng = "to opine, often based on past experiences"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi **pilin e ni:** jan li wile a utala. mi sona e ni tan pali mi."
+eng = "I've **found** that people actually WANT to fight. I know this because of my job."

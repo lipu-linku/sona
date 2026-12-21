@@ -1,0 +1,11 @@
+keyword = "protect"
+
+[[definitions]]
+tok = "awen"
+eng = "to protect or guard"
+pos = "v"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "mi **awen** e kulupu mi."
+eng = "I **protect** my community."

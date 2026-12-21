@@ -1,0 +1,11 @@
+keyword = "mountain"
+
+[[definitions]]
+tok = "nena, nena suli"
+eng = "a large protrusion out of the land"
+pos = "n"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "ma Imalaja la **nena** suli mute li lon."
+eng = "In the Himalayas, there are a lot of big **mountains**."

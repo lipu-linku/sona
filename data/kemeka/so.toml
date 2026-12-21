@@ -1,0 +1,31 @@
+keyword = "so"
+
+[[definitions]]
+tok = "ni la, tawa ni, tan ni"
+eng = "expressing cause and effect"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi wile kama sona e ijo waso. **ni la** mi tawa tomo lipu."
+eng = "I wanted to learn about ornithology, **so** I went to the library."
+
+[[definitions]]
+tok = "a"
+eng = "emphasising the extent of something"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "lon **a**."
+eng = "You're **so** right."
+
+[[definitions]]
+tok = "kin"
+eng = "[also], [too], in addition to"
+pos = ""
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "My mom can cook, and **so** can my dad."
+eng = "mama meli mi li ken pali e moku. mama mije mi **kin** li ken."

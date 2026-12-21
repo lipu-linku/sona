@@ -1,0 +1,19 @@
+keyword = "banana"
+
+[[definitions]]
+tok = "kili palisa jelo"
+eng = "a long, yellow-skinned fruit"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "tomo soweli pi pona sijelo li pana e **kili palisa jelo** pi mani ala la jan Sojana li kama jo e kili ni luka tu."
+eng = "The vet was giving out free **bananas,** so Johanna took seven."
+
+[[definitions.examples]]
+tok = "mi esun e **kili palisa** sin laso li weka e ona."
+eng = "I bought green **bananas**, then forgot about them."
+
+[[definitions.examples]]
+tok = "sona sina la, moku pi **kili palisa** pimeja li ken ala ken pakala e jan?"
+eng = "Do you know whether black **bananas** are safe to eat?"

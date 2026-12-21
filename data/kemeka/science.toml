@@ -1,0 +1,22 @@
+keyword = "science"
+notes = "Science is ultimately a kind of *sona*, but it is best to describe what you're studying within the realm of science."
+
+[[definitions]]
+tok = "sona, nasin"
+eng = "the natural sciences; the objective study of nature"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "jan li sona e ale ni kepeken **nasin pona**."
+eng = "People know all these things because of **science**."
+
+[[definitions]]
+tok = "kepeken nasin"
+eng = "something methodical or objective (as opposed to an [art])"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "sina pali e pan la, sina ken pona kepeken **nasin**."
+eng = "Baking is an exact **science**."

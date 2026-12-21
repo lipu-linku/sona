@@ -1,0 +1,25 @@
+keyword = "compile"
+
+[[definitions]]
+tok = "wan"
+eng = "to assemble works or information into a single document"
+pos = ""
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "jan seme li **wan** e lipu ale ni?"
+eng = "Who **compiled** this anthology?"
+
+[[definitions]]
+tok = "nasin, ante tawa nasin ilo"
+eng = "(of a computer) to read input files of code, validate them, and convert them into simpler output files"
+pos = ""
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "ilo mi li **nasin** e toki ilo."
+eng = "My computer **compiles** code."
+
+[[definitions.examples]]
+tok = "ilo li sona ala e toki jan la, ona li **ante** e nasin toki jan tawa **nasin ona**."
+eng = "Because computers do not understand source code, they **compile** it into machine code."

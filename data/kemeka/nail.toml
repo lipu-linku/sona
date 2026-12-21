@@ -1,0 +1,31 @@
+keyword = "nail"
+
+[[definitions]]
+tok = "kiwen luka, lipu (pini) luka"
+eng = "hard cover at the fingertip"
+pos = "n"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "mi o lili sin e **lipu pini** pi **luka** mi."
+eng = "I've gotta shorten my **fingernails** again."
+
+[[definitions]]
+tok = "palisa"
+eng = "metal rod"
+pos = "n"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "mi pana e **palisa** tawa sinpin li pana e sitelen tawa palisa."
+eng = "I hung a painting on a **nail** on the wall."
+
+[[definitions]]
+tok = "{ijo} pona"
+eng = "to do excellently"
+pos = "v"
+enumeration = "3"
+
+[[definitions.examples]]
+tok = "a, sina pali **pona** a e moku ni!"
+eng = "Wow, you really **nailed** this dish!"

@@ -1,0 +1,12 @@
+keyword = "ash"
+notes = "Descriptions including *seli* imply ash that is still hot."
+
+[[definitions]]
+tok = "ko (seli)"
+eng = "dust formed when something burns, often white or gray"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "seli li pini. **ko** taso li awen lon poki."
+eng = "The fire burned out. Only **ash** remains in the brazier."

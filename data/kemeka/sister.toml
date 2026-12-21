@@ -1,0 +1,11 @@
+keyword = "sister"
+
+[[definitions]]
+tok = "meli sama, meli poka"
+eng = "someone who shares at least one parent, usually two, but is specified to be female"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan Pita en **meli sama** ona li kama li jo e len mani."
+eng = "Peter and his **sister** arrived clad in expensive attire."

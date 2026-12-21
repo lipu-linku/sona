@@ -1,0 +1,11 @@
+keyword = "zero"
+
+[[definitions]]
+tok = "ala"
+eng = "the number representing nothing"
+pos = "num"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "kili **ala** li lon poki lete."
+eng = "There are **zero** apples left in the fridge."

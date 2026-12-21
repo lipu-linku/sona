@@ -1,0 +1,11 @@
+keyword = "clumsy"
+
+[[definitions]]
+tok = "anpa ike e ijo lon tenpo mute"
+eng = "tending to drop things"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "a! ike! mi pana anpa pakala e supa. nasin mi la **mi ni lon tenpo mute**."
+eng = "Ah, dammit! I dropped a plate again. I'm just a very **clumsy** person."

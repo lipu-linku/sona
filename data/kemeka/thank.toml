@@ -1,0 +1,21 @@
+keyword = "thank"
+
+[[definitions]]
+tok = "pilin pona tan (ijo), (ijo) li pona"
+eng = "to appreciate; to have gratitude for"
+pos = "v"
+enumeration = "1"
+
+[[definitions.examples]]
+tok = "jan lawa mi li **toki e ni**: \"sina pali e ilo ni la, **sina pona**.\""
+eng = "My boss **thanked** me for writing that new script."
+
+[[definitions]]
+tok = "tan"
+eng = "to blame, particularly for something bad"
+pos = "v"
+enumeration = "2"
+
+[[definitions.examples]]
+tok = "**tan** kulupu suli la, sina ken ala esun e ijo li jo e ona."
+eng = "You can **thank** big corporations for not letting you own the things you buy."

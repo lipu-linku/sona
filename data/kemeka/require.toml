@@ -1,0 +1,15 @@
+keyword = "require"
+
+[[definitions]]
+tok = "wile; ken ala ... lon ... ala"
+eng = "[need], be necessary for"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "jan li ken linja e palisa kepeken ala luka. ni li **wile** e lawa wawa taso."
+eng = "People can bend spoons without using their hands. All it **requires** is a strong mind."
+
+[[definitions.examples]]
+tok = "telo wawa **ala** la ilo li **ken ala** tawa."
+eng = "A car **requires** fuel to drive."

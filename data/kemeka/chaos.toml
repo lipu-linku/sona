@@ -1,0 +1,15 @@
+keyword = "chaos"
+
+[[definitions]]
+tok = "nasa, jaki, pakala"
+eng = "disorder"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "tomo li **jaki** tan ni: ijo li lon supa ale a."
+eng = "The room was in **chaos**, with things strewn across every surface."
+
+[[definitions.examples]]
+tok = "ma li tawa pakala e tomo li **nasa** e nasin ale pi kulupu ona."
+eng = "The earthquake threw the building's procedures into **chaos**."

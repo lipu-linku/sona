@@ -1,0 +1,11 @@
+keyword = "based"
+
+[[definitions]]
+tok = "pona"
+eng = "politically aligned with the speaker (originally from 4chan)"
+pos = "adj"
+enumeration = ""
+
+[[definitions.examples]]
+tok = "nasin ona li **pona** a."
+eng = "She has **based** opinions."

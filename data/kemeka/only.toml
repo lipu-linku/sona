@@ -1,0 +1,11 @@
+keyword = "only"
+
+[[definitions]]
+tok = "taso"
+eng = "sole, alone"
+pos = ""
+enumeration = ""
+
+[[definitions.examples]]
+tok = "sina **taso** li sona e ona."
+eng = "You're the **only** one it's obvious to."
