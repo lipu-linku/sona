@@ -1,0 +1,76 @@
+keyword = "taste"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "uta, moku (lili)"
+eng = "to sense with the tongue"
+
+[[definitions.examples]]
+tok = "o **moku lili** e pan suwi ni a!"
+eng = "**Taste** this cookie!"
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "pilin uta; ... tawa uta"
+eng = "sensation felt by the tongue"
+
+[[definitions.examples]]
+tok = "kili loje li lon **uta** mi la mi **pilin** jaki a."
+eng = "The **taste** of strawberries is disgusting to me."
+
+[[definitions.examples]]
+tok = "pan li pona ala pona **tawa uta** sina?"
+eng = "Do you like the **taste** of bread?"
+
+[[definitions]]
+enumeration = "2a"
+pos = "n"
+tok = "{ijo} li pona tawa ..."
+eng = "set of things liked by someone"
+
+[[definitions.examples]]
+tok = "kalama jaki taso li **pona tawa** ona."
+eng = "She has a horrible music **taste**."
+
+[[definitions]]
+enumeration = "2b"
+pos = "n"
+tok = "wile, pona"
+eng = "preference, liking"
+
+[[definitions.examples]]
+tok = "mi kama **wile** moku e telo kili pi pona mute."
+eng = "I have developed a **taste** for fine wine."
+
+[[definitions]]
+enumeration = "3"
+pos = "n"
+tok = "... open"
+eng = "initial experience"
+
+[[definitions.examples]]
+tok = "mi musi **open** taso li pilin e ni: ona li pona ala tawa mi."
+eng = "I got a **taste** of the game and felt that it wasn't for me."
+
+[[definitions]]
+enumeration = "1a"
+pos = "v"
+tok = "tawa uta"
+eng = "to exhibit a taste"
+
+[[definitions.examples]]
+tok = "nasa la pan ni li sama kili **tawa uta**."
+eng = "Strangely, this bread **tastes** like a fruit."
+
+[[definitions]]
+enumeration = "1b"
+pos = "v"
+tok = "pilin uta"
+eng = "to feel the taste of"
+
+[[definitions.examples]]
+tok = "tenpo ala la mi **pilin** e ijo sama lon **uta** mi."
+eng = "I've never **tasted** something like this before."

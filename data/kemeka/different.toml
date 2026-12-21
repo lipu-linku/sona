@@ -1,0 +1,22 @@
+keyword = "different"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "sama ala"
+eng = "not the same"
+
+[[definitions.examples]]
+tok = "pipi en kala li **sama ala**."
+eng = "Bugs are **different** from fish."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "ante"
+eng = "other"
+
+[[definitions.examples]]
+tok = "mi o lape lon tenpo **ante**."
+eng = "I should go to bed at a **different** time."

@@ -1,0 +1,16 @@
+keyword = "gender"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "(mije en meli la) poki, kule"
+eng = "social category of man, woman, nonbinary, etc."
+
+[[definitions.examples]]
+tok = "**mije en meli la** mi **poki** ala."
+eng = "I don't fit into the **gender binary**."
+
+[[definitions.examples]]
+tok = "**mije la meli la tonsi la** ale o kama e mani sama."
+eng = "People deserve the same welfare regardless of **gender**."

@@ -1,0 +1,16 @@
+keyword = "big"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "adj"
+tok = "suli"
+eng = "of great size or extent"
+
+[[definitions.examples]]
+tok = "soweli **suli** ike li alasa moku e meli lili pi len lawa loje."
+eng = "The **Big** Bad Wolf is trying to eat Little Red Riding Hood."
+
+[[definitions.examples]]
+tok = "ni li **suli** ala tawa mi."
+eng = "No **big deal**."

@@ -1,0 +1,32 @@
+keyword = "into"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "prep"
+tok = "tawa (insa), lon (insa)"
+eng = "such as to enter"
+
+[[definitions.examples]]
+tok = "mi **tawa** lupa suli."
+eng = "We ventured **into** the cave."
+
+[[definitions]]
+enumeration = "2a"
+pos = "prep"
+tok = "olin"
+eng = "in love with"
+
+[[definitions.examples]]
+tok = "tenpo suli li weka, taso mi awen **olin** e sina."
+eng = "After all this time, I'm still **into** you."
+
+[[definitions]]
+enumeration = "2b"
+pos = "prep"
+tok = "... li pona tawa ..., ... lon tenpo mute, ... sona e nasin ...; see also [like]"
+eng = "interested in or skilled at as a hobby"
+
+[[definitions.examples]]
+tok = "tenpo poka la mi kama **sona e nasin** ni: mi wan e lipu mute li pana e selo pona tawa ona."
+eng = "I've gotten **into** bookbinding lately."

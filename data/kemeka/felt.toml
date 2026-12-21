@@ -1,0 +1,22 @@
+keyword = "felt"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "len"
+eng = "thick cloth made by matting together fibres"
+
+[[definitions.examples]]
+tok = "ma Monko la, jan li pali e tomo tan **len**."
+eng = "In Mongolia, they build tents with **felt**."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "pilin"
+eng = "(past tense of [feel])"
+
+[[definitions.examples]]
+tok = "suno pini la, jan li toki e ni tawa mi la, mi **pilin** pakala."
+eng = "When they said that yesterday, I **felt** horrible."

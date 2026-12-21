@@ -1,0 +1,12 @@
+keyword = "except"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "taso... ala"
+eng = "excluding"
+
+[[definitions.examples]]
+tok = "tomo ni li open lon tenpo mute. taso, tenpo musi la, ona li open ala."
+eng = "This store is open most days **except** for holidays."

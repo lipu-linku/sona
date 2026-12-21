@@ -1,0 +1,12 @@
+keyword = "road"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "nasin"
+eng = "a large pathway for vehicles"
+
+[[definitions.examples]]
+tok = "mi wile ala a tawa poka ante **nasin**."
+eng = "I don't want to cross the **road**."

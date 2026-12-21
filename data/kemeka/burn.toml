@@ -1,0 +1,16 @@
+keyword = "burn"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "seli pakala"
+eng = "to destroy with fire"
+
+[[definitions.examples]]
+tok = "**seli** li **pakala** e ale tomo."
+eng = "The building **burned** down."
+
+[[definitions.examples]]
+tok = "mi **pakala seli** e jan mute luka luka li pilin pona wawa tan nasin ike mi."
+eng = "I **burned** thirty people and felt immensely satisfied at my evil conduct."

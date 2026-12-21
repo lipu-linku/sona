@@ -1,0 +1,26 @@
+keyword = "either"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "ale"
+eng = "[any] one of two"
+
+[[definitions.examples]]
+tok = "sitelen **ale** li pona sama tawa mi."
+eng = "I like **either** of the paintings as much as the other."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "∅"
+eng = "(used with '[or]' to introduce two options)"
+
+[[definitions.examples]]
+tok = "pana ona li ken pona wawa li ken ike musi."
+eng = "His show will **either** be amazing or laughably bad."
+
+[[definitions.examples]]
+tok = "o weka. sina ni ala la mi utala pakala e sina."
+eng = "**Either** you leave on your own, or I'll kick your ass."

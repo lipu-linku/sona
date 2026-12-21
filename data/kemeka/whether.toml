@@ -1,0 +1,26 @@
+keyword = "whether"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "{ijo} ala {ijo}"
+eng = "introducing a question"
+
+[[definitions.examples]]
+tok = "mi sona ala e ni: ilo li **pakala ala pakala**."
+eng = "I don't know **whether** the sink is broken."
+
+[[definitions.examples]]
+tok = "ona li **kama ala kama**?"
+eng = "Do you know **whether** she's coming?"
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "lon {ijo} lon ala {ijo}"
+eng = "under either condition"
+
+[[definitions.examples]]
+tok = "ona li kama **lon** wile sina **lon ala** wile sina **kin**."
+eng = "She's coming **whether** you want it or not."

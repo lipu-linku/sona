@@ -1,0 +1,22 @@
+keyword = "wind"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "kon (tawa)"
+eng = "the movement of air"
+
+[[definitions.examples]]
+tok = "ma ni li lon: **kon tawa** ona li ken wawa la ona li ken anpa e sina."
+eng = "There are places where the **wind** is so strong that it'll knock you over."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "pana, sike"
+eng = "to wrap or turn a rope or sheet around"
+
+[[definitions.examples]]
+tok = "lipu pi sona suli li **sike** lon kiwen insa."
+eng = "The measuring tape is **wound** around a hard core."

@@ -1,0 +1,30 @@
+keyword = "bark"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "mu (soweli)"
+eng = "loud, sudden vocalization made by dogs and other canines, typically expressing either hostility or playfulness"
+
+[[definitions.examples]]
+tok = "soweli mi li pilin monsuta tan kalama suli li kama **mu** suli."
+eng = "My dog got scared by the loud noise and started **barking** loudly."
+
+[[definitions.examples]]
+tok = "sina wile seme la sina kama **mu** pi mute ni?"
+eng = "How come you're **barking** so much? Do you want something?"
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "selo, selo kiwen, selo kasi; kiwen"
+eng = "hard outside of a tree"
+
+[[definitions.examples]]
+tok = "soweli mute li weka e **selo** tan kasi suli li moku e ona."
+eng = "Many animals peel the bark from trees and eat it."
+
+[[definitions.examples]]
+tok = "pipi la **kiwen** li ken awen e kasi."
+eng = "**Bark** can protect trees from bugs."

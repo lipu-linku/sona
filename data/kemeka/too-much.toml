@@ -1,0 +1,12 @@
+keyword = "too much"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "mute ike"
+eng = "an excessive amount"
+
+[[definitions.examples]]
+tok = "tenpo pi **mute ike** la jan lili sina li kepeken ilo."
+eng = "Your child spends **too much** time on their phone."

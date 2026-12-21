@@ -1,0 +1,12 @@
+keyword = "afternoon"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "(insa pi) tenpo suno"
+eng = "part of the day after morning but before evening"
+
+[[definitions.examples]]
+tok = "mi la **insa pi tenpo suno** li pona tawa telo suwi. open suno en tenpo pi kama pimeja la, tenpo pi pona ala."
+eng = "In my opinion, the **afternoon** is a good time to take sweet drinks. Mornings and evenings, not so much."

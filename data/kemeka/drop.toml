@@ -1,0 +1,32 @@
+keyword = "drop"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "anpa (pakala), weka"
+eng = "to let an object fall, often by accident"
+
+[[definitions.examples]]
+tok = "jan o! ilo sina li **weka** tan sina."
+eng = "Hey you! You **dropped** your pen."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "toki ala, awen ala toki"
+eng = "to [stop] talking about"
+
+[[definitions.examples]]
+tok = "mi o **awen ala toki** e ni."
+eng = "Let's **drop** the subject."
+
+[[definitions]]
+enumeration = "3"
+pos = "n"
+tok = "telo lili"
+eng = "small amount of liquid"
+
+[[definitions.examples]]
+tok = "**telo** ni li ken pona e lape sina. o moku e ona **lili** tu wan lon open pi tenpo lape."
+eng = "Take three **drops** of this sleep medication before going to sleep."

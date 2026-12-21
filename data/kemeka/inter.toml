@@ -1,0 +1,16 @@
+keyword = "inter"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "pana ma e, pana e ... tawa ma, pana e ... lon ma"
+eng = "to bury someone in the ground"
+
+[[definitions.examples]]
+tok = "mama mi li moli la mi **pana** e ona **tawa ma.**"
+eng = "When my mom died, I **interred** her."
+
+[[definitions.examples]]
+tok = "jan li **pana** e sijelo ona **lon ma** Pe Apawan lon tenpo sike ni."
+eng = "She was **interred** at Beth Abraham Cemetery earlier this year."

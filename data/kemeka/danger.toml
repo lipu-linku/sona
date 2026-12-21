@@ -1,0 +1,16 @@
+keyword = "danger"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ken pakala, ken ike"
+eng = "possible harm"
+
+[[definitions.examples]]
+tok = "mi alasa lili e **ken pakala** lon nasin mi ni: ona li lon sewi pi lupa suli li linja lili taso pi wawa ala."
+eng = "We've tried to reduce **danger** on our flimsy rope bridge that leads over a huge cave."
+
+[[definitions.examples]]
+tok = "**ike** seme li **ken** tan pali sijelo ni?"
+eng = "What are the **dangers** of that surgery?"

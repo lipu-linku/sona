@@ -1,0 +1,22 @@
+keyword = "atmosphere"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "kon sewi"
+eng = "the gas above the ground surrounding a planet"
+
+[[definitions.examples]]
+tok = "**kon sewi** li sama len mute poka."
+eng = "The **atmosphere** is like many layers of cloth."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "pilin"
+eng = "mood, vibe, energy"
+
+[[definitions.examples]]
+tok = "mi kama lon kulupu musi, li **pilin** e nasa lon ona, li weka."
+eng = "I felt a strange **atmosphere** when I arrived at the party, so I decided to skedaddle."

@@ -1,0 +1,22 @@
+keyword = "parent"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "mama"
+eng = "caretaker"
+
+[[definitions.examples]]
+tok = "**mama** mi li pona mute a."
+eng = "My **parents** are so nice."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "mama (tonsi)"
+eng = "caretaker specified to be nonbinary"
+
+[[definitions.examples]]
+tok = "tenpo mute la mi musi lon tomo mi la **mama** li pana e moku suwi."
+eng = "Oftentimes, my **parent** brings me snacks when I'm hanging out in my room."

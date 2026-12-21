@@ -1,0 +1,30 @@
+keyword = "class"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "tenpo (sona), tenpo pali"
+eng = "school subject, learning session"
+
+[[definitions.examples]]
+tok = "**tenpo** pi **sona** nanpa la jan sona li pana e nasin ni: mi pana e nanpa lon tenpo mute la mi wan seme e ona ale tawa nanpa sin."
+eng = "We're learning multiplication in math **class**."
+
+[[definitions.examples]]
+tok = "a, mi o weka. mi o tawa **tenpo pali**."
+eng = "Oh, I gotta bounce. I have to head to **class**."
+
+[[definitions.examples]]
+tok = "mi **pana e sona** pi pali moku tawa kulupu."
+eng = "I give cooking **classes**."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "kulupu"
+eng = "social group, often based on wealth"
+
+[[definitions.examples]]
+tok = "jan pi **kulupu** anpa li jo e mani pi mute ala."
+eng = "People of the lower **class** have little money."

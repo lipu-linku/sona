@@ -1,0 +1,50 @@
+keyword = "sorry"
+notes = "Like in other languages, minor mistakes only require brief apology. More serious misdeeds will warrant a longer apology, potentially including a show of remorse and a promise to not repeat one's mistakes."
+
+[[definitions]]
+enumeration = "1"
+pos = "interj"
+tok = "a, ike (mi), pakala"
+eng = "brief acknowledgement of one's mistake or misbehavior"
+
+[[definitions.examples]]
+tok = "kalama suli mi **o ike ala tawa sina**."
+eng = "**Sorry** for making so much noise."
+
+[[definitions.examples]]
+tok = "**a**, mi wile ala luka e sina."
+eng = "**Sorry**, didn't mean to bump into you."
+
+[[definitions.examples]]
+tok = "tenpo mute la mi kute ala e wile sina li suli taso e wile mi. **mi kama sona e pakala pi nasin mi**. sina o awen ken olin e mi."
+eng = "So often have I ignored your needs and just done what I want. **I'm really sorry about that**. I hope you can forgive me."
+
+[[definitions]]
+enumeration = "2"
+pos = "interj"
+tok = "o toki sin (e ni), mi kute ala (e ni)"
+eng = "requesting that someone repeats themself"
+
+[[definitions.examples]]
+tok = "ilo la mi pali e mumumumumu. — **o toki sin**? — ilo la mi pali e kiwen musi sin."
+eng = "I 3D printed a new (unintelligible). — **Sorry**? — I 3D printed a new fidget toy."
+
+[[definitions]]
+enumeration = "3"
+pos = "adj"
+tok = "pilin ike tan pakala, sona e pakala"
+eng = "remorseful, understanding one's own mistakes or misbehaviour"
+
+[[definitions.examples]]
+tok = "sina utala e mi la, sina kama **sona** wawa **e pakala** sina."
+eng = "If you try to cross me, you'll be real **sorry**."
+
+[[definitions]]
+enumeration = "2"
+pos = "adj"
+tok = "pilin sama"
+eng = "empathetic, understanding of someone else's suffering"
+
+[[definitions.examples]]
+tok = "soweli sina li moli la, mi **pilin ike** sama sina."
+eng = "I'm **sorry** to hear your cat died."

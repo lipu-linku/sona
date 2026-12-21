@@ -1,0 +1,46 @@
+keyword = "take"
+notes = "The English word \"take\" is very idiomatic and many of its usages with specific nouns may not be covered in this dictionary."
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "kama (jo) e"
+eng = "to acquire sth."
+
+[[definitions.examples]]
+tok = "mi **kama jo** e pan tan mama."
+eng = "I'll **take** some of my father's bread."
+
+[[definitions]]
+enumeration = "1a"
+pos = "v"
+tok = "weka e"
+eng = "to acquire sth., and remove it from somewhere (take away)"
+
+[[definitions.examples]]
+tok = "mi **weka e** ken sina pi pali pan."
+eng = "I've **taken** away your baking privileges."
+
+[[definitions]]
+enumeration = "1b"
+pos = "v"
+tok = "sin e"
+eng = "to acquire sth., copying it"
+
+[[definitions.examples]]
+tok = "mi **sin** e pilin sina lon mi."
+eng = "I'm gonna **take** that opinion as my own."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "pilin, toki"
+eng = "an opinion"
+
+[[definitions.examples]]
+tok = "**pilin** mi la jan ale o weka tan tomo lon tenpo suno."
+eng = "My **take** is that everyone should leave the house when the sun is out."
+
+[[definitions.examples]]
+tok = "mi toki tawa jan San. **toki** nasa ona li utala e mi."
+eng = "I talked to John and his hot **takes** disturbed me."

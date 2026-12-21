@@ -1,0 +1,36 @@
+keyword = "where"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "lon seme, lon (ijo) seme"
+eng = "at what place"
+
+[[definitions.examples]]
+tok = "nena li **lon seme**?"
+eng = "**Where** is the button?"
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "(lon) ni"
+eng = "at which, in which"
+
+[[definitions.examples]]
+tok = "ona li kama **lon** ma **ni**: jan li moli la kon ona li kama lon ona."
+eng = "They stumbled upon the place **where** all good souls come to rest."
+
+[[definitions.examples]]
+tok = "kulupu toki **ni** li pona tawa mi: jan ale a li toki."
+eng = "I like the kind of discussion rounds **where** everyone contributes something."
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "tawa seme, tawa (ijo) seme"
+eng = "to what destination, whither"
+
+[[definitions.examples]]
+tok = "tomo telo ni li **tawa ma seme**?"
+eng = "**Where** is this ship headed off to?"

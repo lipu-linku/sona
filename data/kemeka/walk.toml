@@ -1,0 +1,16 @@
+keyword = "walk"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "tawa (noka)"
+eng = "to move using one's feet"
+
+[[definitions.examples]]
+tok = "mi **tawa** sina lon tenpo ni."
+eng = "I'm **walking** to where you are right now."
+
+[[definitions.examples]]
+tok = "jan Kopi li **tawa noka** lon tenpo mute."
+eng = "Kofi **walks** a lot."

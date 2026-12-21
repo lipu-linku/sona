@@ -1,0 +1,34 @@
+keyword = "life"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "ale, tenpo, nasin, lon"
+eng = "the totality of one's experiences"
+
+[[definitions.examples]]
+tok = "olin mi li pona e **ale** mi."
+eng = "My partners bring joy into my **life**."
+
+[[definitions.examples]]
+tok = "mi musi mute ala lon **tenpo** poka."
+eng = "My **life**'s been pretty boring lately."
+
+[[definitions.examples]]
+tok = "**nasin** tonsi mi li pona tawa mi."
+eng = "I enjoy **life** as a nonbinary person."
+
+[[definitions.examples]]
+tok = "**lon** mi li pona mute tan sina."
+eng = "My **life** is great because of you."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "ijo pilin; ijo li ken {pilin, wile, unpa}"
+eng = "something that is alive; something with feelings and desires; something that can reproduce"
+
+[[definitions.examples]]
+tok = "**ijo pilin** ala li lon mun ni."
+eng = "There's no **life** on this planet."

@@ -1,0 +1,22 @@
+keyword = "night"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "tenpo pimeja"
+eng = "time when the sun is below horizon"
+
+[[definitions.examples]]
+tok = "soweli mute li lape lon **tenpo pimeja**."
+eng = "Many animals sleep at **night**."
+
+[[definitions]]
+enumeration = "2"
+pos = "interj"
+tok = "mi weka, o lape pona"
+eng = "short for [good night]"
+
+[[definitions.examples]]
+tok = "**mi lape**!"
+eng = "**Night**!"

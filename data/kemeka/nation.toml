@@ -1,0 +1,12 @@
+keyword = "nation"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "ma"
+eng = "a state or country"
+
+[[definitions.examples]]
+tok = "**ma** Epanja li **ma** nanpa wan."
+eng = "The **nation** of Spain is the best **nation.**"

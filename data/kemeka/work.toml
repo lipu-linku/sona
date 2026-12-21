@@ -1,0 +1,36 @@
+keyword = "work"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "pali"
+eng = "expenditure of energy, especially for a particular goal"
+
+[[definitions.examples]]
+tok = "ni li wile e **pali** mute."
+eng = "This will require a lot of **work**."
+
+[[definitions]]
+enumeration = "1a"
+pos = "v"
+tok = "pona, pakala ala"
+eng = "to function as intended"
+
+[[definitions.examples]]
+tok = "tomo mi li lete tan ni: ilo seli li **pakala**."
+eng = "Our flat is cold right now because the radiator **doesn't work**."
+
+[[definitions.examples]]
+tok = "nasin ni li **pona** ala. mi o nasin ante."
+eng = "This plan isn't gonna **work**. Let's try something else."
+
+[[definitions]]
+enumeration = "1b"
+pos = "v"
+tok = "nasin li ..."
+eng = "to function a specific way"
+
+[[definitions.examples]]
+tok = "ilo pi telo seli la **nasin** li seme?"
+eng = "How does the coffeemaker **work**?"

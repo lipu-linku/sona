@@ -1,0 +1,16 @@
+keyword = "announce"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "toki (suli)"
+eng = "to make widely known (especially a future event)"
+
+[[definitions.examples]]
+tok = "mi pana e pali mi li **toki suli** ala e ona la jan mute ala li sona e ona."
+eng = "I published my work, but I didn't **announce** it, so not many people know about it."
+
+[[definitions.examples]]
+tok = "sitelen li pana e ma mute pi musi ilo tawa lukin. pini ona la lipu li **toki** e ni: mama ona li pana e ona tawa jan ale lon tenpo nanpa seme."
+eng = "The trailer showed off many of the game's areas. A screen at the end **announced** the release date."

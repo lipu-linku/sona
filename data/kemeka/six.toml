@@ -1,0 +1,12 @@
+keyword = "six"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "luka wan"
+eng = "exactly six"
+
+[[definitions.examples]]
+tok = "poki la, pan suwi **luka wan** li lon."
+eng = "There are **six** donuts in the box."

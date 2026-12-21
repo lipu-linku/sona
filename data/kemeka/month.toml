@@ -1,0 +1,16 @@
+keyword = "month"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "(tenpo) mun"
+eng = "period related to the Moon's orbit, about 4 weeks"
+
+[[definitions.examples]]
+tok = "**tenpo mun** nanpa luka luka li tenpo mun monsuta."
+eng = "The tenth **month** of the year is spooky season."
+
+[[definitions.examples]]
+tok = "**mun** pi ante toki li pini."
+eng = "Translation **Month** has ended."

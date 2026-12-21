@@ -1,0 +1,12 @@
+keyword = "zoo"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "tomo soweli"
+eng = "establishment made to care for and show animals to the public"
+
+[[definitions.examples]]
+tok = "**tomo soweli** li jo e soweli wawa mute."
+eng = "The **zoo** has a lot of impressive animals."

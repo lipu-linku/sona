@@ -1,0 +1,36 @@
+keyword = "test"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "lipu, utala"
+eng = "an exam in an academic setting"
+
+[[definitions.examples]]
+tok = "jan Pola li lukin e **lipu** ona li pilin ike."
+eng = "Flora looked down at her **test** and felt terrible."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "alasa"
+eng = "to judge character or ability"
+
+[[definitions.examples]]
+tok = "sewi li **alasa** e pona pi jan Awajan."
+eng = "God **tested** Abraham."
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "alasa"
+eng = "to try something to see if it works"
+
+[[definitions.examples]]
+tok = "mi **alasa** kepeken ilo nasa sina."
+eng = "I'll **test** your weird invention."
+
+[[definitions.examples]]
+tok = "mi **alasa** e pona pi misikeke mi sin."
+eng = "I'm **testing** the efficacy of my new medicine."

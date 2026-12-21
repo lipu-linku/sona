@@ -1,0 +1,46 @@
+keyword = "on"
+notes = "The preposition \"on\" frequently occurs in phrasal verbs. Seek translations of those as a unit."
+
+[[definitions]]
+enumeration = "1"
+pos = "prep"
+tok = "lon (ijo)"
+eng = "on a location or time/date"
+
+[[definitions.examples]]
+tok = "waso li **lon** palisa kasi."
+eng = "The bird is sitting **on** the tree branch."
+
+[[definitions.examples]]
+tok = "mi tu li kama wan lon tenpo suno pini."
+eng = "We got married yesterday."
+
+[[definitions]]
+enumeration = "2"
+pos = "prep"
+tok = "tawa (ijo)"
+eng = "onto a destination"
+
+[[definitions.examples]]
+tok = "soweli mi li **tawa** ilo mi."
+eng = "My cat just sat **on** the keyboard."
+
+[[definitions]]
+enumeration = "3"
+pos = "adj"
+tok = "open"
+eng = "active, functioning"
+
+[[definitions.examples]]
+tok = "suno li **open**."
+eng = "The lights are **on**."
+
+[[definitions]]
+enumeration = "4"
+pos = "adv"
+tok = "sike, mute"
+eng = "on and on"
+
+[[definitions.examples]]
+tok = "ona li toki **sike** e akesi."
+eng = "They rambled **on and on** about lizards."

@@ -1,0 +1,12 @@
+keyword = "hang from"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "lon, lon linja"
+eng = "to be supported from above (usually by a taught object)"
+
+[[definitions.examples]]
+tok = "sijelo soweli li **lon linja** tan sewi."
+eng = "The meat **hangs from** the roof."

@@ -1,0 +1,12 @@
+keyword = "peace"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "utala ala"
+eng = "a lack of fighting or conflict"
+
+[[definitions.examples]]
+tok = "mi wile e ni: ma ale li **utala ala**."
+eng = "I wish for world **peace**."

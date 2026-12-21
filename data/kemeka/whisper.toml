@@ -1,0 +1,22 @@
+keyword = "whisper"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "toki pi kalama lili"
+eng = "to speak in a very low voice"
+
+[[definitions.examples]]
+tok = "o **toki pi kalama lili** e sona tawa mi!"
+eng = "Whisper the answer to me!"
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "toki ... sama kalama kon"
+eng = "to speak in a breathy, quiet way"
+
+[[definitions.examples]]
+tok = "ona li **toki** e ni tawa kute mi **sama kalama kon**: mi olin e sina."
+eng = "She whispered \"I love you\" in my ear."

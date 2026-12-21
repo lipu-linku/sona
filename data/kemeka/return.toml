@@ -1,0 +1,22 @@
+keyword = "return"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "kama sin"
+eng = "come back somewhere"
+
+[[definitions.examples]]
+tok = "ma mi la waso li weka lon tenpo lete li **kama sin** lon tenpo seli."
+eng = "Where I live, birds leave for the winter and **return** in the summer."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "pana sin"
+eng = "give something back"
+
+[[definitions.examples]]
+tok = "sina jo e lipu tan tomo lipu la o **pana sin** e ona tawa tomo."
+eng = "If you borrow a book from the library, please **return** it."

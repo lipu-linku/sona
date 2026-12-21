@@ -1,0 +1,22 @@
+keyword = "in real life"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "(lon) sijelo"
+eng = "[physical], in person, as opposed to online"
+
+[[definitions.examples]]
+tok = "mi toki tawa ona **lon sijelo** lon ala ilo."
+eng = "I spoke to her **in real life**, not online."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "lon (la)"
+eng = "[actually], as opposed to in fiction or a hypothetical"
+
+[[definitions.examples]]
+tok = "**lon la** ijo mute li weka e ken ni: jan li pali pi wile ona."
+eng = "**In real life**, many things prevent people from doing the things they want to."

@@ -1,0 +1,12 @@
+keyword = "each"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ale"
+eng = "every"
+
+[[definitions.examples]]
+tok = "jan **ale** o open e lipu ona."
+eng = "**Each** person should open their books."

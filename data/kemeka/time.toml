@@ -1,0 +1,20 @@
+keyword = "time"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "tenpo"
+eng = "duration, period, moment"
+
+[[definitions.examples]]
+tok = "pali ni li wile e **tenpo** suli."
+eng = "This job takes a long **time** to do."
+
+[[definitions.examples]]
+tok = "**tenpo** mute li awen lon la mi ken pana e musi namako."
+eng = "Since we still have plenty of **time**, I can show off some additional works."
+
+[[definitions.examples]]
+tok = "**tenpo** seme la sina ken kama?"
+eng = "At what **time** can you come?"

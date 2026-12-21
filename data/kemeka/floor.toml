@@ -1,0 +1,32 @@
+keyword = "floor"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "supa, supa anpa, anpa"
+eng = "the bottom surface in a room"
+
+[[definitions.examples]]
+tok = "pakala! telo mi li tawa **supa** tan poki a."
+eng = "Crap! My drink spilled onto the **floor**."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "supa"
+eng = "storey"
+
+[[definitions.examples]]
+tok = "esun moku li lon **supa** nanpa tu wan. esun pi telo moku li lon **supa** nanpa tu tu."
+eng = "The clothes store is on the third **floor**. The soup store is on the fourth **floor**."
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "nasa wawa"
+eng = "to utterly surprise or shock"
+
+[[definitions.examples]]
+tok = "sona ni li **nasa wawa** e mi: lon la jan li ken nasin e lawa pi jan ante kepeken toki nasa."
+eng = "I was **floored** when I learned that hypnosis is real."

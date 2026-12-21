@@ -1,0 +1,12 @@
+keyword = "eye"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "lukin"
+eng = "an organ through which animals see"
+
+[[definitions.examples]]
+tok = "suno wawa li ike e pilin pi **lukin** mi."
+eng = "Bright lights hurt my **eyes**."

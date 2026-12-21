@@ -1,0 +1,22 @@
+keyword = "clock"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "ilo tenpo"
+eng = "a device for time"
+
+[[definitions.examples]]
+tok = "**ilo tenpo** li pana sike e mu lili lon tenpo ale suno."
+eng = "The **clock** ticked quietly all day long."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "(lukin la) sona"
+eng = "identify"
+
+[[definitions.examples]]
+tok = "mi **lukin** e nasa sitelen ona la mi **sona** e ni: ona li tan kulupu Lusi."
+eng = "I **clocked** him as a Russian based on his writing quirks."

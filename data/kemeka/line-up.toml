@@ -1,0 +1,16 @@
+keyword = "line up"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "li poka; li sama lon {sinpin, poka, tenpo ...}"
+eng = "to be at the same point in space or time"
+
+[[definitions.examples]]
+tok = "ni li suwi tawa lukin: supa la lipu ale li **suli sama**. lipu ala li suli nasa li nena lon kulupu lipu."
+eng = "It's satisfying to see all the books **line up** on the shelf. None of them are bigger or jut out from the collection."
+
+[[definitions.examples]]
+tok = "**tenpo** kama wile sina en **tenpo** mi pi pali ala li **sama**."
+eng = "The day you want to come **lines up** with my break."

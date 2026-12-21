@@ -1,0 +1,64 @@
+keyword = "with"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "kepeken"
+eng = "by means of"
+
+[[definitions.examples]]
+tok = "o moku **kepeken** ilo."
+eng = "Please eat **with** a fork."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "lon poka"
+eng = "alongside, near to"
+
+[[definitions.examples]]
+tok = "mi musi **lon poka** pi jan lili."
+eng = "I'm playing **with** a kid."
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "en; see also [and]"
+eng = "alongside, as well as"
+
+[[definitions.examples]]
+tok = "mi **en** jan Kesi li poka pona."
+eng = "I am friends **with** Katie."
+
+[[definitions.examples]]
+tok = "mi **en** mama mi li pali e moku."
+eng = "I'm cooking **with** my mom."
+
+[[definitions.examples]]
+tok = "mi moku e pan **e** kili."
+eng = "We were having noodles **with** vegetables."
+
+[[definitions]]
+enumeration = "4"
+pos = ""
+tok = "la, lon; ∅"
+eng = "(adding additional information)"
+
+[[definitions.examples]]
+tok = "mi kama pilin monsuta. telo loje insa li kama pini ike."
+eng = "I felt a sense of dread, **with** my blood pressure rising."
+
+[[definitions.examples]]
+tok = "mi sona ala e nasin ante ken **la** mi pini e alasa."
+eng = "**With** no other options, I gave up trying."
+
+[[definitions]]
+enumeration = "5"
+pos = ""
+tok = "tan"
+eng = "affected by (an emotion)"
+
+[[definitions.examples]]
+tok = "sinpin ona li loje **tan** pilin utala ona."
+eng = "Her face was red **with** anger."

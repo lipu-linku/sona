@@ -1,0 +1,12 @@
+keyword = "wake"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "weka tan lape, kama lape ala, etc"
+eng = "to stop sleeping"
+
+[[definitions.examples]]
+tok = "mi kute e mu wawa sina pi pilin ike a! ona li kama e ni: mi **weka tan lape.**"
+eng = "I heard your scream! It **woke** me up!"

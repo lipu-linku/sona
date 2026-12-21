@@ -1,0 +1,12 @@
+keyword = "accidentally"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "adv"
+tok = "tan pakala, tan ala wile"
+eng = "by mistake"
+
+[[definitions.examples]]
+tok = "**pakala la**, telo mi li kama lon len mi."
+eng = "I **accidentally** spilled my milk."

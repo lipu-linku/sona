@@ -1,0 +1,12 @@
+keyword = "bottle"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "poki (telo)"
+eng = "a tall container, typically made of glass or plastic, used to store liquids"
+
+[[definitions.examples]]
+tok = "mi jo e **poki** pi telo pimeja suwi lon tomo mi."
+eng = "I have a **bottle** of cola at home."

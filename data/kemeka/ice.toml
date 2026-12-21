@@ -1,0 +1,12 @@
+keyword = "ice"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "kiwen lete"
+eng = "water that has been frozen into a solid"
+
+[[definitions.examples]]
+tok = "**kiwen lete** li lon telo mi."
+eng = "**Ice** is in my drink."

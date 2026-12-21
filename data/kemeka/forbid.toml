@@ -1,0 +1,12 @@
+keyword = "forbid"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "ken ala e"
+eng = "to disallow something"
+
+[[definitions.examples]]
+tok = "mi **ken ala e** ni: ona li moku e soweli mi."
+eng = "I **forbid** her from eating my hamster."

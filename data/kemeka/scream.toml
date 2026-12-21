@@ -1,0 +1,12 @@
+keyword = "scream"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "mu wawa"
+eng = "high-pitched cry made in fear or excitement"
+
+[[definitions.examples]]
+tok = "supa li tawa anpa la, jan ale li **mu wawa**."
+eng = "As the ride began to fall, everyone started **screaming**."

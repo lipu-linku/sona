@@ -1,0 +1,32 @@
+keyword = "follow"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "tawa sama, kute"
+eng = "take the same route as another"
+
+[[definitions.examples]]
+tok = "sina o lawa e kulupu. mi **tawa sama** sina."
+eng = "You lead the group. I'll **follow**."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "lon nasin ..."
+eng = "have a certain lifestyle or doctrine"
+
+[[definitions.examples]]
+tok = "mi **lon** nasin Pawaki."
+eng = "I **follow** the Baháʼí faith."
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "kute"
+eng = "on social media, subscribe to someone's posts"
+
+[[definitions.examples]]
+tok = "sina **kute ala kute** e toki ale mi?"
+eng = "Are you **following** me?"

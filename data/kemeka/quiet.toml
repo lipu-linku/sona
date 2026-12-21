@@ -1,0 +1,26 @@
+keyword = "quiet"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "adj"
+tok = "kalama ala"
+eng = "without sound"
+
+[[definitions.examples]]
+tok = "jan wawa li kama lon supa la, jan ale li kama **kalama ala**."
+eng = "When the singer came on stage, everyone became **quiet**."
+
+[[definitions.examples]]
+tok = "**kalama ala** li lon tomo lipu."
+eng = "It was **quiet** in the library."
+
+[[definitions]]
+enumeration = "2"
+pos = "adj"
+tok = "utala ala, pona"
+eng = "peaceful, calm"
+
+[[definitions.examples]]
+tok = "mi wile e ni: ma ale o **utala ala**."
+eng = "I wish the world could be **quieter**."

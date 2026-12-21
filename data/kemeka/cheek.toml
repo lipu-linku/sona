@@ -1,0 +1,22 @@
+keyword = "cheek"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "1"
+tok = "poka uta"
+eng = "the skin on the sides of the mouth"
+
+[[definitions.examples]]
+tok = "sitelen pimeja li lon **poka** pi **uta** mi."
+eng = "I have a **cheek** tattoo."
+
+[[definitions]]
+enumeration = "2"
+pos = "2"
+tok = "nena monsi"
+eng = "the buttocks"
+
+[[definitions.examples]]
+tok = "mi alasa tawa len. taso **monsi** mi li suli mute a! mi tawa la ona li kalama la jan awen li ken kute e mi!"
+eng = "I'm trying to sneak around, but I'm dummy thicc, and the clap of my ass**cheeks** keeps alerting the guards!"

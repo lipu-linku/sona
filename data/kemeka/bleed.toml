@@ -1,0 +1,12 @@
+keyword = "bleed"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "pana e telo {sijelo, loje}, ..."
+eng = "to release [blood]"
+
+[[definitions.examples]]
+tok = "pakala li lon noka mi li **pana e telo** mute."
+eng = "The wound on my knee is **bleeding** profusely."

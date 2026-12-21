@@ -1,0 +1,12 @@
+keyword = "son"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "jan (mije) ni: mi mama e ona"
+eng = "a masculine [child]"
+
+[[definitions.examples]]
+tok = "**mi mama e** jan Kiso."
+eng = "Quiztoc is my **son**."

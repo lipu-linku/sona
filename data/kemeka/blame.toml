@@ -1,0 +1,12 @@
+keyword = "blame"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "toki la ... li pakala"
+eng = "to claim that someone is responsible for a misdeed"
+
+[[definitions.examples]]
+tok = "mi en ona kin a li pakala! taso **toki** ona **la pakala li tan** mi taso."
+eng = "We both fucked up! But now she's **blaming** it all on me."

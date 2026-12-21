@@ -1,0 +1,12 @@
+keyword = "ten"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "luka luka"
+eng = "one more than nine"
+
+[[definitions.examples]]
+tok = "palisa **luka luka** li lon luka tu jan."
+eng = "**Ten** fingers are on a human's hand."

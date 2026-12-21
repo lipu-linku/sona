@@ -1,0 +1,12 @@
+keyword = "reality"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "lon"
+eng = "that which is [real], [real life]"
+
+[[definitions.examples]]
+tok = "**lon** li jaki sama ala wile sina."
+eng = "**Reality** is much dirtier than you think it is."

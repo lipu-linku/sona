@@ -1,0 +1,46 @@
+keyword = "change"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "ante e"
+eng = "to make something different"
+
+[[definitions.examples]]
+tok = "jan pini pi sona sona li pilin taso e ale kepeken nasin mute. mi o alasa **ante e** ona."
+eng = "The philosophers have only interpreted the world, in various ways; the point is to **change** it."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "kama (ante)"
+eng = "to become different"
+
+[[definitions.examples]]
+tok = "tenpo li **kama ante**."
+eng = "Times have **changed**."
+
+[[definitions.examples]]
+tok = "tenpo suno wan la jan Keko Sansa li kama tan lape pi pilin ike la ona li kama sona e ni: supa lape la ona li **kama** pipi jaki monsuta."
+eng = "One morning, as Gregor Samsa was waking up from anxious dreams, he discovered that in bed he had been **changed** into a monstrous verminous bug."
+
+[[definitions]]
+enumeration = "3"
+pos = "n"
+tok = "kama ante"
+eng = "the process through which a thing becomes different"
+
+[[definitions.examples]]
+tok = "**kama ante** taso li awen."
+eng = "Nothing endures but **change**."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "mani lili"
+eng = "small denomations of money (usually in the form of coins)"
+
+[[definitions.examples]]
+tok = "sina jo e **mani lili** anu seme? mi wile e ona tawa ilo toki."
+eng = "Do you have any **change**? I need it for the telephone."

@@ -1,0 +1,12 @@
+keyword = "hill"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "nena, nena lili"
+eng = "a small protrusion of land"
+
+[[definitions.examples]]
+tok = "ma musi la **nena lili** mute li lon. sina ken open lon sewi **nena** li ken tawa anpa **nena.** musi mute."
+eng = "At the playground there are lots of **hills**. You can start at the top of the **hill** and roll down to the bottom of the **hill.** It's a lot of fun."

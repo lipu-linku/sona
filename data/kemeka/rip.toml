@@ -1,0 +1,12 @@
+keyword = "rip"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "pakala (e len)"
+eng = "damage by splitting, of cloth or paper"
+
+[[definitions.examples]]
+tok = "mi wawa li **pakala e len** ni kepeken luka mi taso."
+eng = "I'm so strong, I **ripped** this denim with my bare hands."

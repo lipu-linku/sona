@@ -1,0 +1,16 @@
+keyword = "pay"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "pana (e mani)"
+eng = "to give money in exchange"
+
+[[definitions.examples]]
+tok = "sina wile e ni la o **pana** e mani mute mute."
+eng = "If you want this, you'll have to **pay** forty dollars."
+
+[[definitions.examples]]
+tok = "o **pana** sin **e mani** a tawa mi."
+eng = "Remember to **pay** me back!"

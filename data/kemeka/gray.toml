@@ -1,0 +1,22 @@
+keyword = "gray"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "adj"
+tok = "pimeja, pimeja walo"
+eng = "a light shade of black"
+
+[[definitions.examples]]
+tok = "mi wan e kiwen sinpin pimeja kepeken ko **walo**."
+eng = "The black tiles are held together by a **grey** paste."
+
+[[definitions]]
+enumeration = "2"
+pos = "adj"
+tok = "walo, walo pimeja"
+eng = "a dark shade of white"
+
+[[definitions.examples]]
+tok = "linja mute ona li kama walo a. taso linja lili li awen **pimeja**."
+eng = "Most of her hair is white by now, but a couple of hairs are still **gray**."

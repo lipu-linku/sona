@@ -1,0 +1,32 @@
+keyword = "meet"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "kama; kama kulupu"
+eng = "to gather in one place"
+
+[[definitions.examples]]
+tok = "mi ale o **kama** lon tomo mi lon open pimeja."
+eng = "Let's all **meet** at my house at sundown."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "lukin"
+eng = "to encounter on accident, to run into"
+
+[[definitions.examples]]
+tok = "mi tawa tomo mi la mi **kama lukin** e jan pi kulupu mi!"
+eng = "I **met** my schoolmate on the way home!"
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "(kama) sona"
+eng = "to get acquainted with someone"
+
+[[definitions.examples]]
+tok = "jan Tanpi o! sina **sona ala sona** e jan mi Akila?"
+eng = "Danbi, have you **met** my friend Akila?"

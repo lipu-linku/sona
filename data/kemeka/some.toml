@@ -1,0 +1,12 @@
+keyword = "some"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "∅"
+eng = "an unspecified amount"
+
+[[definitions.examples]]
+tok = "sina wile ala wile e telo?"
+eng = "Would you like **some** water?"

@@ -1,0 +1,16 @@
+keyword = "organ"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "insa, ilo sijelo, ilo insa"
+eng = "internal body part with a specific purpose"
+
+[[definitions.examples]]
+tok = "insa sijelo la **ilo** li weka e ijo ni ale tan moku: ona li ken pakala e sijelo."
+eng = "Inside the body, there's an **organ** that removes anything from food that could harm the body."
+
+[[definitions.examples]]
+tok = "mi moli e sina li tu jaki e **insa** ale sina!"
+eng = "I'll kill you and cut up all your **organs**!"

@@ -1,0 +1,22 @@
+keyword = "guy"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "jan"
+eng = "person"
+
+[[definitions.examples]]
+tok = "poka tomo la **jan** li lon li esun e ijo."
+eng = "There was this **guy** next to the building selling some knick-knacks."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "mije"
+eng = "[man], [boy]"
+
+[[definitions.examples]]
+tok = "mi **mije**. awen la mi kule suwi meli e sinpin mi lon tenpo."
+eng = "I'm a **guy**, but I like to wear makeup regardless."

@@ -1,0 +1,12 @@
+keyword = "argue"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "utala (toki)"
+eng = "to debate in disagreement"
+
+[[definitions.examples]]
+tok = "ike la mama mi li **toki utala** lon tenpo mute."
+eng = "I hate how my parents are always **arguing**."

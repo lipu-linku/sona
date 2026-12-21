@@ -1,0 +1,22 @@
+keyword = "he"
+notes = "Toki Pona pronouns don't indicate gender, and so translations of gendered pronouns don't usually involve the gender words unless gender is relevant to the subject (for example, a heterosexual romance story where *she* and *he* consistently refer to different characters)."
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "ona"
+eng = "(pronoun)"
+
+[[definitions.examples]]
+tok = "**ona** li wile ala musi sike."
+eng = "**He** doesn't want to play ball."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "mije"
+eng = "specifically designating a man"
+
+[[definitions.examples]]
+tok = "meli li uta suwi e **mije**."
+eng = "She tenderly kissed **him**."

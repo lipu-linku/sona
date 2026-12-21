@@ -1,0 +1,12 @@
+keyword = "multiple"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "adj"
+tok = "mute"
+eng = "more than one"
+
+[[definitions.examples]]
+tok = "jan **mute** li toki e ni tawa mi: meli ni li ike li utala e mi a!"
+eng = "**Multiple** people have told me that this woman has attacked them!"

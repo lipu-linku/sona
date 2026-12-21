@@ -1,0 +1,26 @@
+keyword = "wait"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "awen"
+eng = "to refrain from doing something such as going away until something happens"
+
+[[definitions.examples]]
+tok = "mi **awen** tan pini ale."
+eng = "I am **waiting** for the end of the universe."
+
+[[definitions.examples]]
+tok = "o **awen** tawa ni: tomo li kama."
+eng = "**Wait** for the bus to arrive."
+
+[[definitions]]
+enumeration = "2"
+pos = "interj"
+tok = "a, n, seme"
+eng = "(expresses confusion or uncertainty)"
+
+[[definitions.examples]]
+tok = "\"pali ni la mi tawa sewi tomo.\"<br />— \"**a seme**? supa tu li lon tomo sina anu seme?\"<br />— \"tu a!\"<br />— \"sona sin.\""
+eng = "\"And so I went upstairs for that task.\"<br />— \"**Wait**. Your house has two floors?\"<br />— \"Yeah!\"<br />— \"TIL!\""

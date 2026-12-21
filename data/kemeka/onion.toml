@@ -1,0 +1,12 @@
+keyword = "onion"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "kili"
+eng = "fruit"
+
+[[definitions.examples]]
+tok = "selo mute li lon **kili** ni."
+eng = "There are many layers on this **onion**."

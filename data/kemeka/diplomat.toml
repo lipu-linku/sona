@@ -1,0 +1,12 @@
+keyword = "diplomat"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "∅"
+eng = "person charged with managing the relationship between two or more nations"
+
+[[definitions.examples]]
+tok = "jan pi ma Sonko en jan pi ma Mewika li toki lon pali esun pi tenpo kama."
+eng = "The Chinese and American **diplomats** discussed the future of trade between their countries."

@@ -1,0 +1,12 @@
+keyword = "west"
+notes = "When attempting to convey \"the West\" as in \"the Western World,\" consider instead naming the specific countries or continents you are refering to, or describing the geopolitical block you have in mind using specific historical details."
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "poka pi weka suno"
+eng = "cardinal direction of sunset"
+
+[[definitions.examples]]
+tok = "sina kama lon poka tomo la o lukin e suno. o tawa **poka pi weka suno.**"
+eng = "When you reach the hut, go **west.**"

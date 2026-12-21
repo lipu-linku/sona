@@ -1,0 +1,12 @@
+keyword = "lock"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "pini (e) ilo; pini e ken kama"
+eng = "to close with a tool"
+
+[[definitions.examples]]
+tok = "sina weka tan tomo la o **pini** e lupa kama!"
+eng = "Remember to **lock** the front door when you leave the house!"

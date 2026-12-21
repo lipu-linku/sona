@@ -1,0 +1,12 @@
+keyword = "thick"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "suli"
+eng = "large (on the object's smallest axis)"
+
+[[definitions.examples]]
+tok = "o tu e palisa soweli o kama e lipu **suli**."
+eng = "Cut the salami into **thick** slices."

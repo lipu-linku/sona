@@ -1,0 +1,22 @@
+keyword = "suck"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "moku, uta"
+eng = "to [pull] in with the mouth, especially milk or other nourishment"
+
+[[definitions.examples]]
+tok = "mi **moku** e telo tan poki."
+eng = "I **sucked** milk from the bottle."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "ike"
+eng = "to be bad"
+
+[[definitions.examples]]
+tok = "musi sina li **ike**! mi wile musi ante."
+eng = "Your game **sucks**! I want to play something else."

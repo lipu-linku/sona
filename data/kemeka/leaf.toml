@@ -1,0 +1,32 @@
+keyword = "leaf"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "lipu kasi"
+eng = "flat, green part of a plant that produces its energy"
+
+[[definitions.examples]]
+tok = "kon li kama lete la, **lipu kasi** li kama loje."
+eng = "As the weather gets cold, the **leaves** turn red."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "lipu (suno)"
+eng = "extremely thin metal foil used to create a shiny coating"
+
+[[definitions.examples]]
+tok = "jan li pana e **lipu** pi kiwen mani lon selo sitelen la, ona li kama jelo suno a."
+eng = "They apply gold **leaf** on the statue to make it shine yellow."
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "lukin lili"
+eng = "to browse quickly through a book, etc."
+
+[[definitions.examples]]
+tok = "mi lukin lili taso e lipu la. taso, pilin mi la, ona li pona a."
+eng = "I've only **leafed** through the book, but I think it's awesome."

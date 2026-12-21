@@ -1,0 +1,22 @@
+keyword = "goat"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "soweli"
+eng = "a horned mammal that lives in the mountains and is known for ramming into things"
+
+[[definitions.examples]]
+tok = "mi weka e palisa tan lawa **soweli** li kalama kepeken ona."
+eng = "I severed a horn from the **goat's** head and I'm using it to make noise."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "(jan) wawa, (jan) suli, (jan) sewi"
+eng = "\"greatest of all time\", a particularly revered or appreciated person"
+
+[[definitions.examples]]
+tok = "sina taso li ken e ni: mi lon tomo ni. sina **wawa mute a**."
+eng = "Thank you for helping me get into the club. You're **the goat**."

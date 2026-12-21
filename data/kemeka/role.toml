@@ -1,0 +1,12 @@
+keyword = "role"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "∅"
+eng = "power or responsibility, often conveyed by a title and/or within an organization"
+
+[[definitions.examples]]
+tok = "kulupu mi li pana e musi pi supa suli la, mi jan alasa!"
+eng = "In my troupe's stageplay, I played the **role** of hunter!"

@@ -1,0 +1,12 @@
+keyword = "treasure"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "mani"
+eng = "something valuable, often protected or hidden"
+
+[[definitions.examples]]
+tok = "o tawa ma pi sitelen loje. ona la **mani** li lon anpa ma."
+eng = "Go to the spot with the red X and you will find **treasure**."

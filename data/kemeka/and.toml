@@ -1,0 +1,38 @@
+keyword = "and"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "conj"
+tok = "en, ∅"
+eng = "particle; connecting two noun phrases"
+
+[[definitions.examples]]
+tok = "mi **en** sina o weka tan ma ni."
+eng = "You **and** I should run away."
+
+[[definitions.examples]]
+tok = "telo suli la telo **li** kama **li** weka."
+eng = "Ocean tides come **and** go."
+
+[[definitions.examples]]
+tok = "**o** pali e lipu sina **o** lape."
+eng = "Do your homework **and** go to bed."
+
+[[definitions.examples]]
+tok = "mi wan **e** pan **e** ko **e** kasi."
+eng = "I make a sandwich out of bread, cheese, **and** salad."
+
+[[definitions.examples]]
+tok = "len ni li pona **lon** seli **lon** lete kin."
+eng = "This outfit is suitable both for hot **and** cold weather."
+
+[[definitions]]
+enumeration = "2"
+pos = "conj"
+tok = "∅"
+eng = "particle; connecting two sentences"
+
+[[definitions.examples]]
+tok = "mi kama la mi wile moku e ko li wile anpa e sina ale. ko mi li pini."
+eng = "I have come here to chew bubblegum and kick ass, **and** I'm all out of bubblegum."

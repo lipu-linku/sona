@@ -1,0 +1,16 @@
+keyword = "grow"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "kama suli"
+eng = "to become bigger"
+
+[[definitions.examples]]
+tok = "kasi linja li **kama suli** li selo e ale tomo."
+eng = "The ivy **grew** to envelop the whole house."
+
+[[definitions.examples]]
+tok = "wile moku mi li awen **kama suli**."
+eng = "My hunger is only **growing**."

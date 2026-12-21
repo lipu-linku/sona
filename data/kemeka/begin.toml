@@ -1,0 +1,22 @@
+keyword = "begin"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "open"
+eng = "to make ongoing"
+
+[[definitions.examples]]
+tok = "tenpo moku o **open**."
+eng = "Let the feast **begin**."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "kama"
+eng = "to take the first step of an activity"
+
+[[definitions.examples]]
+tok = "ilo li pana e suno laso la ilo tu li **kama** tawa."
+eng = "As the light turned green, the two cars **began** to race."

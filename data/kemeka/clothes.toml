@@ -1,0 +1,12 @@
+keyword = "clothes"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "len"
+eng = "a cover for body parts"
+
+[[definitions.examples]]
+tok = "o jo e **len** ni: suli ona li pona tawa sijelo sina."
+eng = "Make sure to pick appropriately sized **clothes**."

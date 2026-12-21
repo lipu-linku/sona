@@ -1,0 +1,46 @@
+keyword = "stand"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "awen, lon"
+eng = "to be in an upright position while not moving"
+
+[[definitions.examples]]
+tok = "jan luka li **awen** lon poka supa."
+eng = "Five people were **standing** around the table."
+
+[[definitions.examples]]
+tok = "jan li **lon** poka tomo li pana e lipu."
+eng = "There was someone **standing** by the bank and handing out leaflets."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "{ijo} li ike ala, utala ala tan ..."
+eng = "to tolerate"
+
+[[definitions.examples]]
+tok = "kalama pi ma ni li **ike tawa** mi."
+eng = "I can't **stand** the music in this place!"
+
+[[definitions]]
+enumeration = "3"
+pos = "n"
+tok = "supa"
+eng = "surface that supports an object"
+
+[[definitions.examples]]
+tok = "sina pana e lipu kalama tawa **supa**."
+eng = "You're putting the note sheet onto the **stand**."
+
+[[definitions]]
+enumeration = "4"
+pos = "n"
+tok = "tomo"
+eng = "booth"
+
+[[definitions.examples]]
+tok = "mi esun e moku lon **tomo** moku."
+eng = "We bought some hot dogs from the hot dog **stand**."

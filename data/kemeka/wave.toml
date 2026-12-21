@@ -1,0 +1,44 @@
+keyword = "wave"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "telo (tawa); nena"
+eng = "long and raised section of water in movement; moving water"
+
+[[definitions.examples]]
+tok = "ma pi poka telo la mi tawa musi lon telo la **telo** suli li kama tawa mi li utala suli e mi li anpa e sijelo mi a!"
+eng = "When I running through the water at the beach, a big **wave** came towards me, crashed into me, and knocked over my body!"
+
+[[definitions.examples]]
+tok = "jan wawa li sona tawa lon **sewi telo** kepeken supa."
+eng = "Skilled people know how to ride on **waves** using a board."
+
+[[definitions.examples]]
+tok = "ilo li tawa lon telo la ona li tawa e telo li kama e **nena** lon **telo**."
+eng = "Boats that move through water will push the water around, making **waves**."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "tawa"
+eng = "to move back and forth, sway"
+
+[[definitions.examples]]
+tok = "lipu li **tawa** tan kon."
+eng = "The flag **waves** in the wind."
+
+[[definitions]]
+enumeration = "1a"
+pos = "v"
+tok = "tawa e luka; see also [hello]"
+eng = "to move one's hand or arm back and forth as a signal, especially a greeting"
+
+[[definitions.examples]]
+tok = "jan ale kulupu li **tawa e luka** ona lon kama mi."
+eng = "Everyone in the group **waved** at me to greet me."
+
+[[definitions.examples]]
+tok = "jan o lukin e mi la mi **tawa** suli **e luka** mi."
+eng = "When I want to catch someone's attention, I'll **wave** frantically."

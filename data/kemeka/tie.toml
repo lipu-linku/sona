@@ -1,0 +1,30 @@
+keyword = "tie"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "wan, linja"
+eng = "to connect things using a cord or rope"
+
+[[definitions.examples]]
+tok = "mi pana e len tawa noka li **wan e linja tu**."
+eng = "I put on my shoes and **tie** the laces."
+
+[[definitions.examples]]
+tok = "soweli li ken ala weka tan **linja**."
+eng = "The dog is **tied** up."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "len linja (kule)"
+eng = "a strip of colorful fabric usually worn with a collared shirt and jacket"
+
+[[definitions.examples]]
+tok = "tenpo pimeja la, mi o tawa moku kulupu pi musi ala. mi o pana e **len linja** tawa mi."
+eng = "We have to go out to a fancy dinner tonight. I'd better wear a **tie**."
+
+[[definitions.examples]]
+tok = "ona li esun e **len linja ni pi kule pona** tawa tenpo suno mi"
+eng = "She bought me this beautiful tie for my birthday."

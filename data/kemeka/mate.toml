@@ -1,0 +1,52 @@
+keyword = "mate"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "jan poka"
+eng = "a [friend]"
+
+[[definitions.examples]]
+tok = "mi en **jan poka** mi li wile moku e telo suwi lon pini pali. sina wile ala wile kama?"
+eng = "My **mates** and I wanna grab a couple of sodas after work, are you in?"
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "jan unpa, soweli unpa, kala unpa, etc"
+eng = "a sexual partner, usually for reproduction, more frequently for nonhuman animals"
+
+[[definitions.examples]]
+tok = "waso ni li suli e linja kule ona. ona li wile kama e **waso unpa.**"
+eng = "This peacock is spreading out his colorful feathers to attract a **mate.**"
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "unpa"
+eng = "to have sex, usually for reproduction, more frequently for nonhuman animals"
+
+[[definitions.examples]]
+tok = "sina lukin e pipi tu lon kon la ona li kama poka li kama weka li ni sike, la o sona: ona li **unpa.**"
+eng = "If you see two flies in the air and the come together and go apart and repeat that, know that they're **mating.**"
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "kama e unpa lon ... (lon ...)"
+eng = "to cause two organisms to reproduce with one another"
+
+[[definitions.examples]]
+tok = "jan sona li alasa **kama e unpa lon** akesi suli kiwen, taso akesi li wile ala la akesi ni nanpa pini li kama moli."
+eng = "The biologists attempted to **mate** tortoises, but the tortoises didn't want to, so the last one died."
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "anpa"
+eng = "(clipping of \"checkmate\") to make a move in chess such that the opponent cannot make a move that will prevent the king from being taken on the following move"
+
+[[definitions.examples]]
+tok = "mi **anpa** e sina."
+eng = "I've **checkmated** you."

@@ -1,0 +1,16 @@
+keyword = "mess"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "jaki"
+eng = "a disorganized, chaotic place or situation"
+
+[[definitions.examples]]
+tok = "tomo sina li **jaki** a! len jaki li lon ale supa."
+eng = "Your room is a **mess**! There's clothes strewn about everywhere."
+
+[[definitions.examples]]
+tok = "ale la ona li moku la ona li **jaki** e ale poka."
+eng = "Every time she eats, she makes a **mess** of the table."

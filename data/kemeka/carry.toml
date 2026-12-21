@@ -1,0 +1,22 @@
+keyword = "carry"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "jo"
+eng = "to hold"
+
+[[definitions.examples]]
+tok = "mi **jo** e poki suli lon monsi."
+eng = "I'm **carrying** a big backpack on my back."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "pana"
+eng = "to transport something to another place, especially by lifting"
+
+[[definitions.examples]]
+tok = "mi **pana** e poki suli tu wan tawa tomo anpa."
+eng = "I've **carried** three of the big boxes to the basement."

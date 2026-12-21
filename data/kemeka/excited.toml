@@ -1,0 +1,16 @@
+keyword = "excited"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "(pilin) {wile, pona, musi} wawa"
+eng = "enthusiastic or energetic"
+
+[[definitions.examples]]
+tok = "tenpo musi kalama li kama poka a. mi **wile a** lon ona!"
+eng = "The concert is happening soon. I'm so **excited** to go!!"
+
+[[definitions.examples]]
+tok = "nanpa li **musi wawa** tawa mi a."
+eng = "I get really **excited** about math."

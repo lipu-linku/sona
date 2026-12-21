@@ -1,0 +1,12 @@
+keyword = "farm"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ma {pan, soweli, waso, ...}"
+eng = "place where crops or livestock are raised"
+
+[[definitions.examples]]
+tok = "lon monsi pi tomo mi la mi **mama** e kili moku lon insa **ma**."
+eng = "In our backyard, we have a carrot **farm**."

@@ -1,0 +1,26 @@
+keyword = "break"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "pakala"
+eng = "to (cause to) separate into many pieces, to interrupt"
+
+[[definitions.examples]]
+tok = "soweli li **pakala** e poki!"
+eng = "The cat **broke** the vase!"
+
+[[definitions.examples]]
+tok = "jan li **pakala** e sama."
+eng = "Humans **break** the cycle."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "pini (pali), awen ((tan/e) pali), lape"
+eng = "a pause from work or another activity"
+
+[[definitions.examples]]
+tok = "n mi pilin lape a. mi o awen tan lape."
+eng = "Ugh, I'm so exhausted... I'm going to take a **break** from work."

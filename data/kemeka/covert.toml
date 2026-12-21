@@ -1,0 +1,12 @@
+keyword = "covert"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "len"
+eng = "hidden, invisible, clandestine, with an objective not to be discovered"
+
+[[definitions.examples]]
+tok = "**len** la ona li pana e moku meli tawa meli tonsi pi kulupu ona."
+eng = "She runs a **covert** operation supplying transgender women in her community with estrogen."

@@ -1,0 +1,12 @@
+keyword = "shit"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "(ko) jaki (monsi)"
+eng = "poop, excrement"
+
+[[definitions.examples]]
+tok = "ona li pana e **ko jaki** lon sinpin ale pi tomo jaki."
+eng = "They smeared **shit** all over the walls of the bathroom."

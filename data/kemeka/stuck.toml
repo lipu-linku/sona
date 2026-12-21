@@ -1,0 +1,16 @@
+keyword = "stuck"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "awen, pini, jo; ken ala tawa, ken ala weka"
+eng = "unable to move or escape"
+
+[[definitions.examples]]
+tok = "len li **awen** e pipi."
+eng = "The fly is **stuck** in a web."
+
+[[definitions.examples]]
+tok = "mi **ken ala a tawa** e palisa!"
+eng = "The screw's **stuck**!"

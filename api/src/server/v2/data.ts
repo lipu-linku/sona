@@ -1,5 +1,5 @@
 import type { z } from "zod/v4";
-import { Fingerspellings, Fonts, Glyphs, Languages, Signs, Words } from "../../lib/v2/";
+import { Fingerspellings, Fonts, Glyphs, Kemeka, Languages, Signs, Words } from "../../lib/v2/";
 
 type Json = Record<string, any>;
 
@@ -22,6 +22,7 @@ export const endpoints = {
   fingerspellings: { collection: "lp_fingerspelling", schema: Fingerspellings },
   fonts: { collection: "fonts", schema: Fonts },
   languages: { collection: "languages", schema: Languages },
+  kemeka: { collection: "kemeka", schema: Kemeka },
 } as const;
 
 export type Endpoint = keyof typeof endpoints;

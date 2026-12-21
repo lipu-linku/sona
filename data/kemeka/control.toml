@@ -1,0 +1,26 @@
+keyword = "control"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "lawa"
+eng = "to influence, to hold authority over"
+
+[[definitions.examples]]
+tok = "jan wan taso li ken ala **lawa** e toki pona."
+eng = "A single person cannot **control** Toki Pona."
+
+[[definitions.examples]]
+tok = "mi **lawa** ala e ni: kala li kama moli lon tenpo seme."
+eng = "I do not **control** the speed at which lobsters die."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "lawa"
+eng = "influence, authority"
+
+[[definitions.examples]]
+tok = "mi en sina la seme li **lawa**?"
+eng = "Which of us is in **control**?"

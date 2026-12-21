@@ -1,0 +1,12 @@
+keyword = "testosterone"
+notes = "Different words can be used for different modes of administration, like *ko* for gel or *telo* for injections."
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "{misikeke, kiwen, ko, ...} mije; moku mije"
+eng = "substance used in masculinizing hormone therapy"
+
+[[definitions.examples]]
+tok = "mi mije e sijelo mi kepeken **ko**."
+eng = "I'm making my body more masculine with **testosterone gel**."

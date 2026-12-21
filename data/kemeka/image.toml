@@ -1,0 +1,22 @@
+keyword = "image"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "sitelen"
+eng = "a visual representation of an object or concept, with or without artistic intent"
+
+[[definitions.examples]]
+tok = "mi lukin e **sitelen** la mi pilin pona."
+eng = "I feel great from looking at the **image**."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "sitelen"
+eng = "to create an image of"
+
+[[definitions.examples]]
+tok = "mi **sitelen** e pakala pi lawa sina."
+eng = "I **imaged** your head wound."

@@ -1,0 +1,12 @@
+keyword = "who"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "pn"
+tok = "(jan) seme"
+eng = "what thing or person"
+
+[[definitions.examples]]
+tok = "**seme** li moku kepeken supa mi?"
+eng = "**Who** has been eating off my plate?"

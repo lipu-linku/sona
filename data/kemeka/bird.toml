@@ -1,0 +1,12 @@
+keyword = "bird"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "waso"
+eng = "warm-blooded animal, usually having wings and feathers"
+
+[[definitions.examples]]
+tok = "mi tawa lon ma kasi la mi kama lukin e **waso** nasa."
+eng = "I witnessed a rare **bird** today while walking in the park."

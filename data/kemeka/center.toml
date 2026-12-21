@@ -1,0 +1,12 @@
+keyword = "center"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "insa"
+eng = "midpoint"
+
+[[definitions.examples]]
+tok = "namako li lon **insa** sike."
+eng = "There's an ornament in the **center** of the circle."

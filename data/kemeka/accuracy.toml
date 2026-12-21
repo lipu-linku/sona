@@ -1,0 +1,12 @@
+keyword = "accuracy"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "mute pakala"
+eng = "frequency of mistakes"
+
+[[definitions.examples]]
+tok = "**tenpo** mute ala la ilo li pana e sona **pakala**."
+eng = "The detector has a high **accuracy**."

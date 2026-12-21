@@ -1,0 +1,26 @@
+keyword = "issue"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "lipu"
+eng = "an edition of a magazine, newspaper, etc."
+
+[[definitions.examples]]
+tok = "open la jan li wile pali e lipu mute. pini la ona li kama pali e **lipu** wan taso."
+eng = "There were plans for regular releases, but in the end, only a single **issue** was made."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "pakala, ike"
+eng = "[problem]"
+
+[[definitions.examples]]
+tok = "ilo la **pakala** sin li seme a?"
+eng = "What's the **issue** with the printer this time?"
+
+[[definitions.examples]]
+tok = "mi olin e meli. ni li **ike** tawa sina la o weka."
+eng = "I'm a lesbian, and if you have an **issue** with that, GTFO."

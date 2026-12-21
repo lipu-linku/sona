@@ -33,3 +33,7 @@ schema.path = "api/generated/v2/font.json"
 [[rule]]
 include = ["data/languages/*.toml"]
 schema.path = "api/generated/v2/language.json"
+
+[[rule]]
+include = ["data/kemeka/*.toml"]
+schema.path = "api/generated/v2/kemeka_entry.json"

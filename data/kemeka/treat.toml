@@ -1,0 +1,36 @@
+keyword = "treat"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "moku (lili); suwi"
+eng = "a [snack], often used as a reward"
+
+[[definitions.examples]]
+tok = "soweli mi li kute pona e mi la mi pana e **suwi** tawa ona."
+eng = "When my dog obeys me perfectly, I give her a **treat**."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "∅"
+eng = "to handle, deal with in a specific way"
+
+[[definitions.examples]]
+tok = "suwi o, mi ken pona tawa sina sama ala mije ante."
+eng = "Oh baby, I can **treat** you better than he can."
+
+[[definitions.examples]]
+tok = "pilin pi jan ni la ona li suli ala."
+eng = "She **treated** it like it was unimportant."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "pana"
+eng = "to offer a treat or desirable thing"
+
+[[definitions.examples]]
+tok = "mi **pana** e sike pan suwi tawa mi."
+eng = "I **treated** myself to some popcorn."

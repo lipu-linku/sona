@@ -1,0 +1,90 @@
+keyword = "line"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "linja"
+eng = "a length of rope or similar material"
+
+[[definitions.examples]]
+tok = "mi tawa sewi nena kepeken **linja**."
+eng = "I went to the top of the mountain using a **line**."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "linja"
+eng = "drawing or stroke on a paper"
+
+[[definitions.examples]]
+tok = "mi sona sitelen e nimi kasi kepeken **linja** wan taso."
+eng = "I know how to write kasi in a single **line**."
+
+[[definitions]]
+enumeration = "3"
+pos = "n"
+tok = "(kulupu) nimi poka; toki"
+eng = "group of words next to each other in a document"
+
+[[definitions.examples]]
+tok = "sitelen Lasina la **nimi** pi mute ala li ken **lon poka lon lipu**."
+eng = "In sitelen Lasina, not many words fit on a single **line**."
+
+[[definitions.examples]]
+tok = "**toki** pini la lipu li jaki la mi ken ala sona e ona."
+eng = "The last **line** is too smudgy to make out."
+
+[[definitions]]
+enumeration = "3a"
+pos = "n"
+tok = "toki"
+eng = "[sentence] of dialogue said by a fictional character"
+
+[[definitions.examples]]
+tok = "**toki** ni pi akesi Susi li kama e pilin wawa lon mi."
+eng = "That **line** from Susie fucks me up so much."
+
+[[definitions]]
+enumeration = "4"
+pos = "n"
+tok = "kulupu awen, kulupu wile, kulupu nasin"
+eng = "[queue] of people waiting"
+
+[[definitions.examples]]
+tok = "**kulupu wile** suli li lon sinpin esun."
+eng = "There was a long **line** in front of the shop."
+
+[[definitions.examples]]
+tok = "**jan wile** ale o kama lon **nasin**."
+eng = "Everyone, please form a **line**!"
+
+[[definitions]]
+enumeration = "5"
+pos = "n"
+tok = "kulupu, (ijo) mute"
+eng = "set of products sold by a business"
+
+[[definitions.examples]]
+tok = "esun li kama pana e kiwen mute ni: ona li ken weka e kon jaki sijelo!"
+eng = "The store just released a new **line** of soap!"
+
+[[definitions]]
+enumeration = "6"
+pos = "v"
+tok = "kulupu lon poka, pana lon poka"
+eng = "to form a line"
+
+[[definitions.examples]]
+tok = "o **pana** e lipu ale tawa supa."
+eng = "**Line** all the books on the shelf."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "... li lon poka ..."
+eng = "to be positioned at intervals along a length of space"
+
+[[definitions.examples]]
+tok = "palisa mute **li lon poka** lon selo nasin."
+eng = "Many posts **line** the road's boundaries."

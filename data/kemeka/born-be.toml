@@ -1,0 +1,12 @@
+keyword = "born, be"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "kama, open, tan mama"
+eng = "(be born) to be given birth to"
+
+[[definitions.examples]]
+tok = "mi **open tan mama** la mi toki e ni: \"mi wile toki pona a!\""
+eng = "When I was **born,** I said \"I want to learn toki pona!\""

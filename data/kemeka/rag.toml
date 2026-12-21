@@ -1,0 +1,12 @@
+keyword = "rag"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "len, len pi weka jaki"
+eng = "a small cloth used for cleaning"
+
+[[definitions.examples]]
+tok = "**\"len pi weka jaki** li lon seme?\" \"a, poki ni.\""
+eng = "\"Where can I find the **rags?\"** \"Oh, in that cabinet.\""

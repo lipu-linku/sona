@@ -1,0 +1,22 @@
+keyword = "effect"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "kama"
+eng = "the consequence or result of a cause"
+
+[[definitions.examples]]
+tok = "tan li len. ale li ken lukin e **kama** ona."
+eng = "The cause is hidden. The **effect** is visible to all."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "kama e"
+eng = "to bring about"
+
+[[definitions.examples]]
+tok = "kulupu pi pali lawa li **kama e** lawa sin lon tenpo sike pini."
+eng = "The new law was **effected** by parliament last year."

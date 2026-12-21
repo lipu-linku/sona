@@ -1,0 +1,16 @@
+keyword = "bring"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "kama, pana"
+eng = "to transport something to another place"
+
+[[definitions.examples]]
+tok = "o **pana** e ilo mi tawa mi."
+eng = "Could you **bring** me my laptop?"
+
+[[definitions.examples]]
+tok = "mi tawa esun li **kama** e pan."
+eng = "I went to the store and **brought** bread."

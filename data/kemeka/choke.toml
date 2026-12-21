@@ -1,0 +1,30 @@
+keyword = "choke"
+notes = ""
+
+[[definitions]]
+enumeration = "1a"
+pos = "v"
+tok = "ijo li pini e uta; moku ike, moku pakala"
+eng = "to be unable to breathe due to an object blocking the windpipe"
+
+[[definitions.examples]]
+tok = "telo **li pini ike e uta** ona."
+eng = "He **choked** on his drink."
+
+[[definitions.examples]]
+tok = "ona li kute e toki nasa li kama **moku pakala** tan nasa ona."
+eng = "He heard the news and **choked** on his food from the surprise."
+
+[[definitions]]
+enumeration = "1b"
+pos = "v"
+tok = "pini e uta, pini e kon"
+eng = "to prevent someone/something from breathing"
+
+[[definitions.examples]]
+tok = "seli li pana e kon moli. ni li weka e kon pona li ken moli e jan."
+eng = "Fire gives off deadly gases that can **choke** a person to death."
+
+[[definitions.examples]]
+tok = "jan lawa li **pini e uta jan** pi ken ike kepeken luka."
+eng = "The officer **choked** the suspect with his hands."

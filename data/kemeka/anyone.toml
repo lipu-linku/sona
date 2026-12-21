@@ -1,0 +1,12 @@
+keyword = "anyone"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "jan ale"
+eng = "of a set of individuals, all possibilities are acceptable"
+
+[[definitions.examples]]
+tok = "jan **ale** li ken ni."
+eng = "**Anyone** can do that."

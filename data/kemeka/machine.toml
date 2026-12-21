@@ -1,0 +1,12 @@
+keyword = "machine"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ilo"
+eng = "large and complex device"
+
+[[definitions.examples]]
+tok = "**ilo** suli ni li tawa seme?"
+eng = "What is this large **machine** for?"

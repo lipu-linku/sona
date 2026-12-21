@@ -1,0 +1,32 @@
+keyword = "hand"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "luka"
+eng = "body part"
+
+[[definitions.examples]]
+tok = "jan ale pi musi Geometry Dash o sewi e **luka** sina a!"
+eng = "All the GD players, put your **hands** up!"
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "jo; (kulupu) lipu"
+eng = "(in card games) set of cards in one's possession"
+
+[[definitions.examples]]
+tok = "ona li len e **lipu** ona, taso uta ona pi pilin pona li toki e ni: lipu li wawa mute a."
+eng = "He's concealing his **hand**, but his grin betrays that his cards are really powerful."
+
+[[definitions]]
+enumeration = "3"
+pos = "n"
+tok = "pali; etc (see [help])"
+eng = "[help], assistance"
+
+[[definitions.examples]]
+tok = "mi **kin** li **pali** lon ni: sitelen li kama toki Tuki."
+eng = "I had a **hand** in creating the show's Turkish dub."

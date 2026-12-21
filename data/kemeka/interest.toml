@@ -1,0 +1,12 @@
+keyword = "interest"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "kama suli (mani)"
+eng = "for money to grow over time due to investment"
+
+[[definitions.examples]]
+tok = "sina pana e mani tawa kulupu awen la, mani sina li **kama suli** lon tenpo."
+eng = "If you leave your money with a a bank, it will gain **interest** over time."

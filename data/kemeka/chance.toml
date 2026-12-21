@@ -1,0 +1,22 @@
+keyword = "chance"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "ken"
+eng = "an opportunity or possibility for something to happen or be done"
+
+[[definitions.examples]]
+tok = "**ken** li kama la mi tawa."
+eng = "If I get a **chance**, I'll go."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "sona ala"
+eng = "random, happenstance, or lucky occurrence"
+
+[[definitions.examples]]
+tok = "jan li **sona ala** e pini."
+eng = "The result is **up to chance**."

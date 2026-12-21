@@ -1,0 +1,30 @@
+keyword = "from"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "prep"
+tok = "tan"
+eng = "originating in/at, because of"
+
+[[definitions.examples]]
+tok = "mi kama **tan** ma Mewika."
+eng = "I came **from** America."
+
+[[definitions.examples]]
+tok = "jan mute li moli **tan** ike sijelo."
+eng = "Many people die **from** disease."
+
+[[definitions]]
+enumeration = "2"
+pos = "prep"
+tok = "en, ∅"
+eng = "indicating differentiation"
+
+[[definitions.examples]]
+tok = "pilin mi **en** pilin sina li sama ala."
+eng = "You opinions differ **from** mine."
+
+[[definitions.examples]]
+tok = "ona li sona **e** ike **e** pona."
+eng = "He knows right **from** wrong."

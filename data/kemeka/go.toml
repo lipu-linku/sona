@@ -1,0 +1,46 @@
+keyword = "go"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "tawa"
+eng = "proceed to a destination"
+
+[[definitions.examples]]
+tok = "tomo ni li **tawa** ma Sinsinasi."
+eng = "This train is **going** to Cincinnati."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "weka, tawa"
+eng = "leave, move away"
+
+[[definitions.examples]]
+tok = "o **weka** ala tan mi."
+eng = "I don't want you to **go**."
+
+[[definitions.examples]]
+tok = "mi **tawa**."
+eng = "I'm **going**."
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "pali"
+eng = "function properly"
+
+[[definitions.examples]]
+tok = "pakala la ilo li **pali** ala!"
+eng = "The engine just won't **go**!"
+
+[[definitions]]
+enumeration = "4"
+pos = "v"
+tok = "kama"
+eng = "proceed to begin a task"
+
+[[definitions.examples]]
+tok = "mi wile pona e tomo mi. mi **kama** ni a."
+eng = "I wanted to clean my room. I'll **go** do that now."

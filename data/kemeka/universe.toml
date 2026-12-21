@@ -1,0 +1,12 @@
+keyword = "universe"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ale"
+eng = "totality, [world], everything that exists"
+
+[[definitions.examples]]
+tok = "nasin sewi mute la ijo sewi li lon e **ale**."
+eng = "Many religions believe that a divine entity created the **universe**."

@@ -1,0 +1,16 @@
+keyword = "favorite"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "adj"
+tok = "(pona) nanpa wan"
+eng = "most-liked or preferred"
+
+[[definitions.examples]]
+tok = "mi la jelo li kule pi **pona nanpa wan**."
+eng = "My **favourite** colour is yellow."
+
+[[definitions.examples]]
+tok = "moku seme li **pona nanpa wan** tawa sina?"
+eng = "What’s your **favourite** food?"

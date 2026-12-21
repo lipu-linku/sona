@@ -1,0 +1,12 @@
+keyword = "ocean"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "telo suli, telo"
+eng = "a large expanse of deep water"
+
+[[definitions.examples]]
+tok = "**telo suli** li wawa tawa mi."
+eng = "I find **the ocean** incredible."

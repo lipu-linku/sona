@@ -1,0 +1,22 @@
+keyword = "wash"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "telo; weka e jaki"
+eng = "to [clean] something with water"
+
+[[definitions.examples]]
+tok = "suno li lon sewi la, mi wile **telo** e ilo tawa mi."
+eng = "If it's sunny, I want to **wash** my car."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "pini sama"
+eng = "to end with things cancelling out"
+
+[[definitions.examples]]
+tok = "ilo tawa linja la, mani luka luka li weka tan mi. taso nasin la, mani luka li lon ma. kin la, meli sama mi li pana e mani luka tawa mi. ni la, ale li **pini sama**."
+eng = "I lost ten dollars on the train. But then I found five dollars on the street, and my aunt gave me five dollars. So it was a **wash**."

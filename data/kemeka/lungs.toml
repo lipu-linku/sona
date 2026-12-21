@@ -1,0 +1,16 @@
+keyword = "lungs"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "insa kon, poki kon"
+eng = "internal organ that holds [breath]"
+
+[[definitions.examples]]
+tok = "**insa** mi **kon** li pilin pakala."
+eng = "I feel a pain in my **lungs**."
+
+[[definitions.examples]]
+tok = "sina moku mute e kon jaki la **poki kon insa** li ken kama pakala."
+eng = "Constant smoking can hurt your **lungs**."

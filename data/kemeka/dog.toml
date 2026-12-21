@@ -1,0 +1,16 @@
+keyword = "dog"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "soweli, soweli tomo"
+eng = "domesticated furry animal commonly kept as a pet"
+
+[[definitions.examples]]
+tok = "**soweli** sina li suwi a."
+eng = "Your **dog** is so cute."
+
+[[definitions.examples]]
+tok = "o lukin e **soweli tomo** mi."
+eng = "Look at my **dog**."

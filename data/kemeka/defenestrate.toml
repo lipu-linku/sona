@@ -1,0 +1,16 @@
+keyword = "defenestrate"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "pana (lupa) e, pana tan lupa"
+eng = "to throw (something or someone) out of a window"
+
+[[definitions.examples]]
+tok = "mi **pana lupa** e sina."
+eng = "I **defenestrate** you."
+
+[[definitions.examples]]
+tok = "ma Pawa la jan li **pana** e jan lawa tu **tan lupa**!"
+eng = "In Prague, they **defenestrated** two lords regent!"

@@ -1,0 +1,12 @@
+keyword = "paranoid"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "∅"
+eng = "anxiety or fear that exceeds what is warranted by reality, especially directed at non-existent danger"
+
+[[definitions.examples]]
+tok = "pilin ona la jan lawa ona li wile anpa e ona."
+eng = "He is paranoid, thinking that his boss is out to get him."

@@ -1,0 +1,26 @@
+keyword = "store"
+notes = "Translations with *jo* and *lon* focus on the object simply *being* in a container, as opposed to someone *storing* it there."
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "esun"
+eng = "building that sells things"
+
+[[definitions.examples]]
+tok = "tan seme la sina esun e len lon **esun** moku a!?"
+eng = "Why are you buying clothes at the soup **store**!?"
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "(pana tawa) poki, poki e; jo, lon"
+eng = "to place in a container"
+
+[[definitions.examples]]
+tok = "mi o **pana** e kili ni tawa **poki** o moku lon tenpo kama."
+eng = "Let's **store** these veggies for later."
+
+[[definitions.examples]]
+tok = "poki ni li **jo** e len mi."
+eng = "This drawer is where I **store** my clothes."

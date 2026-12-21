@@ -1,0 +1,12 @@
+keyword = "honestly"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "lon la"
+eng = "in reality"
+
+[[definitions.examples]]
+tok = "pilin mi **lon** li ni: mi ijo musi ala li awen taso tan kama pi moli mi."
+eng = "**Honestly**, it feels like I'm just waiting to die."

@@ -1,0 +1,12 @@
+keyword = "least"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "lili nanpa wan"
+eng = "to the lowest degree"
+
+[[definitions.examples]]
+tok = "kili ale la kili jelo palisa li pona pi **lili nanpa wan** tawa mi."
+eng = "Bananas are my **least** favorite fruit."

@@ -1,0 +1,22 @@
+keyword = "heavy"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "adj"
+tok = "suli (tawa luka)"
+eng = "hard to lift"
+
+[[definitions.examples]]
+tok = "sina ken ala ken jo e ijo **suli** ni?"
+eng = "Can you lift these **heavy** things?"
+
+[[definitions]]
+enumeration = "2"
+pos = "adj"
+tok = "ike (wawa)"
+eng = "(of feelings) hard to carry; depressing"
+
+[[definitions.examples]]
+tok = "mi toki la, mi pilin **ike wawa** tan ni: meli lawa li moli."
+eng = "It is with a **heavy** heart that we inform you that the queen is dead."

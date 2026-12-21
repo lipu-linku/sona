@@ -1,0 +1,12 @@
+keyword = "restaurant"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "esun moku"
+eng = "[store] that sells freshly-cooked food"
+
+[[definitions.examples]]
+tok = "mi ale li tawa ma Paselona li **moku** lon **esun**."
+eng = "We went to Barcelona and ate at a **restaurant**."

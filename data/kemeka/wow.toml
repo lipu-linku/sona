@@ -1,0 +1,12 @@
+keyword = "wow"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "a, wawa"
+eng = "expression of excitement"
+
+[[definitions.examples]]
+tok = "**aaaa**, sina wawa mute!!!"
+eng = "**Wooow**, you did amazing!!!"

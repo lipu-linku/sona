@@ -1,0 +1,16 @@
+keyword = "against"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "utala e; wile ala"
+eng = "in opposition to"
+
+[[definitions.examples]]
+tok = "ona li **utala** e nasin ni: jan li jo e jan ante li lawa ale e ona."
+eng = "He fought **against** slavery."
+
+[[definitions.examples]]
+tok = "kulupu lawa li weka e mani mi **lon ala wile** mi."
+eng = "The government is taking my money **against** my will."

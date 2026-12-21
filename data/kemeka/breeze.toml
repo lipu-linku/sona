@@ -1,0 +1,12 @@
+keyword = "breeze"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "kon {pona, suwi}"
+eng = "light, pleasant [wind]"
+
+[[definitions.examples]]
+tok = "mi pilin e **kon** pona lon selo mi lon tawa mi."
+eng = "We felt the soft **breeze** on our skin while cycling."

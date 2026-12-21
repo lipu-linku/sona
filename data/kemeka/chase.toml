@@ -1,0 +1,16 @@
+keyword = "chase"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "alasa"
+eng = "hunt, pursue"
+
+[[definitions.examples]]
+tok = "ona li **alasa** e mi lon ma kasi kepeken palisa kasi."
+eng = "She **chased** me through the woods with a stick."
+
+[[definitions.examples]]
+tok = "mi awen **alasa** lon e wile mi lon tenpo suli."
+eng = "I've been **chasing** my dream for years."

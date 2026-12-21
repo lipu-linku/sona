@@ -1,0 +1,16 @@
+keyword = "warmth"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "(pilin pi) seli pona, seli lili, seli suwi"
+eng = "the quality or feeling of pleasant heat"
+
+[[definitions.examples]]
+tok = "luka mi la mi pilin e **seli suwi** pi poki telo."
+eng = "I feel the lovely **warmth** of the coffee cup with my hands."
+
+[[definitions.examples]]
+tok = "kon li lete la, mi ale li wile e **pilin pi seli pona** lon tomo."
+eng = "In cold weather, we all need the feeling of **warmth** at home."

@@ -1,0 +1,12 @@
+keyword = "feed"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "pana e moku"
+eng = "to provide food for"
+
+[[definitions.examples]]
+tok = "o **pana e moku** tawa soweli mi."
+eng = "Please **feed** our cat!"

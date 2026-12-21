@@ -1,0 +1,12 @@
+keyword = "building"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "tomo"
+eng = "a man-made, constructed structure"
+
+[[definitions.examples]]
+tok = "**tomo** ni la lawa ma li kama wan."
+eng = "The government comes together in this **building**."

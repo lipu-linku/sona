@@ -1,0 +1,12 @@
+keyword = "throw on"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "see [wear]"
+eng = "(of clothing) to put on quickly"
+
+[[definitions.examples]]
+tok = "mi kute e mu kama la mi **len** e mi kepeken tenpo lili a."
+eng = "I heard a knock at the door, so I **threw on** clothes very quickly."

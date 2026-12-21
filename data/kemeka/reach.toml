@@ -1,0 +1,22 @@
+keyword = "reach"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "kama jo / tan sewi"
+eng = "extend a limb, especially to grab"
+
+[[definitions.examples]]
+tok = "o **kama jo** e namako moku **tan sewi** poki!"
+eng = "**Reach** up to the top of the pantry to get the spices."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "kama"
+eng = "to arrive"
+
+[[definitions.examples]]
+tok = "mi **kama** lon sewi nena!"
+eng = "We've **reached** the top of the mountain!"

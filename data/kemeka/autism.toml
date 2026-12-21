@@ -1,0 +1,16 @@
+keyword = "autism"
+notes = "The word \"nasa\" used to mean \"stupid,\" and in light of that it used to be offensive to use the term to describe autism. But that meaning of nasa has been redacted and disavowed by the community as a commitment to combat ableism. Because of this, it's no longer offensive to use \"nasa\" to describe autism. However, there exist speakers who believe that in an environment where most people are autistic, autism becomes the new normal and can no longer be a type of \"nasa.\" Others respond by saying that autism is always \"nasa\" when compared with the societal expectations of what is \"normal.\"\n\nIn many contexts, it may be simpler to describe a specific part of autistic experience (e.g. wanting to stim, getting overwhelmed by bright lights), instead of reaching for a description that encompasses everything."
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "ante lawa, lawa (li) ante, nasa lawa, lawa (li) nasa; nasin lawa (ante) la ..."
+eng = "a type of neurodivergency characterized by divergence in social situations, among many other symptoms"
+
+[[definitions.examples]]
+tok = "**lawa** mi li **ante**."
+eng = "I am **autistic**."
+
+[[definitions.examples]]
+tok = "**nasin lawa** mi la moku mute li pana e pilin jaki tawa uta mi."
+eng = "I'm **autistic**, so many foods will have an unpleasant texture to me."

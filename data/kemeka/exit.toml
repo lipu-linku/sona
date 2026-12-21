@@ -1,0 +1,12 @@
+keyword = "exit"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "nasin weka, lupa weka"
+eng = "the way out of a building"
+
+[[definitions.examples]]
+tok = "seli li kama lon insa tomo la o **weka** kepeken **nasin** poka."
+eng = "In case of a fire, leave through the nearest **exit**."

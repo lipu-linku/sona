@@ -1,0 +1,44 @@
+keyword = "share"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "pana"
+eng = "to offer to someone else"
+
+[[definitions.examples]]
+tok = "o **pana** e pan tawa mi kin!"
+eng = "Will you **share** the cake with me, too?"
+
+[[definitions.examples]]
+tok = "mi **pana** e sitelen ni tawa jan pona."
+eng = "I'm gonna **share** this meme with a friend."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "∅; ken"
+eng = "allow someone else to [have] or [do] something"
+
+[[definitions.examples]]
+tok = "pali sona la **mi tu** li kepeken lipu mi."
+eng = "We're **sharing** a book in class."
+
+[[definitions.examples]]
+tok = "o **ken** e ni: **jan ale** li musi kepeken ijo musi!"
+eng = "**Share** the toy with everyone!"
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "sama"
+eng = "to have in common"
+
+[[definitions.examples]]
+tok = "mi tu li wile e ijo **sama**."
+eng = "We **share** the same goal."
+
+[[definitions.examples]]
+tok = "nasin pi mute lili la, pipi ni li **sama**."
+eng = "These bugs **share** a few characteristics."

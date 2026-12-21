@@ -1,0 +1,16 @@
+keyword = "how many"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "mute seme"
+eng = "what number"
+
+[[definitions.examples]]
+tok = "kili pi **mute seme** li lon poki?"
+eng = "**How many** fruits are in the basket?"
+
+[[definitions.examples]]
+tok = "jan pi kulupu sina li **mute seme**?"
+eng = "**How many** members does your club have?"

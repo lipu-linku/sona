@@ -1,0 +1,32 @@
+keyword = "pretty"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "pona tawa lukin"
+eng = "having a pleasant appearance"
+
+[[definitions.examples]]
+tok = "poki ni li **pona tawa lukin**."
+eng = "This vase is **pretty**."
+
+[[definitions]]
+enumeration = "2"
+pos = "adj"
+tok = "suwi"
+eng = "having a pleasant appearance or sound"
+
+[[definitions.examples]]
+tok = "ilo ni la, selo en kalama li **suwi** tawa mi"
+eng = "I think the wood and sound of this violin are **pretty**."
+
+[[definitions]]
+enumeration = "3"
+pos = "adj"
+tok = "mute"
+eng = "a significant quality, such as high quantity"
+
+[[definitions.examples]]
+tok = "ilo tawa sina li pakala **mute** tawa lukin."
+eng = "Your van looks **pretty** beat up."

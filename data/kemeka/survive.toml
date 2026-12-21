@@ -1,0 +1,16 @@
+keyword = "survive"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "moli ala; kama ala moli"
+eng = "to avoid death"
+
+[[definitions.examples]]
+tok = "insa kon ona li pakala la jan o open e sijelo ona o pona e insa. pona a la ona li **moli ala**."
+eng = "She had a surgery on her lungs and I'm happy to report she **survived**."
+
+[[definitions.examples]]
+tok = "jan moli ale li kama lon ma ale li wile moli e jan ale pi moli ala. sina **kama ala moli** kepeken nasin seme?"
+eng = "How would you **survive** in a zombie apocalypse?"

@@ -1,0 +1,12 @@
+keyword = "climb"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "tawa sewi"
+eng = "to travel towards the top of"
+
+[[definitions.examples]]
+tok = "jan lawa Ka li **tawa sewi** nena."
+eng = "Captain Kirk is **climbing** the mountain."

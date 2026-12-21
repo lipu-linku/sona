@@ -1,0 +1,22 @@
+keyword = "smoke"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "kon (seli)"
+eng = "thick white or gray gas created when something burns"
+
+[[definitions.examples]]
+tok = "seli li pana e **kon** walo."
+eng = "The fire gave off whitish plumes of **smoke**."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "moku e kon nasa"
+eng = "to inhale smoke in order to intoxicate oneself"
+
+[[definitions.examples]]
+tok = "sina wile ala wile **moku e kon** pi kasi nasa?"
+eng = "Do you want to **smoke** weed?"

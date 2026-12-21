@@ -1,0 +1,24 @@
+keyword = "maybe"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ken"
+eng = "possibly, perhaps"
+
+[[definitions.examples]]
+tok = "**ken** la mi sitelen nasa e ni."
+eng = "**Maybe** I wrote this weirdly."
+
+[[definitions.examples]]
+tok = "— ni li tomo anu seme? — **ken** a!"
+eng = "— Does this count as a *tomo*? — **Maybe**!"
+
+[[definitions.examples]]
+tok = "a, ni li **ken** jan Momoka."
+eng = "Oh, **maybe** that's Momoka."
+
+[[definitions.examples]]
+tok = "— mi o kule seme e kasi ni... — laso li **ken**."
+eng = "— What color should I use for this plant... — **Maybe** green."

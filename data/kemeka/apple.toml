@@ -1,0 +1,12 @@
+keyword = "apple"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "kili"
+eng = "a very sweet, crisp, and crunchy fruit with a berry-like aroma"
+
+[[definitions.examples]]
+tok = "jan Saja li jo e **kili** tu wan. jan Awan li jo e **kili** luka tu. ona li wan e **kili** ale, la **kili** pi mute seme li lon?"
+eng = "Sarai has three **apples.** Abram has seven **apples.** If they combine all their **apples, how many **apples** are there?"

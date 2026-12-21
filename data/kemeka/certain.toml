@@ -1,0 +1,22 @@
+keyword = "certain"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "sona wawa, sona pona"
+eng = "knowing something without doubt"
+
+[[definitions.examples]]
+tok = "jan Api li **sona wawa** e ni: jan Mutakin li pali e moku pona."
+eng = "Abdi is **certain** that Mustaqiin makes fantastic food."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "wan, ∅"
+eng = "specific, particular"
+
+[[definitions.examples]]
+tok = "telo ni li kule **wan** tawa uta mi. mi ken ala toki pona e ona."
+eng = "This drink has a **certain** flavor. I can't describe it."

@@ -1,0 +1,12 @@
+keyword = "petrichor"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "kon pona pi pini telo"
+eng = "the scent after rain"
+
+[[definitions.examples]]
+tok = "**telo li kama ala tan sewi la kon** li pona mute tawa nena mi."
+eng = "I love **petrichor.**"

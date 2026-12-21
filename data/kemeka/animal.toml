@@ -1,0 +1,26 @@
+keyword = "animal"
+notes = "In absence of a generic term for *all* animals, Toki Pona tends to use its more specific animal words depending on the animals that are talked about. (Compare English's use of words like *bug* and *fish*.) If a generic word becomes necessary, *soweli* is sometimes used, though some speakers reject this."
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "soweli"
+eng = "fuzzy, four-legged creature that runs"
+
+[[definitions.examples]]
+tok = "kijetesantakalu li **soweli**."
+eng = "Raccoons are **animals**."
+
+[[definitions.examples]]
+tok = "a! **soweli** ni li musi wawa! ona la mi kama wile lukin ala e nasin tawa!"
+eng = "Dude, those **animals** are so funny! They make me wanna merge without looking!"
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "kala"
+eng = "aquatic animal"
+
+[[definitions.examples]]
+tok = "**kala** nasa mute li lon anpa pi telo suli."
+eng = "There are many strange **animals** on the bottom of the sea."

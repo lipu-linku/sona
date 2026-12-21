@@ -1,0 +1,22 @@
+keyword = "back"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "monsi"
+eng = "the side opposite to the front"
+
+[[definitions.examples]]
+tok = "sitelen musi li lon **monsi** pi tomo ni."
+eng = "There's a mural on the **back** of that building."
+
+[[definitions]]
+enumeration = "1a"
+pos = ""
+tok = "monsi (sijelo)"
+eng = "the back part of the body"
+
+[[definitions.examples]]
+tok = "a, **monsi** mi li pilin pakala."
+eng = "Ugh, my **back** hurts."

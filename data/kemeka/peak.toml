@@ -1,0 +1,22 @@
+keyword = "peak"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "sewi (nena)"
+eng = "top of a mountain"
+
+[[definitions.examples]]
+tok = "jan Matelin li alasa kama lon **sewi** pi **nena** Sele."
+eng = "Madeline's trying to reach the **peak** of Mount Celeste."
+
+[[definitions]]
+enumeration = "2"
+pos = "adj"
+tok = "wawa, sewi"
+eng = "excellent, amazing"
+
+[[definitions.examples]]
+tok = "musi Sele li **pona sewi** a."
+eng = "Celeste is **peak**."

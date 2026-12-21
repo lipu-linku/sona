@@ -1,0 +1,12 @@
+keyword = "sea"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "telo (suli)"
+eng = "large body of water"
+
+[[definitions.examples]]
+tok = "mi tawa lon selo **telo** kepeken supa."
+eng = "I'm travelling the **seas** on a raft."

@@ -1,0 +1,16 @@
+keyword = "hear"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "kute"
+eng = "perceive as sound"
+
+[[definitions.examples]]
+tok = "mi **kute** e mu suwi soweli."
+eng = "I **heard** the cat purring with content."
+
+[[definitions.examples]]
+tok = "mi ken ala **kute** e sina!"
+eng = "I can't **hear** you!"

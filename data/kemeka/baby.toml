@@ -1,0 +1,12 @@
+keyword = "baby"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "(jan) lili"
+eng = "a very young animal, before being a child"
+
+[[definitions.examples]]
+tok = "**jan lili** li musi kepeken leko."
+eng = "The **baby** is playing with blocks."

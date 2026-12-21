@@ -1,0 +1,12 @@
+keyword = "crime"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "kute ala e lawa, ike tawa lawa, pakala lawa"
+eng = "act of breaking a law"
+
+[[definitions.examples]]
+tok = "lawa li ike, la jan pona o **pakala lawa.**"
+eng = "When the law is bad, good people do **crime.**"

@@ -1,0 +1,32 @@
+keyword = "sense"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "ken pilin, nasin pilin"
+eng = "manner of perception"
+
+[[definitions.examples]]
+tok = "jan li ken ala lukin la **nasin pilin** pi lukin ala li suli."
+eng = "For someone that can't see, the non-visual **senses** are important."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "sona"
+eng = "[meaning]"
+
+[[definitions.examples]]
+tok = "**sona** ala li lon toki sina anu seme?"
+eng = "What you're saying doesn't make any **sense**!"
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "pilin"
+eng = "to feel, perceive"
+
+[[definitions.examples]]
+tok = "mi **pilin** e ike taso lon tomo ni a!"
+eng = "I **sense** nothing but evil in that house!"

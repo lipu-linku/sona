@@ -1,0 +1,26 @@
+keyword = "see"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "lukin"
+eng = "witness with the eyes"
+
+[[definitions.examples]]
+tok = "sitelen ni la sina ken **lukin** e soweli."
+eng = "In this picture you can **see** a cat."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "sona"
+eng = "form a mental picture of"
+
+[[definitions.examples]]
+tok = "sina **sona** ala **sona**?"
+eng = "Do you **see** what I mean?"
+
+[[definitions.examples]]
+tok = "tenpo kama la sina kama **sona**."
+eng = "One day you'll **see**."

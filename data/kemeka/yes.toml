@@ -1,0 +1,26 @@
+keyword = "yes"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "interj"
+tok = "(repeat the main verb), ni"
+eng = "affirmative answer to a question"
+
+[[definitions.examples]]
+tok = "sina moku ala moku? **moku**."
+eng = "Are you eating? **Yes**."
+
+[[definitions.examples]]
+tok = "sina pali e ilo lon ilo nanpa anu seme? **ni** a."
+eng = "So you write software? **Yes**, I do."
+
+[[definitions]]
+enumeration = "2"
+pos = "interj"
+tok = "wawa, pona, a"
+eng = "said in excitement"
+
+[[definitions.examples]]
+tok = "**wawa**!!! mi awen alasa la mi kama nanpa wan a!!"
+eng = "**Yesss**! I kept trying and I finally came first!!"

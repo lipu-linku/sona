@@ -1,0 +1,12 @@
+keyword = "ache"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "(pilin) ike, (pilin) pakala"
+eng = "a feeling of [pain]"
+
+[[definitions.examples]]
+tok = "**pilin ike** li lon lawa mi."
+eng = "I have a head**ache**."

@@ -1,0 +1,42 @@
+keyword = "keep"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "tomo awen, tomo suli, tomo utala"
+eng = "a fortress or castle"
+
+[[definitions.examples]]
+tok = "o tawa **tomo suli** pi jan Soke."
+eng = "Head to Jorje's **keep.**"
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "awen"
+eng = "to continue (to do smth)"
+
+[[definitions.examples]]
+tok = "ale pi lon sina la kute en nena li **awen** kama suli."
+eng = "Throughout your entire life, your ears and nose **keep** growing."
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "awen jo"
+eng = "to continue to own"
+
+[[definitions.examples]]
+tok = "mi **awen jo** e ilo sina lon tenpo ni. mi pana sin lon tenpo ni: sina kama pona."
+eng = "I'll **keep** your phone for now. I'll give it back when you clean up your act."
+
+[[definitions]]
+enumeration = "4"
+pos = "v"
+tok = "awen, kama ala jaki"
+eng = "to stay preserved"
+
+[[definitions.examples]]
+tok = "ko ni li **awen,** li **kama ala jaki,** lon tenpo ni taso: sina awen e ona lon lete."
+eng = "This jam **keeps** as long as you keep it cold."

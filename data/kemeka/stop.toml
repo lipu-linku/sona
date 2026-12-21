@@ -1,0 +1,42 @@
+keyword = "stop"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "kama tawa ala"
+eng = "cease moving"
+
+[[definitions.examples]]
+tok = "ilo li pana e suno loje la o **kama tawa ala**."
+eng = "If the traffic light is red, **stop**."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "pini"
+eng = "to no longer continue"
+
+[[definitions.examples]]
+tok = "telo sewi li **pini**."
+eng = "The rain **stopped**."
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "ma awen, tomo awen"
+eng = "place where people await vehicles"
+
+[[definitions.examples]]
+tok = "**tomo** ni **awen** li wile e supa sewi."
+eng = "This bus **stop** needs a roof."
+
+[[definitions]]
+enumeration = "4"
+pos = ""
+tok = "awen ala"
+eng = "to not continue to do something"
+
+[[definitions.examples]]
+tok = "pipi li lon pan. o **awen ala** moku e ona!"
+eng = "There are bugs in the cake. **Stop** eating it!"

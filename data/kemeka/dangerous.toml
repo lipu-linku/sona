@@ -1,0 +1,16 @@
+keyword = "dangerous"
+notes = "When describing something dangerous, it may be most clear to describe the potential harm and/or the situation that enables this harm."
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ike; {ike, pakala, moli, ...} li ken"
+eng = "able to cause harm"
+
+[[definitions.examples]]
+tok = "sina tawa lon taso la **sina ken moli**! o jo e ni."
+eng = "**It's dangerous** to go alone! Take this."
+
+[[definitions.examples]]
+tok = "ilo waso pi tenpo sin la **ken pakala** li lili."
+eng = "Modern planes aren't very **dangerous**."

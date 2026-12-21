@@ -1,0 +1,26 @@
+keyword = "measure"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "nanpa"
+eng = "express (a quantity, distance, etc.) using numbers"
+
+[[definitions.examples]]
+tok = "mi **nanpa** e tenpo kepeken ilo."
+eng = "We **measured** the time with a stopwatch."
+
+[[definitions.examples]]
+tok = "mi pali e moku la mi **nanpa** ala e **mute** moku."
+eng = "I don't **measure** when I cook."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "nasin"
+eng = "plan"
+
+[[definitions.examples]]
+tok = "kulupu lawa li alasa weka e ike sijelo kepeken **nasin** ona sin."
+eng = "The government is taking new **measures** to eliminate the disease."

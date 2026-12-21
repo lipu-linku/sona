@@ -1,0 +1,32 @@
+keyword = "off"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "moli"
+eng = "to kill"
+
+[[definitions.examples]]
+tok = "sina o tawa tomo ona, o **moli** e ona."
+eng = "You're going to go to his home, and **off** him."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "pini"
+eng = "disable, power off; to be disabled, to be powered off"
+
+[[definitions.examples]]
+tok = "sina weka tan tomo la, o **pini** e suno e ilo kon."
+eng = "When you leave the house, please turn **off** the lights and air conditioning."
+
+[[definitions]]
+enumeration = "3"
+pos = "adj"
+tok = "ike, nasa"
+eng = "not right, strange, weird"
+
+[[definitions.examples]]
+tok = "kili telo ni li pana e kon **nasa**."
+eng = "These pickles smell a bit **off**."

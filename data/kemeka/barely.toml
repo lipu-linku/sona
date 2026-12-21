@@ -1,0 +1,16 @@
+keyword = "barely"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "poka tawa … ala"
+eng = "[almost] not"
+
+[[definitions.examples]]
+tok = "mani mi li lili ike li **poka tawa** ni: mi ken **ala** pana e mani wile tawa tomo mi."
+eng = "I **barely** have enough money to pay my rent."
+
+[[definitions.examples]]
+tok = "monsuta laso li pakala e mi la mi kama **poka tawa** moli."
+eng = "I only **barely** survived the creeper explosion."

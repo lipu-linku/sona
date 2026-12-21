@@ -1,0 +1,12 @@
+keyword = "community"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "kulupu"
+eng = "group of people"
+
+[[definitions.examples]]
+tok = "**kulupu** mute pi toki pona li lon."
+eng = "There are many Toki Pona **communities**."

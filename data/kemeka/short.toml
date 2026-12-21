@@ -1,0 +1,12 @@
+keyword = "short"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "adj"
+tok = "lili"
+eng = "small in size, particularly in height"
+
+[[definitions.examples]]
+tok = "jan poka mi li **lili**."
+eng = "My brother is **short**."

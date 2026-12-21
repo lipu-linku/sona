@@ -1,0 +1,22 @@
+keyword = "dark"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "pimeja"
+eng = "with little light"
+
+[[definitions.examples]]
+tok = "ale ni li **pimeja**; o open e suno."
+eng = "It's **dark** here, turn on the light."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "(ijo) ike li lon"
+eng = "with \"dark themes\", uncomfortable topics"
+
+[[definitions.examples]]
+tok = "mi lukin e sitelen ni: moli en pakala olin en **ijo ike** sama li lon."
+eng = "I watched a movie with **dark** themes like death and emotional severance."

@@ -1,0 +1,24 @@
+keyword = "gonna"
+notes = "Toki Pona does not grammatically indicate whether an action happens in the future (grammatical tense). The same information can still be conveyed in several ways:\n\n- A speaker may rely on the listener's prior knowledge about whether the described thing has already happened.\n- Because the future is inherently uncertain, preverbs like *ken* or *wile* may show up more often when discussing future plans.\n- Sentences may include phrases like \"in three days\" or \"next year\", obviating the need for tense marking.\n- When someone is about to begin an action (immediate future), this can be expressed with *kama* preverb."
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "∅; kama; wile, ken"
+eng = "(auxiliary verb expressing future tense)"
+
+[[definitions.examples]]
+tok = "mama o, jan ale li moli."
+eng = "Mama, we're all **gonna** die."
+
+[[definitions.examples]]
+tok = "mi **wile** esun e ilo pi mani lili."
+eng = "I'm **going to** buy a computer for cheap."
+
+[[definitions.examples]]
+tok = "mi weka lon suno kama nanpa tu."
+eng = "I'm **gonna** leave in two days."
+
+[[definitions.examples]]
+tok = "mi **kama** pali e moku a."
+eng = "I'm **gonna** cook something now."

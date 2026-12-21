@@ -1,0 +1,12 @@
+keyword = "across"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "tawa poka ante"
+eng = "through to the other side of"
+
+[[definitions.examples]]
+tok = "nasin telo ni li suli a la ni li wile e wawa mute: jan li **tawa poka ante** ona."
+eng = "Because this river is so wide, it's very difficult for people to go **across**."

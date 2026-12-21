@@ -1,0 +1,12 @@
+keyword = "tomorrow"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "(tenpo) suno kama"
+eng = "the coming day"
+
+[[definitions.examples]]
+tok = "ike la mi ken ala toki uta. taso **suno kama** la ken."
+eng = "Unfortunately I cannot join the voice chat, but maybe **tomorrow**."

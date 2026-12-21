@@ -1,0 +1,40 @@
+keyword = "computer"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "ilo"
+eng = "a general-purpose tool"
+
+[[definitions.examples]]
+tok = "mi alasa e sona lon **ilo**."
+eng = "I'm doing **computer** research."
+
+[[definitions.examples]]
+tok = "sina lukin e sitelen suwi lon **ilo**."
+eng = "You're looking at cute pictures on the **computer**."
+
+[[definitions.examples]]
+tok = "mi en jan olin mi li lon weka. **ilo** la mi awen ken toki."
+eng = "Me and my friends are far from each other. Thanks to **computers**, we can still talk."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "ilo suli"
+eng = "a desktop or laptop computer, in contrast to e.g. a smartphone"
+
+[[definitions.examples]]
+tok = "mi wile sitelen mute la ilo lili li pona ala la mi o kepeken **ilo suli**."
+eng = "Smaller devices aren't great for long-form writing, so I should use my **computer**."
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "ilo"
+eng = "a tool for mathematical computation"
+
+[[definitions.examples]]
+tok = "mi kepeken ilo kule wawa mute lon musi Manka la, **ilo nanpa** mi li wile moli pakala."
+eng = "When I use a lot of shader mods in Minecraft, my **computer** wants to explode."

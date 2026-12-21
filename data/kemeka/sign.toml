@@ -1,0 +1,52 @@
+keyword = "sign"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "pana e nimi"
+eng = "to provide a signature"
+
+[[definitions.examples]]
+tok = "sina **pana e nimi** sina tawa lipu ni la sina kama jo e tomo ni!"
+eng = "If you **sign** this document, the home will be yours!|"
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "luka"
+eng = "unit of signed language, equivalent to a word"
+
+[[definitions.examples]]
+tok = "**luka** ni li toki e nimi 'kala'."
+eng = "This **sign** communicates the word 'kala'."
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "sona"
+eng = "evidence, indication"
+
+[[definitions.examples]]
+tok = "noka soweli li lon ma ni la mi **sona** e ni: soweli sina li lon poka."
+eng = "The paw prints on the ground here are a **sign** that your dog is nearby."
+
+[[definitions]]
+enumeration = "4"
+pos = ""
+tok = "sitelen"
+eng = "a symbol"
+
+[[definitions.examples]]
+tok = "**sitelen** ni li toki e nimi 'suno'."
+eng = "This **sign** indicates the word 'sun'."
+
+[[definitions]]
+enumeration = "5"
+pos = ""
+tok = "sinpin, lipu"
+eng = "an upright written document, generally on a hard material such as wood or metal"
+
+[[definitions.examples]]
+tok = "**lipu sinpin** li pana e sona ni: tenpo pimeja la o weka! soweli alasa li ken lon."
+eng = "The **sign** says that you should leave at night, because there could be wolves."

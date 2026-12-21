@@ -1,0 +1,12 @@
+keyword = "island"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "nena, ma telo"
+eng = "a landmass surrounded on all sides by water"
+
+[[definitions.examples]]
+tok = "kulupu pi toki pona li kama lon **nena** Manatan lon mun nanpa luka wan!"
+eng = "The toki pona community is meeting up on the **island** Manhattan in June!"

@@ -1,0 +1,12 @@
+keyword = "below"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "lon anpa"
+eng = "on the underside of"
+
+[[definitions.examples]]
+tok = "jan mute li toki e ni: mani suli li **lon anpa** pi tomo ni."
+eng = "They say that a great treasure is buried **below** that building."

@@ -1,0 +1,32 @@
+keyword = "produce"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "pali"
+eng = "to make or manufacture"
+
+[[definitions.examples]]
+tok = "ilo li ken ala **pali** e olin."
+eng = "Technology can't **produce** compassion."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "kama e"
+eng = "to cause or bring about"
+
+[[definitions.examples]]
+tok = "pilin monsuta kulupu li wawa e nasin kulupu li **kama e** pilin utala tawa jan ante pi kulupu ala."
+eng = "Collective fear stimulates herd instinct, and tends to **produce** ferocity toward those who are not regarded as members of the herd."
+
+[[definitions]]
+enumeration = "3"
+pos = "n"
+tok = "kili"
+eng = "agricultural goods (especially fruits and vegetables)"
+
+[[definitions.examples]]
+tok = "**kili** pi tenpo sike ni li pona tawa tenpo sike pini."
+eng = "This year's **produce** was better than last year."

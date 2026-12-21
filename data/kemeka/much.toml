@@ -1,0 +1,12 @@
+keyword = "much"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "pron"
+tok = "ijo mute"
+eng = "many things"
+
+[[definitions.examples]]
+tok = "**ijo mute** li kama, taso sina awen sina."
+eng = "**Much** has happened, but you're still yourself."

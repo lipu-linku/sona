@@ -1,0 +1,12 @@
+keyword = "surround"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "lon poka ale"
+eng = "to be on all sides of"
+
+[[definitions.examples]]
+tok = "mi **lon poka ale** sina! o anpa!"
+eng = "We've got you **surrounded**! Surrender!"

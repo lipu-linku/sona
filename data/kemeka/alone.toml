@@ -1,0 +1,16 @@
+keyword = "alone"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "(wan) taso"
+eng = "without others"
+
+[[definitions.examples]]
+tok = "mi **taso** lon ma lete."
+eng = "I'm **alone** in the cold."
+
+[[definitions.examples]]
+tok = "pini pi tenpo musi la jan Isote li pilin pi **wan taso.**"
+eng = "At the end of the party, Isolde felt all **alone.**"

@@ -1,0 +1,26 @@
+keyword = "poor"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "adj"
+tok = "pi (jo) mani ala, li jo e mani ala"
+eng = "in possession of no or small amounts of money"
+
+[[definitions.examples]]
+tok = "o ike ala tawa jan **pi mani ala**. ona li jan!"
+eng = "Don't be rude to the **poor**. They are people!"
+
+[[definitions.examples]]
+tok = "tenpo pini la mi **jo e mani ala**."
+eng = "I used to be **poor**."
+
+[[definitions]]
+enumeration = "2"
+pos = "adj"
+tok = "jaki"
+eng = "of bad quality"
+
+[[definitions.examples]]
+tok = "tomo ni li **jaki** a."
+eng = "What a **poor** house."

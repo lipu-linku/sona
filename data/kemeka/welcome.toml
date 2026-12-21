@@ -1,0 +1,12 @@
+keyword = "welcome"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "interj"
+tok = "(o) kama pona, kama sina o pona, kama a"
+eng = "interjection said upon someone's arrival"
+
+[[definitions.examples]]
+tok = "**kama pona** lon ma ike pi jan ike!"
+eng = "**Welcome** to the evil place with the evil people!"

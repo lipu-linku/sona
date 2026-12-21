@@ -1,0 +1,26 @@
+keyword = "through"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "lon (insa), tawa insa, li kama li weka"
+eng = "by entering something and leaving it again"
+
+[[definitions.examples]]
+tok = "o pana e palisa **tawa insa** len."
+eng = "Pass the needle **through** the cloth."
+
+[[definitions.examples]]
+tok = "mi tawa ma Minken la mi **kama lon** ma Panpu **li weka sin**."
+eng = "Traveling to Munich takes you **through** Frankfurt **and back out**."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "kepeken, tan"
+eng = "by means of"
+
+[[definitions.examples]]
+tok = "sona mi pi pali len li **tan** lipu sona li **tan** pakala mute mi."
+eng = "I learned how to sew **through** tutorials and many mistakes."

@@ -1,0 +1,22 @@
+keyword = "milk"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "telo (moku) mama"
+eng = "liquid produced by mammals for their offspring"
+
+[[definitions.examples]]
+tok = "soweli **mama** li pana e **telo moku** tawa soweli lili ona."
+eng = "The cat produces **milk** for its litter."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "telo walo, telo soweli"
+eng = "liquid drunk by humans or used in cooking"
+
+[[definitions.examples]]
+tok = "o wan e ko pan e sike waso e **telo walo** e ko walo namako."
+eng = "Mix flour, eggs, **milk** and salt."

@@ -1,0 +1,22 @@
+keyword = "kid"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "jan lili"
+eng = "[child], young person"
+
+[[definitions.examples]]
+tok = "mi **lili** la akesi li musi suli tawa mi."
+eng = "I really loved dinosaurs as a **kid**."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "musi, (toki pi) lon ala"
+eng = "to [joke], dupe, deceive"
+
+[[definitions.examples]]
+tok = "akesi wawa Paki la sina pilin wawa lili. ...**ni li lon ala**."
+eng = "You are intimidated by Froggit's raw strength. ...Only **kidding**."

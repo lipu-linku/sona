@@ -1,0 +1,16 @@
+keyword = "three"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "tu wan"
+eng = "one more than two"
+
+[[definitions.examples]]
+tok = "soweli **tu wan** la o jo e ona wan taso."
+eng = "You may choose one of **three** pokemon."
+
+[[definitions.examples]]
+tok = "sona sike la nanpa ni li suli a. ona li lon poka pi **tu wan**."
+eng = "This number is very important for math on circles and is approx. **three**."

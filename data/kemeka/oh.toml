@@ -1,0 +1,12 @@
+keyword = "oh"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "a"
+eng = "(exclamation/interjection of realization)"
+
+[[definitions.examples]]
+tok = "**a**, mi sona ala e ni."
+eng = "**Oh**, I didn't know that."

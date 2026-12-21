@@ -1,0 +1,26 @@
+keyword = "top"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "sewi"
+eng = "the upper part of something"
+
+[[definitions.examples]]
+tok = "lawa li lon **sewi** sijelo."
+eng = "The head is on **top** of the body."
+
+[[definitions.examples]]
+tok = "tawa suli li pini la la mi kama lon **sewi** nena."
+eng = "After a long climb, we reached the **top** of the mountain."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "wawa sin, wawa sama, anpa e"
+eng = "outperform, excel"
+
+[[definitions.examples]]
+tok = "kalama ona li wawa a! kalama mi li ken ala ken **wawa sin** tawa kulupu kute?"
+eng = "Her performance was amazing! Will I be able to **top** it?"

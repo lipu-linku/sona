@@ -1,0 +1,12 @@
+keyword = "speak"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "toki (kepeken uta), toki kalama"
+eng = "to communicate, especially using one's voice"
+
+[[definitions.examples]]
+tok = "sina wile e ijo mi la o **toki** a!"
+eng = "If you want something from me, **speak**!"

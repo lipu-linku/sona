@@ -1,0 +1,22 @@
+keyword = "hide"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "len"
+eng = "conceal, keep from view"
+
+[[definitions.examples]]
+tok = "ona li **len** e ijo pana tan mi."
+eng = "They **hid** the gifts from me."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "selo"
+eng = "the raw skin of an animal"
+
+[[definitions.examples]]
+tok = "jan li weka e **selo** tan moku, li sin e ona."
+eng = "They separate the **hide** from the meat and clean it."

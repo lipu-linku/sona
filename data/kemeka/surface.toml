@@ -1,0 +1,52 @@
+keyword = "surface"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "selo"
+eng = "the outer layer of an object"
+
+[[definitions.examples]]
+tok = "tan seme la **selo** pi sike ni li nasa tawa pilin?"
+eng = "Why does the **surface** of this ball feel weird?"
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "selo (ma)"
+eng = "the top layer of the Earth"
+
+[[definitions.examples]]
+tok = "tenpo mute la pipi linja li awen lon anpa ma, taso tenpo la jan li ken lukin e ona lon **selo**."
+eng = "Most of the time, worms stay underground, but occasionally, you can see them on the surface."
+
+[[definitions]]
+enumeration = "3"
+pos = "n"
+tok = "selo, supa"
+eng = "the top side of a flat object"
+
+[[definitions.examples]]
+tok = "mi pana e telo ni tawa poki la, **selo** li pana e sike lili mute."
+eng = "When I pour this drink into a cup, the **surface** emits lots of little bubbles."
+
+[[definitions]]
+enumeration = "4"
+pos = "v"
+tok = "tawa kon, tawa sewi"
+eng = "to rise to the surface (of a pool or body of water)"
+
+[[definitions.examples]]
+tok = "ilo anpa li **tawa sewi telo**."
+eng = "The submarine **surfaced**."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "kama lon"
+eng = "to become apparent"
+
+[[definitions.examples]]
+tok = "sona sin li **kama lon** li ike lon e jan pi ken ike."
+eng = "New evidence **surfaced** that pinned the blame on the suspect."

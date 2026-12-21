@@ -1,0 +1,12 @@
+keyword = "happy"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "adj"
+tok = "pilin pona"
+eng = "of a positive emotion"
+
+[[definitions.examples]]
+tok = "jan Ilasa li kama nanpa wan lon utala pi nasin linja, la ona li **pilin pona.**"
+eng = "When Eliza won first place in the crochet competition, she was **happy.**"

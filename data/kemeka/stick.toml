@@ -1,0 +1,32 @@
+keyword = "stick"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "palisa"
+eng = "long hard object made of wood"
+
+[[definitions.examples]]
+tok = "soweli li jo uta e **palisa**."
+eng = "The dog held a **stick** in its mouth."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "awen"
+eng = "to affix, make immobile"
+
+[[definitions.examples]]
+tok = "mi **awen** e sitelen ni lon sinpin."
+eng = "I **stick** this image on the wall."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "awen (lon lawa)"
+eng = "to stay in one's head"
+
+[[definitions.examples]]
+tok = "mi lukin mute a e lipu pi nimi sin, taso sona nimi li **awen** ala **lon lawa mi**."
+eng = "I've looked at the flashcards for the new vocab a ton, but it just won't **stick**."

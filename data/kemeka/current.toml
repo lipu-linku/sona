@@ -1,0 +1,22 @@
+keyword = "current"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "adj"
+tok = "ni, lon tenpo ni"
+eng = "in the moment"
+
+[[definitions.examples]]
+tok = "mi toki e soweli **pi tenpo ni.** ona a li moli e jan poka mi!"
+eng = "I'm talking about the **current** dog. HE killed my friend!"
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "telo wawa"
+eng = "a forceful movement of water"
+
+[[definitions.examples]]
+tok = "mi lon telo la **telo wawa** li weka e mi tan poka ma."
+eng = "When I was swimming, a **powerful current** pulled me from shore."

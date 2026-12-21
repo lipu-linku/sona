@@ -1,0 +1,12 @@
+keyword = "somehow"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "nasin"
+eng = "an unspecified method"
+
+[[definitions.examples]]
+tok = "**nasin** li lon tawa ni: mi ken pona e pakala ni."
+eng = "I can fix this problem **somehow**."

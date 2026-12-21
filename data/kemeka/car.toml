@@ -1,0 +1,32 @@
+keyword = "car"
+notes = ""
+
+[[definitions]]
+enumeration = "1a"
+pos = "n"
+tok = "ilo tawa, tomo tawa"
+eng = "vehicle"
+
+[[definitions.examples]]
+tok = "**ilo tawa** la pali jan en lape jan li ken lon weka a."
+eng = "Because of **cars**, your work can be quite far away from your residence."
+
+[[definitions]]
+enumeration = "1b"
+pos = "n"
+tok = "ilo tawa pi kulupu lili"
+eng = "personal vehicle, as opposed to buses, trains"
+
+[[definitions.examples]]
+tok = "**ilo** li ken **tawa** e **kulupu lili** taso la ni li ike tawa ma."
+eng = "**Cars** are worse for the environment compared to buses."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "tomo"
+eng = "a unit of a railroad train"
+
+[[definitions.examples]]
+tok = "linja tawa ni la jan li ken ala lon **tomo** nanpa pini."
+eng = "In this train, people aren't allowed in the last **car**."

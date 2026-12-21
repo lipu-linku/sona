@@ -1,0 +1,22 @@
+keyword = "spend"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "pana e mani, kepeken mani"
+eng = "obtain using money, [pay]"
+
+[[definitions.examples]]
+tok = "mi esun e len sin **kepeken mani** mute."
+eng = "I **spent** a lot of money on new clothes."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "∅"
+eng = "to do (something) using one's time"
+
+[[definitions.examples]]
+tok = "tenpo pi pali ala la mi tawa ma Panse."
+eng = "We **spent** our holiday in France."

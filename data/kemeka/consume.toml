@@ -1,0 +1,16 @@
+keyword = "consume"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "moku"
+eng = "to ingest, take in (food or something food-like)"
+
+[[definitions.examples]]
+tok = "sina **moku** e telo walo pi poki suli tu wan lon tenpo poka. sijelo sina li ike ala ike tan ni?"
+eng = "You **consumed** three liters of milk today. Is your body okay?"
+
+[[definitions.examples]]
+tok = "ilo li **moku** e telo jelo li kama e wawa tawa."
+eng = "The machine **consumes** fuel and generates thrust."

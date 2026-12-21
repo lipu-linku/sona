@@ -1,0 +1,12 @@
+keyword = "bye"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "see [goodbye]"
+eng = "short for 'goodbye'"
+
+[[definitions.examples]]
+tok = "mi weka a!"
+eng = "I'm leaving now, **bye**!"

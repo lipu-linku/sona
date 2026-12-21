@@ -1,0 +1,26 @@
+keyword = "cheat"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "(len la) kepeken nasin ike"
+eng = "to secretly use an unfair or forbidden method in a game"
+
+[[definitions.examples]]
+tok = "o **kepeken** ala **nasin ike**! sina ni la sina moli e musi!"
+eng = "Stop **cheating**! If you do it, it ruins the fun!"
+
+[[definitions.examples]]
+tok = "kulupu li kama sona e **ike** ni: **len la** jan ni li ante e insa musi li suli e ken ona tawa."
+eng = "He was caught **cheating** by modifying his client to increase his movement speed."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "unpa e jan ante li toki ala; len la pilin suwi tawa jan mute"
+eng = "while in a romantic relationship, to date or have sex with another person without communicating this"
+
+[[definitions.examples]]
+tok = "mi kama sona e ni: jan mi li **unpa e mi taso ala li toki ala e ni tawa mi**. ni li ike suli tawa mi la mi weka ale e jan ni."
+eng = "I found out that my partner was **cheating on** me. I was utterly distraught and immediately cut off contact."

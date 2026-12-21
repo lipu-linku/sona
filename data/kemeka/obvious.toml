@@ -1,0 +1,16 @@
+keyword = "obvious"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "nasa ala, len ala; ken sona, ken lukin, ken pilin"
+eng = "that can be known easily, that is known by many; not [obscure]"
+
+[[definitions.examples]]
+tok = "sona sama li ken **nasa ala** tawa jan wan, li ken nasa suli tawa jan ante!"
+eng = "The same knowledge can be **obvious** to one person and bewildering to another."
+
+[[definitions.examples]]
+tok = "jan ale kulupu li **ken sona** e wile ike pi jan ni."
+eng = "Her foul intentions were **obvious** to everyone in the group."

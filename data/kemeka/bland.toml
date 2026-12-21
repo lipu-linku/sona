@@ -1,0 +1,12 @@
+keyword = "bland"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "adj"
+tok = "ala tawa uta"
+eng = "lacking flavor"
+
+[[definitions.examples]]
+tok = "moku ni li **ala tawa uta** mi."
+eng = "This food is **bland** to me."

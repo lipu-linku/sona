@@ -1,0 +1,22 @@
+keyword = "model"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "jan li sitelen e (sijelo) ona"
+eng = "a professional whose body is photographed"
+
+[[definitions.examples]]
+tok = "mani mi li tan ni: **jan li sitelen e sijelo mi** pi len sin wawa."
+eng = "I work as a fashion **model**."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "{ijo} sama nanpa"
+eng = "a mathematical recreation of a real-world phenomenon, used to learn about the real phenomenon"
+
+[[definitions.examples]]
+tok = "jan ale li lon supa kiwen suli. ona li ken tawa nasa li ken pakala e jan lon tenpo. nasin tawa ona li seme? jan li wile sona e ni la ona li pali e **kiwen sama lon ilo kepeken nanpa** li lukin e tawa ona."
+eng = "Scientists build **statistical models** of tectonic plates to observe their movement and better understand earthquakes."

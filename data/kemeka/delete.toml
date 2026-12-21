@@ -1,0 +1,12 @@
+keyword = "delete"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "weka"
+eng = "on a computer, to remove"
+
+[[definitions.examples]]
+tok = "mi **weka** e toki pi jan ike."
+eng = "I **deleted** the bigot's comments."

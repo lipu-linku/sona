@@ -1,0 +1,60 @@
+keyword = "course"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "nasin, ma"
+eng = "track, path"
+
+[[definitions.examples]]
+tok = "kulupu li tawa lon **ma** nena."
+eng = "They were hiking along a bumpy **course**."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "(tenpo) moku"
+eng = "one of several servings of food eaten in succession"
+
+[[definitions.examples]]
+tok = "moku open li ko. **moku** suli li waso."
+eng = "The appetizer was some yogurt, and the main **course** will be a turkey."
+
+[[definitions]]
+enumeration = "3"
+pos = "n"
+tok = "tenpo, ∅"
+eng = "a series of events, a process of some kind"
+
+[[definitions.examples]]
+tok = "mi pali lon ni la, mi kama sona e ijo lili musi."
+eng = "In the **course** of working on this, I found an interesting little fact."
+
+[[definitions.examples]]
+tok = "**tenpo** ni la, ijo ike mute li kama."
+eng = "This was a **course** of unfortunate events."
+
+[[definitions]]
+enumeration = "4a"
+pos = "n"
+tok = "(lipu, sitelen, ...) sona"
+eng = "series of lessons"
+
+[[definitions.examples]]
+tok = "o kama **sona** mama e kasi lili kepeken **sitelen** mi!"
+eng = "Learn how to care for a bonsai with my video **course**!"
+
+[[definitions]]
+enumeration = "4b"
+pos = "n"
+tok = "pana sona ... (lon) kulupu (sona)"
+eng = "a term or semester-long offering of studies at a university or other school for credit"
+
+[[definitions.examples]]
+tok = "ike la, tenpo kama pi pana sona la, mi o **pana e sona** lon **kulupu** tu wan."
+eng = "Unfortunately, next semester, I have to teach three different **courses**."
+
+[[definitions.examples]]
+tok = "jan Sise li **pana e sona** pi nasin sona. mi awen ken la, mi wile kama lon **kulupu sona** wawa ni."
+eng = "If there are still places, I want to sign up for this awesome **course** on philosophy taught by Žižek."

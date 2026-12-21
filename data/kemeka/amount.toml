@@ -1,0 +1,26 @@
+keyword = "amount"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "mute"
+eng = "a quantity"
+
+[[definitions.examples]]
+tok = "mi sona ala e **mute** soweli."
+eng = "I'm not sure about the **amount** of cows."
+
+[[definitions.examples]]
+tok = "telo walo pi **mute** lili li kama lon supa."
+eng = "A small **amount** of milk was spilled on the counter."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "suli"
+eng = "a volume or size"
+
+[[definitions.examples]]
+tok = "**suli** pi jaki ma li pakala e sijelo jan."
+eng = "The **amount** of pollution in the world threatens people's health."

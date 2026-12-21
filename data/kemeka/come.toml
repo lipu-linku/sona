@@ -1,0 +1,22 @@
+keyword = "come"
+notes = "*kama* is sometimes defined as \"come\", but it only refers to the English sense meaning of \"to arrive\" (and nto to the alternative \"to move, to go (when the destination is toward the point of perspective)\". Many languages make this come/go distinction, but toki pona does not - tawa is used for both."
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "kama"
+eng = "to arrive"
+
+[[definitions.examples]]
+tok = "tenpo seme la sina **kama**?"
+eng = "When did you **come**?"
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "tawa"
+eng = "to move (towards the point of perspective)"
+
+[[definitions.examples]]
+tok = "soweli o! o **tawa** mi!"
+eng = "Doggo! **Come** to me!"

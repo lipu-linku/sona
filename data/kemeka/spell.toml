@@ -1,0 +1,30 @@
+keyword = "spell"
+notes = "Different descriptions may be used depending on how the magic spell is performed: for example, using *nimi* for spells that are uttered, or *pana* for spells that are cast."
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "sitelen, pana e sitelen"
+eng = "(of a word) write or say the letters of"
+
+[[definitions.examples]]
+tok = "jan li **sitelen** seme e nimi 'kijetesantakalu'?"
+eng = "How do you **spell** 'kijetesantakalu'?"
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "wawa"
+eng = "a magical action"
+
+[[definitions.examples]]
+tok = "mi poki e jan pona kepeken **wawa** mi."
+eng = "I trapped the heroes in a cage using my **spell**."
+
+[[definitions.examples]]
+tok = "mi toki e **nimi wawa** li kama e soweli mi."
+eng = "I uttered the magic **spell** and summoned my horse."
+
+[[definitions.examples]]
+tok = "mi pana e **wawa lete** tawa anpa la kiwen lete suli li kama."
+eng = "I cast an **ice spell** to the ground and a big chunk of ice appeared."

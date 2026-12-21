@@ -1,0 +1,12 @@
+keyword = "doubt"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "{pilin, toki} la ... ala; ken ala"
+eng = "to feel or express disbelief about a fact or event"
+
+[[definitions.examples]]
+tok = "**pilin mi** la ona **ala** li moli e jan."
+eng = "**I doubt** it was really him who killed the victim."

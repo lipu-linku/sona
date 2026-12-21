@@ -1,0 +1,22 @@
+keyword = "wonder"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "pilin wawa"
+eng = "sense of awe"
+
+[[definitions.examples]]
+tok = "**pilin wawa** a li kama tawa soweli lili, lon poka pi tomo suli"
+eng = "The kitten was filled with **wonder** next to the large building."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "toki insa"
+eng = "to think (about something)"
+
+[[definitions.examples]]
+tok = "jan Laja li **toki insa** e ken ale"
+eng = "Lyle wondered about the possibilities"

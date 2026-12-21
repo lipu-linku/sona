@@ -1,0 +1,12 @@
+keyword = "buy"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "esun"
+eng = "purchase"
+
+[[definitions.examples]]
+tok = "mi **esun** e poki moku mute luka luka luka wan lon ilo."
+eng = "I **bought** 37 cans of tomato sauce on the internet."

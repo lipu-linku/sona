@@ -1,0 +1,12 @@
+keyword = "beside"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "lon poka"
+eng = "next to"
+
+[[definitions.examples]]
+tok = "supa lili li **lon poka** pi supa lape."
+eng = "There's a small table **beside** the bed."

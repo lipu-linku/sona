@@ -1,0 +1,32 @@
+keyword = "make"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "∅"
+eng = "to cause to be"
+
+[[definitions.examples]]
+tok = "mi o sewi e pan."
+eng = "We ought to **make** the pie higher."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "kama"
+eng = "to cause to do"
+
+[[definitions.examples]]
+tok = "mi **kama** e ni: ona li pali e nasin lon sewi telo."
+eng = "I **made** them build a bridge over the river."
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "pali"
+eng = "to create, build, fabricate"
+
+[[definitions.examples]]
+tok = "ona li **pali** e tomo lili tawa soweli ona."
+eng = "She **made** a small house for her dog."

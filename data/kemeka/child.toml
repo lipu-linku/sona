@@ -1,0 +1,30 @@
+keyword = "child"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "jan lili, jan sin, jan kili"
+eng = "a young person, often only up to 12 years old, often including up to 17 years old"
+
+[[definitions.examples]]
+tok = "**jan sin** mute li tawa li musi lon ma kasi."
+eng = "Many **children** are running around and playing in the park."
+
+[[definitions.examples]]
+tok = "**jan lili** tu li lon tomo mi."
+eng = "There are two **children** in my house."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "jan lili (mi), jan kili"
+eng = "the offspring of another person"
+
+[[definitions.examples]]
+tok = "**jan kili** mi li kama suli li kama kin e **jan kili**."
+eng = "My **child** grew up and also had a **child**."
+
+[[definitions.examples]]
+tok = "**jan lili** mi li jaki e sinpin ona lon tenpo sin."
+eng = "My **child** got their face dirty again."

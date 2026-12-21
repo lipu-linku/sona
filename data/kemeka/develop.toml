@@ -1,0 +1,26 @@
+keyword = "develop"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "kama (as a preverb), ante"
+eng = "to change in some way"
+
+[[definitions.examples]]
+tok = "kasi mi li **kama suli** pona a!"
+eng = "My tomato plants are **developing** nicely!"
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "pali"
+eng = "to work on, create"
+
+[[definitions.examples]]
+tok = "mani mi la mi **pali** e ilo."
+eng = "I **develop** software for a living."
+
+[[definitions.examples]]
+tok = "mi **pali** e nasin sin tawa kulupu."
+eng = "We've **developed** a new technique for the classroom."

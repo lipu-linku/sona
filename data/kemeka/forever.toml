@@ -1,0 +1,12 @@
+keyword = "forever"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "lon tenpo ale (kama), tawa tenpo ale (kama)"
+eng = "persisting through all future moments"
+
+[[definitions.examples]]
+tok = "o moku e pan **lon tenpo ale kama.**"
+eng = "Eat bread **forever.**"

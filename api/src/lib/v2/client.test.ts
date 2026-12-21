@@ -9,6 +9,8 @@ import type {
   Fonts,
   Glyph,
   Glyphs,
+  Kemeka,
+  KemekaEntry,
   Language,
   Languages,
   Sign,
@@ -28,6 +30,11 @@ type Result<T, Param extends string> =
   | { success: true; data: T }
   | { success: false; message: string }
   | ZodSafeParseError<Record<Param, string>>;
+
+export type KemekaTest = Expect<Equal<ResponseType<ClientType["v2"]["kemeka"]>, Kemeka>>;
+export type KemekaEntryTest = Expect<
+  Equal<ResponseType<ClientType["v2"]["kemeka"][":keyword"]>, Result<KemekaEntry, "keyword">>
+>;
 
 export type WordsTest = Expect<Equal<ResponseType<ClientType["v2"]["words"]>, Words | LangError>>;
 export type WordTest = Expect<

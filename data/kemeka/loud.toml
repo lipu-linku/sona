@@ -1,0 +1,12 @@
+keyword = "loud"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "kalama suli, kalama wawa"
+eng = "making strong noise, noisy"
+
+[[definitions.examples]]
+tok = "**kalama** li **wawa** la ni li pona tawa mi!!"
+eng = "I like **loud** things!!"

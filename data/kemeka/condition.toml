@@ -1,0 +1,40 @@
+keyword = "condition"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "∅"
+eng = "state of being"
+
+[[definitions.examples]]
+tok = "ilo sin li wile ala e mani mute tan ni: tenpo esun la ona li pakala mute."
+eng = "My computer wasn't very expensive because it was in very poor **condition** when I bought it."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "(pona, ike) sijelo; nasin {sijelo}"
+eng = "[health] status; sickness"
+
+[[definitions.examples]]
+tok = "mi tawa mute ala e **sijelo** mi la ona li kama **ike**."
+eng = "My physical **condition** went downhill when I stopped exercising."
+
+[[definitions.examples]]
+tok = "tan **nasin** pi **pilin** mi la mi ken ala tawa e ijo suli."
+eng = "I'm not able to carry heavy things because of my **heart condition**."
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "lon ..., la"
+eng = "requirement, demand"
+
+[[definitions.examples]]
+tok = "meli lawa lili li weka e jan tan poki **lon ni taso:** ona o pana e suwi tawa meli lon suno ale."
+eng = "The princess released her victims, but **on the condition that** they'd have to bake her a cupcake every day."
+
+[[definitions.examples]]
+tok = "kon seli en kon lete li kama wan. ni la utala li ken kama lon sewi."
+eng = "Hot and cold air are intermixing. Under those **conditions**, a thunderstorm can form."

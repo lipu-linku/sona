@@ -1,0 +1,12 @@
+keyword = "lone"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "adj"
+tok = "taso"
+eng = "alone, isolated"
+
+[[definitions.examples]]
+tok = "mi lukin e waso **taso** laso."
+eng = "I saw a **lone** turquoise duck."

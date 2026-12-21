@@ -1,0 +1,12 @@
+keyword = "in sync"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "lon tenpo sama"
+eng = "synchronized; happening at the same time"
+
+[[definitions.examples]]
+tok = "jan o open la mi toki e nanpa lon open sama ni: \"tu wan, tu, wan, open!\" ni la ale li open **lon tenpo sama**."
+eng = "When it's time to get going, we count down like \"three, two, one, go!\" That way, everyone starts **in sync**."

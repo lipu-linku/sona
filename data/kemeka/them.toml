@@ -1,0 +1,16 @@
+keyword = "them"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ona"
+eng = "(object form of [they])"
+
+[[definitions.examples]]
+tok = "o sitelen lon lipu o pana e **ona**."
+eng = "Write on the papers and hand **them** out."
+
+[[definitions.examples]]
+tok = "mi toki e sona sin tawa **ona**."
+eng = "I told **them** about the news."

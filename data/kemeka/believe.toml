@@ -1,0 +1,30 @@
+keyword = "believe"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "pilin"
+eng = "to opine, think, reckon, accept as true"
+
+[[definitions.examples]]
+tok = "jan mute li **pilin** e ni: kulupu la ante nasin li kama."
+eng = "Many **believe** the tide of change in society is coming."
+
+[[definitions.examples]]
+tok = "mi kute ala e jan ante. **pilin** mi a la ken mi li wawa."
+eng = "No matter what others say, I **believe** in my abilities."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "la"
+eng = "in the opinion of"
+
+[[definitions.examples]]
+tok = "mi **la** jan moli li tawa ala ma sewi."
+eng = "I **believe** dead people don't go to heaven."
+
+[[definitions.examples]]
+tok = "nasin sewi Momon la jan sewi mama en jan sewi lili li toki tawa jan Sosa Si."
+eng = "Mormonism believes that Heavenly Father and Jesus Christ spoke to Joseph Smith."

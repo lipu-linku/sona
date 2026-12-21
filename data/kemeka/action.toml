@@ -1,0 +1,22 @@
+keyword = "action"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "pali; ijo"
+eng = "something done"
+
+[[definitions.examples]]
+tok = "sina o **pali**!"
+eng = "You must take **action**!"
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "∅"
+eng = "being in a situation, especially military combat"
+
+[[definitions.examples]]
+tok = "mama mi li kama moli lon **utala**."
+eng = "My grandpa died in **action**."

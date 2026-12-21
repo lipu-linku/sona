@@ -1,0 +1,22 @@
+keyword = "above"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "prep"
+tok = "sewi, lon sewi"
+eng = "located overhead of something else"
+
+[[definitions.examples]]
+tok = "pan li lon supa **sewi** tawa supa namako."
+eng = "The cereal is on the shelf **above** the spice shelf."
+
+[[definitions]]
+enumeration = "2"
+pos = "prep"
+tok = "∅"
+eng = "intently uninvolved in something due to social status or similar"
+
+[[definitions.examples]]
+tok = "mi ante tawa ona li pali sama ala."
+eng = "We are not like them. We are **above** their behavior."

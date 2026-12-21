@@ -1,0 +1,32 @@
+keyword = "bomb"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "ilo pakala"
+eng = "an explosive"
+
+[[definitions.examples]]
+tok = "jan li pali e nasin wan pi ma Pukin, la ona li kepeken **ilo pakala.**"
+eng = "While building the Brooklyn Bridge, workers used **bombs.**"
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "pona, epiku"
+eng = "something really cool"
+
+[[definitions.examples]]
+tok = "len sina li **epiku.**"
+eng = "Your fit is **bomb**!"
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "pakala (lon)"
+eng = "to mess up (often on an exam)"
+
+[[definitions.examples]]
+tok = "a, mi **pakala lon** utala mi nanpa."
+eng = "Ugh, I **bombed** my math quiz."

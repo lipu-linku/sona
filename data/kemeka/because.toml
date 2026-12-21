@@ -1,0 +1,12 @@
+keyword = "because"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "conj"
+tok = "tan ni, ni la"
+eng = "for the reason that"
+
+[[definitions.examples]]
+tok = "mi o esun e ilo telo sin **tan ni**: ike la ilo mi li pana lili e telo lon tenpo ale."
+eng = "I need to purchase a new kitchen tap, **because** mine leaks constantly."

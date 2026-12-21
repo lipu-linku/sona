@@ -1,0 +1,12 @@
+keyword = "nose"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "nena (sinpin)"
+eng = "body part used to smell things"
+
+[[definitions.examples]]
+tok = "a a! mi jo e **nena** sina!"
+eng = "Haha! Got your **nose**!"

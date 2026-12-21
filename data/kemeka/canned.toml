@@ -1,0 +1,22 @@
+keyword = "canned"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "adj"
+tok = "(tan) poki"
+eng = "(of food) from a can"
+
+[[definitions.examples]]
+tok = "mi moku e pan ko **poki**."
+eng = "I'm eating **canned** mashed potatoes."
+
+[[definitions]]
+enumeration = "2"
+pos = "adj"
+tok = "tan ilo"
+eng = "prerecorded, premade"
+
+[[definitions.examples]]
+tok = "sina kute e mu musi jan lon sitelen tawa la o sona e ni: tenpo mute la mu li **tan ilo** li tan ala jan lon."
+eng = "If you hear laughter on TV, know that it's often **canned** and not from a real audience."

@@ -1,0 +1,12 @@
+keyword = "insect"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "pipi"
+eng = "a six-legged animal with an external skeleton"
+
+[[definitions.examples]]
+tok = "jan Keko Sansa li weka tan lape ike ona. nasa la sona sin la ona li kama **pipi** suli monsuta."
+eng = "As Gregor Samsa awoke one morning from uneasy dreams, he found himself transformed in his bed into a gigantic **insect**."

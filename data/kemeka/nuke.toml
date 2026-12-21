@@ -1,0 +1,22 @@
+keyword = "nuke"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "ilo pakala suli"
+eng = "a large explosive of mass distruction"
+
+[[definitions.examples]]
+tok = "jan o pali ala e **ilo pakala suli** tan ni: jan pi pali ike ala li moli tan ona."
+eng = "People shouldn't design **nukes** because innocents will die from them."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "pana tawa poki seli, seli e"
+eng = "to reheat food in the microwave"
+
+[[definitions.examples]]
+tok = "mi **seli** e moku mi pi suno pini."
+eng = "I'll just **nuke** my leftovers."

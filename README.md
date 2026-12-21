@@ -50,6 +50,7 @@ Each object (words, glyphs, fonts, etc.) has a single metadata file. It holds da
   - `glyphs/[id].toml`: sitelen pona glyphs
   - `luka_pona/signs/[id].toml` and `luka_pona/fingerspelling/[id].toml`: Luka Pona signs
   - `fonts/[id].toml` and `data/languages/[id].toml`: fonts and languages (not translated)
+  - `kemeka/[keyword].toml`: lipu Kemeka entries, imported from its source CSV files
 - `api/src/lib/v2`: Zod schemas for each type of data in this repo
 
 ### Automated

@@ -1,0 +1,12 @@
+keyword = "bosseyomp"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "tenpo pimeja, tenpo lape"
+eng = "the time period from 1 AM to 5 AM"
+
+[[definitions.examples]]
+tok = "mi ken ala lape lon **tenpo pimeja** la mi kama ilo e moku tawa tomo."
+eng = "When I can't sleep during **the bosseyomp**, I order takeout."

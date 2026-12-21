@@ -1,0 +1,12 @@
+keyword = "tail"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "linja monsi"
+eng = "a cord-like appendage on something's rear"
+
+[[definitions.examples]]
+tok = "soweli mi li pilin pona la **linja monsi** ona li tawa wawa."
+eng = "When my dog is excited, it wags its **tail**."

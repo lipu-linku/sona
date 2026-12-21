@@ -1,0 +1,26 @@
+keyword = "list"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "lipu (pi kulupu ijo); kulupu"
+eng = "document mentioning multiple items"
+
+[[definitions.examples]]
+tok = "**lipu** li toki e wile ale esun mi."
+eng = "The **shopping list** has everything I need to buy."
+
+[[definitions.examples]]
+tok = "sina kama lon **kulupu** la mi pana e sona sin tawa sina lon sike."
+eng = "Join our **mailing list** to receive regular updates."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "pana e ale, toki e ale"
+eng = "to create or recite a list"
+
+[[definitions.examples]]
+tok = "mi **toki e** ma **ale** ni: mi lon ona lon tenpo."
+eng = "We **listed** all the countries we've been to so far."

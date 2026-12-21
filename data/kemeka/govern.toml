@@ -1,0 +1,12 @@
+keyword = "govern"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "lawa"
+eng = "manage, control, administer"
+
+[[definitions.examples]]
+tok = "jan majuna li awen **lawa** e ma ni lon tenpo suli."
+eng = "The old man has **governed** this land for decades."

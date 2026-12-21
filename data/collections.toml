@@ -56,3 +56,6 @@ input = "data/fonts"
 
 [languages]
 input = "data/languages"
+
+[kemeka]
+input = "data/kemeka"

@@ -1,0 +1,22 @@
+keyword = "few"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "∅"
+eng = "an unspecified number of"
+
+[[definitions.examples]]
+tok = "mi lukin e jan lon ni."
+eng = "I saw a **few** people there."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "(pi mute) lili"
+eng = "a small number of"
+
+[[definitions.examples]]
+tok = "o pini! ona **pi mute lili** taso li lon."
+eng = "Stop! There's only a **few** left."

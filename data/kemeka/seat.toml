@@ -1,0 +1,12 @@
+keyword = "seat"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "supa, supa monsi"
+eng = "furniture to sit on"
+
+[[definitions.examples]]
+tok = "jan pi soweli tomo o kepeken **supa monsi** ni."
+eng = "People with dogs should use this **seat**."

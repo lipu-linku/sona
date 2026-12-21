@@ -1,0 +1,36 @@
+keyword = "film"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "selo, lipu"
+eng = "a thin layer"
+
+[[definitions.examples]]
+tok = "poki telo ni li jo e **selo** lon insa. selo li awen e ona tan utala telo."
+eng = "Aluminum cans have a **film** on the inside which protects them from the acidity of the drinks inside."
+
+[[definitions.examples]]
+tok = "**lipu** pi kasi lili li lon sewi telo."
+eng = "There is a **film** of algae on the pond."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "lipu (pi ilo sitelen)"
+eng = "a sheet or strip of material used to take pictures or videos"
+
+[[definitions.examples]]
+tok = "tenpo ni la, ilo sitelen li kepeken ala **lipu**."
+eng = "Cameras these days don't use **film**."
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "sitelen (lon ilo)"
+eng = "to record a video of"
+
+[[definitions.examples]]
+tok = "soweli li suwi li lukin e mi! mi o **sitelen** e ni **lon ilo**!"
+eng = "Aww, the orangutan's so cute; it's looking at me! I should be **filming** this!"

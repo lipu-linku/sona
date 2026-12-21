@@ -1,0 +1,46 @@
+keyword = "would"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "∅"
+eng = "referring to a future point in time from a point in the past"
+
+[[definitions.examples]]
+tok = "sona mi la ona li tawa mute lon open suno."
+eng = "To my knowledge, she **would** often run in the morning."
+
+[[definitions]]
+enumeration = "2a"
+pos = ""
+tok = "∅"
+eng = "in a event conditional on another event"
+
+[[definitions.examples]]
+tok = "mi lukin e waso la mi awen e sitelen ona."
+eng = "If I saw a bird, I **would** take a picture of it."
+
+[[definitions]]
+enumeration = "2b"
+pos = ""
+tok = "wile, ken"
+eng = "in a hypothetical event with an implied condition"
+
+[[definitions.examples]]
+tok = "lukin la pan ni li suwi a tawa uta! mi **wile** moku e ale ona."
+eng = "That cake looks delicious! I **would** eat all of it."
+
+[[definitions.examples]]
+tok = "nasin ni li **ken** pona a."
+eng = "That plan **would** be a good one."
+
+[[definitions]]
+enumeration = "2c"
+pos = ""
+tok = "o"
+eng = "used to express a polite request"
+
+[[definitions.examples]]
+tok = "**o** pana e namako tawa mi."
+eng = "**Would** you pass the salt?"

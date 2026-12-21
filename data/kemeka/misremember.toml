@@ -1,0 +1,12 @@
+keyword = "misremember"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "sona pakala"
+eng = "to think one knows something from having learned it, but be incorrect"
+
+[[definitions.examples]]
+tok = "ike la jan Maka li **sona pakala** e wile ona pi tenpo pini."
+eng = "Unfortunately, this Micha **misremembers** what they wanted in the past."

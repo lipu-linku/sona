@@ -1,0 +1,12 @@
+keyword = "conlang"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "toki pali, toki sin"
+eng = "a language deliberately created by a person"
+
+[[definitions.examples]]
+tok = "jan li wile kama sona e **toki pali** tan seme?"
+eng = "What makes people want to learn **conlangs**?"

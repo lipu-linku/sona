@@ -1,0 +1,26 @@
+keyword = "base"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "anpa"
+eng = "the bottom, supporting edge of something"
+
+[[definitions.examples]]
+tok = "**anpa** pi sitelen jan kiwen li pakala la ona li ken ala awen sinpin li tawa anpa taso."
+eng = "The mannequin's **base** is broken so it just falls over."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "tomo"
+eng = "a strategically-located structure that holds resources"
+
+[[definitions.examples]]
+tok = "lon anpa pi nena Somolama la jan Masa li lape lon **tomo.**"
+eng = "Marshall slept at the **base** located at the bottom of Mount Everest."
+
+[[definitions.examples]]
+tok = "ma Mewika li wile len e sona ni: **tomo** ona li lon ma Akensina."
+eng = "The United States wants to hide that they have a **base** operating in Argentina."

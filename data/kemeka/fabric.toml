@@ -1,0 +1,12 @@
+keyword = "fabric"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "len"
+eng = "a cloth material"
+
+[[definitions.examples]]
+tok = "mi tu e **len** li wan sin e ona la mi ken pali e len lawa musi."
+eng = "If I cut **fabric** and sew it back together, I can make a funny hat."

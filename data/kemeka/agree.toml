@@ -1,0 +1,12 @@
+keyword = "agree"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "pilin sama"
+eng = "share the same opinion"
+
+[[definitions.examples]]
+tok = "mi ale li **pilin sama**. pini li pini."
+eng = "I think we **agree**: the past is over."

@@ -1,0 +1,22 @@
+keyword = "bit"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "lili"
+eng = "slightly"
+
+[[definitions.examples]]
+tok = "\"musi li pona ala pona tawa sina?\" \"**lili**.\""
+eng = "\"Did you enjoy the show?\" \"A **bit**.\""
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "wan (sona), wan nanpa"
+eng = "unit of information"
+
+[[definitions.examples]]
+tok = "ilo nanpa li sona e nanpa kepeken kulupu pi **wan** luka tu wan."
+eng = "Computers store data in groups of 8 **bits**."

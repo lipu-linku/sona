@@ -1,0 +1,46 @@
+keyword = "can"
+notes = "Requests in the form of \"Can you...?\" are sometimes literal questions about permission, availability, etc., and sometimes indirect commands. Consider which category your request falls into when translating."
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "ken"
+eng = "to be able to or know how to"
+
+[[definitions.examples]]
+tok = "mi **ken** sitelen e kijetesantakalu."
+eng = "I **can** draw a raccoon."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "(o) ∅; ken ala ken"
+eng = "(used in polite requests)"
+
+[[definitions.examples]]
+tok = "o pana e suwi tawa mi kin!"
+eng = "**Can** I get a chocolate as well?"
+
+[[definitions.examples]]
+tok = "mi wile tawa tomo kulupu. sina **ken ala ken** tawa e mi?"
+eng = "I want to head to the venue. **Can** you drive me?"
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "weka"
+eng = "to discard (an idea)"
+
+[[definitions.examples]]
+tok = "kulupu pali li **weka** e wile pi nasin suli."
+eng = "The work group **canned** the plans for a large highway."
+
+[[definitions]]
+enumeration = "4"
+pos = "n"
+tok = "poki"
+eng = "metal container, often used for food"
+
+[[definitions.examples]]
+tok = "moku li lon **poki** pi pini wawa la ona li ken awen jaki ala lon tenpo suli."
+eng = "Food in a well-sealed **can** can last for years."

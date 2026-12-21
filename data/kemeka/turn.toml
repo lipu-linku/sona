@@ -1,0 +1,40 @@
+keyword = "turn"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "tawa poka"
+eng = "to change direction"
+
+[[definitions.examples]]
+tok = "tomo Maka la o **tawa poka** o kama lon nasin sin"
+eng = "**Turn** at the McDonald's."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "tawa sike"
+eng = "to rotate"
+
+[[definitions.examples]]
+tok = "sina wile ante e suli kalama la o **tawa sike** e nena."
+eng = "Control the volume by **turning** the knob."
+
+[[definitions]]
+enumeration = "3"
+pos = "n"
+tok = "tenpo, pali"
+eng = "opportunity to act in an activity with multiple participants"
+
+[[definitions.examples]]
+tok = "**tenpo** sina li lon, o kalama uta!"
+eng = "It's your **turn** to sing!"
+
+[[definitions.examples]]
+tok = "mi jo ala e lipu musi. **pali** mi li pini."
+eng = "I've run out of cards, my **turn** is over."
+
+[[definitions.examples]]
+tok = "jan Kiki li pona e tomo jaki lon tenpo esun pini. tenpo ni la sina o **pali.**"
+eng = "Kiki cleaned the bathroom last week, now it's your **turn**."

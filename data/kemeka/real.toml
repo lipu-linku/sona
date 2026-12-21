@@ -1,0 +1,22 @@
+keyword = "real"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "adj"
+tok = "lon"
+eng = "part of existence in a verifiable way"
+
+[[definitions.examples]]
+tok = "sina weka tan lape. sitelen lape li **lon** ala, li ken ala pakala e sina."
+eng = "You're awake. Your dream wasn't **real**, and can't hurt you."
+
+[[definitions]]
+enumeration = "2"
+pos = "interj"
+tok = "lon"
+eng = "remarking on something as true or apt"
+
+[[definitions.examples]]
+tok = "\"mi wile e ni: ale o wile ala e mani mute.\" \"**lon**.\""
+eng = "\"Man, I wish things were cheaper.\" \"**Real**.\""

@@ -1,0 +1,12 @@
+keyword = "myself"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "mi"
+eng = "the speaker referring to themselves"
+
+[[definitions.examples]]
+tok = "tenpo mute la mi toki tawa **mi**."
+eng = "I talk to **myself** very often."

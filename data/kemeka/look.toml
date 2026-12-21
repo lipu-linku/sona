@@ -1,0 +1,36 @@
+keyword = "look"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "lukin"
+eng = "to see, to direct one's vision towards"
+
+[[definitions.examples]]
+tok = "o **lukin** e mun!"
+eng = "**Look** at the stars!"
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "tawa lukin; lukin la"
+eng = "to seem, to appear"
+
+[[definitions.examples]]
+tok = "ilo wan li pona tawa pilin, taso ilo ante li pona **tawa lukin**."
+eng = "One device feels nice, but the other **looks** nice."
+
+[[definitions.examples]]
+tok = "**lukin la** telo li kama kama tan sewi."
+eng = "**Looks like** it's gonna start raining."
+
+[[definitions]]
+enumeration = "3"
+pos = "interj"
+tok = "o kute"
+eng = "listen to me"
+
+[[definitions.examples]]
+tok = "**o kute**. mije li lukin olin e sina la ni li suli ala tawa mi."
+eng = "**Look**, I don't care about the way he looks at you."

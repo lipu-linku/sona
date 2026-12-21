@@ -1,0 +1,12 @@
+keyword = "bed"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "supa lape"
+eng = "a surface to sleep on"
+
+[[definitions.examples]]
+tok = "soweli li pakala e len pi **supa lape** kepeken luka ona."
+eng = "The cat rips up the **bed**'s blankets using its claws."

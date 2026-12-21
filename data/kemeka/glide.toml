@@ -1,0 +1,26 @@
+keyword = "glide"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "tawa lon {supa}"
+eng = "move along a surface without being stopped by friction"
+
+[[definitions.examples]]
+tok = "ilo tawa li **tawa** pona e tomo lon sewi telo."
+eng = "The propeller allowed the boat to **glide** smoothly across the water."
+
+[[definitions.examples]]
+tok = "ona li **tawa** musi lon supa lete."
+eng = "They were **gliding** giddily on the ice surface."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "tawa (lon kon)"
+eng = "move through the air"
+
+[[definitions.examples]]
+tok = "mi pana e lipu **tawa kon** li lukin e **tawa** ona."
+eng = "We threw paper planes and watched them **glide**."

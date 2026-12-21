@@ -1,0 +1,16 @@
+keyword = "context"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "poka; {ijo, ale, tenpo, toki, sona, ...} poka"
+eng = "prior knowledge of a conversation's participants, or current knowledge about their surroundings"
+
+[[definitions.examples]]
+tok = "**toki ni** la 'ilo' li toki e ilo ni: ona li lon luka mi."
+eng = "In **this context**, 'ilo' meant the tool I was holding."
+
+[[definitions.examples]]
+tok = "toki mi la ona o lukin e ilo pali. tan **tenpo poka** ona li sona e ni: ilo li kama pali e kiwen a lon tenpo poka. ona o lukin e ona."
+eng = "I told it to check on the printer. In context, it knew that I meant the 3D printer where I'd just started a new print."

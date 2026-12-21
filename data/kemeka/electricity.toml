@@ -1,0 +1,12 @@
+keyword = "electricity"
+notes = "Electricity comes from many places and is used for many things. It is almost always *wawa*; but if you need to be more precise, describe what makes electricity different from other forms of energy in the situation."
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "wawa (ilo)"
+eng = "physical phenomena related to the presence and flow of electric charge"
+
+[[definitions.examples]]
+tok = "mi pilin e linja mi kepeken sike kon la, linja en sike li wile wan tan **wawa** awen."
+eng = "When I rub a balloon on my hair, my hair and the balloon attract each other due to static **electricity**."

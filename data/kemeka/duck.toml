@@ -1,0 +1,22 @@
+keyword = "duck"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "waso (telo)"
+eng = "an aquatic bird"
+
+[[definitions.examples]]
+tok = "**telo** lili li lon poka tomo. tenpo mute la **waso** li lon ona."
+eng = "There's a small pond by the house. There are **ducks** on it often."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "anpa, lili, len"
+eng = "to lower one's body, often in order to hide"
+
+[[definitions.examples]]
+tok = "pakala suli li kama la mi **len** e mi lon monsi supa."
+eng = "When the explosion went off, I **ducked** behind a table."

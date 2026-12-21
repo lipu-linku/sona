@@ -1,0 +1,26 @@
+keyword = "sex"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "unpa"
+eng = "sexual intercourse"
+
+[[definitions.examples]]
+tok = "**unpa** seme li pona tawa sina?"
+eng = "What kind of **sex** do you like?"
+
+[[definitions.examples]]
+tok = "sina en ona li **unpa**."
+eng = "You and him were having **sex**."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "nasin sijelo"
+eng = "biological category"
+
+[[definitions.examples]]
+tok = "waso la **nasin sijelo** li ken ante ale lon tenpo."
+eng = "Chickens' **sex** can change completely over time."

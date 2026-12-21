@@ -1,0 +1,16 @@
+keyword = "job"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "pali (mani)"
+eng = "[work] done compulsorily, usually to receive money"
+
+[[definitions.examples]]
+tok = "tenpo ala la mi o **pali**. sina ken kama lon tenpo wile."
+eng = "I don't have a **job**, so you can come visit me whenever."
+
+[[definitions.examples]]
+tok = "o kama **pali**! — wile ala. mi musi lon ko a."
+eng = "Get a **job**! — Nope, I'm playing in the snow."

@@ -1,0 +1,12 @@
+keyword = "cloth"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "len"
+eng = "a woven material used to make clothes, among other things"
+
+[[definitions.examples]]
+tok = "o pilin ike ala. o kepeken **len** ni tawa lukin telo sina."
+eng = "Don't feel sad. Use this **cloth** for your tearing eyes."

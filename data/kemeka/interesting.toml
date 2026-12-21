@@ -1,0 +1,16 @@
+keyword = "interesting"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "musi, suli"
+eng = "capable of holding one's attention"
+
+[[definitions.examples]]
+tok = "tenpo ale la ijo **musi** li lon ilo."
+eng = "There's an infinite stream of **interesting** content on the internet."
+
+[[definitions.examples]]
+tok = "o kama sona e ni: seme li **suli** tawa jan esun sina?"
+eng = "Figure out what's **interesting** to your trade partners."

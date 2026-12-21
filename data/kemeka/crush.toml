@@ -1,0 +1,52 @@
+keyword = "crush"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "pakala"
+eng = "to destroy, usually by force"
+
+[[definitions.examples]]
+tok = "jan lawa li toki e ni: \"mi wile **pakala** e sina sama pipi pi anpa noka mi!\""
+eng = "The king said: \"I will **crush** you like bugs beneath my feet!\""
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "lili (wawa)"
+eng = "to compress with much force"
+
+[[definitions.examples]]
+tok = "ilo li seli wawa li **lili wawa** e kiwen pimeja la, kiwen suwi wawa li kama lon."
+eng = "The machine heats and **crushes** graphite, turning it into diamond."
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "lipu"
+eng = "to flatten with much force"
+
+[[definitions.examples]]
+tok = "ilo suli ni li **lipu** e poki telo."
+eng = "This big machine **crushes** drink cans."
+
+[[definitions]]
+enumeration = "4"
+pos = "v"
+tok = "pakala, anpa (wawa)"
+eng = "(figuratively) to be a heavy emotional burden"
+
+[[definitions.examples]]
+tok = "ike suli li moli e pali mi la pilin mi li **anpa wawa**."
+eng = "It **crushed** my spirit when a major roadblock suddenly ended my project."
+
+[[definitions]]
+enumeration = "5"
+pos = "v"
+tok = "olin"
+eng = "to be romantically invested in someone (usually, who is unaware of such interest)"
+
+[[definitions.examples]]
+tok = "ale insa mi li **olin wawa** e jan Sala, taso, mi awen toki ala tawa ona."
+eng = "I'm **crushing** on Sarah with every fiber of my being, but I still haven't told her."

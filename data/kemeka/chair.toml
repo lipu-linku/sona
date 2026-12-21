@@ -1,0 +1,22 @@
+keyword = "chair"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "supa"
+eng = "a seat, a piece of furniture used for sitting"
+
+[[definitions.examples]]
+tok = "mi lon **supa.**"
+eng = "I'm sitting in a **chair.**"
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "jan lawa"
+eng = "short for chairperson, one who has control"
+
+[[definitions.examples]]
+tok = "kulupu li toki mute. taso **jan lawa** li pali e wile ona."
+eng = "The committee members discussed extensively, but only the **chair** will have the final say."

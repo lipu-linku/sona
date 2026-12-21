@@ -1,0 +1,26 @@
+keyword = "anyway"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "taso, awen (as preverb)"
+eng = "[despite] of another option, [still]"
+
+[[definitions.examples]]
+tok = "sina ken awen lon weka. **taso** sina kama a."
+eng = "You didn't have to come, but you did **anyway**."
+
+[[definitions.examples]]
+tok = "jan mute la moku ni li ike. taso mi **awen** wile moku e ona."
+eng = "I've heard this food tastes bad, but I want to try it **anyway**."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "ante la"
+eng = "(discourse marker introducing a new conversation topic)"
+
+[[definitions.examples]]
+tok = "mi pali pona e moku. **ante la**, nasin sin sina kili li seme a."
+eng = "I think our food turned out great. **Anyway**, what was that about your apple experiments?"

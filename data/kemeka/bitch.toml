@@ -1,0 +1,12 @@
+keyword = "bitch"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "(jan) ike, (jan) utala"
+eng = "disagreeable, aggressive person, often a woman"
+
+[[definitions.examples]]
+tok = "o kama **utala** ala a tan toki mi!"
+eng = "Would you stop being such a **bitch** about this!?"

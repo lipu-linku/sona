@@ -1,0 +1,12 @@
+keyword = "rope"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "linja (suli)"
+eng = "sturdy kind of string"
+
+[[definitions.examples]]
+tok = "telo, anu **linja**, anu sike la, sina wile ala wile jo?"
+eng = "Lamp oil, **rope**, bombs; you want it?"

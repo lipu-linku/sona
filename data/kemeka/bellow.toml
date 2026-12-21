@@ -1,0 +1,12 @@
+keyword = "bellow"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "mu wawa, toki wawa"
+eng = "to speak with force"
+
+[[definitions.examples]]
+tok = "jan suli li toki wawa. \"mi wile e telo loje pi jan pi ma Inli a!\""
+eng = "The giant **bellowed,** \"I want the blood of an Englishman!\""

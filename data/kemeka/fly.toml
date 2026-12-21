@@ -1,0 +1,46 @@
+keyword = "fly"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "pipi"
+eng = "insect"
+
+[[definitions.examples]]
+tok = "mi esun e kili palisa la **pipi** kili mute li kama lon tomo mi..."
+eng = "When I bought bananas, a bunch of fruit **flies** came home with them..."
+
+[[definitions]]
+enumeration = "1a"
+pos = "v"
+tok = "tawa (lon) kon, tawa (lon) sewi, (tawa sama) waso"
+eng = "move through the air"
+
+[[definitions.examples]]
+tok = "sina pana e sike la ona li **tawa** mi **lon kon**."
+eng = "You threw the frisbee and it **flew** towards me."
+
+[[definitions]]
+enumeration = "1b"
+pos = "v"
+tok = "tawa (kepeken waso)"
+eng = "travel by [airplane]"
+
+[[definitions.examples]]
+tok = "mi wile **tawa** olin mi la mi o **kepeken waso**."
+eng = "If I want to visit my partner, I have to **fly**."
+
+[[definitions.examples]]
+tok = "ona li awen **kepeken** ilo ni: ona la ona li kama sona e nasin tawa pi ilo waso."
+eng = "She's still **flying** the plane she trained with when she was first learning."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "pona, ken"
+eng = "be acceptable (used in the negative)"
+
+[[definitions.examples]]
+tok = "nasin ike sina li **ken** ala lon tomo ni."
+eng = "This kind of behavior won't **fly** here."

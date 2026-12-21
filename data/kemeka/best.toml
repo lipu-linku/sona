@@ -1,0 +1,16 @@
+keyword = "best"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "adj"
+tok = "nanpa wan, sewi"
+eng = "of the highest quality"
+
+[[definitions.examples]]
+tok = "ni li nasin **nanpa wan** pi pali tomo."
+eng = "This is the **best** way to build a house."
+
+[[definitions.examples]]
+tok = "sona sina li **sewi.**"
+eng = "You know **best.**"

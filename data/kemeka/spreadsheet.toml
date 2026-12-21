@@ -1,0 +1,12 @@
+keyword = "spreadsheet"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "lipu (suli)"
+eng = "large, tabular document on a computer"
+
+[[definitions.examples]]
+tok = "mi pana nasin e sona ale tawa **lipu suli**."
+eng = "I gathered all the information in an organized fashion in a **spreadsheet**."

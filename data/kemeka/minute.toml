@@ -1,0 +1,30 @@
+keyword = "minute"
+notes = "Units of time within a day generally have no fixed expression; hence why a minute can be *suli*, *lili*, or *insa* depending on the context."
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "tenpo, tenpo suli, tenpo lili, tenpo insa"
+eng = "a unit of time, 60 of which make up an [hour]"
+
+[[definitions.examples]]
+tok = "o pana e pan linja tawa ilo seli o seli e ona lon **tenpo suli** tu lon tenpo lili mute luka luka."
+eng = "Place the noodles in the microwave and heat for two minutes and 30 seconds."
+
+[[definitions.examples]]
+tok = "tomo moku la sina ken awen lon tenpo suli wan lon **tenpo lili** mute luka luka."
+eng = "You may stay at the buffet for one hour and thirty **minutes**."
+
+[[definitions.examples]]
+tok = "musi Mawijo pi ilo Ensitepo la, jan li pini e ale musi lon tenpo suli wan, lon **tenpo insa** mute luka luka luka, lon tenpo lili mute luka tu wan."
+eng = "Someone beat the Mario game on the N64 in one hour, thirty-five **minutes**, and twenty-eight seconds."
+
+[[definitions]]
+enumeration = "2"
+pos = "adj"
+tok = "lili"
+eng = "small"
+
+[[definitions.examples]]
+tok = "soweli ni li **lili** wawa a!"
+eng = "This critter is so **minute**!"

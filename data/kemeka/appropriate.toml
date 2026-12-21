@@ -1,0 +1,12 @@
+keyword = "appropriate"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "pona"
+eng = "befitting, suited"
+
+[[definitions.examples]]
+tok = "nimi 'suwi' li toki **pona** e ona."
+eng = "\"Kind-hearted\" is an **appropriate** description of him."

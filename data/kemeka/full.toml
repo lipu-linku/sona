@@ -1,0 +1,26 @@
+keyword = "full"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "adj"
+tok = "ale ken li lon, ijo (sin) ala li ken"
+eng = "having little to no empty space"
+
+[[definitions.examples]]
+tok = "poki pan la **pan ale ken li lon**."
+eng = "The breadbox is **full**."
+
+[[definitions.examples]]
+tok = "jan mute la tomo li poka tawa ni: **jan sin ala li ken kama**."
+eng = "The stadium was **almost** full."
+
+[[definitions]]
+enumeration = "2"
+pos = "adj"
+tok = "wile ala moku (sin), ken ala moku"
+eng = "no longer needing to eat"
+
+[[definitions.examples]]
+tok = "\"sina wile ala wile moku e suwi?\" ni ala; mi **ken ala moku**."
+eng = "\"Do you want to eat dessert?\" No, I'm **full**."

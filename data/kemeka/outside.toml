@@ -1,0 +1,32 @@
+keyword = "outside"
+notes = ""
+
+[[definitions]]
+enumeration = "1a"
+pos = "adv"
+tok = "lon {ala, weka} tomo, lon ma"
+eng = "not in a building"
+
+[[definitions.examples]]
+tok = "mi wile **weka tan tomo**."
+eng = "I want to **go outside**."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "selo"
+eng = "surface"
+
+[[definitions.examples]]
+tok = "**selo** kili li jaki la ona li awen ken pona tawa moku."
+eng = "A fruit that's rotten on the **outside** might still be edible."
+
+[[definitions]]
+enumeration = "1b"
+pos = "prep"
+tok = "poka, weka"
+eng = "surrounding"
+
+[[definitions.examples]]
+tok = "kon li tawa wawa lon **poka** tomo."
+eng = "There's a storm **outside** the flat."

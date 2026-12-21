@@ -1,0 +1,12 @@
+keyword = "this"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ni"
+eng = "(proximal determiner or pronoun)"
+
+[[definitions.examples]]
+tok = "a, sitelen **ni** li suwi a tawa lukin."
+eng = "Wow, **this** poster looks really nice."

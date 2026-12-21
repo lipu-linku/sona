@@ -1,0 +1,12 @@
+keyword = "berbere"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "ko loje pi ma Isijopija"
+eng = "a red Ethiopian spice blend made from whole dried chilis and a variety of Ethiopian spices"
+
+[[definitions.examples]]
+tok = "jan pi ma Isijopija ala li sona ala pali e **ko loje**. ona li pilin e ni: ko loje ni li sama ko loje pi ma ante. ni li lon ala."
+eng = "Non-Ethiopians don't know how to make **berbere.** They think that this red spice blend is like any other country's red spice blend. This is not true."

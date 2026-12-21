@@ -1,0 +1,12 @@
+keyword = "I"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "mi"
+eng = "(pronoun)"
+
+[[definitions.examples]]
+tok = "**mi** a li pali e toki ni."
+eng = "**I**'m writing this sentence."
