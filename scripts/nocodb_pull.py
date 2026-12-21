@@ -75,7 +75,7 @@ def write_translations(coll: RepoCollection, rows: list[list[str]]):
         writer.writerows(rows)
 
 
-def main():
+def main(connect=NocoDB.from_env):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--dry-run",
@@ -87,7 +87,7 @@ def main():
     langs = set(row_languages())
     collections = translated_collections()
 
-    db = NocoDB.from_env()
+    db = connect()
     tables = db.tables()
     missing = [c.table for c in collections if c.table not in tables]
     if missing:

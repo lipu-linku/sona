@@ -77,7 +77,9 @@ def ensure_views(db: NocoDB, collections: list[RepoCollection], tables: dict[str
             print(f"Created {created} language views for {coll.table}")
 
 
-def main():
+def main(
+    connect=NocoDB.from_env, ensure_schema=ensure_schema, ensure_views=ensure_views
+):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dry-run", action="store_true", help="Only print the plan")
     parser.add_argument(
@@ -91,7 +93,7 @@ def main():
     langs = row_languages()
     collections = translated_collections()
 
-    db = NocoDB.from_env()
+    db = connect()
     if args.dry_run:
         tables = db.tables()
         missing = [c.table for c in collections if c.table not in tables]
