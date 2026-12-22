@@ -20,49 +20,17 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Setup Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: 3.14.8
+      - uses: ./.github/actions/setup
 
       - name: Pull lipu Kemeka
-        run: python scripts/kemeka_pull.py
+        run: uv run --locked scripts/kemeka_pull.py
 
-      - name: Test importer
-        run: python -m unittest discover -s scripts/tests
+      - name: Validate data
+        run: ./scripts/validate.sh
 
-      # Pull requests opened with GITHUB_TOKEN do not run the usual workflows automatically.
-      - name: Validate TOML against JSON schemas
-        run: npx --yes @taplo/cli check --config data/taplo.toml
-
-      - name: Validate references
-        run: python scripts/validate_refs.py
-
-      - name: Setup pnpm
-        uses: pnpm/action-setup@v6
-        with:
-          version: 12
-          run_install: |
-            - args: [--frozen-lockfile]
-              cwd: ./api
-
-      - name: Validate API data
-        run: pnpm run check-data
-        working-directory: ./api
-
-      - name: Open pull request
-        id: pr
-        uses: peter-evans/create-pull-request@v7
+      - uses: ./.github/actions/merge-sync
         with:
           branch: kemeka-sync
-          commit-message: Sync lipu Kemeka [skip ci]
           title: Sync lipu Kemeka
           body: Data from the lipu Kemeka spreadsheet, imported by `scripts/kemeka_pull.py`.
-          delete-branch: true
-
-      - name: Merge pull request
-        if: steps.pr.outputs.pull-request-number && steps.pr.outputs.pull-request-operation != 'closed'
-        run: gh pr merge "$PR" --squash --delete-branch --subject "Sync lipu Kemeka (#$PR)" --body ""
-        env:
-          GH_TOKEN: ${{ github.token }}
-          PR: ${{ steps.pr.outputs.pull-request-number }}
+          token: ${{ github.token }}

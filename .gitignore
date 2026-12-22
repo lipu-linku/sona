@@ -4,6 +4,8 @@ node_modules
 .vscode
 
 **/__pycache__/
+**/.venv/
+**/.vite/
 
 # macOS
 .DS_Store

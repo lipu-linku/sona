@@ -1,8 +1,5 @@
 name: Push new objects to NocoDB
 
-# Adds rows for new objects and languages, keeps usage_category in line,
-# and removes rows of deleted objects. Does NOT change text in NocoDB.
-
 on:
   push:
     branches: [main]
@@ -24,14 +21,12 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Setup Python
-        uses: actions/setup-python@v7
+      - uses: ./.github/actions/setup
         with:
-          python-version: 3.14.8
-
+          node: 'false'
 
       - name: Push to NocoDB
-        run: python scripts/nocodb_push.py
+        run: uv run --locked scripts/nocodb_push.py
         env:
           NOCODB_URL: ${{ vars.NOCODB_URL }}
           NOCODB_BASE_ID: ${{ vars.NOCODB_BASE_ID }}

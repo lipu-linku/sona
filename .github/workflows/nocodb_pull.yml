@@ -1,8 +1,5 @@
 name: Pull text from NocoDB
 
-# Writes English and translations from NocoDB into the repo, marks translations
-# of changed English stale in NocoDB, and merges the changes in a pull request.
-
 on:
   schedule:
     - cron: "30 0 * * *"
@@ -23,53 +20,21 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Setup Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: 3.14.8
-
-      - name: Install dependencies
-        run: pip install tomlkit==0.15.2
+      - uses: ./.github/actions/setup
 
       - name: Pull from NocoDB
-        run: python scripts/nocodb_pull.py
+        run: uv run --locked scripts/nocodb_pull.py
         env:
           NOCODB_URL: ${{ vars.NOCODB_URL }}
           NOCODB_BASE_ID: ${{ vars.NOCODB_BASE_ID }}
           NOCODB_TOKEN: ${{ secrets.NOCODB_TOKEN }}
 
-      # workflows on pull requests opened with GITHUB_TOKEN wait for approval, so validate here
-      - name: Validate toml data against their json schemas (typing)
-        run: npx --yes @taplo/cli check --config data/taplo.toml
+      - name: Validate data
+        run: ./scripts/validate.sh
 
-      - name: Validate toml data relationships to other toml data (refs)
-        run: python scripts/validate_refs.py
-
-      - name: Setup pnpm
-        uses: pnpm/action-setup@v6
-        with:
-          version: 12
-          run_install: |
-            - args: [--frozen-lockfile]
-              cwd: ./api
-
-      - name: Validate what the API serves against its schemas
-        run: pnpm run check-data
-        working-directory: ./api
-
-      - name: Open pull request
-        id: pr
-        uses: peter-evans/create-pull-request@v7
+      - uses: ./.github/actions/merge-sync
         with:
           branch: nocodb-sync
-          commit-message: Sync text from NocoDB [skip ci]
           title: Sync text from NocoDB
           body: Text edited in NocoDB, written into the repo by `nocodb_pull.py`.
-          delete-branch: true
-
-      - name: Merge pull request
-        if: steps.pr.outputs.pull-request-number && steps.pr.outputs.pull-request-operation != 'closed'
-        run: gh pr merge "$PR" --squash --delete-branch --subject "Sync text from NocoDB (#$PR)" --body ""
-        env:
-          GH_TOKEN: ${{ github.token }}
-          PR: ${{ steps.pr.outputs.pull-request-number }}
+          token: ${{ github.token }}

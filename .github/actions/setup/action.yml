@@ -1,0 +1,29 @@
+name: Set up CI
+description: Install the tools and dependencies used by CI
+inputs:
+  node:
+    description: Install Node.js, pnpm, and API dependencies
+    default: 'true'
+  python:
+    description: Install uv for the Python scripts
+    default: 'true'
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v7
+      if: inputs.node == 'true'
+      with:
+        node-version: 24
+
+    - uses: pnpm/action-setup@v6
+      if: inputs.node == 'true'
+      with:
+        version: 12.30.1
+
+    - uses: astral-sh/setup-uv@v7
+      if: inputs.python == 'true'
+
+    - name: Install Node dependencies
+      if: inputs.node == 'true'
+      shell: bash
+      run: pnpm --dir api install --frozen-lockfile
