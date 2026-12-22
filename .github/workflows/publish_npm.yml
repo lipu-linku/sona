@@ -33,7 +33,7 @@ jobs:
 
       - name: Publish to npm
         run: |
-          pnpm publish --no-git-checks --tag ${{ github.event.release.prerelease && 'next' || 'latest' }}
+          pnpm publish --registry https://registry.npmjs.org/ --no-git-checks --tag ${{ github.event.release.prerelease && 'next' || 'latest' }}
 
       - name: Publish to JSR
         run: pnpx jsr publish --allow-slow-types --allow-dirty

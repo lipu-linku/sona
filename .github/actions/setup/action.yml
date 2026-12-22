@@ -14,7 +14,6 @@ runs:
       if: inputs.node == 'true'
       with:
         node-version: 24
-        registry-url: https://registry.npmjs.org/
 
     - uses: pnpm/action-setup@v6
       if: inputs.node == 'true'
