@@ -90,6 +90,7 @@
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "2.2.0",
+    "@taplo/cli": "^0.7.0",
     "@types/node": "^26.6.12",
     "cf": "1.2.0",
     "csv-parse": "^7.0.3",

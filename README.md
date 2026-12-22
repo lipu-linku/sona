@@ -62,26 +62,23 @@ Each object (words, glyphs, fonts, etc.) has a single metadata file. It holds da
 
 ### Validation
 
-These are the checks CI runs. Each one will only produce changes if its inputs are changed.
+Install package managers:
+* [uv](https://docs.astral.sh/uv/) for Python;
+* [pnpm](https://pnpm.io/) for TypeScript;
 
-1. In `./api`, `pnpm run generate` makes JSON schemas from the Zod schemas.
-2. In `./`, `pnpm dlx @taplo/cli check --config data/taplo.toml` type checks all TOML files using aforementioned JSON schemas.
-3. In `./`, `python ./scripts/validate_refs.py` checks that references between types are valid.
-4. In `./api`, `pnpm run check-data` checks what each endpoint serves, in every language, against its schema.
+Install dependencies:
+* `pnpm --dir api install --frozen-lockfile`
+* `uv --directory scripts sync`
 
-You can run them all at once like so:
-
-```sh
-cd api && pnpm run generate && cd .. && pnpm dlx @taplo/cli check --config data/taplo.toml && python ./scripts/validate_refs.py && cd api && pnpm run check-data
-```
+Validate all schemas and data with `./scripts/validate.sh`.
 
 ### NocoDB sync
 
-These scripts need `NOCODB_URL`, `NOCODB_TOKEN` and `NOCODB_BASE_ID` environment variables and should be run in `./`.
+Run scripts from the repository root using `uv run --locked scripts/<script>.py`. The NocoDB scripts require `NOCODB_URL`, `NOCODB_TOKEN`, and `NOCODB_BASE_ID`.
 
-- `python ./scripts/nocodb_push.py` adds rows to NocoDB for new objects, seeded with their English and translations. It also keeps `usage_category` in line and removes rows of deleted objects. It never changes text in NocoDB.
-- `python ./scripts/nocodb_pull.py` writes English and translations from NocoDB into the repo. If any English text changed, it also marks translations as stale in NocoDB.
-- `python ./scripts/validate_english.py <base commit>` fails if the English of existing objects changed since the base commit.
+- `uv run --locked scripts/nocodb_push.py` adds and removes NocoDB rows and keeps usage categories in line without changing existing text.
+- `uv run --locked scripts/nocodb_pull.py` writes English and translations from NocoDB into the repo and marks translations of changed English as stale.
+- `uv run --locked scripts/validate_english.py <base commit>` checks that existing English text has not changed.
 
 ## Changes
 

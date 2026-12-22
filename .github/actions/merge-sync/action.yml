@@ -1,0 +1,35 @@
+name: Merge sync changes
+description: Open and merge a pull request for validated sync changes
+inputs:
+  branch:
+    description: Sync branch name
+    required: true
+  title:
+    description: Pull request title
+    required: true
+  body:
+    description: Pull request description
+    required: true
+  token:
+    description: GitHub token used to merge the pull request
+    required: true
+runs:
+  using: composite
+  steps:
+    - name: Open pull request
+      id: pr
+      uses: peter-evans/create-pull-request@v7
+      with:
+        branch: ${{ inputs.branch }}
+        commit-message: '${{ inputs.title }} [skip ci]'
+        title: ${{ inputs.title }}
+        body: ${{ inputs.body }}
+        delete-branch: true
+    - name: Merge pull request
+      if: steps.pr.outputs.pull-request-number && steps.pr.outputs.pull-request-operation != 'closed'
+      shell: bash
+      run: gh pr merge "$PR" --squash --delete-branch --subject "$TITLE (#$PR)" --body ""
+      env:
+        GH_TOKEN: ${{ inputs.token }}
+        PR: ${{ steps.pr.outputs.pull-request-number }}
+        TITLE: ${{ inputs.title }}

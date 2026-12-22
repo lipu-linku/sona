@@ -36,7 +36,7 @@ const app = new Hono({ strict: false })
       : async (c, next) => await next(),
   )
   .use("*", etag())
-  .notFound((c) => c.json({ mxessage: "Not Found", ok: false as const }, 404))
+  .notFound((c) => c.json({ message: "Not Found", ok: false as const }, 404))
   .onError((err: Error & { status?: ContentfulStatusCode }, c) => {
     console.error(err);
     const status = err.status && err.status >= 200 ? (err.status as ContentfulStatusCode) : 500;
