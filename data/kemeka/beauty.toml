@@ -2,8 +2,8 @@ keyword = "beauty"
 notes = ""
 
 [[definitions]]
-enumeration = ""
-pos = ""
+enumeration = "1"
+pos = "n"
 tok = "(pilin) suwi, ijo suwi"
 eng = "pleasantness, prettiness"
 
@@ -14,3 +14,13 @@ eng = "I saw **beauty** all around me."
 [[definitions.examples]]
 tok = "jan li lukin e toki **suwi** wawa la tenpo la ona li sona ala toki e suwi ona tawa jan ante."
 eng = "It can be difficult to explain the **beauty** of a poem to others."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "jan suwi"
+eng = "someone who is beautiful"
+
+[[definitions.examples]]
+tok = "pimeja la **jan suwi** mute li lon poka ale mi."
+eng = "Tonight I find myself surrounded by **beauties**."

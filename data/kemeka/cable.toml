@@ -2,6 +2,16 @@ keyword = "cable"
 notes = ""
 
 [[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "linja"
+eng = "thick rope twisted from many metal wires"
+
+[[definitions.examples]]
+tok = "nasin li awen sewi tan **linja suli** mute."
+eng = "The bridge is held up by a series of **cables**."
+
+[[definitions]]
 enumeration = "1a"
 pos = "n"
 tok = "linja (ilo)"
@@ -14,13 +24,3 @@ eng = "What kind of device does this **cable** charge?"
 [[definitions.examples]]
 tok = "**linja ilo** li pana pi e sitelen tawa sinpin suli kepeken nasin HDMI."
 eng = "The **cable** sends a video signal to the big screen using HDMI."
-
-[[definitions]]
-enumeration = "1b"
-pos = "n"
-tok = "linja"
-eng = "thick rope twisted from many metal wires"
-
-[[definitions.examples]]
-tok = "nasin li awen sewi tan **linja suli** mute."
-eng = "The bridge is held up by a series of **cables**."

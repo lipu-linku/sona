@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = "n"
+pos = "v"
 tok = "mu (soweli)"
 eng = "loud, sudden vocalization made by dogs and other canines, typically expressing either hostility or playfulness"
 
@@ -23,7 +23,7 @@ eng = "hard outside of a tree"
 
 [[definitions.examples]]
 tok = "soweli mute li weka e **selo** tan kasi suli li moku e ona."
-eng = "Many animals peel the bark from trees and eat it."
+eng = "Many animals peel the **bark** from trees and eat it."
 
 [[definitions.examples]]
 tok = "pipi la **kiwen** li ken awen e kasi."

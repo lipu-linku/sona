@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "adv"
 tok = "weka, poka ala"
 eng = "separated"
 
@@ -17,7 +17,7 @@ eng = "We might be thousands, if not millions of miles **apart**. But, I think w
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "adv"
 tok = "tu; open; pakala"
 eng = "into [part]s; opened, destroyed"
 

@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "adv"
 tok = "taso, awen (as preverb)"
 eng = "[despite] of another option, [still]"
 
@@ -17,7 +17,7 @@ eng = "I've heard this food tastes bad, but I want to try it **anyway**."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "adv"
 tok = "ante la"
 eng = "(discourse marker introducing a new conversation topic)"
 

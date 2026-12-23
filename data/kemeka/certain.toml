@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "adj"
 tok = "sona wawa, sona pona"
 eng = "knowing something without doubt"
 
@@ -13,7 +13,7 @@ eng = "Abdi is **certain** that Mustaqiin makes fantastic food."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "adj"
 tok = "wan, ∅"
 eng = "specific, particular"
 

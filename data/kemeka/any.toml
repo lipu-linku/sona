@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "det"
 tok = "ale"
 eng = "of a set, all possibilities are acceptable"
 
@@ -17,7 +17,7 @@ eng = "**Any** approach will do."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "det"
 tok = "∅"
 eng = "(determiner used in questions or negative statements)"
 

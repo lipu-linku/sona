@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "adv"
 tok = "lon (la)"
 eng = "in reality"
 
@@ -13,7 +13,7 @@ eng = "What he said is different from what he **actually** did."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "adv"
 tok = "mute, a"
 eng = "(used for emphasis)"
 

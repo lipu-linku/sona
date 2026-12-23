@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "n"
 tok = "ken"
 eng = "an opportunity or possibility for something to happen or be done"
 
@@ -13,10 +13,10 @@ eng = "If I get a **chance**, I'll go."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "n"
 tok = "sona ala"
 eng = "random, happenstance, or lucky occurrence"
 
 [[definitions.examples]]
 tok = "jan li **sona ala** e pini."
-eng = "The result is **up to chance**."
+eng = "The result is up to **chance**."

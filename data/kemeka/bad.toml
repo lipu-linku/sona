@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "adj"
 tok = "ike"
 eng = "not good, negative, evil, unpleasant"
 
@@ -13,7 +13,7 @@ eng = "It is always **bad** people who get to rule."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "adj"
 tok = "jaki"
 eng = "spoiled, rotten, foul"
 
@@ -23,7 +23,7 @@ eng = "Given enough time food goes **bad**."
 
 [[definitions]]
 enumeration = "3"
-pos = ""
+pos = "adj"
 tok = "ken ... ike; wawa ala"
 eng = "unskilled"
 
@@ -34,13 +34,3 @@ eng = "Wow, you're really **bad** at fighting!"
 [[definitions.examples]]
 tok = "mi **wawa ala** lon toki Kanse."
 eng = "I'm pretty **bad** at French."
-
-[[definitions]]
-enumeration = "4"
-pos = ""
-tok = "wawa, a"
-eng = "as an intensifier"
-
-[[definitions.examples]]
-tok = "ona li wile **a** utala lon poka."
-eng = "He **badly** wanted to join the fight."

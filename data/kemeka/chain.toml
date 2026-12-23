@@ -2,20 +2,14 @@ keyword = "chain"
 notes = ""
 
 [[definitions]]
-enumeration = "1a"
+enumeration = "1"
 pos = "n"
 tok = "linja"
-eng = "a string of rigid interlinked rings, usually made from metal"
+eng = "a physical object composed of connected sequential objects"
 
 [[definitions.examples]]
 tok = "ilo telo la, ilo awen li jo e **linja** suli tan ni: ilo awen li suli a."
 eng = "The boat's anchor is attached by a large **chain** because it's very heavy."
-
-[[definitions]]
-enumeration = "1b"
-pos = "n"
-tok = "linja"
-eng = "a string of linked objects that visually resembles a metal chain"
 
 [[definitions.examples]]
 tok = "kiwen kule ni la, wan insa ona li **linja** pi suli mute."
@@ -25,7 +19,7 @@ eng = "The molecules in plastic consist of long **chains**."
 enumeration = "2"
 pos = "n"
 tok = "kulupu, mute"
-eng = "a string of linked objects (e.g. events, evidence)"
+eng = "a string of metaphorically linked objects (e.g. events, evidence)"
 
 [[definitions.examples]]
 tok = "ijo ike **mute** la, ale pi mani ona li kama weka."

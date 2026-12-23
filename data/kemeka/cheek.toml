@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = "1"
+pos = ""
 tok = "poka uta"
 eng = "the skin on the sides of the mouth"
 
@@ -13,7 +13,7 @@ eng = "I have a **cheek** tattoo."
 
 [[definitions]]
 enumeration = "2"
-pos = "2"
+pos = ""
 tok = "nena monsi"
 eng = "the buttocks"
 

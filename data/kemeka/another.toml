@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "det"
 tok = "sin"
 eng = "a further or additional one"
 
@@ -13,10 +13,10 @@ eng = "Please grab me **another** cup of tea."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
-tok = "ante"
+pos = "pron"
+tok = "ijo ante"
 eng = "different"
 
 [[definitions.examples]]
-tok = "musi ni li ike a. mi o lukin e **ante**."
+tok = "musi ni li ike a. mi o lukin e **ijo ante**."
 eng = "This movie was very boring. We should've watched **another**."

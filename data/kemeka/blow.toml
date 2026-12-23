@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "v"
 tok = "pana e kon"
 eng = "to emit air from the mouth"
 
@@ -13,7 +13,7 @@ eng = "**Blow** on the leg wound to numb the pain."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "v"
 tok = "ike"
 eng = "to be bad, to [suck]"
 

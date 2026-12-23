@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "n"
 tok = "ma"
 eng = "place"
 
@@ -13,7 +13,7 @@ eng = "We found ourselves in an **area** where strange vegetation was abound."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "n"
 tok = "poka, ∅"
 eng = "part of surface"
 
@@ -23,7 +23,7 @@ eng = "The picture is too dark in that **area**."
 
 [[definitions]]
 enumeration = "3"
-pos = ""
+pos = "n"
 tok = "suli"
 eng = "size, footprint of an object"
 

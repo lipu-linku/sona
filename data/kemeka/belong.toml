@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "v"
 tok = "∅"
 eng = "to be [own]ed by"
 
@@ -13,7 +13,7 @@ eng = "That laptop **belongs** to Lilit."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "v"
 tok = "o lon, pona tawa"
 eng = "to be welcome (in a community)"
 

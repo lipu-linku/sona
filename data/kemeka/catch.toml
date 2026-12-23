@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "v"
 tok = "jo, pini"
 eng = "to grasp and stop an object moving through the air"
 
@@ -17,7 +17,7 @@ eng = "I couldn't **catch** the ball. It landed in the goal behind me."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "v"
 tok = "kute"
 eng = "to understand (spoken language)"
 

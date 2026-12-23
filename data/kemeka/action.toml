@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "n"
 tok = "pali; ijo"
 eng = "something done"
 
@@ -13,7 +13,7 @@ eng = "You must take **action**!"
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "n"
 tok = "∅"
 eng = "being in a situation, especially military combat"
 

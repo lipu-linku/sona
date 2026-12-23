@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "v"
 tok = "kama (lon)"
 eng = "to show up, to become present or visible"
 
@@ -13,7 +13,7 @@ eng = "And then a skeleton **appeared**!!"
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "v"
 tok = "tawa lukin"
 eng = "to [seem], [look]"
 

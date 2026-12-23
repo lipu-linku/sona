@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "v"
 tok = "nimi"
 eng = "use a name for"
 
@@ -17,7 +17,7 @@ eng = "I **call** them Kapi."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "v"
 tok = "toki (kepeken) ilo"
 eng = "talk using a telephone"
 

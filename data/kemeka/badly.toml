@@ -1,0 +1,22 @@
+keyword = "badly"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "adv"
+tok = "ike"
+eng = "in a bad manner"
+
+[[definitions.examples]]
+tok = "o pilin ala e ni: mi **ike**."
+eng = "Don't think **badly** of me."
+
+[[definitions]]
+enumeration = "2"
+pos = "adv"
+tok = "wawa, a"
+eng = "as an intensifier"
+
+[[definitions.examples]]
+tok = "ona li wile **a** utala lon poka."
+eng = "He **badly** wanted to join the fight."

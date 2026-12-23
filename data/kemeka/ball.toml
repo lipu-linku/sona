@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "n"
 tok = "sike, sike musi"
 eng = "a spherical object small enough to be held in hand"
 
@@ -13,7 +13,7 @@ eng = "In the game, you kick the **ball** to that goal in front of us."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "n"
 tok = "sona, sona len"
 eng = "inside knowledge about a certain field"
 

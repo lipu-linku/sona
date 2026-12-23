@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = ""
-pos = ""
+pos = "n"
 tok = "tenpo pimeja, tenpo lape"
 eng = "the time period from 1 AM to 5 AM"
 

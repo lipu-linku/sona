@@ -3,8 +3,8 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
-tok = "pilin li tu, wile li tu"
+pos = "adj"
+tok = "{pilin, wile} tu"
 eng = "feeling two contradicting emotions simultaneously"
 
 [[definitions.examples]]
@@ -13,7 +13,7 @@ eng = "I'm sort of **ambivalent** over getting a tattoo."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "adj"
 tok = "pilin suli ala"
 eng = "indifferent, apathetic"
 

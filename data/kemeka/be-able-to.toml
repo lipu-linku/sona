@@ -1,12 +1,12 @@
-keyword = "able"
+keyword = "be able to"
 notes = ""
 
 [[definitions]]
 enumeration = ""
-pos = "adj"
+pos = "v"
 tok = "ken"
 eng = "having the capability, skill, strength, or power to do something"
 
 [[definitions.examples]]
 tok = "mi wile **ken** toki Nijon."
-eng = "I want to be **able** to speak Japanese."
+eng = "I want to **be able to** speak Japanese."

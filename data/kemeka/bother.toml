@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "v"
 tok = "ike tawa ..."
 eng = "to be annoying to"
 
@@ -13,7 +13,7 @@ eng = "I hope it doesn't **bother** you that I woke you up."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "v"
 tok = "∅, kama (as preverb)"
 eng = "to make an effort to do (something annoying)"
 

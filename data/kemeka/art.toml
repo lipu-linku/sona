@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "n"
 tok = "(nasin, sona) sitelen"
 eng = "visual art; the practice of drawing, painting, sculpting, etc."
 
@@ -13,7 +13,7 @@ eng = "How do I get better at (making) **art**?"
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "n"
 tok = "sitelen"
 eng = "an instance of visual art; a drawing, painting, sculpture, etc."
 
@@ -23,7 +23,7 @@ eng = "I love your **art**!"
 
 [[definitions]]
 enumeration = "3"
-pos = ""
+pos = "n"
 tok = "tan pilin"
 eng = "something subjective or inexact (as opposed to [science])"
 

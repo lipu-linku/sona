@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = ""
-pos = ""
+pos = "det"
 tok = "ale"
 eng = "every one of two options"
 

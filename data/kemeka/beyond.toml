@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "prep"
 tok = "lon poka ante, lon weka"
 eng = "on the far side of"
 
@@ -13,7 +13,7 @@ eng = "No swimming **beyond** this point."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "prep"
 tok = "sona ala"
 eng = "outside the understanding of"
 

@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "adj"
 tok = "jaki"
 eng = "(of food) having a harsh, disagreeable taste"
 
@@ -13,7 +13,7 @@ eng = "If you cook cranberries, they stop tasting **bitter**."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "adj"
 tok = "pilin ike tawa {jan}"
 eng = "(of a person) resentful, spiteful"
 

@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "n"
 tok = "kon"
 eng = "gas of the atmosphere"
 
@@ -17,7 +17,7 @@ eng = "The flock of birds took to the **air**."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "n"
 tok = "pilin"
 eng = "feeling, sense"
 

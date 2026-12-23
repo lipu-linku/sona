@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = "1"
+pos = ""
 tok = "(sewi) sijelo, sinpin"
 eng = "upper front part of the [torso]"
 
@@ -12,8 +12,8 @@ tok = "pilin pakala li kama lon **sinpin pi sijelo** ona."
 eng = "Her **chest** started aching."
 
 [[definitions]]
-enumeration = "2"
-pos = "1a"
+enumeration = "1a"
+pos = ""
 tok = "nena (sinpin)"
 eng = "[breasts]"
 
@@ -22,8 +22,8 @@ tok = "jan li awen lukin e **nena** mi la ona li suwi la ni li ike ala tawa mi."
 eng = "I don't mind someone staring at my **chest** as long as they're cute."
 
 [[definitions]]
-enumeration = "3"
-pos = "2"
+enumeration = "2"
+pos = ""
 tok = "poki"
 eng = "container"
 

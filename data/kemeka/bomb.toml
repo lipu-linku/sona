@@ -24,6 +24,16 @@ eng = "Your fit is **bomb**!"
 [[definitions]]
 enumeration = "3"
 pos = "v"
+tok = "utala, pakala"
+eng = "to attack using bombs"
+
+[[definitions.examples]]
+tok = "ma Mewika li awen wile ala kama **utala** ala e ma weka."
+eng = "The United States just can't stop **bombing** distant countries."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
 tok = "pakala (lon)"
 eng = "to mess up (often on an exam)"
 

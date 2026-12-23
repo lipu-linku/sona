@@ -2,10 +2,24 @@ keyword = "boy"
 notes = ""
 
 [[definitions]]
-enumeration = ""
-pos = ""
+enumeration = "1"
+pos = "n"
+tok = "jan lili"
+eng = "a (male) child"
+
+[[definitions.examples]]
+tok = "**jan lili** mi o pona. o musi ala kepeken ilo moli."
+eng = "Son, always be a good **boy**, don't ever play with guns."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
 tok = "(jan) mije"
-eng = "a masculine person, especially a younger one"
+eng = "a (younger) masculine person"
+
+[[definitions.examples]]
+tok = "ken la ona li lukin e tawa mi li pilin e ni: mi olin e **mije**."
+eng = "Maybe it's 'cause of the way that I walk makes them think I like **boys**."
 
 [[definitions.examples]]
 tok = "tenpo pini la ona li **mije**."

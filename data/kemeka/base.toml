@@ -13,7 +13,7 @@ eng = "The mannequin's **base** is broken so it just falls over."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "n"
 tok = "tomo"
 eng = "a strategically-located structure that holds resources"
 

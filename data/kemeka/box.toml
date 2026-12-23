@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = ""
-pos = ""
+pos = "n"
 tok = "poki"
 eng = "a unit of storage, especially of the shape of a cube or a rectangular prism"
 

@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "phr"
 tok = "ike a, seme a, pakala a"
 eng = "(expressing exasperation)"
 
@@ -13,7 +13,7 @@ eng = "**Are you kidding me**? Now I've dropped the screw into the machine!"
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "phr"
 tok = "seme a, sina toki e seme"
 eng = "(expressing confusion for what was just said)"
 

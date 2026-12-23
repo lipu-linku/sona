@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "prep"
 tok = "lon (poka)"
 eng = "on the edge of, lengthwise next to"
 
@@ -13,7 +13,7 @@ eng = "We're taking a walk **along** the beach."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "adv"
 tok = "kin"
 eng = "[together] with, [also]"
 
