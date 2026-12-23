@@ -34,9 +34,9 @@ eng = "Lightning **causes** thunder."
 [[definitions]]
 enumeration = "4"
 pos = "conj"
-tok = "tan"
+tok = "tan ni"
 eng = "a shortening of \"[because]\""
 
 [[definitions.examples]]
-tok = "ale li **tan** ona a!"
-eng = "It's all **'cause** of him!"
+tok = "o utala ala e mi **tan ni**: mi pilin pona."
+eng = "Don't stop me **'cause** I'm having a good time."

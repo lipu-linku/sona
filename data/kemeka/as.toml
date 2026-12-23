@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "prep"
 tok = "la"
 eng = "in comparison to"
 
@@ -13,7 +13,7 @@ eng = "It's not **as** large **as** my house."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "prep"
 tok = "∅"
 eng = "from the position of"
 
@@ -23,7 +23,7 @@ eng = "**As** a native English speaker, I find that an odd way to say it."
 
 [[definitions]]
 enumeration = "3"
-pos = ""
+pos = "conj"
 tok = "sama"
 eng = "in the manner of, in the way of"
 

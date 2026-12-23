@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "n"
 tok = "selo, poki, linja"
 eng = "decorated edge of a page or part of a document"
 
@@ -13,7 +13,7 @@ eng = "Line the edge with a red **border**. It'll probably look cute."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "n"
 tok = "selo"
 eng = "edge of a geopolitical territory"
 
@@ -23,7 +23,7 @@ eng = "The EU strongly protects its (outer) **borders** while diminishing its in
 
 [[definitions]]
 enumeration = "3"
-pos = ""
+pos = "v"
 tok = "poka (tawa ...)"
 eng = "to be directly adjacent, to [touch]"
 

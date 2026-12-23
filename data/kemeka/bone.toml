@@ -2,11 +2,21 @@ keyword = "bone"
 notes = ""
 
 [[definitions]]
-enumeration = ""
-pos = ""
+enumeration = "1"
+pos = "n"
 tok = "kiwen, palisa, insa"
 eng = "rigid things inside the body, often elongated"
 
 [[definitions.examples]]
 tok = "ma seli la mi lukin e **palisa insa** pi soweli moli a!"
 eng = "In the desert, I saw the **bones** of a dead coyote!"
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "unpa"
+eng = "to have sex"
+
+[[definitions.examples]]
+tok = "jan Memiju o, sina **unpa** pona e mi kepeken palisa wawa sina."
+eng = "O Memmius, well and slowly did you **bone** me, supine, day by day, with the whole of that beam."

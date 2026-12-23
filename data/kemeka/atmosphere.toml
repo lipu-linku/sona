@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "n"
 tok = "kon sewi"
 eng = "the gas above the ground surrounding a planet"
 
@@ -13,7 +13,7 @@ eng = "The **atmosphere** is like many layers of cloth."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "n"
 tok = "pilin"
 eng = "mood, vibe, energy"
 

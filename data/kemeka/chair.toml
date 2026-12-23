@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "n"
 tok = "supa"
 eng = "a seat, a piece of furniture used for sitting"
 
@@ -13,7 +13,7 @@ eng = "I'm sitting in a **chair.**"
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "n"
 tok = "jan lawa"
 eng = "short for chairperson, one who has control"
 

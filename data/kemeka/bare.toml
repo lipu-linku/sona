@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "adj"
 tok = "taso"
 eng = "mere, [only]"
 
@@ -13,7 +13,7 @@ eng = "I built a house with my **bare** hands!"
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "adj"
 tok = "len ala"
 eng = "naked, uncovered"
 

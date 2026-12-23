@@ -3,7 +3,7 @@ notes = "To differentiate from other house pets, cats may be described by their 
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "n"
 tok = "soweli, soweli tomo"
 eng = "a domesticated house pet"
 
@@ -17,7 +17,7 @@ eng = "My family has two **cats**."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "n"
 tok = "soweli alasa"
 eng = "carnivorous predator animal"
 

@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "n"
 tok = "suli (tenpo); lili; see also [old]"
 eng = "amount of time someone has been alive"
 
@@ -17,7 +17,7 @@ eng = "People your **age** shouldn't be in this building!"
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "n"
 tok = "majuna"
 eng = "majority, oldness"
 
@@ -27,7 +27,7 @@ eng = "They say that wisdom comes with **age**."
 
 [[definitions]]
 enumeration = "3"
-pos = ""
+pos = "n"
 tok = "tenpo"
 eng = "era"
 

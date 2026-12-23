@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "adv"
 tok = "lon tenpo pini"
 eng = "having happened in the past, perhaps unexpectedly"
 
@@ -13,7 +13,7 @@ eng = "It's strange but I feel like this has **already** happened."
 
 [[definitions]]
 enumeration = "1a"
-pos = ""
+pos = "adv"
 tok = "a"
 eng = "emphasizing that something happened"
 
@@ -27,7 +27,7 @@ eng = "mi tawa tomo ona li wile pini e lape ona, taso lape ona li pini **a** lon
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "adv"
 tok = "kama"
 eng = "having changed"
 

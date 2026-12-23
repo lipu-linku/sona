@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "adv, adj"
 tok = "(tawa) weka"
 eng = "to a remote destination"
 
@@ -13,7 +13,7 @@ eng = "Now go **away**, or I shall taunt you a second time."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "adv, adj"
 tok = "lon weka"
 eng = "at a remote location"
 

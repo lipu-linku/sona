@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "v"
 tok = "jo"
 eng = "to hold"
 
@@ -13,10 +13,20 @@ eng = "I'm **carrying** a big backpack on my back."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "v"
 tok = "pana"
 eng = "to transport something to another place, especially by lifting"
 
 [[definitions.examples]]
 tok = "mi **pana** e poki suli tu wan tawa tomo anpa."
 eng = "I've **carried** three of the big boxes to the basement."
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "wawa"
+eng = "(gaming) to be responsible for a team's success"
+
+[[definitions.examples]]
+tok = "utala musi la kulupu mi li wawa ala. taso jan wan li **wawa** ale li anpa e kulupu utala."
+eng = "We were weak overall, but one player **carried** the team."

@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "n"
 tok = "mute"
 eng = "a quantity"
 
@@ -17,7 +17,7 @@ eng = "A small **amount** of milk was spilled on the counter."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "n"
 tok = "suli"
 eng = "a volume or size"
 

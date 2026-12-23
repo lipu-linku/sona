@@ -3,9 +3,9 @@ notes = ""
 
 [[definitions]]
 enumeration = ""
-pos = ""
+pos = "adj"
 tok = "wile musi, pilin pi musi ala"
-eng = "a need for mental stimulation"
+eng = "in need of mental stimulation"
 
 [[definitions.examples]]
 tok = "ona li **wile musi** la ona li open e musi Manka."

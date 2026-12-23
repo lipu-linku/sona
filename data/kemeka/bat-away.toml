@@ -1,4 +1,4 @@
-keyword = "bat (away)"
+keyword = "bat away"
 notes = ""
 
 [[definitions]]
@@ -9,4 +9,4 @@ eng = "to push something away with the hand in quick motions"
 
 [[definitions.examples]]
 tok = "mi **luka** e sina tan ni: mi wile weka e sina."
-eng = "I'm **batting** you away because I want you to go away."
+eng = "I'm **batting** you **away** because I want you to go away."

@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "v"
 tok = "open"
 eng = "to make ongoing"
 
@@ -13,7 +13,7 @@ eng = "Let the feast **begin**."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "v"
 tok = "kama"
 eng = "to take the first step of an activity"
 

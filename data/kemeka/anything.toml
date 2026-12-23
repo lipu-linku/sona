@@ -2,11 +2,21 @@ keyword = "anything"
 notes = ""
 
 [[definitions]]
-enumeration = ""
-pos = ""
+enumeration = "1"
+pos = "pron"
 tok = "ijo ale"
 eng = "of a set of objects, all possibilities are acceptable"
 
 [[definitions.examples]]
 tok = "**ijo ale** li moku pona tawa mi."
 eng = "I'll eat **anything**."
+
+[[definitions]]
+enumeration = "2"
+pos = "adv"
+tok = "a"
+eng = "intensifier, in any way"
+
+[[definitions.examples]]
+tok = "ni en musi ilo li sama ala **a**!"
+eng = "It wasn't **anything** like a computer game!"

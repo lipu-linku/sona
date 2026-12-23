@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "adj"
 tok = "wawa"
 eng = "of light: strong, intense"
 
@@ -13,7 +13,7 @@ eng = "It's way too **bright** in here!! I want to leave!"
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "adj"
 tok = "walo; wawa"
 eng = "of a color: pale, whitish; vibrant, intense"
 
@@ -27,7 +27,7 @@ eng = "She was wearing a garish, **bright** green shirt."
 
 [[definitions]]
 enumeration = "3"
-pos = ""
+pos = "adj"
 tok = "pona"
 eng = "in good spirit, optimistic"
 
@@ -37,7 +37,7 @@ eng = "Good grief, the world never seemed so **bright**!"
 
 [[definitions]]
 enumeration = "4"
-pos = ""
+pos = "adj"
 tok = "(wawa) sona"
 eng = "smart, clever"
 

@@ -3,9 +3,9 @@ notes = ""
 
 [[definitions]]
 enumeration = ""
-pos = ""
+pos = "v"
 tok = "pali"
-eng = "create, construct"
+eng = "to create, construct"
 
 [[definitions.examples]]
 tok = "kulupu li **pali** e nasin."

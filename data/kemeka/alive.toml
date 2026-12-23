@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "adj"
 tok = "moli ala; pilin, tawa, unpa, etc."
 eng = "not dead; having the ability to feel, move, reproduce, etc."
 
@@ -13,7 +13,7 @@ eng = "I'm not okay, but I'm **alive**."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "adj"
 tok = "pona, wawa, musi"
 eng = "invigorated, high-spirited, brisk"
 

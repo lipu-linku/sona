@@ -2,7 +2,7 @@ keyword = "blue"
 notes = ""
 
 [[definitions]]
-enumeration = "1a"
+enumeration = "1"
 pos = "adj"
 tok = "laso"
 eng = "a shade of turquoise/grue; the color of the sky and of most water"
@@ -12,7 +12,7 @@ tok = "luka mi li kama **laso** tan lete."
 eng = "My hands are turning **blue** from the cold."
 
 [[definitions]]
-enumeration = "1b"
+enumeration = "1a"
 pos = "adj"
 tok = "laso sewi, laso telo"
 eng = "a shade of turquoise/grue as opposed to [green]"

@@ -2,11 +2,21 @@ keyword = "blush"
 notes = ""
 
 [[definitions]]
-enumeration = ""
-pos = ""
+enumeration = "1"
+pos = "v"
 tok = "(kama) loje"
 eng = "to turn red in the face out of emotion"
 
 [[definitions.examples]]
 tok = "toki suwi la **sinpin** ona li **kama loje**."
 eng = "They **blushed** at the compliment."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "(ko) loje"
+eng = "a powder to redden the cheeks or lips"
+
+[[definitions.examples]]
+tok = "**ko loje** lili li lon sinpin sina la, pilin ona li kama pona tawa jan lukin."
+eng = "Applying **blush** makes your face look happier."

@@ -12,7 +12,7 @@ tok = "mi **ken** sitelen e kijetesantakalu."
 eng = "I **can** draw a raccoon."
 
 [[definitions]]
-enumeration = "2"
+enumeration = "1a"
 pos = "v"
 tok = "(o) ∅; ken ala ken"
 eng = "(used in polite requests)"
@@ -26,7 +26,7 @@ tok = "mi wile tawa tomo kulupu. sina **ken ala ken** tawa e mi?"
 eng = "I want to head to the venue. **Can** you drive me?"
 
 [[definitions]]
-enumeration = "3"
+enumeration = "2"
 pos = "v"
 tok = "weka"
 eng = "to discard (an idea)"
@@ -36,7 +36,7 @@ tok = "kulupu pali li **weka** e wile pi nasin suli."
 eng = "The work group **canned** the plans for a large highway."
 
 [[definitions]]
-enumeration = "4"
+enumeration = "3"
 pos = "n"
 tok = "poki"
 eng = "metal container, often used for food"

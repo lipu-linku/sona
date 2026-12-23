@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "n"
 tok = "poki"
 eng = "a container"
 
@@ -13,7 +13,7 @@ eng = "There's a water well in my suit**case**."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "n"
 tok = "lon (tenpo)"
 eng = "situation"
 

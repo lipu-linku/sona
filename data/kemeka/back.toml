@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "n"
 tok = "monsi"
 eng = "the side opposite to the front"
 
@@ -13,10 +13,40 @@ eng = "There's a mural on the **back** of that building."
 
 [[definitions]]
 enumeration = "1a"
-pos = ""
+pos = "n"
 tok = "monsi (sijelo)"
 eng = "the back part of the body"
 
 [[definitions.examples]]
 tok = "a, **monsi** mi li pilin pakala."
 eng = "Ugh, my **back** hurts."
+
+[[definitions]]
+enumeration = "2"
+pos = "adv"
+tok = "sin"
+eng = "again, repeating a previous state"
+
+[[definitions.examples]]
+tok = "mi o kama **sin**."
+eng = "I'll be **back**."
+
+[[definitions]]
+enumeration = "2"
+pos = "adv"
+tok = "weka"
+eng = "away, at a distance"
+
+[[definitions.examples]]
+tok = "seli pakala la, jan li lon **weka** la, ona li tawa pona li kama pakala ala."
+eng = "Those furthest **back** had the easiest time escaping the fire."
+
+[[definitions]]
+enumeration = "3"
+pos = "adv"
+tok = "tenpo pini, tenpo weka"
+eng = "relating to the past"
+
+[[definitions.examples]]
+tok = "sitelen ni la mi kama pilin e **tenpo weka**."
+eng = "This film takes me **back**."

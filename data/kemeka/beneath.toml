@@ -3,7 +3,7 @@ notes = ""
 
 [[definitions]]
 enumeration = "1"
-pos = ""
+pos = "prep"
 tok = "lon anpa"
 eng = "on the underside of"
 
@@ -13,10 +13,10 @@ eng = "Colors glowed vividly **beneath** the chandelier."
 
 [[definitions]]
 enumeration = "2"
-pos = ""
+pos = "prep"
 tok = "anpa, ∅"
 eng = "lower in social status"
 
 [[definitions.examples]]
-tok = "mi wile ala pali jaki. mi jan anpa ala."
+tok = "mi wile ala pali jaki. mi jan **anpa** ala."
 eng = "That sort of cleaning work is **beneath** me."

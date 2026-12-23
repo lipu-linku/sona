@@ -2,8 +2,8 @@ keyword = "date"
 notes = ""
 
 [[definitions]]
-enumeration = "1"
-pos = "1a"
+enumeration = "1a"
+pos = ""
 tok = "nanpa tenpo"
 eng = "number that identifies a [day] in a calendar system"
 
@@ -12,8 +12,8 @@ tok = "**nanpa** li lon open lipu li toki e ni: jan li pali e ona lon **tenpo** 
 eng = "The **date** of creation is listed at the top of the page."
 
 [[definitions]]
-enumeration = "2"
-pos = "1b"
+enumeration = "1b"
+pos = ""
 tok = "tenpo, suno"
 eng = "the day itself or its events"
 
