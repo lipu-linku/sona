@@ -1,8 +1,8 @@
-"""Pull text from NocoDB into this repo.
+"""Pull text from Grist into this repo.
 
 - English goes inline under each object's [translations] in its metadata
 - other languages are rewritten into each collection's translations CSV
-- in NocoDB, copies changed English into each translation's source_<field> column and
+- in Grist, copies changed English into each translation's source_<field> column and
   marks the translation stale, and marks translations translated once they're filled in
   or edited after going stale or being approved
 """
@@ -15,12 +15,11 @@ from collections import defaultdict
 import tomlkit
 
 from constants import DATA, SOURCE_LANG
-from nocodb import (
+from grist import Grist, remote_records
+from translations import (
     STALE,
-    NocoDB,
     RepoCollection,
     from_cell,
-    remote_records,
     row_languages,
     status_for,
     to_cell,
@@ -80,18 +79,18 @@ def main():
     parser.add_argument(
         "--dry-run",
         action="store_true",
-        help="Write the repo's files, but don't change sources or statuses in NocoDB",
+        help="Write the repo's files, but don't change sources or statuses in Grist",
     )
     args = parser.parse_args()
 
     langs = set(row_languages())
     collections = translated_collections()
 
-    db = NocoDB.from_env()
+    db = Grist.from_env()
     tables = db.tables()
     missing = [c.table for c in collections if c.table not in tables]
     if missing:
-        sys.exit(f"NocoDB is missing tables {missing}! run nocodb_push.py first")
+        sys.exit(f"Grist is missing tables {missing}! run grist_push.py first")
     remote = remote_records(db, collections, tables)
 
     by_collection = {c.key: c for c in collections}
@@ -168,14 +167,14 @@ def main():
 
     updated = sum(len(u) for u in updates.values())
     print(
-        f"{updated} rows to update in NocoDB, {marked_stale} translations marked stale"
+        f"{updated} rows to update in Grist, {marked_stale} translations marked stale"
     )
     if not args.dry_run:
         for coll in collections:
             db.update(tables[coll.table], updates[coll.table])
 
     if not_pushed:
-        print(f"{not_pushed} row(s) are not in NocoDB yet! run nocodb_push.py")
+        print(f"{not_pushed} row(s) are not in Grist yet! run grist_push.py")
     if orphans:
         print(f"Ignored {len(orphans)} rows for objects or languages not in the repo:")
         for key in orphans[:20]:

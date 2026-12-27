@@ -1,20 +1,20 @@
 # Translating
 
-We use NocoDB, essentially a really big spreadsheet, for translations.
+We use Grist, essentially a really big spreadsheet, for translations.
 
-## 1. Make a NocoDB account and get access
+## 1. Make a Grist account and get access
 
-Our self-hosted NocoDB instance is at https://noco.linku.la. You can make an account with your email. Once you've made your account, ask a maintainer in the [Discord server](https://discord.gg/A3ZPqnHHsy) for access, and we can grant you access to the workspace.
+Our self-hosted Grist instance is at https://grist.linku.la. You can make an account with your email. Once you've made your account, ask a maintainer in the [Discord server](https://discord.gg/A3ZPqnHHsy) for access to the languages you want to translate.
 
 ## 2. Start translating!
 
-Select the _sona_ base.
+Open the _sona_ document.
 
-![selecting the sona base](docs/nocodb-sona-base.png)
+![opening the sona document](grist-sona-document.png)
 
-Under a collection (most likely `words`), select the language you are translating, and fill out the column you want to translate! (Most likely `definition`, but you can translate `etymology` and `commentary` as well.)
+Open the page of a collection (most likely `words`), select the language you are translating in the list on the left, and fill out the column you want to translate! (Most likely `definition`, but you can translate `etymology` and `commentary` as well.)
 
-![editing the values in a translation](docs/nocodb-edit.png)
+![editing a French definition](grist-edit.png)
 
 Values marked as `stale` were translated from older versions of the English. The status column will automatically change from `untranslated` to `translated` and from `stale` to `translated`, so you don't need to change that value.
 

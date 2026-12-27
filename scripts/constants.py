@@ -26,7 +26,7 @@ class DataToPackage(TypedDict):
 
     translations: NotRequired[str]
     translation_fields: NotRequired[list[str]]
-    nocodb_table: NotRequired[str]
+    grist_table: NotRequired[str]
 
 
 DATA: dict[str, DataToPackage] = tomllib.loads(

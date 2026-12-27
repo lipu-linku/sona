@@ -27,7 +27,7 @@ jobs:
         run: ./scripts/validate.sh
 
       - name: Check English
-        if: github.event_name == 'pull_request' && !(github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'nocodb-sync')
+        if: github.event_name == 'pull_request' && !(github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'grist-sync')
         run: uv run --locked scripts/validate_english.py "$BASE"
         env:
           BASE: ${{ github.event.pull_request.base.sha }}

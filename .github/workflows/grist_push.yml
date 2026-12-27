@@ -1,4 +1,4 @@
-name: Push new objects to NocoDB
+name: Push new objects to Grist
 
 on:
   push:
@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: nocodb
+  group: grist
   cancel-in-progress: false
 
 permissions:
@@ -25,9 +25,9 @@ jobs:
         with:
           node: 'false'
 
-      - name: Push to NocoDB
-        run: uv run --locked scripts/nocodb_push.py
+      - name: Push to Grist
+        run: uv run --locked scripts/grist_push.py
         env:
-          NOCODB_URL: ${{ vars.NOCODB_URL }}
-          NOCODB_BASE_ID: ${{ vars.NOCODB_BASE_ID }}
-          NOCODB_TOKEN: ${{ secrets.NOCODB_TOKEN }}
+          GRIST_URL: ${{ vars.GRIST_URL }}
+          GRIST_DOC_ID: ${{ vars.GRIST_DOC_ID }}
+          GRIST_API_KEY: ${{ secrets.GRIST_API_KEY }}

@@ -18,12 +18,12 @@
 
 #### Translations
 
-- Translations moved from Crowdin to NocoDB. See [TRANSLATING.md](TRANSLATING.md).
-- Text is pulled from NocoDB daily and merged automatically.
+- Translations moved from Crowdin to Grist. See [TRANSLATING.md](TRANSLATING.md).
+- Text is pulled from Grist daily and merged automatically.
 
 #### Supporting Scripts
 
-- Added `nocodb_push.py` and `nocodb_pull.py` to sync text between the repo and NocoDB.
+- Added `grist_push.py` and `grist_pull.py` to sync text between the repo and Grist.
 - Added `validate_english.py`, which fails if the English of existing objects changed.
 - Removed `upsync_translations.py`, `fetch_langs.py`, `package_data.py`, and `crowdin.yml`.
 - Replaced `validate_generated_json.sh` with `pnpm run check-data`.

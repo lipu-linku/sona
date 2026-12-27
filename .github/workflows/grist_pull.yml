@@ -1,4 +1,4 @@
-name: Pull text from NocoDB
+name: Pull text from Grist
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: nocodb
+  group: grist
   cancel-in-progress: false
 
 permissions:
@@ -22,19 +22,19 @@ jobs:
 
       - uses: ./.github/actions/setup
 
-      - name: Pull from NocoDB
-        run: uv run --locked scripts/nocodb_pull.py
+      - name: Pull from Grist
+        run: uv run --locked scripts/grist_pull.py
         env:
-          NOCODB_URL: ${{ vars.NOCODB_URL }}
-          NOCODB_BASE_ID: ${{ vars.NOCODB_BASE_ID }}
-          NOCODB_TOKEN: ${{ secrets.NOCODB_TOKEN }}
+          GRIST_URL: ${{ vars.GRIST_URL }}
+          GRIST_DOC_ID: ${{ vars.GRIST_DOC_ID }}
+          GRIST_API_KEY: ${{ secrets.GRIST_API_KEY }}
 
       - name: Validate data
         run: ./scripts/validate.sh
 
       - uses: ./.github/actions/merge-sync
         with:
-          branch: nocodb-sync
-          title: Sync text from NocoDB
-          body: Text edited in NocoDB, written into the repo by `nocodb_pull.py`.
+          branch: grist-sync
+          title: Sync text from Grist
+          body: Text edited in Grist, written into the repo by `grist_pull.py`.
           token: ${{ github.token }}

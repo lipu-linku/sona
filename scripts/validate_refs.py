@@ -33,7 +33,7 @@ def main():
                 for field in sorted(set(inline) - top_fields):
                     error(f"{key} ({obj_id}): unknown field translations.{field}")
 
-            # written by nocodb_pull.py
+            # written by grist_pull.py
             seen = set()
             for row in read_translations(config):
                 where = f"{config['translations']} ({','.join(row[:3])})"

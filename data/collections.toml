@@ -5,7 +5,7 @@
 input = "data/words"
 translations = "data/translations/words.csv"
 translation_fields = ["definition", "etymology", "commentary"]
-nocodb_table = "words"
+grist_table = "words"
 refs = [
   { key = "parent_id", to = ["words"], required = false, nonempty = true },
   { key = "see_also", to = ["words"], required = true, nonempty = false },
@@ -18,7 +18,7 @@ refs = [
 input = "data/glyphs"
 translations = "data/translations/glyphs.csv"
 translation_fields = ["names", "etymology", "commentary"]
-nocodb_table = "glyphs"
+grist_table = "glyphs"
 refs = [
   { key = "word_id", to = ["words"], required = true, nonempty = true },
   { key = "parent_id", to = ["glyphs"], required = false, nonempty = true },
@@ -35,7 +35,7 @@ translation_fields = [
   "parameters.placement",
   "parameters.orientation",
 ]
-nocodb_table = "signs"
+grist_table = "signs"
 refs = []
 
 [lp_fingerspelling]
@@ -47,7 +47,7 @@ translation_fields = [
   "parameters.placement",
   "parameters.orientation",
 ]
-nocodb_table = "fingerspellings"
+grist_table = "fingerspellings"
 refs = []
 
 # not translated
