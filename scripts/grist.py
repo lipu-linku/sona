@@ -207,6 +207,7 @@ def ensure_people_tables(db: Grist):
     if LANGUAGES.lower() not in tables:
         text = {"type": "Text"}
         people = [
+            {"id": "name", "fields": text},
             {"id": "email", "fields": text},
             {"id": "languages", "fields": {"type": f"RefList:{LANGUAGES}"}},
         ]
