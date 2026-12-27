@@ -1,3 +1,4 @@
+#:schema ../../api/generated/v2/font.json
 
 # To submit your font to ilo Linku, for use with the Discord `/sitelenpona` command:
 # 1. Upload your font to a website, like GitHub or Neocities
@@ -16,7 +17,7 @@ ucsur     = true
 writing_system = "sitelen pona" # pick one: sitelen pona, sitelen sitelen, alphabet, syllabary, logography,
                                 # tokiponido alphabet, tokiponido syllabary, tokiponido logography
 
-last_updated = "2026-07"
+last_updated = "2026-11"
 version      = "1"
 
 features = [
@@ -32,7 +33,7 @@ features = [
   "character variants",
   # "Linku common & uncommon 2024",  # nimisin, ku, su
   "all ku suli",                   # kokosila, ku
-  # "all UCSUR 2022 words",          # kokosila, apeja, pake, powe, ku
+  "all UCSUR 2022 words",          # kokosila, apeja, pake, powe, ku
   # "community requested nimisin",
 
   # Not implemented in SP Font Maker:
@@ -42,8 +43,8 @@ features = [
 ]
 
 # Pick one style, or put multiple comma-separated styles in quotes.
-# style = "handwritten"
-style = "alternate design"
+style = "handwritten"
+# style = "alternate design"
 # style = "uniform line weight"
 # style = "pixelated"
 # style = "handdrawn"
