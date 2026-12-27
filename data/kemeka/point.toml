@@ -1,0 +1,76 @@
+keyword = "point"
+notes = ""
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "nanpa, mani"
+eng = "a single unit of a score in a game"
+
+[[definitions.examples]]
+tok = "mi pana e sike tawa poki pi kulupu ante la **nanpa** mi li kama suli."
+eng = "We scored a goal and our **points** increased."
+
+[[definitions.examples]]
+tok = "waso ike li pana e **mani** luka luka lon moli."
+eng = "The bat enemies give ten **points** when defeated."
+
+[[definitions]]
+enumeration = "3"
+pos = "n"
+tok = "pini"
+eng = "the sharp part of a spike or protrusion"
+
+[[definitions.examples]]
+tok = "kasi ni la **pini** pi palisa ona li ken pakala e jan."
+eng = "This plant's thorns have sharp **points** that can injure people."
+
+[[definitions]]
+enumeration = "4"
+pos = "n"
+tok = "sike (lili)"
+eng = "a visual representation of a [dot]"
+
+[[definitions.examples]]
+tok = "nanpa li lon insa pi nanpa tu la sina ken pana e **sike lili**."
+eng = "If a number is between two numbers, you can add a **(decimal) point**."
+
+[[definitions]]
+enumeration = "5"
+pos = "n"
+tok = "tenpo"
+eng = "a moment in time"
+
+[[definitions.examples]]
+tok = "jan tu li awen utala lon tenpo suli la **tenpo** ni li ken kama: ona wan li kama wawa ala li pini e utala."
+eng = "When two people keep fighting for a long time, there comes a **point** where one of them gets exhausted and gives up."
+
+[[definitions]]
+enumeration = "6"
+pos = "n"
+tok = "... tan seme, ... tawa seme"
+eng = "a reason or motive"
+
+[[definitions.examples]]
+tok = "mi awen utala **tan seme**?"
+eng = "What's the **point** of us still fighting?"
+
+[[definitions]]
+enumeration = "7"
+pos = "v"
+tok = "luka, pana e luka, pana luka"
+eng = "to gesture towards something"
+
+[[definitions.examples]]
+tok = "mi **pana e luka mi** tawa jan ni: ona li pakala e suno mi."
+eng = "I'll **point** to the person who broke my lamp."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "pana e nasin"
+eng = "to direct"
+
+[[definitions.examples]]
+tok = "sina wile sona e nasin pi tomo jaki, la mi ken **pana e nasin** pona tawa sina."
+eng = "If you want to know where the toilet is, I can **point** you in the right direction."

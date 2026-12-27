@@ -1,0 +1,22 @@
+keyword = "tear"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "telo lukin"
+eng = "liquid produced by the eyes"
+
+[[definitions.examples]]
+tok = "mi tu e kili la **lukin** mi li kama pali e **telo**."
+eng = "My eyes started **tearing up** when I cut the onion."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "pakala"
+eng = "to rip, destroy"
+
+[[definitions.examples]]
+tok = "a. ike. len mi li **pakala**."
+eng = "Oh crap, my shirt got **torn**."

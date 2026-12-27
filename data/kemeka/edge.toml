@@ -1,0 +1,12 @@
+keyword = "edge"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "pini"
+eng = "end of a surface"
+
+[[definitions.examples]]
+tok = "o tawa ala **pini** nena! ona li ken pakala!"
+eng = "Don't go to the **edge** of the cliff! It could collapse!"

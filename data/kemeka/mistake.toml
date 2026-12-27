@@ -1,0 +1,12 @@
+keyword = "mistake"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "pakala"
+eng = "error, slip-up"
+
+[[definitions.examples]]
+tok = "jan ale li **pakala** lon tenpo."
+eng = "Everybody makes **mistakes**."

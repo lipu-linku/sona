@@ -1,0 +1,12 @@
+keyword = "during"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "lon (insa)"
+eng = "[within] the time of"
+
+[[definitions.examples]]
+tok = "mi pali ala **lon** tenpo pi pali ala."
+eng = "I don't work **during** the break."

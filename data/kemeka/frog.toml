@@ -1,0 +1,12 @@
+keyword = "frog"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "akesi"
+eng = "amphibian"
+
+[[definitions.examples]]
+tok = "**akesi** li moku e pipi."
+eng = "The **frog** eats bugs."

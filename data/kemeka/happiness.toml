@@ -1,0 +1,12 @@
+keyword = "happiness"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "(pilin) pona"
+eng = "positive emotion"
+
+[[definitions.examples]]
+tok = "sina lon ala poka la mi ken ala **pilin pona** anu seme?"
+eng = "Is there really no **happiness** without this feeling?"

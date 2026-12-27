@@ -1,0 +1,22 @@
+keyword = "she"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "ona"
+eng = "(pronoun)"
+
+[[definitions.examples]]
+tok = "**ona** li wile ala kama sona."
+eng = "**She** doesn't want to study."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "meli"
+eng = "specifically designating a woman"
+
+[[definitions.examples]]
+tok = "**meli** li uta suwi e mije."
+eng = "**She** kissed him."

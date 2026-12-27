@@ -1,0 +1,12 @@
+keyword = "metal"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "kiwen"
+eng = "hard material"
+
+[[definitions.examples]]
+tok = "ilo moku li **kiwen** ni: ona o lon ala poki seli."
+eng = "Cutlery is made of a **metal** that can't be put in the microwave."

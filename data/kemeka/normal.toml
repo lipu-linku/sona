@@ -1,0 +1,12 @@
+keyword = "normal"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "nasa ala"
+eng = "not out of the ordinary"
+
+[[definitions.examples]]
+tok = "ni li **nasa ala:** jan ale pi poka tomo li toki ala tawa sina."
+eng = "It's normal for none of your neighbors to talk to you."

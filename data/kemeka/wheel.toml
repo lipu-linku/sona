@@ -1,0 +1,12 @@
+keyword = "wheel"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "sike"
+eng = "a circular object often attatched to an axle or other mechanism"
+
+[[definitions.examples]]
+tok = "**sike** ilo li tawa e ilo a."
+eng = "The **wheels** on the bus move the bus."

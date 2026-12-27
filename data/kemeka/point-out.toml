@@ -1,0 +1,12 @@
+keyword = "point out"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "pana lukin"
+eng = "to make clear to others"
+
+[[definitions.examples]]
+tok = "jan tu li tawa poka. jan nanpa wan li **pana lukin** e waso ale poka."
+eng = "Two people walked together, the first **pointing out** every bird they passed."

@@ -1,0 +1,12 @@
+keyword = "flesh"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "sijelo"
+eng = "the (organic) body of an animal"
+
+[[definitions.examples]]
+tok = "mi kama sona e lili wawa pi **sijelo** mi la, mi pilin jaki tan ona."
+eng = "From the moment I understood the weakness of my **flesh**, it disgusted me."

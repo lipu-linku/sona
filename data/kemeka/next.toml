@@ -1,0 +1,12 @@
+keyword = "next"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "(nanpa) kama"
+eng = "the following event or object in a sequence"
+
+[[definitions.examples]]
+tok = "o lukin e kili **nanpa kama.** ona li loje li suli."
+eng = "Take a look at the **next** apple. It's red and big."

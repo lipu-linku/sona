@@ -1,0 +1,12 @@
+keyword = "smile"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "sinpin pi pilin pona"
+eng = "a facial expression of happiness, in which the sides of the mouth are turned up"
+
+[[definitions.examples]]
+tok = "mi toki e nimi ona la ona li pana e **sinpin pi pilin pona**."
+eng = "When I said her name, she lit up with a **smile**."

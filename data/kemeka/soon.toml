@@ -1,0 +1,32 @@
+keyword = "soon"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "tenpo poka, tenpo kama poka"
+eng = "in the near future"
+
+[[definitions.examples]]
+tok = "ale o kama pona lon **tenpo kama poka**."
+eng = "May everything get better **soon**."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "tenpo kama lili"
+eng = "in a little bit"
+
+[[definitions.examples]]
+tok = "**tenpo lili kama** la, jan olin sina li lon poka sina!"
+eng = "**Soon** your partner will be with you!"
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "tenpo poka"
+eng = "in the proximal time"
+
+[[definitions.examples]]
+tok = "mi weka tan sina li tawa ma Tawi lon **tenpo poka**."
+eng = "I will leave you and go to Thailand **soon**."

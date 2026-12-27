@@ -1,0 +1,12 @@
+keyword = "mortician"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "jan pi jan moli, jan moli"
+eng = "a person tasked with handling dead bodies"
+
+[[definitions.examples]]
+tok = "**jan pi jan moli** li seli e sina lon moli sina."
+eng = "The **mortician** will cremate you when you die."

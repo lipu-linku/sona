@@ -1,0 +1,12 @@
+keyword = "market"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "esun, ma esun"
+eng = "a location of building designated for the exchange of goods"
+
+[[definitions.examples]]
+tok = "kon li kama lete la mi tawa **tomo esun** li esun e waso suli tawa moku."
+eng = "When the air starts to get cold, I go to **market** and buy a big bird to eat."

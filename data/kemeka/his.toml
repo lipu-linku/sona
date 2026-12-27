@@ -1,0 +1,12 @@
+keyword = "his"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ona"
+eng = "(possessive form of [he])"
+
+[[definitions.examples]]
+tok = "jan nasa li lon nasin lon tomo poka. len ale **ona** li loje."
+eng = "There was a strange man on the street next door. All **his** clothes were red."

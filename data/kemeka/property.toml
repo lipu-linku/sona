@@ -1,0 +1,36 @@
+keyword = "property"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "ijo {mi, sina, ...}, ijo jo"
+eng = "thing owned by someone"
+
+[[definitions.examples]]
+tok = "ilo ni li **ilo mi**."
+eng = "That car is my **property**."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "ma"
+eng = "piece of real estate"
+
+[[definitions.examples]]
+tok = "o kute e mi o lon ala **ma** mi."
+eng = "Hippity hoppity, get off my **property**."
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "kule, poki, nasin; ijo; ∅"
+eng = "quality or nature of something"
+
+[[definitions.examples]]
+tok = "kiwen pi tomo mi li pona ni: seli li ken ala pakala e ona."
+eng = "My house's material has the useful **property** of being inflammable."
+
+[[definitions.examples]]
+tok = "**ijo ale** ona la suwi ona li pona nanpa wan."
+eng = "Charm is his most endearing **property**."

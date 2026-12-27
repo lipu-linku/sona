@@ -1,0 +1,20 @@
+keyword = "headphones"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ilo kute, ilo pi kute musi, ilo kalama kute"
+eng = "a device or pair of devices placed on the ear used to listen to sounds privately"
+
+[[definitions.examples]]
+tok = "jan Sita o, **ilo kute** sina li awen lon tomo mi."
+eng = "Sita, you left your **headphones** at my house."
+
+[[definitions.examples]]
+tok = "ijo seme sina li pona nanpa wan tawa sina? **ilo** mi **pi kute musi**."
+eng = "What's your favorite thing of yours? My **headphones**."
+
+[[definitions.examples]]
+tok = "o pona tawa jan ante lon tomo ni. **ilo kalama** o lon **kute**."
+eng = "Please be considerate of other passengers. Use **headphones** instead of speakers."

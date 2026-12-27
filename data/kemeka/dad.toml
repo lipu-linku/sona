@@ -1,0 +1,16 @@
+keyword = "dad"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "mama (mije)"
+eng = "a male parent"
+
+[[definitions.examples]]
+tok = "**mama** o, sina wile lukin e lipu ni anu seme?"
+eng = "**Dad**, do you want to read this book?"
+
+[[definitions.examples]]
+tok = "**mama mije** mi li sona toki pona, taso mama meli mi li ni ala."
+eng = "My **dad** knows toki pona, but my mom doesn't."

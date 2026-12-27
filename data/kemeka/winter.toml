@@ -1,0 +1,12 @@
+keyword = "winter"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "tenpo lete"
+eng = "the coldest time of year"
+
+[[definitions.examples]]
+tok = "ko lete mute li lon la, **tenpo lete** li pona wawa tawa mi."
+eng = "I love **winter** because there's so much snow then."

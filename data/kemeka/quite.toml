@@ -1,0 +1,22 @@
+keyword = "quite"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "a"
+eng = "(an intensifier)"
+
+[[definitions.examples]]
+tok = "tomo ni li suli **a**."
+eng = "That building is **quite** big."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "lili, ∅"
+eng = "(used to downtone)"
+
+[[definitions.examples]]
+tok = "sona ni li pakala **lili**."
+eng = "That isn't **quite** right."

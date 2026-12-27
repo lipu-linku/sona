@@ -1,0 +1,12 @@
+keyword = "horse"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "soweli"
+eng = "large mammal which humans ride on for travel or recreation"
+
+[[definitions.examples]]
+tok = "tenpo musi la mi tawa ma soweli li tawa lon monsi **soweli**!"
+eng = "During the vacation, we went to a pony farm and rode on **horse**back!"

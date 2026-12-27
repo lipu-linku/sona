@@ -1,0 +1,24 @@
+keyword = "birthday"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "tenpo (suli) {mi, sina, pi jan ...}, sike sin"
+eng = "date and celebration centered on the birth of a particular person"
+
+[[definitions.examples]]
+tok = "♪ **tenpo sina** li lon, **tenpo sina** li lon! ♪"
+eng = "♪ Happy **birthday** to you, **happy birthday** to you! ♪"
+
+[[definitions.examples]]
+tok = "tenpo poka la mi kama e kulupu musi suli tawa mi! sina wile ala wile kama?"
+eng = "Soon, I'm throwing a big party for my birthday! Do you want to come?"
+
+[[definitions.examples]]
+tok = "sina **sike sin** e suno lon tenpo seme?"
+eng = "When is your **birthday**?"
+
+[[definitions.examples]]
+tok = "o **sike** pona! **sike sin** sina o pona a."
+eng = "Happy **birthday**! Have a great **birthday**."

@@ -1,0 +1,12 @@
+keyword = "drive"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "lawa, tawa e"
+eng = "to control a vehicle"
+
+[[definitions.examples]]
+tok = "wawa a. mi **lawa** e ilo."
+eng = "Dude, I'm **driving** this car."

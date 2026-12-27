@@ -6,7 +6,7 @@ import fs from "node:fs";
 export const CURRENT_API_VERSION = "v2";
 
 if (!fs.existsSync(`generated/${CURRENT_API_VERSION}`)) {
-  fs.mkdirSync(`generated/{${CURRENT_API_VERSION}`, { recursive: true });
+  fs.mkdirSync(`generated/${CURRENT_API_VERSION}`, { recursive: true });
 }
 
 for (const [name, schema] of Object.entries(schemas)) {

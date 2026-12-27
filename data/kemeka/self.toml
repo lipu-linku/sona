@@ -1,0 +1,26 @@
+keyword = "self"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "{mi, sina, ona}, nasin"
+eng = "one's personality, demeanor"
+
+[[definitions.examples]]
+tok = "sin la ona li kama musi mute sama **ona** pi tenpo pini."
+eng = "He's back to being his old cheerful **self**."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "∅"
+eng = "(component of reflexive pronouns in English)"
+
+[[definitions.examples]]
+tok = "mi toki tawa mi."
+eng = "I'm talking to my**self**."
+
+[[definitions.examples]]
+tok = "pilin ona la ale ona li ike."
+eng = "He hates him**self**."

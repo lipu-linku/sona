@@ -1,0 +1,12 @@
+keyword = "afraid"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "adj"
+tok = "(pilin) monsuta"
+eng = "fearing or worrying about something"
+
+[[definitions.examples]]
+tok = "jan lili mute li **pilin monsuta** tan pimeja."
+eng = "A lot of kids are **afraid** of the dark."

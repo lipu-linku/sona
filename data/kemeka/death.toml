@@ -1,0 +1,16 @@
+keyword = "death"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "moli"
+eng = "the end of life"
+
+[[definitions.examples]]
+tok = "mi sona e ken **moli** li pilin ike ala tan ona."
+eng = "I'm cognizant of **death** and not afraid of it."
+
+[[definitions.examples]]
+tok = "**moli** pi jan mani li ike ala tawa kulupu."
+eng = "Nobody felt sad over the rich person's **death**."

@@ -1,0 +1,16 @@
+keyword = "table"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "supa (moku)"
+eng = "furniture with a top side for various uses, especially food"
+
+[[definitions.examples]]
+tok = "o pana e **moku** tawa **supa**."
+eng = "Please set the dishes on the **table**."
+
+[[definitions.examples]]
+tok = "mi tu li awen lon poka **supa**."
+eng = "The two of us sat at the **table**."

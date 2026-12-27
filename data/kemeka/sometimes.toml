@@ -1,0 +1,12 @@
+keyword = "sometimes"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "tenpo"
+eng = "at multiple periods or instances with low to moderate frequency"
+
+[[definitions.examples]]
+tok = "**tenpo** la mi moku e kala. taso ona li pona pi suli ala tawa mi."
+eng = "**Sometimes** I eat fish, but it's not amazing."

@@ -1,0 +1,26 @@
+keyword = "touch"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "pilin, luka"
+eng = "to make physical contact with"
+
+[[definitions.examples]]
+tok = "mi **pilin** lili e sinpin ona."
+eng = "I softly **touched** his face."
+
+[[definitions.examples]]
+tok = "mi **luka** e soweli la ona li pilin ike li utala e mi."
+eng = "When I **touch** the cat, he gets upset and fights me."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "lili"
+eng = "a small amount"
+
+[[definitions.examples]]
+tok = "o pana **lili** e ko jelo tawa moku."
+eng = "Add a **touch** of saffron to the dish."

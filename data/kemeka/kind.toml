@@ -1,0 +1,22 @@
+keyword = "kind"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "kulupu, ∅"
+eng = "type, category"
+
+[[definitions.examples]]
+tok = "kili seme li lon ma Atejalowa?"
+eng = "What **kinds** of fruits grow in New Zealand?"
+
+[[definitions]]
+enumeration = "2"
+pos = "adj"
+tok = "suwi, pona"
+eng = "friendly"
+
+[[definitions.examples]]
+tok = "jan Soka li **suwi** li moli ala a e jan ante."
+eng = "The Joker is **kind** and wouldn't kill other people."

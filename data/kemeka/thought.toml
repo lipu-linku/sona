@@ -1,0 +1,30 @@
+keyword = "thought"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "pilin (lawa), sona; nasin; ijo"
+eng = "an [idea], a sensation felt in the brain"
+
+[[definitions.examples]]
+tok = "ona li pali e moku la **ijo** li kama lon lawa ona."
+eng = "A **thought** appeared in his head while cooking."
+
+[[definitions.examples]]
+tok = "lawa ona lili la **sona** ala a li lon."
+eng = "There's not a single **thought** in her tiny head."
+
+[[definitions.examples]]
+tok = "pona la kulupu mi li alasa ala lawa e **nasin pi insa lawa**."
+eng = "It's a good thing our government isn't trying to control our **thoughts**."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "alasa (lawa)"
+eng = "the act of considering, deliberating"
+
+[[definitions.examples]]
+tok = "mi **alasa** lon **lawa** mi li kama sona e nasin pona."
+eng = "I gave it some **thought** and came up with a decent plan."

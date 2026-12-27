@@ -1,0 +1,16 @@
+keyword = "language"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "toki"
+eng = "a system for communication, a manner of expression"
+
+[[definitions.examples]]
+tok = "jan li kama sona **toki** la ona li ken kama sona e jan pi kulupu ante."
+eng = "Learning a new **language** can help you make friends from different cultures."
+
+[[definitions.examples]]
+tok = "ona li **toki** jaki tawa mi."
+eng = "The **language** he used to talk to me was obscene."

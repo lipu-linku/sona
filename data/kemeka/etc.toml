@@ -1,0 +1,12 @@
+keyword = "etc."
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ijo ante sama"
+eng = "and other things not named"
+
+[[definitions.examples]]
+tok = "musi Manka la mi pali e ma la musi li pana e tomo e lupa suli e **ijo ante sama**."
+eng = "When I generate world in Minecraft, it'll generate structures, caves, **etc**."

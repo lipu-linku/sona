@@ -1,0 +1,26 @@
+keyword = "most"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "mute nanpa wan"
+eng = "highest amount"
+
+[[definitions.examples]]
+tok = "jan ale la sina moku e kili pi **mute nanpa wan**."
+eng = "Out of everyone, you ate the **most** strawberries."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "(ijo) nanpa wan; mute, suli"
+eng = "(forms superlatives)"
+
+[[definitions.examples]]
+tok = "jan ni o tawa: ken tawa ona li wawa **nanpa wan**."
+eng = "Send the **most** adept runners."
+
+[[definitions.examples]]
+tok = "pipi kalama pi tomo mi o moli a. mi ken ala lape tan ona. ni li **ike mute** a."
+eng = "I wish the mosquito in my room would just die. It's stopping me from sleeping, it's actually **the worst**."

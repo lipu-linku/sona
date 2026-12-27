@@ -24,26 +24,16 @@ jobs:
         with:
           ref: ${{ github.ref }}
 
-      - uses: actions/setup-node@v7
-        name: Setup Node.js
+      - uses: ./.github/actions/setup
         with:
-          node-version: 24
-          registry-url: https://registry.npmjs.org/
-
-      - uses: pnpm/action-setup@v6
-        name: Setup pnpm
-        with:
-          version: 12
-
-      - name: Install dependencies
-        run: pnpm install --frozen-lockfile
+          python: 'false'
 
       - name: Generate JSON schemas and build library
         run: pnpm run generate && pnpm run build:lib
 
       - name: Publish to npm
         run: |
-          pnpm publish --no-git-checks --tag ${{ github.event.release.prerelease && 'next' || 'latest' }}
+          pnpm publish --registry https://registry.npmjs.org/ --no-git-checks --tag ${{ github.event.release.prerelease && 'next' || 'latest' }}
 
       - name: Publish to JSR
         run: pnpx jsr publish --allow-slow-types --allow-dirty

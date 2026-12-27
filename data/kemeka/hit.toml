@@ -1,0 +1,22 @@
+keyword = "hit"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "pakala {luka}, utala"
+eng = "to hurt or damage by striking"
+
+[[definitions.examples]]
+tok = "mi en jan li utala la jan li kama **pakala luka** e mi a!"
+eng = "We were arguing and he just **hit** me!"
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "kama lon ..."
+eng = "to come into contact with, with a lot of force"
+
+[[definitions.examples]]
+tok = "supa li **kama** lon anpa la ona li kalama li pakala wawa."
+eng = "When the plate **hit** the ground, it made a crashing noise and shattered."

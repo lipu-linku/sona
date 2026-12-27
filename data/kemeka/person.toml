@@ -1,0 +1,12 @@
+keyword = "person"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "jan"
+eng = "a human being, a sentient or sapient being"
+
+[[definitions.examples]]
+tok = "**jan** mute li sona e nasin pona."
+eng = "Lots of **people** know the right way to do things."

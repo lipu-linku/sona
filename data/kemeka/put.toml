@@ -1,0 +1,34 @@
+keyword = "put"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "pana"
+eng = "place"
+
+[[definitions.examples]]
+tok = "o **pana** e len tawa poki."
+eng = "**Put** the clothes in the drawer."
+
+[[definitions.examples]]
+tok = "kulupu lawa li **pana** e ona tawa tomo awen."
+eng = "The government **put** him in jail."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "∅"
+eng = "to manifest some quality upon something"
+
+[[definitions.examples]]
+tok = "ona li wan e kiwen lili."
+eng = "She **put** the shards back together."
+
+[[definitions.examples]]
+tok = "o pona e tomo!"
+eng = "**Put** your house in order!"
+
+[[definitions.examples]]
+tok = "jan li moli e soweli la pakala ona li pini."
+eng = "They **put** the animal to death to end their suffering."

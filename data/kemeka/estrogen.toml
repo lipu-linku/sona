@@ -1,0 +1,16 @@
+keyword = "estrogen"
+notes = "Different words can be used for different modes of administration, like *kiwen* for pills or *telo* for injections."
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "{misikeke, kiwen, ko, ...} meli, moku meli"
+eng = "substance used in feminizing hormone therapy"
+
+[[definitions.examples]]
+tok = "mi **moku** e **kiwen** lon tenpo mute la sijelo mi li kama **meli**."
+eng = "My body is feminizing under the effects of **estrogen** pills."
+
+[[definitions.examples]]
+tok = "tenpo poka la mi kama ken **moku meli**!"
+eng = "Soon, I'll be able to take **estrogen**!"

@@ -1,0 +1,16 @@
+keyword = "nice"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "suwi, pona"
+eng = "friendly, pleasant"
+
+[[definitions.examples]]
+tok = "jan li **pona** tawa mi li ike tawa jan ante."
+eng = "She's **nice** to me and mean to others."
+
+[[definitions.examples]]
+tok = "telo li seli **pona** tawa sijelo."
+eng = "The bath was **nice** and warm."

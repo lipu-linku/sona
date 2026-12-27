@@ -1,0 +1,12 @@
+keyword = "portion"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "moku"
+eng = "amount of food"
+
+[[definitions.examples]]
+tok = "jan wan o jo e **moku** wan taso."
+eng = "Please only take one **portion** per person."

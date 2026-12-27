@@ -1,0 +1,16 @@
+keyword = "team"
+notes = "*kulupu* is often followed by another word that specifies the type of team."
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "kulupu"
+eng = "group of people working together"
+
+[[definitions.examples]]
+tok = "jan li alasa unpa ike e sina la o toki tawa **kulupu** awen."
+eng = "If someone tries to touch you inappropriately, talk to the security **team**."
+
+[[definitions.examples]]
+tok = "mi musi sike lon **kulupu**."
+eng = "I play in a basketball **team**."

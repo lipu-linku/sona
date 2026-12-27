@@ -1,0 +1,12 @@
+keyword = "fridge"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "poki lete"
+eng = "a receptacle that keeps food items cold, but above freezing"
+
+[[definitions.examples]]
+tok = "**poki lete** mi li kama e pilin ike wawa lon mi tan ni: lon monsi poki, la poki lili li lon. mi sona ala e insa."
+eng = "My **fridge** scares me a lot because in the back, there are some small containers. I don't know what's inside them."

@@ -1,0 +1,22 @@
+keyword = "wing"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "luka (waso)"
+eng = "(of a bird) arm-like appendage that enables flight"
+
+[[definitions.examples]]
+tok = "**luka** pi waso ni li suwi a!"
+eng = "Those bird's **wings** look so cute!"
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "lipu"
+eng = "(of an aircraft) solid structure that provides lift"
+
+[[definitions.examples]]
+tok = "ilo waso ni li jo e **lipu palisa** suli."
+eng = "The airplane has huge **wings**."

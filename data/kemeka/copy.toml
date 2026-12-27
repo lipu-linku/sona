@@ -1,0 +1,46 @@
+keyword = "copy"
+notes = ""
+
+[[definitions]]
+enumeration = "1a"
+pos = "v"
+tok = "mute, pali e ... sama"
+eng = "to replicate (a document, an artwork)"
+
+[[definitions.examples]]
+tok = "jan sitelen ni li lon: ona li lukin e sitelen wawa li **pali e sitelen sama**."
+eng = "Some artists **copy** famous paintings."
+
+[[definitions.examples]]
+tok = "o **mute** e lipu pi wile sona."
+eng = "Can you **copy** the survey?"
+
+[[definitions]]
+enumeration = "1b"
+pos = "v"
+tok = "(pali) sama"
+eng = "to replicate (an idea, a method)"
+
+[[definitions.examples]]
+tok = "sina **alasa sama** mi lon ale a! mi mi a ala la mi kin li **alasa ni**!"
+eng = "You just **copy** everything we do! If I wasn't me, I'd **copy** me too!"
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "jo"
+eng = "(on a computer) to save to the clipboard without deleting the original text"
+
+[[definitions.examples]]
+tok = "o **jo** e toki tan sewi lipu o pana e ona tawa anpa."
+eng = "**Copy** the first paragraph and paste it at the bottom."
+
+[[definitions]]
+enumeration = "3"
+pos = "n"
+tok = "(ijo) sama"
+eng = "a replica"
+
+[[definitions.examples]]
+tok = "sina en jan poka sina li **sama** a!"
+eng = "You and your sibling are exact **copies**!"

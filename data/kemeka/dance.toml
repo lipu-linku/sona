@@ -1,0 +1,12 @@
+keyword = "dance"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "tawa musi"
+eng = "artistically planned motion, usually performed to [music]"
+
+[[definitions.examples]]
+tok = "tomo jaki la, jan lili li **tawa musi** lon kalama pi ilo Sito."
+eng = "Some people **dance** to music on TikTok in the bathroom."

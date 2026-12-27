@@ -1,0 +1,16 @@
+keyword = "until"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "tawa (ni)"
+eng = "up to the time of (something)"
+
+[[definitions.examples]]
+tok = "soweli li awen **tawa** kama pi jan Sanson."
+eng = "The horse waited **until** Sampson arrived."
+
+[[definitions.examples]]
+tok = "o awen tawa wawa e ko pi sike waso **tawa ni:** jelo en walo li wan a."
+eng = "Keep whisking the egg **until** the yolk and white are completely combined."

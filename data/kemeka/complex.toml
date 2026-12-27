@@ -1,0 +1,26 @@
+keyword = "complex"
+notes = "*pona* is sometimes taught, especially in older material such as lipu pu, as meaning \"simple\" in addition to \"good\", with *ike* meaning both \"bad\" and \"complex\". As more commonly used now, *pona* and *ike* only refer specifically to goodness/badness, and only describe simplicity/complexity to the extent that those qualities are good or bad."
+
+[[definitions]]
+enumeration = "1"
+pos = "adj"
+tok = "mute, nasa, suli"
+eng = "taking extra mental capacity to understand"
+
+[[definitions.examples]]
+tok = "toki pi jan ni li **suli nasa** la mi ken ala sona."
+eng = "This person's speech was so **complex** that I couldn't understand it."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "tomo, tomo suli"
+eng = "a large building, e.g. an apartment complex"
+
+[[definitions.examples]]
+tok = "mi lon **tomo suli** pi jan mute."
+eng = "I'm in the apartment **complex**."
+
+[[definitions.examples]]
+tok = "**tomo suli** la kulupu olin pi jan utala en jan utala pi olin ala li ken lon."
+eng = "The **complex** houses married and single soldiers."

@@ -1,0 +1,12 @@
+keyword = "screen"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "sinpin (ilo)"
+eng = "horizontal surface, especially one that is part of a computer and shows an image"
+
+[[definitions.examples]]
+tok = "**sinpin ilo** li awen pimeja taso tan seme?"
+eng = "Why is the **screen** still off?"

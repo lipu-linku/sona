@@ -1,0 +1,12 @@
+keyword = "essential"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "suli mute a"
+eng = "very important, required"
+
+[[definitions.examples]]
+tok = "pali sina li **suli mute a** tawa pali mi. ona ala la mi ken ala pali."
+eng = "Your work is **essential** to what I do. I couldn't work without it!"

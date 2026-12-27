@@ -1,0 +1,20 @@
+keyword = "problem"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "ike, pakala, utala"
+eng = "something bad or broken (that must be resolved)"
+
+[[definitions.examples]]
+tok = "tomo mi la mi ken lape suwi. taso ni li **ike**."
+eng = "My room is comfortable, but that's a **problem**."
+
+[[definitions.examples]]
+tok = "mi pini e ni: jaki li pini ike e nasin telo pi tomo sina. **pakala** ante li lon ala lon?"
+eng = "We've unclogged your drainage pipes now. Are there any other **problems**?"
+
+[[definitions.examples]]
+tok = "jan sona li anpa e **utala** nanpa li kama pali e nasin pona."
+eng = "The mathematician overcame the **problem** and came to invent a useful algorithm."

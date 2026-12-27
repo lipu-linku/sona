@@ -1,0 +1,32 @@
+keyword = "whole"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "ale"
+eng = "entire"
+
+[[definitions.examples]]
+tok = "mi moku e **ale** pi kala suli."
+eng = "I ate a **whole** fish."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "wan"
+eng = "in one piece"
+
+[[definitions.examples]]
+tok = "soweli mi li pakala e len mi la ona li **wan** ala a!"
+eng = "My fucking cat ripped apart my shirt and now it isn't **whole** anymore!"
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "a"
+eng = "(emphasizing an amount)"
+
+[[definitions.examples]]
+tok = "ona li awen pali e ona lon tenpo suno luka luka **a**!"
+eng = "He's been working on it for a **whole** ten days!"

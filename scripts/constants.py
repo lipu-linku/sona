@@ -19,7 +19,7 @@ class Refs(TypedDict):
 
 
 class DataToPackage(TypedDict):
-    """See collections.toml."""
+    """See data/collections.toml."""
 
     input: str
     refs: NotRequired[list[Refs]]
@@ -30,5 +30,5 @@ class DataToPackage(TypedDict):
 
 
 DATA: dict[str, DataToPackage] = tomllib.loads(
-    (REPO_ROOT / "collections.toml").read_text(encoding="utf-8")
+    (REPO_ROOT / "data/collections.toml").read_text(encoding="utf-8")
 )

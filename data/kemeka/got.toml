@@ -1,0 +1,22 @@
+keyword = "got"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "see [get]"
+eng = "(past tense of 'get')"
+
+[[definitions.examples]]
+tok = "esun pi mani lili la mi **kama jo** e ilo."
+eng = "I **got** a computer from the discount store."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "jo"
+eng = "be in possession of, [have]"
+
+[[definitions.examples]]
+tok = "mi **jo** e ilo moli. meli ala. meli ale o moli."
+eng = "I **got** a gun, no girls, girls gotta die."

@@ -1,0 +1,12 @@
+keyword = "page through"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "lukin (e ale ala)"
+eng = "to skim or look at multiple parts of something, but not the whole"
+
+[[definitions.examples]]
+tok = "mi **lukin e ale ala** pi lipu sina."
+eng = "I've **paged through** your book."

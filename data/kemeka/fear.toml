@@ -1,0 +1,22 @@
+keyword = "fear"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "pilin monsuta, pilin pi ike ken"
+eng = "emotion caused by perceived danger"
+
+[[definitions.examples]]
+tok = "**pilin monsuta** li ken lawa wawa e wile jan."
+eng = "**Fear** can grip onto a person's instincts."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "... li monsuta tawa ..."
+eng = "to be scared of"
+
+[[definitions.examples]]
+tok = "jan ala **li monsuta tawa** mi."
+eng = "I **fear** no man."

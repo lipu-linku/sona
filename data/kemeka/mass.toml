@@ -1,0 +1,46 @@
+keyword = "mass"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "suli"
+eng = "the amount of stuff in an object"
+
+[[definitions.examples]]
+tok = "jan li kama ken kama sona e **suli** pi mun ale."
+eng = "People have learned how to figure out the **mass** of all celestial objects."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "kulupu, mute"
+eng = "aggregation"
+
+[[definitions.examples]]
+tok = "mi esun mute ilo la mi jo e **kulupu** poki. mi o weka e ona."
+eng = "I shop online so much that I've aggregated a **mass** of boxes. I should get rid of them."
+
+[[definitions.examples]]
+tok = "jan poka mi li pali e pan **mute** la ona li pana e pan tawa mi."
+eng = "My neighbor makes such a **large mass** of bread that he gives me some of the bread."
+
+[[definitions]]
+enumeration = "3"
+pos = "n"
+tok = "kulupu sewi"
+eng = "a Christian gathering of whorship"
+
+[[definitions.examples]]
+tok = "mama mi li wile ala, taso mi tawa **kulupu sewi** li toki e sewi pi jan Jesu."
+eng = "My parents don't want to, but I go to mass and praise Jesus."
+
+[[definitions]]
+enumeration = "4"
+pos = "adj"
+tok = "ale, suli"
+eng = "significant or all encompassing"
+
+[[definitions.examples]]
+tok = "jan ale li toki e ni: ona li lukin e suno tu lon sewi. taso ni li pakala **suli** lukin."
+eng = "Everyone said that they saw two suns in the sky, but that was a **mass** hallucination."

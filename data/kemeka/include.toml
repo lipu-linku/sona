@@ -1,0 +1,30 @@
+keyword = "include"
+notes = ""
+
+[[definitions]]
+enumeration = "1a"
+pos = "v"
+tok = "jo, lon; kin; namako"
+eng = "to have as a part"
+
+[[definitions.examples]]
+tok = "ike la ko pan ike li **lon** pan mi la sina ken ala moku."
+eng = "Sadly, my bread **includes** gluten, so you can't eat it."
+
+[[definitions.examples]]
+tok = "sina esun e tawa la sina ken tawa ma Disneyworld li pana ala e mani namako!"
+eng = "The trip **includes** a free visit to Disneyworld!"
+
+[[definitions]]
+enumeration = "1b"
+pos = "v"
+tok = "∅ (kin)"
+eng = "to also do an action to"
+
+[[definitions.examples]]
+tok = "mi **toki** ala e pipi lon lipu mi. toki la ona li kama suli ike."
+eng = "I didn't **include** information about bugs in my book. If I did, it'd be way too long."
+
+[[definitions.examples]]
+tok = "tan seme la sina kama ala e mi **kin**?"
+eng = "Why didn't you **include** me?"

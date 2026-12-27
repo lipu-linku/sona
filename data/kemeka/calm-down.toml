@@ -1,0 +1,16 @@
+keyword = "calm down"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "kama utala ala, pini e utala, kama lape"
+eng = "to cease inner turmoil or outwards aggression"
+
+[[definitions.examples]]
+tok = "ijo li nasa utala e pilin sina la o alasa pilin e ni: sina insa li weka e kon. ni li ken **pini e utala**."
+eng = "In case of a panic attack, try to focus on your breathing. That should help you **calm down**."
+
+[[definitions.examples]]
+tok = "mi pana e moku lape tawa soweli la ona li **kama lape**."
+eng = "We gave the dog sleeping pills and she **calmed down**."

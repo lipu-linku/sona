@@ -1,0 +1,36 @@
+keyword = "show"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "pana"
+eng = "display, demonstrate"
+
+[[definitions.examples]]
+tok = "tenpo ale ala la soweli li **pana** e olin tawa jan ona. taso ona li awen olin."
+eng = "Cats don't always **show** their love and affection, but they care."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "sona, ken lukin"
+eng = "be apparent"
+
+[[definitions.examples]]
+tok = "sina nasa. jan ale li **sona** e ni."
+eng = "You're out of touch, and it **shows**."
+
+[[definitions]]
+enumeration = "3"
+pos = "n"
+tok = "sitelen, musi"
+eng = "entertaining performance, seen in person or broadcast"
+
+[[definitions.examples]]
+tok = "tenpo lon la **sitelen** musi li lon ala lon ilo pana?"
+eng = "Are there any good **shows** on TV these days?"
+
+[[definitions.examples]]
+tok = "jan mute li kama li lukin e **musi**."
+eng = "A lots of people attended the **show**."

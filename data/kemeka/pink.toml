@@ -1,0 +1,22 @@
+keyword = "pink"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "adj"
+tok = "loje, loje walo"
+eng = "a pale shade of red"
+
+[[definitions.examples]]
+tok = "pini pi kasi ni li **loje walo**."
+eng = "These flowers are **pink**."
+
+[[definitions]]
+enumeration = "2"
+pos = "adj"
+tok = "walo, walo loje"
+eng = "a red-tinted white"
+
+[[definitions.examples]]
+tok = "sinpin tomo li **walo loje**."
+eng = "The building's walls are **pink**."

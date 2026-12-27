@@ -1,0 +1,22 @@
+keyword = "seed"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "sike (mama), kiwen (kili)"
+eng = "small pebble that plants grow from"
+
+[[definitions.examples]]
+tok = "**kiwen** ni li ken **mama** e **kasi** sin."
+eng = "This **seed** can **grow into** a new **plant**."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "nasin open"
+eng = "an initial idea, precursor"
+
+[[definitions.examples]]
+tok = "ona li lukin e sitelen ni: sike soweli li lon lawa jan. ni li **open** e **nasin** lon lawa ona."
+eng = "She saw photos of a person wearing a collar and it planted a **seed** in her brain."

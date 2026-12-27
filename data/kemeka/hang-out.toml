@@ -1,0 +1,16 @@
+keyword = "hang out"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "lon kulupu, lon poka"
+eng = "to spend time with people"
+
+[[definitions.examples]]
+tok = "mi **lon kulupu** poka mi."
+eng = "I'm **hanging out** with my friends."
+
+[[definitions.examples]]
+tok = "jan lili pi tenpo ni li wile **lon poka** taso li wile ala esun e nanpa a!"
+eng = "Kids these days just wanna **hang out** instead of trading stocks!"

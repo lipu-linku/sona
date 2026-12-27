@@ -1,0 +1,16 @@
+keyword = "cremate"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "seli (e) la ona li kama ko, ko e"
+eng = "(of a body) to burn to ash"
+
+[[definitions.examples]]
+tok = "sina moli, la mi **seli** e sijelo sina, **la ona li kama ko,** la mi pana e ko lon telo."
+eng = "When you die, I'll **cremate** you, and scatter your ashes into the ocean."
+
+[[definitions.examples]]
+tok = "mama mi li moli la mi **ko** e sijelo ona li pana e ko lon poki."
+eng = "When my mother passed away, I **cremated** her and put the ashes in a jar."

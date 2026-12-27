@@ -1,0 +1,32 @@
+keyword = "one"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "wan"
+eng = "the number 1, single"
+
+[[definitions.examples]]
+tok = "mi jo e kili luka tu tu li weka e kili **wan** la, mi jo e kili pi mute seme?"
+eng = "If I have nine apples and I lose **one** apple, how many apples do I have?"
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "nanpa wan"
+eng = "first"
+
+[[definitions.examples]]
+tok = "utala suli **nanpa wan**"
+eng = "World War **One**"
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "jan"
+eng = "anyone, (generic) you"
+
+[[definitions.examples]]
+tok = "pali suli ala la **jan** li ken ala kama lon ma Moto."
+eng = "**One** does not simply walk into Mordor."

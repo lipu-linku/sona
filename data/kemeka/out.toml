@@ -1,0 +1,12 @@
+keyword = "out"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "weka"
+eng = "not inside of"
+
+[[definitions.examples]]
+tok = "mi tawa **weka**."
+eng = "I'm getting **out** of here."

@@ -1,0 +1,16 @@
+keyword = "yet"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "(awen) {kama} ala"
+eng = "thus far"
+
+[[definitions.examples]]
+tok = "mi kama ilo e ijo tawa tomo mi. taso ona li **awen** kama **ala**."
+eng = "I ordered a package, but it hasn't arrived **yet**."
+
+[[definitions.examples]]
+tok = "nasin Panken li **awen** moli **ala**."
+eng = "Punk's not dead **yet**."

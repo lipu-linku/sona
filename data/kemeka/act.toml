@@ -1,0 +1,62 @@
+keyword = "act"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "∅"
+eng = "something done"
+
+[[definitions.examples]]
+tok = "mi awen sona e ni lon ale: mama mi li pana e olin tawa mi."
+eng = "I will always remember the **acts** of love from my parents."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "jan, kulupu"
+eng = "a performer of music; a musician or band"
+
+[[definitions.examples]]
+tok = "**jan** mute li pana e kalama ona lon tenpo ni!"
+eng = "Many **acts** will perform at this event!"
+
+[[definitions]]
+enumeration = "3"
+pos = "n"
+tok = "tenpo; open, insa, pini, ..."
+eng = "[part] of a theatrical performance"
+
+[[definitions.examples]]
+tok = "ijo suli li kama lon **insa** pi tenpo musi."
+eng = "There's a pivotal scene in the second **act**."
+
+[[definitions]]
+enumeration = "4"
+pos = "v"
+tok = "len e wile ..."
+eng = "to [pretend], to conceal one's true intent"
+
+[[definitions.examples]]
+tok = "jan lawa li kama! sina ale o **len e wile** ike sina!"
+eng = "The police are coming! Everyone, **act** natural!"
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "∅"
+eng = "to behave a certain way"
+
+[[definitions.examples]]
+tok = "tenpo poka la ona li kama utala e jan ale."
+eng = "They've been **acting** hostile toward everybody lately."
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "kama jan pi lon ala"
+eng = "to perform in a theater"
+
+[[definitions.examples]]
+tok = "tenpo mute la mi nasin ni: musi la mi **kama jan pi lon ala**, li pana e nasin ona e pilin ona e ale ona tawa lukin. mi open ni lon tenpo weka."
+eng = "I do the following fairly often: For fun, I **become a fictional person**, and I demonstrate their ways, their feelings, everything about them to onlookers. I've been doing it for a long time."

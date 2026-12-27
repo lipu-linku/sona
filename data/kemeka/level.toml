@@ -1,0 +1,26 @@
+keyword = "level"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "adj"
+tok = "supa; sama"
+eng = "even, flat"
+
+[[definitions.examples]]
+tok = "sike li kama tawa tan ni: supa ona li **supa** ale ala."
+eng = "The ball started rolling because its surface wasn't perfectly **level**."
+
+[[definitions.examples]]
+tok = "ilo pi poki tu la poki ale li sewi **sama**."
+eng = "The scale is **level**."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "ma"
+eng = "stage, area in a video game"
+
+[[definitions.examples]]
+tok = "mi ken ala kama lon pini pi **ma** ni a!"
+eng = "I can't beat this **level** for the life of me!"

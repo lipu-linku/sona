@@ -1,0 +1,22 @@
+keyword = "degree"
+notes = "In English, the word \"degree\" implies years of study in a formal setting, as well as verification of that knowledge by other experts through exams. Keep in mind that the Toki Pona phrasings given may not connote this level of expertise. See also the note at \"[doctor]\"."
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "mute"
+eng = "amount, extent"
+
+[[definitions.examples]]
+tok = "telo **mute** li lon kon pi tomo ni."
+eng = "There's a high **degree** of moisture in this room."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "sona wawa, ken wawa"
+eng = "extensive knowledge acquired through study and tested by an examination"
+
+[[definitions.examples]]
+tok = "**sona** ni mi li **wawa**: mi pali e ilo la mi pana seme e ken ona tawa jan kepeken la ona li ken sona pona e ken e nasin li ken kepeken pona. taso mi kepeken ala sona mi a."
+eng = "I have a **degree** in UX design, but I don't use it."

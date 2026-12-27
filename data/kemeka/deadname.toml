@@ -1,0 +1,16 @@
+keyword = "deadname"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "nimi {weka, pini, moli}"
+eng = "former name of someone who changed their name"
+
+[[definitions.examples]]
+tok = "ike la lipu mute ni li toki e **nimi pini** mi la mi wile ala lukin e ona."
+eng = "Unfortunately, many of these documents contain my **deadname**, so I don't really wanna look at them."
+
+[[definitions.examples]]
+tok = "ona ale li awen kepeken **nimi moli** mi la, mi kama toki ala tawa ona."
+eng = "They kept **deadnaming** me, so I stopped talking to them."

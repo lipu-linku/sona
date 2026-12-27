@@ -1,0 +1,22 @@
+keyword = "while"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "conj"
+tok = "la"
+eng = "during the same time that"
+
+[[definitions.examples]]
+tok = "ona li lawa e ilo **la** mi lape."
+eng = "**While** he was driving the car, I was sleeping."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "tenpo"
+eng = "an unspecified period of time"
+
+[[definitions.examples]]
+tok = "ona li awen toki lon **tenpo** suli."
+eng = "They continued lecturing for a long **while**."

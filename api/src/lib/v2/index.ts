@@ -416,6 +416,29 @@ export const Language = z.object({
   // we also care about completion within usage categories, since the most important words are core+widespread+common
 });
 
+export const KemekaEntry = z
+  .object({
+    keyword: z.string().min(1).describe("An English keyword."),
+    notes: z.string().describe("Freeform commentary about the entry. Markdown."),
+    definitions: z
+      .array(
+        z.object({
+          enumeration: z.string().describe("Enumeration of the sense. Typically integer + optional letter."),
+          pos: z.string().describe("Part of speech of the English sense."),
+          tok: z.string().min(1).describe("The Toki Pona translation matching the sense in English. Markdown."),
+          eng: z.string().min(1).describe("An explanation of the sense in English. Markdown."),
+          examples: z.array(
+            z.object({
+              tok: z.string().min(1).describe("A sentence in Toki Pona. Markdown."),
+              eng: z.string().min(1).describe("A sentence in English. Markdown.")
+            })).min(1).describe("The list of examples of how this meaning is used in a sentence."),
+        }),
+      )
+      .min(1).describe("The list of distinct meanings denoted by the keyword."),
+  })
+  .describe("An English keyword and its lipu Kemeka definitions. Text uses the source Markdown.");
+export const Kemeka = z.record(Id, KemekaEntry).describe("lipu Kemeka entries by normalized keyword ID.");
+
 export const Languages = z.record(Id, Language).describe("The languages offered by sona Linku.");
 export const Fonts = z
   .record(Id, Font)
@@ -445,3 +468,5 @@ export type Font = z.infer<typeof Font>;
 export type Fonts = z.infer<typeof Fonts>;
 export type Language = z.infer<typeof Language>;
 export type Languages = z.infer<typeof Languages>;
+export type KemekaEntry = z.infer<typeof KemekaEntry>;
+export type Kemeka = z.infer<typeof Kemeka>;

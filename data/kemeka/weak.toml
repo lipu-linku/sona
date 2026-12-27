@@ -1,0 +1,12 @@
+keyword = "weak"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "adj"
+tok = "wawa ala"
+eng = "of limited ability or capability"
+
+[[definitions.examples]]
+tok = "sijelo ona li kama pakala lon tenpo suno pini la ona li **wawa ala** lon tenpo ni."
+eng = "They got injured yesterday, so they're **weak** right now."

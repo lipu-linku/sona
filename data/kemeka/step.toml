@@ -1,0 +1,32 @@
+keyword = "step"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "tawa, noka"
+eng = "one movement from one foot, a pace"
+
+[[definitions.examples]]
+tok = "ona li open **tawa** kepeken **noka**!"
+eng = "She's making her first **steps**!"
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "pali"
+eng = "one of many tasks needed to reach a goal"
+
+[[definitions.examples]]
+tok = "mi kute e ale pi nasin lipu. taso mi sona ala **pali** nanpa pini."
+eng = "I've followed the instructions all the way, but I'm struggling with the last **step**."
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "supa"
+eng = "part of a staircase"
+
+[[definitions.examples]]
+tok = "nasin ni la **supa** wan li pakala."
+eng = "One of the **steps** is broken in the staircase here."

@@ -1,0 +1,12 @@
+keyword = "moon"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "mun"
+eng = "a natural satellite of a planet"
+
+[[definitions.examples]]
+tok = "tenpo pimeja ni la ale **mun** li suno."
+eng = "The **moon** is full tonight."

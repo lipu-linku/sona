@@ -1,0 +1,46 @@
+keyword = "rule"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "lawa"
+eng = "to have authority over"
+
+[[definitions.examples]]
+tok = "tenpo suli la jan pi ma Loma li **lawa** e ma Inli."
+eng = "For a long time, the people of Rome **ruled** England."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "lawa"
+eng = "a regulation, law"
+
+[[definitions.examples]]
+tok = "ma ni la **lawa** wan taso li lon: o awen pona tawa jan ante."
+eng = "This place only has one **rule**: be good to others."
+
+[[definitions]]
+enumeration = "1a"
+pos = "n"
+tok = "tenpo lawa"
+eng = "a period of rule"
+
+[[definitions.examples]]
+tok = "**tenpo lawa** pi jan Elisape nanpa tu li awen lon sike mute mute mute luka luka."
+eng = "The rule of Queen Elizabeth the Second lasted seventy years."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "nasin"
+eng = "regulating principle"
+
+[[definitions.examples]]
+tok = "sina lon ma sin la **nasin** pona li ni: o sama jan pi ma ni."
+eng = "A good **rule** when travelling is to do as the locals do."
+
+[[definitions.examples]]
+tok = "mi sona e kon pi nimi ale e **nasin** nimi mute."
+eng = "I know the meaning of all the words and most of the grammatical **rules**."

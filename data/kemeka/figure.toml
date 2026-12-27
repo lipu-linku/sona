@@ -1,0 +1,22 @@
+keyword = "figure"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "nanpa; mute"
+eng = "statistic, number"
+
+[[definitions.examples]]
+tok = "**mute** pi jan ni li kama suli sin: jaki Kowi li lon sijelo ona."
+eng = "Covid **figures** are rising again."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "pilin"
+eng = "to suppose, imagine"
+
+[[definitions.examples]]
+tok = "**pilin** mi la tenpo pi jaki Kowi li kama pini."
+eng = "I **figured** Covid was over by now."

@@ -1,0 +1,26 @@
+keyword = "force"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "wawa"
+eng = "power, energy"
+
+[[definitions.examples]]
+tok = "ona li lon tomo lili lon telo suli la ona li ken a pilin e **wawa** ona."
+eng = "Being in a small boat on a great ocean, she really felt the **force** of the water."
+
+[[definitions.examples]]
+tok = "**wawa** li wawa ale, ala li ken pini e ona. sinpin li wawa ale li ken pini e ale. ona li kama wan la seme li kama?"
+eng = "Who would win, an unstoppable **force** or an immovable object?"
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "{lon, tan} wile ala"
+eng = "make someone act against their will"
+
+[[definitions.examples]]
+tok = "mi pana e moku tawa jan mi **lon wile ala ona**."
+eng = "I **forced** my kid to eat."

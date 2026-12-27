@@ -1,0 +1,12 @@
+keyword = "yellow"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "jelo"
+eng = "a color"
+
+[[definitions.examples]]
+tok = "o pini e jan ilo kepeken nena **jelo** pi monsi ona."
+eng = "Turn off the robot with the **yellow** button on his back."

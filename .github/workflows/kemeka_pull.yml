@@ -1,0 +1,36 @@
+name: Pull lipu Kemeka
+
+on:
+  schedule:
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: kemeka
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  pull:
+    if: github.repository_id == 725204941 # lipu-linku/sona
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: ./.github/actions/setup
+
+      - name: Pull lipu Kemeka
+        run: uv run --locked scripts/kemeka_pull.py
+
+      - name: Validate data
+        run: ./scripts/validate.sh
+
+      - uses: ./.github/actions/merge-sync
+        with:
+          branch: kemeka-sync
+          title: Sync lipu Kemeka
+          body: Data from the lipu Kemeka spreadsheet, imported by `scripts/kemeka_pull.py`.
+          token: ${{ github.token }}

@@ -1,0 +1,12 @@
+keyword = "bat an eye"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "pini (sike) e lukin"
+eng = "to close (often repeatedly)"
+
+[[definitions.examples]]
+tok = "meli lili li **pini sike e lukin** ona la o sona e ni: ona li ken ala pali ike."
+eng = "When a young girl **bats her eyes** at you, you know that she can do no wrong."

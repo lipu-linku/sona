@@ -1,0 +1,12 @@
+keyword = "meme"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "sitelen musi"
+eng = "a funny internet image"
+
+[[definitions.examples]]
+tok = "jan majuna ale li wile pana e **sitelen musi** tawa mi, taso mi sona ala e musi."
+eng = "All the older folk are trying to show me **memes**, but I don't get the joke."

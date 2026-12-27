@@ -1,0 +1,12 @@
+keyword = "cause of"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "prep"
+tok = "tan"
+eng = "a shortening of \"[because of]\""
+
+[[definitions.examples]]
+tok = "ale li **tan** ona a!"
+eng = "It's all **'cause of** him!"

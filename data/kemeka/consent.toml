@@ -1,0 +1,16 @@
+keyword = "consent"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ken, wile"
+eng = "permission"
+
+[[definitions.examples]]
+tok = "mi pali e kalama musi li wile kepeken kalama pi uta sina lon ona. sina **ken** ala **ken** e ni?"
+eng = "I want to use your voice in my new song. Do you **consent** to that?"
+
+[[definitions.examples]]
+tok = "unpa pona la jan ale o **wile** e unpa."
+eng = "**Consent** is important for healthy sex."

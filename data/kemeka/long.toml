@@ -1,0 +1,30 @@
+keyword = "long"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "adj"
+tok = "suli (sama palisa); suli lon {poka, sinpin, ...}"
+eng = "large on one axis, but narrow on the others"
+
+[[definitions.examples]]
+tok = "mi moku e pan **suli** a."
+eng = "I ate a really **long** baguette."
+
+[[definitions.examples]]
+tok = "musi la tomo li **suli lon nasin sinpin monsi** li lili lon poka."
+eng = "It's funny how the car is **long towards the back** and really narrow on the sides."
+
+[[definitions]]
+enumeration = "2"
+pos = "adj"
+tok = "suli (tenpo)"
+eng = "taking a lot of time"
+
+[[definitions.examples]]
+tok = "ona li toki lon tenpo **suli** a!"
+eng = "He was talking for so **long**!"
+
+[[definitions.examples]]
+tok = "tawa kama li **suli**. — ike."
+eng = "It's gonna be a **long** walk. — Ugh."

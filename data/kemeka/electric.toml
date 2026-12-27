@@ -1,0 +1,12 @@
+keyword = "electric"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "(kepeken) wawa (ilo)"
+eng = "using electricity (physics phenomenon) to function"
+
+[[definitions.examples]]
+tok = "ilo ni pi seli pan li **kepeken wawa**."
+eng = "This is an **electric** toaster."

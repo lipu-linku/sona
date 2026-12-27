@@ -1,0 +1,12 @@
+keyword = "reason"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "tan"
+eng = "motivation"
+
+[[definitions.examples]]
+tok = "jan li utala e mi, taso mi sona ala a e **tan!**"
+eng = "People keep arguing with me, but I don't know the **reason!**"

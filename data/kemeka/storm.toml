@@ -1,0 +1,12 @@
+keyword = "storm"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "kon {utala, wawa}"
+eng = "chaotic [weather] involving strong wind or rain, and often flashes of lightning"
+
+[[definitions.examples]]
+tok = "**kon** li kama **utala wawa** lon tenpo poka."
+eng = "A **storm** is coming."

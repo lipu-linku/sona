@@ -1,0 +1,12 @@
+keyword = "two"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "num"
+tok = "tu"
+eng = "(number)"
+
+[[definitions.examples]]
+tok = "jan **tu** li lon tomo ni."
+eng = "**Two** people are in that building."

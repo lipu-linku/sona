@@ -1,0 +1,22 @@
+keyword = "creative"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "{ken, wile} pali (e ijo sin)"
+eng = "able or willing to create new things"
+
+[[definitions.examples]]
+tok = "lawa mi li **wile pali e ijo sin** lon tenpo mute."
+eng = "I have a very **creative** mind."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "musi"
+eng = "imaginatively and expressively novel"
+
+[[definitions.examples]]
+tok = "mi lukin ala e nasin **musi** ni pi nimi 'kala' lon ale pi tenpo pini."
+eng = "I've never seen 'kala' used in such a **creative** way before."

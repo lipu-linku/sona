@@ -1,0 +1,20 @@
+keyword = "choose"
+notes = "By listing the options, you can imply the act of choosing without dedicating a verb to it:  \n*jan lili li lukin e kili loje e kili laso li **moku** e kili loje.*  \nThe child looked at the red apple and the green apple and **chose to eat** the red one."
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "toki e wile, pana e wile, sona e pona, sona e wile, wile, etc."
+eng = "to designate one option of many as the desired option, to know which option is best"
+
+[[definitions.examples]]
+tok = "mi **toki e wile** mi a!"
+eng = "I've **made my choice**!"
+
+[[definitions.examples]]
+tok = "mi **sona** ala e ni: nasin seme li **pona**?"
+eng = "I don't know which path to **choose**."
+
+[[definitions.examples]]
+tok = "mi **wile** e suwi loje."
+eng = "I **choose** the red candy."

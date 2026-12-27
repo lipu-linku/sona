@@ -1,0 +1,12 @@
+keyword = "currant"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "kili (lili) (mute)"
+eng = "a small berry"
+
+[[definitions.examples]]
+tok = "mi pali e ko tan **kili mute lili** li pana e ona tawa pan mi."
+eng = "I made a preserve from **currants** and spread it on my toast."

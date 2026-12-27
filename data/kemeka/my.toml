@@ -1,0 +1,22 @@
+keyword = "my"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "adj"
+tok = "mi"
+eng = "possessive of '[I]'"
+
+[[definitions.examples]]
+tok = "mi ken ala lukin e lipu **mi**."
+eng = "I can't find **my** book."
+
+[[definitions]]
+enumeration = "2"
+pos = "interj"
+tok = "a"
+eng = "short for 'my [god]'"
+
+[[definitions.examples]]
+tok = "**a**, kiwen uta sina li suli a!"
+eng = "**My**, what big teeth you have!"

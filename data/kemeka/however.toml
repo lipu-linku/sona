@@ -1,0 +1,22 @@
+keyword = "however"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "taso"
+eng = "[but]"
+
+[[definitions.examples]]
+tok = "jan la mi o ona ala. **taso** mi kute ala li ona a."
+eng = "He said not to do it. **However**, I did it anyway."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "{ijo} ale, nasin ale"
+eng = "in any manner"
+
+[[definitions.examples]]
+tok = "sina **ken** toki **pi nasin ale** tawa ona. ona li awen sona ala."
+eng = "**However** you explain it to him, he still won't get it."

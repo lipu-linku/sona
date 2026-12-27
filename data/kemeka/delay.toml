@@ -1,0 +1,16 @@
+keyword = "delay"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "tenpo; (tenpo) lape; tenpo li kama suli"
+eng = "time before something happens; event that increases the time before another event happens"
+
+[[definitions.examples]]
+tok = "nasin pi sinpin mi li pakala la tomo o **lape**. ni la **tenpo** tawa mi **li kama suli**."
+eng = "The train suffered **delays** due to a fault on the railroad ahead. Accordingly, our arrival was **delayed**."
+
+[[definitions.examples]]
+tok = "mi pana e kalama la **tenpo** lili **li weka** la ona li kama sin."
+eng = "The sound echoed back after a short **delay**."

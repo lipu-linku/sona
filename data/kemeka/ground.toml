@@ -1,0 +1,12 @@
+keyword = "ground"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "ma"
+eng = "a solid and walkable surface"
+
+[[definitions.examples]]
+tok = "ilo waso li tawa anpa li kama lon **ma**."
+eng = "The plane flew down and hit the **ground**."

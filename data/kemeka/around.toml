@@ -1,0 +1,56 @@
+keyword = "around"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "prep"
+tok = "lon, lon poka, lon selo"
+eng = "surrounding, enclosing"
+
+[[definitions.examples]]
+tok = "mi pana e kili suwi **lon** ale pi **selo** pan."
+eng = "I placed cute strawberries all **around** the cake's perimeter."
+
+[[definitions]]
+enumeration = "2"
+pos = "prep"
+tok = "lon selo, lon weka, lon ala"
+eng = "on the edge of or away from"
+
+[[definitions.examples]]
+tok = "mi tawa **lon selo** pi supa awen."
+eng = "We walked **around** the parking lot."
+
+[[definitions.examples]]
+tok = "nasin suli li pini la mi tawa **lon** ona **ala**."
+eng = "The highway was closed, so I made sure to drive **around** it."
+
+[[definitions]]
+enumeration = "3"
+pos = "prep"
+tok = "lon ale"
+eng = "throughout, all over"
+
+[[definitions.examples]]
+tok = "sona li **lon ale** pi tomo ni. sina wan e ona ale la sina ken weka."
+eng = "There are clues scattered **around** the room. If you find them all, you'll be able to leave."
+
+[[definitions]]
+enumeration = "4"
+pos = "prep"
+tok = "lon"
+eng = "at, near"
+
+[[definitions.examples]]
+tok = "sina **lon** ma ni lon tenpo mute anu seme?"
+eng = "Are you **around** this place often?"
+
+[[definitions]]
+enumeration = "5"
+pos = "adj"
+tok = "lon"
+eng = "present"
+
+[[definitions.examples]]
+tok = "kulupu pona li **lon** la tenpo moku li kama pona."
+eng = "Dinnertime is better when friends are **around**."

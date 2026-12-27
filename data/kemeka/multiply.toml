@@ -1,0 +1,22 @@
+keyword = "multiply"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "(kama) mute"
+eng = "to become many"
+
+[[definitions.examples]]
+tok = "soweli li unpa mute li **kama mute** lon tenpo lili."
+eng = "Rabbits **multiply** rapidly by reproducing."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "pana lon tenpo..."
+eng = "in arithmetic"
+
+[[definitions.examples]]
+tok = "mi **pana** e nanpa tu **lon tenpo** tu wan la nanpa luka wan li kama."
+eng = "Two **multiplied by** three is six."

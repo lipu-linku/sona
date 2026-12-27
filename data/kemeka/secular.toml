@@ -1,0 +1,12 @@
+keyword = "secular"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "adj"
+tok = "sewi ala"
+eng = "not related to religion"
+
+[[definitions.examples]]
+tok = "lipu ni li lipu nanpa wan pi **sewi ala** lon ma Elopa. tenpo pini la lipu ale li sewi."
+eng = "This was the first **secular** book in Europe. Before that, all books were sacred."

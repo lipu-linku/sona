@@ -1,0 +1,42 @@
+keyword = "christmas"
+notes = ""
+
+[[definitions]]
+enumeration = "1a"
+pos = "n"
+tok = "(tenpo) suno pana, tenpo pana"
+eng = "day or time of giving"
+
+[[definitions.examples]]
+tok = "mi kama jo e seme lon **suno pana**..."
+eng = "What will I receive for **Christmas**..."
+
+[[definitions]]
+enumeration = "1b"
+pos = "n"
+tok = "tenpo pi weka pali"
+eng = "break (from work) due to the holiday season"
+
+[[definitions.examples]]
+tok = "mi **weka** tan **pali** la mi musi lon kulupu mi."
+eng = "During **Christmas** break I enjoy time with my family."
+
+[[definitions]]
+enumeration = "1c"
+pos = "n"
+tok = "(tenpo) suno pi jan Santa"
+eng = "the day associated with Santa Claus"
+
+[[definitions.examples]]
+tok = "jan lili ale li pilin wawa li awen tan **tenpo** pimeja ni: **jan Santa** li kama li pana e musi sin tawa ona."
+eng = "All the children wait eagerly for **Christmas** night, when Santa Claus will bring gifts to them."
+
+[[definitions]]
+enumeration = "1d"
+pos = "n"
+tok = "(tenpo) suno ni: jan Jesu li kama lon"
+eng = "the day Jesus was born"
+
+[[definitions.examples]]
+tok = "nasin Kito la, **tenpo suno ni** li sewi a tan ni: tenpo ni la, **jan Jesu li kama lon** la, sewi li kama jan."
+eng = "In Christianity, Christmas is holy because on this day, they believe Jesus was born, and thus God became human."

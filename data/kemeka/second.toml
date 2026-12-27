@@ -1,0 +1,22 @@
+keyword = "second"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "nanpa tu"
+eng = "after the first but before the third"
+
+[[definitions.examples]]
+tok = "kulupu poka ona li wile e mani. ni la ona li open e pali ona **nanpa tu**."
+eng = "To sustain the family she had to take a **second** job."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "tenpo lili"
+eng = "a very short period of time"
+
+[[definitions.examples]]
+tok = "o awen lon **tenpo lili** o pilin e sona sin."
+eng = "Let's pause for a **second** to review what we've learned today."

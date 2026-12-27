@@ -1,0 +1,32 @@
+keyword = "face"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "lukin"
+eng = "to turn one's face towards, looking at"
+
+[[definitions.examples]]
+tok = "o **lukin** e suno."
+eng = "**Face** the light."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "sinpin"
+eng = "the front part, especially of a human head"
+
+[[definitions.examples]]
+tok = "jan li utala e sina la sina kama ala kama sona e **sinpin** ona?"
+eng = "Did you remember the **face** of the person who attacked you?"
+
+[[definitions]]
+enumeration = "3"
+pos = "n"
+tok = "pilin, kulupu; kama {ijo} tawa kulupu"
+eng = "reputation, public image"
+
+[[definitions.examples]]
+tok = "mi wile ala **kama ike** tawa jan ale!"
+eng = "I don't want to **lose face** before everyone!"

@@ -1,0 +1,12 @@
+keyword = "calm"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "adj"
+tok = "utala ala"
+eng = "not violent or aggressive"
+
+[[definitions.examples]]
+tok = "ilo mi li kama tawa lon telo la telo li **tawa utala ala**."
+eng = "The sea was **calm** when we set out."

@@ -1,0 +1,36 @@
+keyword = "system"
+notes = "In the case of plural systems, the word *kulupu* is not a universally used headnoun, and could potentially be confused with other meanings without sufficient context."
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "nasin"
+eng = "a method of organization"
+
+[[definitions.examples]]
+tok = "jan poka mi li wile awen sona e ijo la ona li kepeken **nasin** pona tawa ni."
+eng = "My friend has a good **system** for when he wants to remember something."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "ilo"
+eng = "operating system on a computer"
+
+[[definitions.examples]]
+tok = "ona li kepeken **ilo** Linu lon tenpo ale."
+eng = "They daily-drive a Linux **system**."
+
+[[definitions]]
+enumeration = "3"
+pos = "n"
+tok = "kulupu"
+eng = "a plural group in one brain"
+
+[[definitions.examples]]
+tok = "jan ante **kulupu** li lawa e sijelo lon tenpo mute. mi ni lon tenpo lili taso."
+eng = "Other **system** members front way more often than I do."
+
+[[definitions.examples]]
+tok = "tenpo mute la **kulupu** lawa mi li kama ante."
+eng = "My **system** changes a lot."

@@ -1,0 +1,12 @@
+keyword = "card"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "lipu"
+eng = "a small, flat, and usually rectangular piece of paper or plastic"
+
+[[definitions.examples]]
+tok = "mi esun kepeken **lipu** mi."
+eng = "I'll pay by **card**."

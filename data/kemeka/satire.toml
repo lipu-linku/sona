@@ -1,0 +1,12 @@
+keyword = "satire"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "{toki, lipu, sitelen} (ike) musi"
+eng = "(of media) the act of making fun of the subject, usually to highlight problems with keeping or changing it"
+
+[[definitions.examples]]
+tok = "lawa ma mi li ike suli ni la, kulupu Anjen kin li ken ala **toki ike** wawa e ona."
+eng = "My government is so evil, not even The Onion can make good **satire** of it."

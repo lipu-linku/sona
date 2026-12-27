@@ -1,0 +1,12 @@
+keyword = "wheelchair"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "supa tawa, ilo tawa, ilo sike"
+eng = "chair on wheels used for transport when one's legs are weak"
+
+[[definitions.examples]]
+tok = "monsi tomo la nasin kama li jo ala e leko. sina **tawa** kepeken **ilo sike** la ni li ken pona tawa sina."
+eng = "There's a ramp behind the building, which may be useful if you're using a **wheelchair**."

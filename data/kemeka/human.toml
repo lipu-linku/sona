@@ -1,0 +1,12 @@
+keyword = "human"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "jan"
+eng = "person"
+
+[[definitions.examples]]
+tok = "pini la mi ken kama **jan**."
+eng = "I'll be **human** after all."

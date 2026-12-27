@@ -1,0 +1,12 @@
+keyword = "crash course"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "nasin pi kama sona, nasin pi tenpo lili"
+eng = "a quick method of learning about a topic, usually surface level"
+
+[[definitions.examples]]
+tok = "mi o pana e sona toki tawa sina kepeken **nasin pi tenpo lili.**"
+eng = "I should teach you linguistics using a **crash course.**"

@@ -1,0 +1,12 @@
+keyword = "worker"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "jan pali"
+eng = "a person who dedicates a large amount of time to the creation or maintenance of a good"
+
+[[definitions.examples]]
+tok = "**jan pali** pi ma ale o wan!"
+eng = "**Workers** of the world, unite!"

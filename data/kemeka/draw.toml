@@ -1,0 +1,42 @@
+keyword = "draw"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "sitelen"
+eng = "to depict visually"
+
+[[definitions.examples]]
+tok = "mi sona **sitelen** e waso."
+eng = "I know how to **draw** birds."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "(kama) jo"
+eng = "to randomly [take] from a pile"
+
+[[definitions.examples]]
+tok = "o **kama jo** e lipu tu."
+eng = "**Draw** two cards."
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "kama e {wile, musi}"
+eng = "to cause an interest or desire"
+
+[[definitions.examples]]
+tok = "tenpo ale la mun sewi li **musi** tawa mi."
+eng = "I've always **been drawn** to the night sky."
+
+[[definitions]]
+enumeration = "4"
+pos = "n"
+tok = "pini musi pi jan sewi ala"
+eng = "end of a game with no winner"
+
+[[definitions.examples]]
+tok = "musi li kama lon ni: **jan ala li ken anpa e jan ante.**"
+eng = "The game came to a **draw**."

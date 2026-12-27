@@ -1,0 +1,16 @@
+keyword = "woman"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "(jan) meli"
+eng = "feminine person, often an adult"
+
+[[definitions.examples]]
+tok = "kulupu **meli** pi ma Intonesija li wile anpa e nasin ike mije."
+eng = "The **women's** association in Indonesia wants to bring down the patriarchy."
+
+[[definitions.examples]]
+tok = "mi **meli**. taso mi wile ala namako pi pona lukin e sinpin mi."
+eng = "I am a **woman**, but I do not like to wear make-up."

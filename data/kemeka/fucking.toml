@@ -1,0 +1,12 @@
+keyword = "fucking"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "adj"
+tok = "a, mute, wawa (see [very])"
+eng = "(vulgar intensifier)"
+
+[[definitions.examples]]
+tok = "ale li ike **a** lon mi."
+eng = "It's **fucking** over for me."

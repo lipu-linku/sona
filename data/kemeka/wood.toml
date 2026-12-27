@@ -1,0 +1,12 @@
+keyword = "wood"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "kiwen kasi, kasi kiwen"
+eng = "solid, thick parts of a tree"
+
+[[definitions.examples]]
+tok = "supa noka li sama lukin tawa **kiwen kasi**. taso ona li kasi ala."
+eng = "The floor looks like **wood**, but it is not."

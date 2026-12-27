@@ -1,0 +1,32 @@
+keyword = "steam"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "seli (kon)"
+eng = "to cook over boiling water in the air"
+
+[[definitions.examples]]
+tok = "o pana ala e kili tawa telo. o seli e telo, o pana e kili tawa sewi telo."
+eng = "You don't boil the vegetables. You boil the water, then **steam** the vegetables over it."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "kon (seli)"
+eng = "water vapor, or the clouds it forms as it condenses"
+
+[[definitions.examples]]
+tok = "ma ni pi kasi suli li seli mute li telo mute la **kon kin li telo mute**."
+eng = "The rainforest is so hot and wet that even the air is thick with **steam**."
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "pilin ike, pilin utala"
+eng = "angered, frustrated"
+
+[[definitions.examples]]
+tok = "ona li anpa lon musi lon tenpo mute la ona li **pilin utala** a."
+eng = "He got beat so many times in his game, he was **steaming**."

@@ -1,0 +1,12 @@
+keyword = "jump"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "tawa sewi"
+eng = "to use one's legs to propel oneself upwards"
+
+[[definitions.examples]]
+tok = "jan lili li **tawa sewi** lon sike."
+eng = "The children **jumped** periodically."

@@ -1,0 +1,12 @@
+keyword = "truth"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "lon"
+eng = "that which is [true]"
+
+[[definitions.examples]]
+tok = "mi la, **ale ni** li **lon** li nasa ala tawa jan ale."
+eng = "We hold **these truths** to be self-evident."

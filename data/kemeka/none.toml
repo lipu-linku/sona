@@ -1,0 +1,20 @@
+keyword = "none"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ala, (ijo) ala, (jan) ala, ale... ala"
+eng = "not any; no one"
+
+[[definitions.examples]]
+tok = "ona **ala** li sona e ni, anu seme?"
+eng = "**None** of them know about this, right?"
+
+[[definitions.examples]]
+tok = "**jan ala** li ken tawa."
+eng = "**None** shall pass."
+
+[[definitions.examples]]
+tok = "nimi **ale** ni li lon **ala** lipu sewi pi nasin Jesu."
+eng = "**None** of these words are in the Bible."

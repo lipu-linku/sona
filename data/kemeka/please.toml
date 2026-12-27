@@ -1,0 +1,22 @@
+keyword = "please"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "interj"
+tok = "(o) ∅"
+eng = "(forms polite requests)"
+
+[[definitions.examples]]
+tok = "tawa la luka sina en noka sina o awen lon insa tomo lon tenpo ale."
+eng = "**Please** keep your arms and legs inside the vehicle at all times."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "pona e (pilin)"
+eng = "make happy"
+
+[[definitions.examples]]
+tok = "ale la mi sona ala **pona e pilin** sina."
+eng = "I never really know how to **please** you."

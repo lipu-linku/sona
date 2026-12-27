@@ -1,0 +1,22 @@
+keyword = "hundred"
+notes = "*wan ale* (abbreviated *WA*) follows the [nasin nanpa pona](https://sona.pona.la/wiki/nasin_nanpa_pona) principle, which is adopted by most proficient speakers. Before NNP the common principle would yield *ale*, which is ambiguous with '[all]', but still in use."
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "mute"
+eng = "a large amount"
+
+[[definitions.examples]]
+tok = "sina majuna **mute** anu seme?"
+eng = "What are you, a **hundred** years old?"
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "(wan) ale"
+eng = "precisely ten tens"
+
+[[definitions.examples]]
+tok = "o pana e mani **wan ale**."
+eng = "That will be $**100**."

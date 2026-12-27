@@ -1,0 +1,22 @@
+keyword = "else"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "ante"
+eng = "other"
+
+[[definitions.examples]]
+tok = "mi olin a e sina. ijo **ante** ala li suli sama tawa mi."
+eng = "I love you like nothing **else**."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "(ni) ala la"
+eng = "in the other situation"
+
+[[definitions.examples]]
+tok = "mi o ken pona e pakala. **ken ala la** ale pi pali mi li pini."
+eng = "We've got to fix the problem, **or else** the whole project is going to end."

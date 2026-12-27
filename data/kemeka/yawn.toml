@@ -1,0 +1,12 @@
+keyword = "yawn"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "mu lape"
+eng = "a vocalization made when one is sleepy"
+
+[[definitions.examples]]
+tok = "mi pali lon lipu Kemeka lon tenpo lape la mi **mu lape** mute."
+eng = "I'm working on lipu Kemeka at my bedtime, so I'm **yawning** a lot."

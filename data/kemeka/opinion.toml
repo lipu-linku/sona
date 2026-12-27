@@ -1,0 +1,12 @@
+keyword = "opinion"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "pilin"
+eng = "a subjective thought or idea"
+
+[[definitions.examples]]
+tok = "**pilin** mi la jan ala li ken toki pona."
+eng = "In my **opinion,** nobody can speak clearly enough."

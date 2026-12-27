@@ -1,0 +1,22 @@
+keyword = "church"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "tomo (pi nasin) sewi"
+eng = "a building for religious services (especially in Christianity)"
+
+[[definitions.examples]]
+tok = "**tomo sewi** pi kulupu mi li pona tawa lukin."
+eng = "Our community's **church** is beautiful."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "kulupu pi nasin sewi"
+eng = "a community of religious believers"
+
+[[definitions.examples]]
+tok = "ona li weka tan **kulupu pi nasin sewi**."
+eng = "She left the **church**."

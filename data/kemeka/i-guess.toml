@@ -1,0 +1,12 @@
+keyword = "I guess"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "anu seme; a; ∅"
+eng = "as far as I know (used as a hedge)"
+
+[[definitions.examples]]
+tok = "mi en sina li ante mute ala **anu seme**."
+eng = "**I guess** you and me aren't so different."

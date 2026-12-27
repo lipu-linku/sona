@@ -1,0 +1,36 @@
+keyword = "throw"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "pana (wawa), weka"
+eng = "to toss, to hurl; to release with force"
+
+[[definitions.examples]]
+tok = "o **pana** e sike tawa mi!"
+eng = "**Throw** me the ball!"
+
+[[definitions.examples]]
+tok = "mi **weka** e kiwen tawa telo suli."
+eng = "I **threw** the pebble into the lake."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "ike"
+eng = "(of a game) to play badly"
+
+[[definitions.examples]]
+tok = "seme la, ona li ken musi pi **ike** ni a?"
+eng = "How could they have **thrown** the game like that?"
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "pana (e ike), pini (tan ike)"
+eng = "(of a computer) to trigger an error"
+
+[[definitions.examples]]
+tok = "ilo li alasa kipisi e nanpa tawa ala la, ona li pini li **mu** e ike."
+eng = "When the program tries to divide by zero, it stops and **throws** an error."

@@ -1,0 +1,12 @@
+keyword = "those"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ni (weka)"
+eng = "(distal determiner or pronoun)"
+
+[[definitions.examples]]
+tok = "kulupu **ni** li ike a. o kute ala e toki ike ona."
+eng = "**Those** guys are assholes. Don't pay any mind to their bickering."

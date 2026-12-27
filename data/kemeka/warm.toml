@@ -1,0 +1,12 @@
+keyword = "warm"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "adj"
+tok = "seli lili, seli pona"
+eng = "of a somewhat high temperature"
+
+[[definitions.examples]]
+tok = "telo sina li awen **seli** pona."
+eng = "Your tea is still **warm**."

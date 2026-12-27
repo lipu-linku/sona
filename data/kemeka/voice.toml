@@ -1,0 +1,32 @@
+keyword = "voice"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "kalama (uta)"
+eng = "the sound produced by someone's vocal chords"
+
+[[definitions.examples]]
+tok = "mi pilin ike a tawa **kalama uta** mi."
+eng = "I hate my **voice**."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "toki"
+eng = "to express verbally, utter"
+
+[[definitions.examples]]
+tok = "taso la mi wile **toki** e pilin mi."
+eng = "I just want to **voice** my opinion."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "(pana e) kalama toki"
+eng = "to be a voice actor for"
+
+[[definitions.examples]]
+tok = "musi pi tomo waso la jan Ele Asi li **kalama e toki** pi soweli Kin."
+eng = "Alex Hirsch **voiced** King in The Owl House."

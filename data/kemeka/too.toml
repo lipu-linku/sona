@@ -1,0 +1,26 @@
+keyword = "too"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "kin"
+eng = "likewise, [also]"
+
+[[definitions.examples]]
+tok = "mi kama lukin e lipu pona. sina **kin** o lukin."
+eng = "I've found this cool book, you should check it out **too**."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "(mute) ike"
+eng = "to an excessive degree"
+
+[[definitions.examples]]
+tok = "sina suli **ike** la sina ken ala tawa insa pi tomo ni."
+eng = "You cannot enter this vehicle if you are **too** tall."
+
+[[definitions.examples]]
+tok = "mi ken ala moku e telo ni. ona li suwi pi **mute ike**."
+eng = "I can't drink this tea, it's **too** sweet."

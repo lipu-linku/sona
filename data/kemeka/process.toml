@@ -1,0 +1,12 @@
+keyword = "process"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "nasin"
+eng = "method, means"
+
+[[definitions.examples]]
+tok = "**nasin** ni la mi ken weka e jaki tan telo."
+eng = "Using this **method**, we can filter the water."

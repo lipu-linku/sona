@@ -1,0 +1,16 @@
+keyword = "stay"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "awen"
+eng = "to remain"
+
+[[definitions.examples]]
+tok = "utala pi lupa ma o **awen** lon lupa ma."
+eng = "What happens in the pit **stays** in the pit."
+
+[[definitions.examples]]
+tok = "mi wile a awen, taso sijelo li wile lape."
+eng = "I really want to **stay**, but I've gotta catch some z's."

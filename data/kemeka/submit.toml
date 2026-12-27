@@ -1,0 +1,26 @@
+keyword = "submit"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "anpa"
+eng = "to give in to the will of another"
+
+[[definitions.examples]]
+tok = "mi **anpa** tawa wile pi akesi suli."
+eng = "I **submit** to the will of the great dragon."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "pana"
+eng = "to give or turn in something in response to a request or demand"
+
+[[definitions.examples]]
+tok = "awen la sina **pana** ala e pali sina tawa mi!"
+eng = "You still haven't **submitted** your homework to me!"
+
+[[definitions.examples]]
+tok = "o **pana** e nimi ken akesi lon ni."
+eng = "Please **submit** your tortoise name ideas here."

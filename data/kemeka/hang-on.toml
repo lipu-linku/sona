@@ -1,0 +1,12 @@
+keyword = "hang on"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "awen"
+eng = "to wait"
+
+[[definitions.examples]]
+tok = "**o awen.** mi wile lukin e lipu ni."
+eng = "**Hang on.** I want to read this flyer."

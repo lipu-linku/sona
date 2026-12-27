@@ -1,0 +1,12 @@
+keyword = "say"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "toki"
+eng = "to communicate verbally"
+
+[[definitions.examples]]
+tok = "ona li **toki** e ni: ma li supa!"
+eng = "He **said** that the Earth was flat!"

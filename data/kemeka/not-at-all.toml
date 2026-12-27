@@ -1,0 +1,22 @@
+keyword = "not at all"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "ala a"
+eng = "not in the slightest"
+
+[[definitions.examples]]
+tok = "ona tu li sama **ala a**."
+eng = "The two of them are **not at all** alike."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "ale li pona"
+eng = "don't worry about it"
+
+[[definitions.examples]]
+tok = "— ike mi a. — ike ala! **ale li pona**."
+eng = "— Oh, I'm sorry. — **Not at all**."

@@ -1,0 +1,32 @@
+keyword = "oil"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "telo, ko; li tawa seli moku"
+eng = "animal or plant fat used for cooking"
+
+[[definitions.examples]]
+tok = "**telo** ni li **tawa seli moku**."
+eng = "This **oil** is for cooking food."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "telo, telo pimeja"
+eng = "liquid fuel made from ancient organic matter, e.g. petrol"
+
+[[definitions.examples]]
+tok = "a, mi o sin e **telo** lon ilo mi."
+eng = "Ugh, I should really refill the **oil** in my car."
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "pana e telo"
+eng = "to grease a mechanism to make it perform better"
+
+[[definitions.examples]]
+tok = "mi **pana e telo tawa** lon linja pi ilo mi."
+eng = "I **oiled** the chain on my bike."

@@ -1,0 +1,22 @@
+keyword = "ass"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "monsi"
+eng = "butt"
+
+[[definitions.examples]]
+tok = "mi tawa anpa li pakala e **monsi** mi!"
+eng = "I fell down and hurt my **ass**!"
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "soweli"
+eng = "donkey"
+
+[[definitions.examples]]
+tok = "mi tawa anpa tan **soweli** mi tawa ma!"
+eng = "I fell off my **ass** onto the floor!"

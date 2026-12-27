@@ -206,6 +206,22 @@ const app = new Hono()
         );
   })
 
+  .get("/kemeka", async (c) => {
+    const data = await fetchData("kemeka");
+    return c.json(data, 200);
+  })
+  .get("/kemeka/:keyword", zValidator("param", z.object({ keyword: z.string() })), async (c) => {
+    const data = await fetchData("kemeka");
+    const keyword = c.req.param("keyword");
+    const entry = data[keyword];
+    return entry
+      ? c.json({ success: true as const, data: entry }, 200)
+      : c.json(
+          { success: false as const, message: `Could not find the kemeka entry ${keyword}` },
+          400,
+        );
+  })
+
   .get("/languages", async (c) => {
     const data = await fetchData("languages");
     return c.json(data, 200);

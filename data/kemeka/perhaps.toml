@@ -1,0 +1,12 @@
+keyword = "perhaps"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ken (la)"
+eng = "[maybe]"
+
+[[definitions.examples]]
+tok = "**ken la** jan pi kulupu mi a li moli e ona."
+eng = "**Perhaps** the murderer is even one of us?"

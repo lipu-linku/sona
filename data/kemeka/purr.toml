@@ -1,0 +1,12 @@
+keyword = "purr"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "mu, mu lili (tan pilin suwi)"
+eng = "quiet, continuous vocalization by cats that usually signals content or comfort"
+
+[[definitions.examples]]
+tok = "mi luka suwi e monsi soweli kepeken palisa la ona li awen **mu lili** suwi."
+eng = "When I scritch the cat's back, it keeps **purring** contentedly."

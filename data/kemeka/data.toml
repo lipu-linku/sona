@@ -1,0 +1,16 @@
+keyword = "data"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "sona, nanpa"
+eng = "statistical information"
+
+[[definitions.examples]]
+tok = "**nanpa** la jan li kama ken moku e kon pi kasi nasa la jan sin mute ala li kama ni."
+eng = "The **data** shows no significant increase in marijuana consumption after it was legalized."
+
+[[definitions.examples]]
+tok = "lipu li toki e sona pi ma ale la tenpo mute la **sona** li lon ala ma pi kulupu Kalali."
+eng = "Many world-map infographics have no **data** for Greenland."

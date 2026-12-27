@@ -1,0 +1,26 @@
+keyword = "really"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "adj"
+tok = "mute, a"
+eng = "very, a lot of (a quality)"
+
+[[definitions.examples]]
+tok = "tomo musi ni li suli **mute**!"
+eng = "This theme park is **really** big!"
+
+[[definitions.examples]]
+tok = "ma moli li nasa **a**..."
+eng = "Graveyards are **really** spooky..."
+
+[[definitions]]
+enumeration = "2"
+pos = "interj"
+tok = "anu seme"
+eng = "qualifying or rhetorical question"
+
+[[definitions.examples]]
+tok = "ni li lon **anu seme**?"
+eng = "Is that **really** true?"

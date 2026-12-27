@@ -1,0 +1,12 @@
+keyword = "equate"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "sama"
+eng = "to consider equal"
+
+[[definitions.examples]]
+tok = "o sona: utala la kulupu kama en kulupu awen li **sama** ala."
+eng = "We should not **equate** the occupied with the occupier."

@@ -1,0 +1,12 @@
+keyword = "omit"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "weka e, pana ala e, toki ala e"
+eng = "to not include something"
+
+[[definitions.examples]]
+tok = "taso ona li **weka** e sona ni: jan ni li lape lon tenpo moli!"
+eng = "But she **omitted** the fact that this person was sleeping at the time of the murder!"

@@ -1,0 +1,12 @@
+keyword = "taxonomy"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "nasin ... tan {mama, open}; sona tan"
+eng = "grouping of species based on genetic origin"
+
+[[definitions.examples]]
+tok = "**sona** pi **tan** kasi li wawa tawa mi."
+eng = "Plant **taxonomy** is fascinating."

@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "propertyNames": {
+    "$ref": "#/$defs/__schema0"
+  },
+  "additionalProperties": {
+    "$ref": "#/$defs/__schema1"
+  },
+  "description": "lipu Kemeka entries by normalized keyword ID.",
+  "$defs": {
+    "__schema0": {
+      "type": "string",
+      "minLength": 1,
+      "description": "A unique identifier for an object in Linku. Generally named after the object."
+    },
+    "__schema1": {
+      "type": "object",
+      "properties": {
+        "keyword": {
+          "$ref": "#/$defs/__schema2"
+        },
+        "notes": {
+          "$ref": "#/$defs/__schema3"
+        },
+        "definitions": {
+          "$ref": "#/$defs/__schema4"
+        }
+      },
+      "required": [
+        "keyword",
+        "notes",
+        "definitions"
+      ],
+      "additionalProperties": false,
+      "description": "An English keyword and its lipu Kemeka definitions. Text uses the source Markdown."
+    },
+    "__schema2": {
+      "type": "string",
+      "minLength": 1,
+      "description": "An English keyword."
+    },
+    "__schema3": {
+      "type": "string",
+      "description": "Freeform commentary about the entry. Markdown."
+    },
+    "__schema4": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/__schema5"
+      },
+      "description": "The list of distinct meanings denoted by the keyword."
+    },
+    "__schema5": {
+      "type": "object",
+      "properties": {
+        "enumeration": {
+          "type": "string",
+          "description": "Enumeration of the sense. Typically integer + optional letter."
+        },
+        "pos": {
+          "type": "string",
+          "description": "Part of speech of the English sense."
+        },
+        "tok": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The Toki Pona translation matching the sense in English. Markdown."
+        },
+        "eng": {
+          "type": "string",
+          "minLength": 1,
+          "description": "An explanation of the sense in English. Markdown."
+        },
+        "examples": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/__schema6"
+          },
+          "description": "The list of examples of how this meaning is used in a sentence."
+        }
+      },
+      "required": [
+        "enumeration",
+        "pos",
+        "tok",
+        "eng",
+        "examples"
+      ],
+      "additionalProperties": false
+    },
+    "__schema6": {
+      "type": "object",
+      "properties": {
+        "tok": {
+          "type": "string",
+          "minLength": 1,
+          "description": "A sentence in Toki Pona. Markdown."
+        },
+        "eng": {
+          "type": "string",
+          "minLength": 1,
+          "description": "A sentence in English. Markdown."
+        }
+      },
+      "required": [
+        "tok",
+        "eng"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

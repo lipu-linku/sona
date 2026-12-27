@@ -1,0 +1,16 @@
+keyword = "search"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "alasa"
+eng = "to look for"
+
+[[definitions.examples]]
+tok = "mi **alasa** e sitelen musi lon ilo Jutu."
+eng = "I **searched** for funny videos on YouTube."
+
+[[definitions.examples]]
+tok = "ona li **alasa** sona e ale."
+eng = "She was **searching** for the answer to everything."

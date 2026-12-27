@@ -1,0 +1,12 @@
+keyword = "shark"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "kala suli"
+eng = "a large carnivorous fish"
+
+[[definitions.examples]]
+tok = "sama **kala suli** la mi alasa!"
+eng = "Like a **shark,** I hunt!"

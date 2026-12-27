@@ -1,0 +1,16 @@
+keyword = "plastic"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "selo, kiwen"
+eng = "a variety of materials usually made from petroleum"
+
+[[definitions.examples]]
+tok = "mi **selo** e moku mi."
+eng = "I've put **plastic wrap** on my food."
+
+[[definitions.examples]]
+tok = "poki **kiwen** ni li jo e ko kule ale mi!"
+eng = "This **plastic** container holds all my oil paints!"

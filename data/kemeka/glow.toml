@@ -1,0 +1,22 @@
+keyword = "glow"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "(pana e) suno (lon pimeja)"
+eng = "give off light, usually in the dark"
+
+[[definitions.examples]]
+tok = "sitelen ni li lon pimeja la ona li **suno** a."
+eng = "That charm can **glow** in the dark."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "suno"
+eng = "light source in the dark"
+
+[[definitions.examples]]
+tok = "mi lukin e **suno** kule lon ma pimeja pi monsi tomo."
+eng = "I could see a neon **glow** from the woods behind the backyard."

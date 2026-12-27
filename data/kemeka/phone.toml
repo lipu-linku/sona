@@ -1,0 +1,50 @@
+keyword = "phone"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "ilo (toki)"
+eng = "a device used for calling and other features"
+
+[[definitions.examples]]
+tok = "o lukin e **ilo** mi."
+eng = "Look at my **phone**."
+
+[[definitions.examples]]
+tok = "**ilo toki** mi li lon seme?"
+eng = "Where did my **phone** go?"
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "ilo musi"
+eng = "a device used for entertainment"
+
+[[definitions.examples]]
+tok = "ona li lukin e sitelen **musi** lon **ilo**."
+eng = "She's looking at memes on her **phone**."
+
+[[definitions]]
+enumeration = "3"
+pos = "n"
+tok = "ilo lili"
+eng = "a small computer, contrasted to e.g. a laptop"
+
+[[definitions.examples]]
+tok = "mi lon weka tomo la mi toki kepeken **ilo lili**."
+eng = "I use my **phone** to chat when I'm away from home."
+
+[[definitions.examples]]
+tok = "mi kepeken ala ilo suli mi. mi kepeken **ilo lili** mi."
+eng = "I'm not using my computer. I'm using my **phone**."
+
+[[definitions]]
+enumeration = "4"
+pos = "v"
+tok = "toki (ilo)"
+eng = "to [call], talk to someone on the phone"
+
+[[definitions.examples]]
+tok = "sina kama lon tomo la o **toki** tawa mi."
+eng = "**Phone** me once you get home."

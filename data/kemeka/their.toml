@@ -1,0 +1,12 @@
+keyword = "their"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ona"
+eng = "(possessive form of [they])"
+
+[[definitions.examples]]
+tok = "jan Pesi li weka pi wile ala e poki **ona**."
+eng = "Basil forgot **their** bag."

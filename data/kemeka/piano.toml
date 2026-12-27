@@ -1,0 +1,12 @@
+keyword = "piano"
+notes = "It may be useful to discuss one or more of the following traits that sets the piano apart. Pianos are keyboard instruments with black and white buttons. Multiple buttons can be pressed at once. Each button, when pressed, controlls a hammer that hits a string inside, which can contrast it from an electric keyboard, harpichord, organ, harmonium, etc. This also allows the player to control the dynamic (volume) of the notes by increasing or decreasing pressure during the hit. Pianos are almost always very large, and will frequently be the largest instrument in the room or on stage. There are many sizes of pianos, but the smallest common one is still larger than most humans."
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ilo kalama, ilo kalama luka, etc"
+eng = "a keyboard instrument composed of hammers that hit strings"
+
+[[definitions.examples]]
+tok = "jan seme li sona e nasin pi **ilo kalama?**"
+eng = "Who here knows how to play **piano?**"

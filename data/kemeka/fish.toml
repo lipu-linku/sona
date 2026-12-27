@@ -1,0 +1,16 @@
+keyword = "fish"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "kala"
+eng = "a water-dwelling animal or its flesh"
+
+[[definitions.examples]]
+tok = "tenpo sike pini MLL la poka pi ma Kanata la jan pi mute ike li alasa e **kala** la kala li pini."
+eng = "In the 1990s the **fish** stocks in Canadian waters depleted due to overfishing."
+
+[[definitions.examples]]
+tok = "tenpo ni la jan o moku ala e soweli e waso. taso ona li awen ken moku e **kala**."
+eng = "During this period people should not consume meat. **Fish**, however, is still allowed."

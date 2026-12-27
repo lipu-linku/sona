@@ -1,0 +1,26 @@
+keyword = "flag"
+notes = "If flagging something involves some kind of visible mark (e.g. a little red flag or star on an email), you can describe the visible mark and use it with \"e\"."
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "lipu, len"
+eng = "a piece of cloth used as a symbol"
+
+[[definitions.examples]]
+tok = "**lipu** pi ma Sonko la mun jelo luka li lon."
+eng = "The **flag** of China has five yellow stars."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "suli, awen; loje, suno, etc."
+eng = "to mark as important with the intention to resolve later"
+
+[[definitions.examples]]
+tok = "ona li **suli** e pakala mi la, mi pona e ona."
+eng = "They **flagged** my mistake, so I fixed it."
+
+[[definitions.examples]]
+tok = "o **loje** e lipu tan kulupu pi linja toki."
+eng = "**Flag** that email from the phone company."

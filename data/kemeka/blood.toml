@@ -1,0 +1,16 @@
+keyword = "blood"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "telo, telo loje, telo sijelo"
+eng = "a liquid flowing in the bodies of many types of animals, typically red"
+
+[[definitions.examples]]
+tok = "mi tu e kili kepeken ilo la ilo li pakala a e selo mi, la **telo loje** li kama."
+eng = "I was cutting a fruit with a knife when the knife cut through my skin and made **blood** come out."
+
+[[definitions.examples]]
+tok = "ilo utala pi jan Ka li pakala e selo pi luka ona la **telo sijelo** li kama lon ale pi supa anpa tomo."
+eng = "When Kai's sword sliced through the skin on her hand, **blood** covered the floor of the room."

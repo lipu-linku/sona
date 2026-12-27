@@ -1,0 +1,62 @@
+keyword = "cheese"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "ko (soweli); see below"
+eng = "a dairy product made from mammals' milk, often sold as a block or wheel, or sliced or shredded"
+
+[[definitions.examples]]
+tok = "mi pali e pan la mi wile pana e **ko pi telo walo soweli** lon ona."
+eng = "Whenever I make bread, I want to put **cheese** in it."
+
+[[definitions]]
+enumeration = "1a"
+pos = ""
+tok = "kiwen"
+eng = "hard cheese"
+
+[[definitions.examples]]
+tok = "mama mi li tan ma Kanse li pana e **kiwen mute ni tawa mi: ona li kama tan telo soweli.**"
+eng = "My French grandfather gives me a lot of **hard cheeses.**"
+
+[[definitions]]
+enumeration = "1b"
+pos = ""
+tok = "ko"
+eng = "soft cheese"
+
+[[definitions.examples]]
+tok = "**ko walo** li pona mute lon pan."
+eng = "**Soft cheese** is really good on bread."
+
+[[definitions]]
+enumeration = "1c"
+pos = ""
+tok = "ko, palisa mute lili"
+eng = "shredded cheese"
+
+[[definitions.examples]]
+tok = "o pana e **ko** tawa sewi pan. seli la ona li kama wan pona."
+eng = "Put some **cheese** on the pizza. It'll become nice and melty in the oven."
+
+[[definitions]]
+enumeration = "1d"
+pos = ""
+tok = "lipu, lipu ko"
+eng = "sliced cheese"
+
+[[definitions.examples]]
+tok = "mi moku e pan e ko e **lipu jelo**."
+eng = "I'm eating bread with butter and **sliced cheese**."
+
+[[definitions]]
+enumeration = "1e"
+pos = ""
+tok = "ko walo pimeja; ko soko"
+eng = "blue cheese"
+
+[[definitions.examples]]
+tok = "**ko li walo li jo e pimeja lon insa** la mi pilin e ni: mi moku e ona, la mi moli."
+eng = "**Blue cheese** makes me feel like I'll die if I eat it."

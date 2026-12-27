@@ -1,0 +1,16 @@
+keyword = "daughter"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "meli, jan, kama, lili, meli kama, etc"
+eng = "a female offspring (usually human)"
+
+[[definitions.examples]]
+tok = "**kama** mi li nanpa wan lon sona nanpa."
+eng = "My **daughter** is the best at math."
+
+[[definitions.examples]]
+tok = "mi o pana poka e **meli kama** mi e **meli kama** sina tawa ni: mi ken alasa e pona e ike."
+eng = "We should put my **daughter** next to your **daughter** and compare their good and bad qualities."

@@ -1,0 +1,16 @@
+keyword = "skin"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "selo"
+eng = "the outer layer of an animal (including humans), fruit, or vegetable"
+
+[[definitions.examples]]
+tok = "mi wile weka e **selo** pi kili ni la mi wile e wawa mute."
+eng = "If I wanted to take the **skin** off this fruit, I'd need to be very strong."
+
+[[definitions.examples]]
+tok = "mi anpa tan ilo tawa la **selo** mi li kama pakala."
+eng = "I fell off my bike, so I got a cut in my **skin**."

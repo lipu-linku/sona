@@ -1,0 +1,22 @@
+keyword = "good night"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "mi weka, mi lape"
+eng = "i'm leaving (the conversation)"
+
+[[definitions.examples]]
+tok = "a! pimeja li kama suli! **mi weka**."
+eng = "Ah! It's gotten late! **Good night**!"
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "o lape pona"
+eng = "sleep well"
+
+[[definitions.examples]]
+tok = "**o lape pona**, jan lili suwi o."
+eng = "**Good night**, kiddo."

@@ -1,0 +1,12 @@
+keyword = "map"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "lipu ma, lipu nasin"
+eng = "top-down depiction of an area, used for navigation"
+
+[[definitions.examples]]
+tok = "sina sona ala e lon sina lon ma Newa Jo, la sina ken kepeken **lipu ma.**"
+eng = "If you get lost in Nueva York, you can use a **map.**"

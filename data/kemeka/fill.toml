@@ -1,0 +1,16 @@
+keyword = "fill"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "pana"
+eng = "to insert into a container"
+
+[[definitions.examples]]
+tok = "palisa li **pana** e telo tawa poki."
+eng = "The pipe **fills** the tank with liquid."
+
+[[definitions.examples]]
+tok = "o **pana** e sona tawa lipu."
+eng = "Please **fill out** the form."

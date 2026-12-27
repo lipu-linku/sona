@@ -1,0 +1,12 @@
+keyword = "forest"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "(ma) kasi"
+eng = "an area of trees"
+
+[[definitions.examples]]
+tok = "mi tawa lon **kasi** la pilin mi li pona."
+eng = "Walks in the **forest** brighten up my day."

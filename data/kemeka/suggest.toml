@@ -1,0 +1,12 @@
+keyword = "suggest"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "(toki e) nasin ken"
+eng = "to utter a plan, [idea]"
+
+[[definitions.examples]]
+tok = "**nasin ken** li ni: mi meli e mije ni lon wile ona ala."
+eng = "I **suggest** that we forcefem this man."

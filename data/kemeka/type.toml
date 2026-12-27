@@ -1,0 +1,26 @@
+keyword = "type"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "poki, kule"
+eng = "class or category of things"
+
+[[definitions.examples]]
+tok = "**kule** tu wan pi ilo lukin li lon poki ni."
+eng = "There are three **types** of glasses in this box."
+
+[[definitions.examples]]
+tok = "tenpo ale la jan li alasa pana e jan ante tawa **poki**."
+eng = "People are always trying to separate other people into **types**."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "pana"
+eng = "to input using a keyboard"
+
+[[definitions.examples]]
+tok = "mi **pana** e nimi \"toki\"."
+eng = "I **type** the word \"toki\"."

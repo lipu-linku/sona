@@ -1,0 +1,32 @@
+keyword = "king"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "jan lawa"
+eng = "a monarch"
+
+[[definitions.examples]]
+tok = "**jan lawa** tu wan li kama tawa jan Jesu lon kama ona, li pana e mani e kasi pi kon pona."
+eng = "Three **kings** came to Jesus when he was born and gave him gold, frankincense, and myrrh."
+
+[[definitions]]
+enumeration = "1a"
+pos = "n"
+tok = "mije lawa"
+eng = "a monarch specified to be male"
+
+[[definitions.examples]]
+tok = "jan ale li pilin e ni: mi meli lawa pi ma Sapansiko. taso mi ni ala. mi **mije lawa** pi ma Sanpansiko."
+eng = "Everyone thinks I'm the queen of San Francisco. But I'm not. I'm the **king** of San Francisco."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "mije (lawa)"
+eng = "(chess) the piece that can be checkmated"
+
+[[definitions.examples]]
+tok = "**mije lawa** li moli la musi li pini."
+eng = "When the **king** is mated, the game ends."

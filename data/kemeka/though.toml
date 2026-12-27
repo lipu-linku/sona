@@ -1,0 +1,12 @@
+keyword = "though"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "taso"
+eng = "despite that, but"
+
+[[definitions.examples]]
+tok = "mi wile ala ni. **taso** nasin ni li pona a!"
+eng = "I don't feel like it. Still a good idea **though**"

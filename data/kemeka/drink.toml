@@ -1,0 +1,12 @@
+keyword = "drink"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "moku"
+eng = "to consume a liquid"
+
+[[definitions.examples]]
+tok = "mi **moku** e telo pi kili jelo."
+eng = "I'm **drinking** orange juice."

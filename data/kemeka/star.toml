@@ -1,0 +1,32 @@
+keyword = "star"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "mun, suno"
+eng = "celestial object, light"
+
+[[definitions.examples]]
+tok = "**mun** li suno wawa lon tenpo ni."
+eng = "**The stars** are bright tonight."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "mun, sitelen mun, sitelen suno"
+eng = "concave pointy shape, usually with five points"
+
+[[definitions.examples]]
+tok = "**sitelen mun** li lon selo lipu."
+eng = "**A star** was on the outside of the book."
+
+[[definitions]]
+enumeration = "3"
+pos = "n"
+tok = "jan, jan wawa"
+eng = "a celebrity, usually an actor or musician"
+
+[[definitions.examples]]
+tok = "**jan wawa** li mu wawa tawa kulupu suli a!"
+eng = "The **star** sang to the gigantic crowd!"

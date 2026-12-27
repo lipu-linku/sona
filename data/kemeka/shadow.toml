@@ -1,0 +1,12 @@
+keyword = "shadow"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "(len suno la) pimeja"
+eng = "darkness created by another object blocking the light"
+
+[[definitions.examples]]
+tok = "sitelen ni la ilo sitelen li **len** e **suno** li **pimeja** e sinpin mi."
+eng = "In this picture, the camera is casting a **shadow** over my face."

@@ -1,0 +1,12 @@
+keyword = "culture"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "nasin kulupu"
+eng = "the customs of a certain community"
+
+[[definitions.examples]]
+tok = "**nasin** pi **kulupu** Kanse la mi kama toki tawa jan la mi uta e sinpin ona lon open."
+eng = "In French **culture**, one kisses other people on the cheek before initiating conversation."

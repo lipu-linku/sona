@@ -1,0 +1,12 @@
+keyword = "hour"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "tenpo, tenpo suli"
+eng = "a unit of time, 24 of which make up a day"
+
+[[definitions.examples]]
+tok = "ale o pini e pali kepeken **tenpo suli** wan kepeken tenpo lili luka luka luka."
+eng = "Everyone must finish the test within one **hour** and fifteen minutes."

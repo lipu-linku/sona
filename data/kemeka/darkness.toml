@@ -1,0 +1,12 @@
+keyword = "darkness"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "pimeja"
+eng = "the state of having little light"
+
+[[definitions.examples]]
+tok = "mi ken ala lukin e sina tan **pimeja**."
+eng = "I can't see you because of the **darkness**."

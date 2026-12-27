@@ -1,0 +1,12 @@
+keyword = "isolated"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "adj"
+tok = "taso"
+eng = "alone"
+
+[[definitions.examples]]
+tok = "mi **taso** lon ma nasa ni. kasi li loje. waso li wile moku e mi."
+eng = "I'm **isolated** in this strange land. The plants are all reddish-orange and the birds want to eat me."

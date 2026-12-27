@@ -1,0 +1,30 @@
+keyword = "give"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "pana"
+eng = "transfer, share, put"
+
+[[definitions.examples]]
+tok = "mi **pana** e moku e olin tawa soweli mi."
+eng = "I **gave** my cat his food and my love."
+
+[[definitions.examples]]
+tok = "tenpo pana la mi **pana** e kiwen namako kute tawa jan olin mi."
+eng = "For Christmas I **gave** my partner earrings."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "∅"
+eng = "perform an action"
+
+[[definitions.examples]]
+tok = "mi uta suwi e lawa soweli."
+eng = "I **gave** the kitten a kiss on the forehead."
+
+[[definitions.examples]]
+tok = "sina wile ala wile ken e mi?"
+eng = "Would you like to **give** me permission?"

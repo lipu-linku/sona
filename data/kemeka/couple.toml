@@ -1,0 +1,50 @@
+keyword = "couple"
+notes = ""
+
+[[definitions]]
+enumeration = "1a"
+pos = "n"
+tok = "mute, (mute) lili, ∅"
+eng = "several, but not many"
+
+[[definitions.examples]]
+tok = "ona li pana e kiwen suwi **mute** tawa mi."
+eng = "He handed me a **couple** pieces of candy."
+
+[[definitions.examples]]
+tok = "ona li ante **lili** e lipu open mi."
+eng = "He made a **couple** of changes to my first draft."
+
+[[definitions]]
+enumeration = "1b"
+pos = "n"
+tok = "tu"
+eng = "exactly two"
+
+[[definitions.examples]]
+tok = "supa **tu** li lon poka."
+eng = "A **couple** of tables stood next to each other."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "(jan, kulupu) olin"
+eng = "a group of people in love"
+
+[[definitions.examples]]
+tok = "sina en jan Se I li **olin** anu seme?"
+eng = "Are you and Jae Yee a **couple**?"
+
+[[definitions.examples]]
+tok = "tenpo musi pi pimeja lon li tawa **jan olin** taso."
+eng = "Tonight's dance party is for **couples** only."
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "wan"
+eng = "to [join]"
+
+[[definitions.examples]]
+tok = "ilo wawa li **wan** e tomo tu."
+eng = "The trains are **coupled** by a strong connector."

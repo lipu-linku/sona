@@ -1,0 +1,12 @@
+keyword = "wrist"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "luka"
+eng = "part of the arm that can rotate the hand freely"
+
+[[definitions.examples]]
+tok = "mi tawa ilo li anpa pakala lon ona li pakala e **luka** mi."
+eng = "I fell from my scooter and broke my **wrist**."

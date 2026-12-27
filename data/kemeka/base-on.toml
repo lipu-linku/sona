@@ -1,0 +1,12 @@
+keyword = "base on"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "tan, pali tan"
+eng = "to design with something as a prototype"
+
+[[definitions.examples]]
+tok = "mi **pali** e ilo ni **tan** sitelen pi jan Pensiman."
+eng = "I **based** this tool **on** Benjamin's designs."

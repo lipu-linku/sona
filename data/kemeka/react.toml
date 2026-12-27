@@ -1,0 +1,26 @@
+keyword = "react"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "pilin; ∅"
+eng = "to [feel] a certain way"
+
+[[definitions.examples]]
+tok = "toki jaki mi li ike tawa kulupu."
+eng = "People **reacted** poorly to my insult."
+
+[[definitions.examples]]
+tok = "mi pana e pan suwi tawa ona la ona li **pilin** pona a."
+eng = "When I brought him a cake, he **reacted** with absolute delight."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "pana e sitelen"
+eng = "on social media, to apply an emoji to a post or message"
+
+[[definitions.examples]]
+tok = "toki li musi anu pona la mi pana e sitelen pi kili palisa lon ona."
+eng = "When a message is funny, I **react** with a banana."

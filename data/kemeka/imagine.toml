@@ -1,0 +1,22 @@
+keyword = "imagine"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "lukin insa"
+eng = "to visualize, to internally create or consider a posibility"
+
+[[definitions.examples]]
+tok = "o **lukin insa** e ma weka nasa pi waso mute."
+eng = "**Imagine** a faraway magical world with lots of birds."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "pilin"
+eng = "to assume, posit, postulize, theorize, etc"
+
+[[definitions.examples]]
+tok = "mi **pilin** e ni: lipu ni li kama ala e mani mute."
+eng = "I'd **imagine** that these books don't sell very well."

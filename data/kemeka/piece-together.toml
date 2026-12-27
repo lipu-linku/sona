@@ -1,0 +1,22 @@
+keyword = "piece together"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "nasin e, wan e, pana e"
+eng = "to arrange and compile physical objects to form a whole"
+
+[[definitions.examples]]
+tok = "o **wan e** insa ale. o pana e ona tawa selo."
+eng = "**Piece together** the inner components and put them inside the shell."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "nasin e, wan e; kama sona"
+eng = "to put together pieces of information in order to reach a conclusion"
+
+[[definitions.examples]]
+tok = "jan Selokon li **wan e sona** ale, li kama sona e ni: jan moli li... jan Selokon!"
+eng = "Sherlock Holmes **pieced together** all the evidence, and figured out that the killer was... Sherlock Holmes!"

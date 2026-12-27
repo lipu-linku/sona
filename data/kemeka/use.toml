@@ -1,0 +1,22 @@
+keyword = "use"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "kepeken"
+eng = "apply, utilise"
+
+[[definitions.examples]]
+tok = "mi **kepeken** lipu Wikipesija."
+eng = "I **use** Wikipedia."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "pona"
+eng = "usefulness, benefit"
+
+[[definitions.examples]]
+tok = "jan ala li kute e lawa la **pona** lawa li seme?"
+eng = "What's the **use** of a law that nobody follows?"

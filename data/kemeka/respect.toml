@@ -1,0 +1,32 @@
+keyword = "respect"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "pilin {pona, wawa, suli}"
+eng = "positive opinion"
+
+[[definitions.examples]]
+tok = "pali ona li **wawa** tawa jan mute."
+eng = "He's well-**respected** for his work."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "anpa tawa..."
+eng = "deference"
+
+[[definitions.examples]]
+tok = "sitelen ni la jan pan o **anpa** tawa jan utala."
+eng = "In the movie, farmers are supposed to **show respect** to knights."
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "pilin {pona, wawa, suli}"
+eng = "have a positive opinion, be impressed by"
+
+[[definitions.examples]]
+tok = "pali ona pi kulupu mi li **wawa** tawa mi."
+eng = "I **respect** the work she's been doing for our community."

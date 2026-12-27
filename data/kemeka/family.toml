@@ -1,0 +1,12 @@
+keyword = "family"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "kulupu (mama)"
+eng = "group of people based on kinship"
+
+[[definitions.examples]]
+tok = "**kulupu mama** mi li wile tawa lon telo. taso mi wile ala."
+eng = "My **family** want to travel by boat, but I don't want to join them."

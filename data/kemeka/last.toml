@@ -1,0 +1,22 @@
+keyword = "last"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "adj"
+tok = "pini, nanpa pini"
+eng = "final"
+
+[[definitions.examples]]
+tok = "pali **nanpa pini** li wile e wawa pi suli nanpa wan."
+eng = "The **last** task will require the most work."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "awen"
+eng = "to endure over a period of time"
+
+[[definitions.examples]]
+tok = "kili ni li ken **awen** lon tenpo lete ike."
+eng = "This fruit can **last** the harsh winter."

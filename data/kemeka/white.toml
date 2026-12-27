@@ -1,0 +1,12 @@
+keyword = "white"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "walo"
+eng = "a light color"
+
+[[definitions.examples]]
+tok = "len ale mi li **walo** la mi sama jan sewi pona."
+eng = "All my clothes are **white**, so I'm kind of like an angel."

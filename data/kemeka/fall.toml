@@ -1,0 +1,50 @@
+keyword = "fall"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "tawa anpa"
+eng = "move downwards"
+
+[[definitions.examples]]
+tok = "lipu kasi li **tawa anpa**."
+eng = "The leaves are **falling**."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "kama"
+eng = "become"
+
+[[definitions.examples]]
+tok = "mi lukin e ona li **kama** olin."
+eng = "I saw them and **fell** in love."
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "pini, moli"
+eng = "come to an end"
+
+[[definitions.examples]]
+tok = "ma Loma nanpa tu li **pini** tan kulupu Tuki."
+eng = "The second Rome **fell** to the Turks."
+
+[[definitions.examples]]
+tok = "jan mute pona li **moli** lon ma utala."
+eng = "Many good men **fell** in battle."
+
+[[definitions]]
+enumeration = "4"
+pos = ""
+tok = "tenpo pan, tenpo pi moli lipu"
+eng = "autumn, season marked by falling leaves and harvest"
+
+[[definitions.examples]]
+tok = "**lipu kasi li moli la tenpo** ni li kama: sin la mi o tawa tomo sona."
+eng = "As **fall** is upon us, once again I have to go to school."
+
+[[definitions.examples]]
+tok = "lipu mun la **tenpo pan** li tenpo suli nanpa TW li kama lon mun nanpa LTT."
+eng = "Going by the calendar, **fall** is the third season and starts in September."

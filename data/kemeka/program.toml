@@ -1,0 +1,32 @@
+keyword = "program"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "nasin (tenpo)"
+eng = "plan of action, schedule"
+
+[[definitions.examples]]
+tok = "**nasin** pi **tenpo** ni la mi tawa lon ma li tawa lon telo kin."
+eng = "Today's **programme** includes dry runs as well as swimming."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "ilo"
+eng = "computer software"
+
+[[definitions.examples]]
+tok = "**ilo** li pali ni: mi pana ala e mani tawa ilo ante li awen ken kepeken ona."
+eng = "This **program** is used to crack another program."
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "pali, lawa"
+eng = "to write instructions for a computer or other machine, see [code]"
+
+[[definitions.examples]]
+tok = "jan sona li **pana e nasin** ni tawa ilo tawa: ona li lukin e ijo lon sinpin la, o pini e tawa."
+eng = "Engineers **programmed** the car to stop if it detected something in front of it."

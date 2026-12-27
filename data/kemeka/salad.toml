@@ -1,0 +1,12 @@
+keyword = "salad"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "kili, kasi"
+eng = "a dish consisting primarily of raw [vegetable]s, typically tossed in some kind of sauce"
+
+[[definitions.examples]]
+tok = "sina pana e telo seme lon **kili**?"
+eng = "What sauce did you put on this **salad**?"

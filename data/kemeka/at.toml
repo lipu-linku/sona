@@ -1,0 +1,26 @@
+keyword = "at"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "prep"
+tok = "lon, la"
+eng = "in or near a place or time"
+
+[[definitions.examples]]
+tok = "mi **lon** tomo awen pi ilo tawa."
+eng = "I'm **at** the bus stop."
+
+[[definitions.examples]]
+tok = "tomo mi **la** mi moku."
+eng = "I'm eating **at** my house."
+
+[[definitions]]
+enumeration = "2"
+pos = "prep"
+tok = "tawa"
+eng = "in the direction of"
+
+[[definitions.examples]]
+tok = "o pana ala wawa e kiwen **tawa** jan."
+eng = "Don't throw rocks **at** people."

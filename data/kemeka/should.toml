@@ -1,0 +1,22 @@
+keyword = "should"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "o"
+eng = "issuing an instruction, recommendation"
+
+[[definitions.examples]]
+tok = "tenpo ale la sina moku e telo suwi. **o** moku e telo pi suwi ala."
+eng = "You drink juice all the time. You **should** drink water."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "sona mi la"
+eng = "as far as I know; expectation from previous knowledge"
+
+[[definitions.examples]]
+tok = "**sona mi la** tenpo ni la ona li kama."
+eng = "He **should** be there by now."

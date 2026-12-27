@@ -1,0 +1,22 @@
+keyword = "end"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "pini"
+eng = "tip, peak"
+
+[[definitions.examples]]
+tok = "**pini** pi linja lawa li kama tu la o weka e ona."
+eng = "When the **ends** of your hair start getting frizzy, it's time to cut them off."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "pini (tenpo)"
+eng = "moment when something is over"
+
+[[definitions.examples]]
+tok = "ike la mi weka lon insa **tenpo** li ken ala lon pini."
+eng = "I sadly had to leave in the middle of the event and didn't get to see the **end**."

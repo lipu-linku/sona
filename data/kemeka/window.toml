@@ -1,0 +1,26 @@
+keyword = "window"
+notes = "Different computer windows may be described metonymically by their function, like using *musi* for a game window or *ilo (pali)* for a productivity tool."
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "lupa (lukin, suno, kon)"
+eng = "hole in a wall for letting in light or air"
+
+[[definitions.examples]]
+tok = "o open e **lupa** o ken e kon sin!"
+eng = "Open the **window** and let in some fresh air!"
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "poki, ilo"
+eng = "UI element on a computer"
+
+[[definitions.examples]]
+tok = "open musi la **poki** toki li kama li toki e nimi sina."
+eng = "At the start of the game, a dialogue **window** pops up and says your name."
+
+[[definitions.examples]]
+tok = "mi sona ala pini e **musi** Telawija."
+eng = "I don't know how to close (the) Terraria (**window**)."

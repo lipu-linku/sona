@@ -1,0 +1,12 @@
+keyword = "fight"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "utala"
+eng = "conflict, altercation"
+
+[[definitions.examples]]
+tok = "soweli mi li wile **utala** tan ni: ona wan li weka e moku tan ona ante."
+eng = "My cats want to **fight** because one took food from the other."

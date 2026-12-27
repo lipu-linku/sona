@@ -1,0 +1,32 @@
+keyword = "cook"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "seli"
+eng = "to prepare food with heat"
+
+[[definitions.examples]]
+tok = "jan Lanu li **seli** e moku pona."
+eng = "Ranu **cooks** good food."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "pali wawa"
+eng = "to create something impressive"
+
+[[definitions.examples]]
+tok = "**pali** mi li **wawa ala wawa**?"
+eng = "Am I **cooking**?"
+
+[[definitions]]
+enumeration = "3"
+pos = "n"
+tok = "jan pi pali moku"
+eng = "someone who prepares food, usually as a job"
+
+[[definitions.examples]]
+tok = "**pali** mi la mi **seli e moku**."
+eng = "I'm a **cook** by profession."

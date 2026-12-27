@@ -1,0 +1,16 @@
+keyword = "material"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ko, kiwen; ijo; ∅"
+eng = "substance from which another thing is made"
+
+[[definitions.examples]]
+tok = "jan li pali e tomo lon musi Manka la ona li wile e **kiwen** sinpin a!"
+eng = "When building a house in Minecraft, you're gonna need **materials** for the walls!"
+
+[[definitions.examples]]
+tok = "**ijo** seme la jan li pali e supa pi tomo ni?"
+eng = "What **material** is the floor here made of?"

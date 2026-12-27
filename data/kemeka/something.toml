@@ -1,0 +1,12 @@
+keyword = "something"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ijo"
+eng = "an unspecified object"
+
+[[definitions.examples]]
+tok = "mi wile e **ijo** ni: ona li pona tawa soweli mi."
+eng = "I want **something** that'll please my pet."

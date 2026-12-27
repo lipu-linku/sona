@@ -1,0 +1,32 @@
+keyword = "save"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "awen"
+eng = "to protect from danger"
+
+[[definitions.examples]]
+tok = "mute pi akesi ni li lili a la, o **awen** e ona."
+eng = "There aren't many of these turtles left; we need to **save** them."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "weka"
+eng = "to remove from harm"
+
+[[definitions.examples]]
+tok = "kulupu pi weka seli li ken ala **weka** e jan poka tan tomo suli."
+eng = "The firefighters couldn't **save** my friend from the building."
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "pona"
+eng = "to improve from a dangerous situation"
+
+[[definitions.examples]]
+tok = "sike ma li kama seli la, ni li ike tawa jan ale. o **pona** e ma!"
+eng = "Global warming hurts everyone. **Save** the Earth!"

@@ -1,0 +1,22 @@
+keyword = "north"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "adj"
+tok = "nasin lete"
+eng = "polar direction (in relation to the Northern hemisphere)"
+
+[[definitions.examples]]
+tok = "**ma lete** pi ma Kanata"
+eng = "The **north** of Canada"
+
+[[definitions]]
+enumeration = "2"
+pos = "adj"
+tok = "nasin seli"
+eng = "equatorial direction (in relation to the Southern hemisphere)"
+
+[[definitions.examples]]
+tok = "mi lon ma Antasika li tawa **ma seli**."
+eng = "I travel **north** from Antarctica."

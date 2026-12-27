@@ -1,0 +1,12 @@
+keyword = "general"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "adj"
+tok = "kulupu, mute, ale, ∅"
+eng = "involving many or all members of a group"
+
+[[definitions.examples]]
+tok = "nasin sin li pona e jan **mute**."
+eng = "The new policy improved **general** quality of life."

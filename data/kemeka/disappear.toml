@@ -1,0 +1,12 @@
+keyword = "disappear"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "weka"
+eng = "to vanish, go away"
+
+[[definitions.examples]]
+tok = "sina mu wan taso kepeken luka la ike mi ale li **weka**!"
+eng = "With just one snap of your finger, all my problems **disappeared**!"

@@ -1,0 +1,20 @@
+keyword = "soap"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "ko, ko pona, ko pi weka jaki"
+eng = "a thick substance used for cleaning"
+
+[[definitions.examples]]
+tok = "sina telo e luka sina la o kepeken **ko**."
+eng = "When you wash your hands, use **soap**."
+
+[[definitions.examples]]
+tok = "**ko** laso li ken **weka e jaki** tan ilo moku. **ko** walo li ken **weka e jaki** tan luka."
+eng = "The blue **soap** is for washing dishes. The white *soap** is for washing hands."
+
+[[definitions.examples]]
+tok = "o esun e **ko pona** sin lon tenpo poka."
+eng = "Purchase more **soap** soon."

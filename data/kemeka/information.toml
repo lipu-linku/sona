@@ -1,0 +1,12 @@
+keyword = "information"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "sona"
+eng = "knowledge"
+
+[[definitions.examples]]
+tok = "**sona** ni li pona a tawa mi!"
+eng = "I am so happy about this **information**!"

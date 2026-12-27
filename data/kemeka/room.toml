@@ -1,0 +1,12 @@
+keyword = "room"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "tomo"
+eng = "a subdivision of a building, made of a floor and at least three walls, if only partial ones"
+
+[[definitions.examples]]
+tok = "a **tomo** sina li suwi a!"
+eng = "Your **room** is so cozy!"

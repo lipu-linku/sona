@@ -4,7 +4,7 @@ import { parse as parseCsv } from "csv-parse/sync";
 import { parse as parseToml } from "smol-toml";
 import type { Packaged } from "../src/server/v2/data.ts";
 
-/** See collections.toml. */
+/** See data/collections.toml. */
 type Collection = { input: string; translations?: string };
 
 const CSV_HEADER = "language,id,field,text";
@@ -16,7 +16,7 @@ export class DataPackager {
 
   constructor(root: string) {
     this.root = path.resolve(root);
-    this.collectionsFile = path.join(this.root, "collections.toml");
+    this.collectionsFile = path.join(this.root, "data/collections.toml");
   }
 
   invalidate(file: string) {

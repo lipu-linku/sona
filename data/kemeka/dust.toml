@@ -1,0 +1,12 @@
+keyword = "dust"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "ko"
+eng = "a fine layer of dirt"
+
+[[definitions.examples]]
+tok = "**ko** li lon supa ale pi tomo ni."
+eng = "There's **dust** on every surface in this room."

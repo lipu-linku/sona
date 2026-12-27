@@ -1,0 +1,16 @@
+keyword = "reptile"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "akesi"
+eng = "a grouping of terrestrial and semi-aquatic vertibrates that usually excludes birds, mammals, and amphibians"
+
+[[definitions.examples]]
+tok = "**akesi** ni li jo e selo kiwen."
+eng = "This **reptile** carries a hard shell."
+
+[[definitions.examples]]
+tok = "mi wile ala moku e **akesi** tan ni: mama mi la ni li nasa."
+eng = "I don't want to eat **reptiles** because my parents told me it would be weird."

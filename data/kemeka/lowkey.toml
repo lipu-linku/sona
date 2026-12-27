@@ -1,0 +1,16 @@
+keyword = "lowkey"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "lili (la); a; ∅"
+eng = "adding emotion: somewhat, [kind of]"
+
+[[definitions.examples]]
+tok = "**lili la** mi wile musi Manka."
+eng = "I **lowkey** want to play Minecraft."
+
+[[definitions.examples]]
+tok = "nasin ona li wawa **a**."
+eng = "She's **lowkey** good at this though."

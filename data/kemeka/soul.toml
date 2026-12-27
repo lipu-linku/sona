@@ -1,0 +1,22 @@
+keyword = "soul"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "kon"
+eng = "the core essence of something alive"
+
+[[definitions.examples]]
+tok = "sijelo li moli la **kon** li weka."
+eng = "When the body dies, the **soul** leaves it."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "jan"
+eng = "an individual person"
+
+[[definitions.examples]]
+tok = "**jan** pi mute seme li lon ilo tawa?"
+eng = "How many **souls** are on board?"

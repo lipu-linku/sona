@@ -1,0 +1,98 @@
+keyword = "play"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "musi"
+eng = "to amuse oneself, to perform entertainment, to joke"
+
+[[definitions.examples]]
+tok = "ona li **musi** kepeken ko."
+eng = "She **played** with playdough."
+
+[[definitions.examples]]
+tok = "o pini e **musi**. mi ale li sona e ni: sina toki e ijo pi lon ala."
+eng = "Stop **playing**, we all know you're just making things up."
+
+[[definitions.examples]]
+tok = "sina wile ala wile **musi** Manka lon kulupu?"
+eng = "Do you want to **play** Minecraft together?"
+
+[[definitions]]
+enumeration = "1a"
+pos = "v"
+tok = "musi, musi kalama, kalama musi"
+eng = "to perform music"
+
+[[definitions.examples]]
+tok = "mi **musi** kepeken ilo kalama."
+eng = "I'm **playing** the piano."
+
+[[definitions.examples]]
+tok = "tenpo suno ni la mi **kalama musi** tawa jan mute."
+eng = "Today I'm going to **play** for a lot of people."
+
+[[definitions.examples]]
+tok = "mi **musi kalama** lon tenpo mute."
+eng = "I **play music** a lot."
+
+[[definitions]]
+enumeration = "1b"
+pos = "v"
+tok = "lon"
+eng = "(of entertainment) to be displayed, to be performed"
+
+[[definitions.examples]]
+tok = "kalama musi li **lon** ilo mi."
+eng = "There's music **playing** on my phone."
+
+[[definitions]]
+enumeration = "1c"
+pos = "n"
+tok = "musi, musi toki"
+eng = "a theatrical performance"
+
+[[definitions.examples]]
+tok = "mi tawa **musi** pi pona mute lon suno ni."
+eng = "I went to a great **play** today."
+
+[[definitions]]
+enumeration = "1d"
+pos = "v"
+tok = "pana e kalama"
+eng = "(of a musical instrument) to make noise"
+
+[[definitions.examples]]
+tok = "ilo ni li **pana** pona a **e kalama**."
+eng = "This guitar **plays** really well."
+
+[[definitions]]
+enumeration = "2a"
+pos = "v"
+tok = "toki pi lon ala"
+eng = "to deceive, to lie to"
+
+[[definitions.examples]]
+tok = "ike Satan li **toki pi lon ala** tawa sina, tan ni: ona li wile kama jo e kon sina."
+eng = "Satan is **playing** you, because he wants to have your soul."
+
+[[definitions]]
+enumeration = "2b"
+pos = "v"
+tok = "pana e pilin"
+eng = "to [pretend]"
+
+[[definitions.examples]]
+tok = "ijo li alasa e soweli la soweli li **pana e pilin** ni: ona li moli, ijo o moku ala e ona."
+eng = "When opossums are being hunted, they **play** dead to give the impression that they're unpalatable."
+
+[[definitions]]
+enumeration = "3"
+pos = "n"
+tok = "(nasin) unpa"
+eng = "type of sex"
+
+[[definitions.examples]]
+tok = "**nasin unpa** soweli li pona tawa mi."
+eng = "I enjoy pet**play**."

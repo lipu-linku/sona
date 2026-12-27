@@ -1,0 +1,12 @@
+keyword = "enter"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "kama lon"
+eng = "to come into"
+
+[[definitions.examples]]
+tok = "mi **kama lon** tomo len li toki tawa jan musi nasa."
+eng = "I **enter** the tent and talk to the clown."

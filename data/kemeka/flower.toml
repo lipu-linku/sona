@@ -1,0 +1,12 @@
+keyword = "flower"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "kasi, kasi suwi, kasi kule"
+eng = "colorful plant often considered beautiful"
+
+[[definitions.examples]]
+tok = "mi kulupu e **kasi** pi kule mute li pana e ona tawa olin mi."
+eng = "I collected **flowers** in many colors and brought them to my boyfriend."

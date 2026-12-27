@@ -1,0 +1,34 @@
+keyword = "confuse"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "nasa"
+eng = "to perplex (by being difficult to understand)"
+
+[[definitions.examples]]
+tok = "nasin musi li **nasa** wawa e lawa mi. mi sona ala a e pini."
+eng = "The puzzle is so **confusing** to me. I have no clue what the solution is."
+
+[[definitions.examples]]
+tok = "ilo lukin mi li lon ala supa ona la ni li **nasa** tawa mi."
+eng = "It **confused** me when my glasses weren't in their usual spot."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "wan (pakala), {ijo} pakala (tan wile ala)"
+eng = "to mix up, be unable to keep separate in one's brain"
+
+[[definitions.examples]]
+tok = "nimi ni tu li sama ike la ona li **wan** lon lawa mi."
+eng = "Those two words are so similar that I keep **confusing** them."
+
+[[definitions.examples]]
+tok = "ale la mi **jo** e poki **ike tan wile ala**!"
+eng = "I keep **confusing** the containers (when going to grab them)!"
+
+[[definitions.examples]]
+tok = "lon la mi sona ala e sina. mi lukin e sina li **pilin** e jan ante."
+eng = "Actually, I don't know you. I must have **confused** you for someone else."

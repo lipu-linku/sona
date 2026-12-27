@@ -1,0 +1,12 @@
+keyword = "summer"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "tenpo seli"
+eng = "the hottest season of the year"
+
+[[definitions.examples]]
+tok = "mi weka tan tomo lon **tenpo seli** la mi telo e len ale mi!"
+eng = "When I leave my home in the **summer**, I sweat through all my clothes!"

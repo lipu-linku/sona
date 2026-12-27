@@ -1,0 +1,12 @@
+keyword = "corn"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "kili pan; sike kili jelo lili mute"
+eng = "a starchy grain crop, often yellow, or its seeds"
+
+[[definitions.examples]]
+tok = "o pana e **kili lili jelo** tawa pan mi."
+eng = "Please put some **corn** on my pizza."

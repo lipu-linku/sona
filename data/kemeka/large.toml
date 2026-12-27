@@ -1,0 +1,12 @@
+keyword = "large"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "suli"
+eng = "big"
+
+[[definitions.examples]]
+tok = "mi moku kepeken ilo pi **suli** musi."
+eng = "I'm eating with a comically **large** spoon."

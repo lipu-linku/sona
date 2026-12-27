@@ -1,0 +1,12 @@
+keyword = "cleave"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "tu, tu wawa, kipisi e"
+eng = "cut in half, in a single powerful motion"
+
+[[definitions.examples]]
+tok = "mi **tu wawa** e kiwen kasi."
+eng = "I **cleaved** the piece of wood right in half."

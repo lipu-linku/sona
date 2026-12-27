@@ -1,0 +1,16 @@
+keyword = "research"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "alasa sona"
+eng = "attempt to gain knowledge"
+
+[[definitions.examples]]
+tok = "soweli lili walo li pona mute tawa mi la mi **alasa e sona** ona lon ale suno."
+eng = "I **researched** white mice all day because I like them a lot."
+
+[[definitions.examples]]
+tok = "ona li **alasa e sona** toki."
+eng = "She does **research** into linguistics."

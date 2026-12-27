@@ -1,0 +1,12 @@
+keyword = "meow"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "mu (soweli)"
+eng = "sound made by a cat"
+
+[[definitions.examples]]
+tok = "jan suwi li **mu soweli** tawa mi."
+eng = "A cutie **meowed** at me."

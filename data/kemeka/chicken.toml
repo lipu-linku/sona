@@ -1,0 +1,36 @@
+keyword = "chicken"
+notes = ""
+
+[[definitions]]
+enumeration = "1a"
+pos = "n"
+tok = "waso"
+eng = "bird"
+
+[[definitions.examples]]
+tok = "**waso** li pana e sike; sike ni li ken moku"
+eng = "**Chickens** lay eggs that can be eaten."
+
+[[definitions]]
+enumeration = "1b"
+pos = "n"
+tok = "waso, moku waso"
+eng = "meat from a chicken"
+
+[[definitions.examples]]
+tok = "suno ni la mi moku e **waso**."
+eng = "Today we're having **chicken**."
+
+[[definitions.examples]]
+tok = "ijo ale la **moku waso** li pona nanpa wan tawa mi."
+eng = "**Chicken** is my favorite thing of all."
+
+[[definitions]]
+enumeration = "2"
+pos = "adj"
+tok = "(pilin) monsuta mute"
+eng = "cowardly, scared"
+
+[[definitions.examples]]
+tok = "sina wile ala utala anu seme? sina **monsuta mute**!"
+eng = "You don't want to fight? You're **chicken**!"

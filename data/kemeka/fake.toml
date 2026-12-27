@@ -1,0 +1,12 @@
+keyword = "fake"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "lon ala"
+eng = "not real, or otherwise non-genuine"
+
+[[definitions.examples]]
+tok = "lipu ni li **lon ala**."
+eng = "This letter is a **fake**."

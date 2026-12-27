@@ -1,0 +1,48 @@
+keyword = "want"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "wile"
+eng = "a feeling of desire for something"
+
+[[definitions.examples]]
+tok = "**wile** mi pi lipu ni li suli."
+eng = "My **want** for this book is significant."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "wile"
+eng = "to enjoy if something were to happen or come"
+
+[[definitions.examples]]
+tok = "jan ale li **wile** e olin."
+eng = "Everybody **wants** love."
+
+[[definitions.examples]]
+tok = "sina **wile** ala **wile** e ni?"
+eng = "Do you **want** this?"
+
+[[definitions.examples]]
+tok = "soweli mi li **wile** musi."
+eng = "My pet **wants** to play."
+
+[[definitions.examples]]
+tok = "mi **wile** sama sina."
+eng = "I **want** to be like you."
+
+[[definitions]]
+enumeration = "2a"
+pos = "v"
+tok = "wile; o"
+eng = "with optative meaning: \"to want X to happen\""
+
+[[definitions.examples]]
+tok = "mi **wile** e ni: jan kute li ken sona e toki mi."
+eng = "I **want** my listeners to be able to understand me."
+
+[[definitions.examples]]
+tok = "pali kulupu **o** pini pona."
+eng = "I **want** the group's efforts to succeed."

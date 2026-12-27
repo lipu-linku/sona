@@ -1,0 +1,12 @@
+keyword = "trouble"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ike, pakala"
+eng = "[problem]"
+
+[[definitions.examples]]
+tok = "ilo wawa li ken ko pona e moku li **pakala** ala tan ni."
+eng = "A powerful grinder can crush food without any **trouble**."

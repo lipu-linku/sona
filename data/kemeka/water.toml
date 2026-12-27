@@ -1,0 +1,16 @@
+keyword = "water"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "telo"
+eng = "a clear liquid found in rain and in all living things"
+
+[[definitions.examples]]
+tok = "ale o moku e **telo** lon suno ale a. o awen e sona ni!"
+eng = "Remember to drink **water** every day!"
+
+[[definitions.examples]]
+tok = "mi **telo** e kasi."
+eng = "I **watered** the plants."

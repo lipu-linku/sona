@@ -1,0 +1,16 @@
+keyword = "moment"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "tenpo (lili); ijo"
+eng = "small individual duration of time"
+
+[[definitions.examples]]
+tok = "mi lukin e sitelen ni: jan li wan e **ijo** musi mute pi musi Pemilika."
+eng = "We're watching a Family Guy funny **moments** compilation."
+
+[[definitions.examples]]
+tok = "**tenpo lili** taso la mi pilin e olin wawa tan jan ni."
+eng = "For just a **moment**, I felt what it was like to be truly loved."

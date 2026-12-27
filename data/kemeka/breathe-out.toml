@@ -1,0 +1,12 @@
+keyword = "breathe out"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "pana e kon tawa"
+eng = "to push air out of the lungs"
+
+[[definitions.examples]]
+tok = "ona li **pana e kon** tawa seli la seli li tawa musi."
+eng = "When she **breathed out** onto the fire, the fire danced."

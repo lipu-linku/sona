@@ -1,0 +1,32 @@
+keyword = "field"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "(ma) supa"
+eng = "flat landscape, typically with grass"
+
+[[definitions.examples]]
+tok = "**ma supa** suli li lon sinpin mi."
+eng = "A large **field** lay before us."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "ma pan, ma (pi mama) kasi"
+eng = "a place used to grow crops"
+
+[[definitions.examples]]
+tok = "monsi tomo la mi **mama** e **pan** lon **ma**."
+eng = "We have a wheat **field** in our backyard."
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "∅"
+eng = "area of study"
+
+[[definitions.examples]]
+tok = "pali mi la mi alasa e sona sijelo sin."
+eng = "I'm a scientist in the **field** of anatomy."

@@ -1,0 +1,12 @@
+keyword = "unless"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "... ala la"
+eng = "[except] for the condition that; [if] not"
+
+[[definitions.examples]]
+tok = "sina kama **ala** pana e mani mute **la** mi weka."
+eng = "I'm leaving **unless** I get a pay raise."

@@ -1,0 +1,12 @@
+keyword = "fire"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "seli"
+eng = "self-sustaining reaction between oxygen and a burnable material that gives off [heat]"
+
+[[definitions.examples]]
+tok = "o tawa tomo mi lon tenpo pimeja ni! poka tomo la mi pali e **seli** suli li pali e moku lon ni."
+eng = "Come to my house tonight! We'll make a big **fire** and cook on it."

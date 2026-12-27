@@ -1,0 +1,22 @@
+keyword = "father"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "mama"
+eng = "a parent"
+
+[[definitions.examples]]
+tok = "**mama** mi li weka tawa esun."
+eng = "My **father**'s out to shop."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "mama mije"
+eng = "a specifically male parent"
+
+[[definitions.examples]]
+tok = "tenpo pini la, jan li pilin e ni: **mama mije** o pali o kama e mani tawa kulupu."
+eng = "Back in the day, people used to think that the **father** had to work and make money for the family."

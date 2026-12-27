@@ -1,0 +1,26 @@
+keyword = "difficult"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "wile e {pali, wawa} mute, pali suli"
+eng = "requires a lot of effort"
+
+[[definitions.examples]]
+tok = "mi wile sona toki Sonko la ni li **wile e pali mute**."
+eng = "Chinese is a **difficult** language for me to learn."
+
+[[definitions.examples]]
+tok = "ni li **pali suli** ala, li pali nasa."
+eng = "This is not **difficult**, just confusing."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "(jan) ike, (jan) utala"
+eng = "\"difficult person\": uncooperative, troublesome"
+
+[[definitions.examples]]
+tok = "pali mi la mi o lon e wile pi jan mute ni: ona li **toki ike** tawa mi li **utala** e mi."
+eng = "At work, I have to deal with **difficult** customers."

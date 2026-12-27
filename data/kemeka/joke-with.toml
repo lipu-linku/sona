@@ -1,0 +1,12 @@
+keyword = "joke with"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "nasa"
+eng = "to mess with, to dupe"
+
+[[definitions.examples]]
+tok = "o utala ala a! taso la mi wile **nasa** e sina."
+eng = "Hey, relax! I was just **joking with** you."

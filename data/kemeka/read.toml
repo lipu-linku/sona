@@ -1,0 +1,12 @@
+keyword = "read"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "v"
+tok = "lukin"
+eng = "receive information through writing"
+
+[[definitions.examples]]
+tok = "mi **lukin** e lipu mute kepeken ilo pi sinpin walo."
+eng = "I've **read** a lot of books using my e-reader."

@@ -1,0 +1,32 @@
+keyword = "service"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "∅"
+eng = "an [action] provided for someone else"
+
+[[definitions.examples]]
+tok = "kulupu mi li ken weka e jaki tan tomo sina."
+eng = "We offer home cleaning **services**."
+
+[[definitions]]
+enumeration = "2"
+pos = "n"
+tok = "tenpo (lon kulupu utala)"
+eng = "time in the military"
+
+[[definitions.examples]]
+tok = "sina utala tan mi la, sina pona."
+eng = "Thank you for your **service**."
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "pona"
+eng = "to fix or repair"
+
+[[definitions.examples]]
+tok = "mi ken **pona** e ilo sina."
+eng = "I can **service** your laptop."

@@ -1,0 +1,26 @@
+keyword = "period"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "tenpo"
+eng = "a length of time, particularly as a division of a longer length of time"
+
+[[definitions.examples]]
+tok = "ma Nijon la, **tenpo** Eto la, jan pi ma weka li ken ala kama lon ma Nijon."
+eng = "In Japan during the Edo **period**, foreigners were not allowed to come in."
+
+[[definitions.examples]]
+tok = "o toki tawa mi lon **tenpo** nanpa tu wan."
+eng = "See me during third **period**."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "sitelen pini, (sitelen) pimeja lili"
+eng = "small dot used to mark the end of a sentence"
+
+[[definitions.examples]]
+tok = "o sitelen e **sike pimeja lili** lon pini toki."
+eng = "Put a **period** at the end of a sentence."

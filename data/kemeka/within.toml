@@ -1,0 +1,26 @@
+keyword = "within"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "lon (insa)"
+eng = "inside of"
+
+[[definitions.examples]]
+tok = "toki ni li **lon* lipu: sina ike."
+eng = "It says **within** the contract that you suck."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "insa"
+eng = "internal"
+
+[[definitions.examples]]
+tok = "meli **insa** li wile tawa. mije selo li sona ala."
+eng = "The woman **within** wants to dance. The man outside has no idea."
+
+[[definitions.examples]]
+tok = "sina pilin ala pilin e utala **insa**?"
+eng = "Do you feel the struggle **within**?"

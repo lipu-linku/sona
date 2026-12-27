@@ -1,0 +1,40 @@
+keyword = "be"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "∅"
+eng = "linking verb (copula)"
+
+[[definitions.examples]]
+tok = "mi wile moku."
+eng = "I **am** hungry."
+
+[[definitions.examples]]
+tok = "sina o sina."
+eng = "Just **be** yourself."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "lon"
+eng = "exist (at a location)"
+
+[[definitions.examples]]
+tok = "mi pilin la mi **lon**."
+eng = "I think, therefore I **am**."
+
+[[definitions.examples]]
+tok = "mi wile **lon** supa pi jan majuna."
+eng = "I want **to be** at the grown up's table."
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "(wile e) mani"
+eng = "cost"
+
+[[definitions.examples]]
+tok = "sinpin ilo sin li **wile e mani** TWA taso!"
+eng = "The new TV **is** only 300 euros!"

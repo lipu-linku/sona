@@ -1,0 +1,32 @@
+keyword = "rest"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "lape"
+eng = "relax, sleep, put on pause"
+
+[[definitions.examples]]
+tok = "o **lape** pona."
+eng = "Have a good **rest**."
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "moli"
+eng = "euphemistically about death"
+
+[[definitions.examples]]
+tok = "o **moli** pona."
+eng = "**Rest** in peace."
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "ale ante"
+eng = "everything else, the remainder"
+
+[[definitions.examples]]
+tok = "jan wan li toki tawa jan **ale ante**."
+eng = "One person is talking to the **rest**."

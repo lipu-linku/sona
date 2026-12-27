@@ -1,0 +1,36 @@
+keyword = "then"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = ""
+tok = "kama, (tenpo) ni"
+eng = "at that time"
+
+[[definitions.examples]]
+tok = "sewi li **kama** pana ala e telo."
+eng = "The rain **then** stopped."
+
+[[definitions.examples]]
+tok = "mi pi **tenpo ni** li wile ala kulupu la mi toki: \"mi kama ala.\""
+eng = "I wasn't feeling up for hanging out **then**, so I said: \"I'm not coming.\""
+
+[[definitions]]
+enumeration = "2"
+pos = ""
+tok = "ni li pini la, ni la; ∅"
+eng = "[after] that, following that"
+
+[[definitions.examples]]
+tok = "o pana e telo tawa poki. o pana e pan tawa insa telo."
+eng = "Put water in a pot. **Then** put noodles in the water."
+
+[[definitions]]
+enumeration = "3"
+pos = ""
+tok = "(ni) la; ∅"
+eng = "in that case, consequently, so"
+
+[[definitions.examples]]
+tok = "sijelo mi li wawa ala. — **la** o kama wawa e ona!"
+eng = "My body is so weak. — You should exercise, **then**!"

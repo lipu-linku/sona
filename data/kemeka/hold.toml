@@ -1,0 +1,62 @@
+keyword = "hold"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "jo"
+eng = "to [have] in one's hand"
+
+[[definitions.examples]]
+tok = "mi **jo** e palisa sewi li sewi e mi."
+eng = "I **held** the bar above and hoisted myself up."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "jo, ... li lon ..."
+eng = "to contain"
+
+[[definitions.examples]]
+tok = "poki telo luka wan **li lon** poki suli."
+eng = "The crate **holds** six bottles."
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "jo, awen"
+eng = "to hold onto and keep"
+
+[[definitions.examples]]
+tok = "o **awen** e telo mi."
+eng = "**Hold** my beer."
+
+[[definitions]]
+enumeration = "4"
+pos = "v"
+tok = "awen lon"
+eng = "to remain valid"
+
+[[definitions.examples]]
+tok = "toki mi pi tenpo pini li **awen lon**."
+eng = "My claims from last year still **hold**."
+
+[[definitions]]
+enumeration = "5"
+pos = "v"
+tok = "pilin"
+eng = "to have an opinion"
+
+[[definitions.examples]]
+tok = "**pilin** ona la ma musi li ike tan kalama ona tan suno ona."
+eng = "He **holds** that the fun fair is exhausting due to its noise and bright lights."
+
+[[definitions]]
+enumeration = "6"
+pos = "v"
+tok = "kama"
+eng = "(of an event) to [happen]"
+
+[[definitions.examples]]
+tok = "tenpo open li **kama** lon suno kama."
+eng = "The opening ceremony will be **held** tomorrow."

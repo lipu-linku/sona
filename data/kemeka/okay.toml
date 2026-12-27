@@ -1,0 +1,50 @@
+keyword = "okay"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "adj"
+tok = "pona"
+eng = "decent, fine"
+
+[[definitions.examples]]
+tok = "jan mu ni li **pona**"
+eng = "This singer is **okay**."
+
+[[definitions]]
+enumeration = "2"
+pos = "adj"
+tok = "pona ala, ike ala"
+eng = "neither of good or bad quality"
+
+[[definitions.examples]]
+tok = "a moku ni **li pona ala li ike ala**."
+eng = "Hmm, this food is **okay**."
+
+[[definitions]]
+enumeration = "3"
+pos = "interj"
+tok = "a, pona, sona"
+eng = "expression of understanding"
+
+[[definitions.examples]]
+tok = "a, ilo tawa mi li pakala. mi kama lon suno kama taso. — **a sona.**"
+eng = "Oh, my train is broken down. I'm only coming tomorrow. — **Ah, okay.**"
+
+[[definitions.examples]]
+tok = "mi ante e lipu sina li weka e pakala. — **pona.**"
+eng = "Hey, I fixed a typo on your website. — **Okay!**"
+
+[[definitions.examples]]
+tok = "nasin sin li lon li ken pona e pali sina. — **ken a...** o awen toki."
+eng = "There's this new tool that might be able to improve your workflow! — **Okay...** tell me more."
+
+[[definitions]]
+enumeration = "4"
+pos = "v"
+tok = "ken"
+eng = "to approve"
+
+[[definitions.examples]]
+tok = "mi **ken** e ni."
+eng = "I'll **okay** that."

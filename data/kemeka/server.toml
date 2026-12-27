@@ -1,0 +1,32 @@
+keyword = "server"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "n"
+tok = "jan pana, jan toki"
+eng = "[waiter]; person who serves food at a restaurant"
+
+[[definitions.examples]]
+tok = "tomo ni la, **jan pana** li pona tawa jan ale."
+eng = "The **servers** are nice to everyone here."
+
+[[definitions]]
+enumeration = "2a"
+pos = "n"
+tok = "ilo (weka, lawa)"
+eng = "remote computer hosting an online site or application"
+
+[[definitions.examples]]
+tok = "**ilo weka** pi kulupu Amason li pakala sin!"
+eng = "The Amazon **servers** are down again!"
+
+[[definitions]]
+enumeration = "2b"
+pos = "n"
+tok = "ilo (lawa)"
+eng = "local or physically present hosting computer"
+
+[[definitions.examples]]
+tok = "mi kepeken **ilo** sina tan ni: ona li wawa a li ken **lawa** e musi."
+eng = "We'll use your computer as the game **server** since it's beefy enough."

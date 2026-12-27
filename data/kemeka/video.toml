@@ -1,0 +1,16 @@
+keyword = "video"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "sitelen (tawa)"
+eng = "a series of images creating the appearance of motion"
+
+[[definitions.examples]]
+tok = "sina lukin ala lukin e **sitelen tawa** pi jan Misali?"
+eng = "Haven't you seen jan Misali's **video**?"
+
+[[definitions.examples]]
+tok = "ilo li pana e **sitelen** e kalama."
+eng = "The device is transmitting **video** and audio."

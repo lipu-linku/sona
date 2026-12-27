@@ -1,0 +1,12 @@
+keyword = "quickly"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "wawa"
+eng = "with power or speed"
+
+[[definitions.examples]]
+tok = "mi pali **wawa** e ijo mi."
+eng = "I work **quickly** on my things."

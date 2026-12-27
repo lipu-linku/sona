@@ -1,0 +1,12 @@
+keyword = "not"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "ala"
+eng = "negating the meaning"
+
+[[definitions.examples]]
+tok = "mi sona **ala** e musi ni."
+eng = "I am **not** aware of this game."

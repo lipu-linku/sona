@@ -1,0 +1,12 @@
+keyword = "stream"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "sitelen, pana"
+eng = "livestream"
+
+[[definitions.examples]]
+tok = "mi **pana** e **sitelen** ni: mi musi Esi nanpa tu. o kama o lukin."
+eng = "I'm **streaming** myself playing Hades II. Come watch!"

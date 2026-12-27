@@ -1,0 +1,70 @@
+keyword = "order"
+notes = ""
+
+[[definitions]]
+enumeration = "1"
+pos = "v"
+tok = "nasin e"
+eng = "to arrange items in a manner that is organized."
+
+[[definitions.examples]]
+tok = "mi **nasin** e pana ale pi lipu Kemeka."
+eng = "I'm **ordering** the submissions of lipu Kemeka."
+
+[[definitions]]
+enumeration = "2"
+pos = "v"
+tok = "nanpa e, toki e ni: seme li nanpa seme"
+eng = "to rank items based on a qualification."
+
+[[definitions.examples]]
+tok = "mi **nanpa** e jan tan wawa ona."
+eng = "I **ordered** the people based on how strong they were."
+
+[[definitions.examples]]
+tok = "sitelen kule, la jan Alisin li **toki e ni: seme li nanpa seme** tawa ona?"
+eng = "Alison **ordered** the paintings based on her preferences."
+
+[[definitions]]
+enumeration = "3"
+pos = "v"
+tok = "toki lawa, lawa toki e, lawa e"
+eng = "to command someone (to do something)"
+
+[[definitions.examples]]
+tok = "mi **toki lawa** tawa sina, e ni: o moku ala tan kasi sona."
+eng = "I **ordered** you not to eat from the tree of knowledge."
+
+[[definitions]]
+enumeration = "4"
+pos = "v"
+tok = "kama e"
+eng = "to have something delivered to one's self"
+
+[[definitions.examples]]
+tok = "mi **kama e** pipi kala tan jan pi pali moku."
+eng = "I'll **order** the lobster from the chef."
+
+[[definitions]]
+enumeration = "4a"
+pos = "v"
+tok = "kama ilo e, kama e ... kepeken ilo"
+eng = "to use a device to have something delivered to one's self"
+
+[[definitions.examples]]
+tok = "mi **kama ilo e** len tonsi tan ilo Amasan."
+eng = "I **ordered** a trans flag on Amazon."
+
+[[definitions.examples]]
+tok = "mi **kama e** sike soweli pi noka lawa tawa olin mi **kepeken ilo.**"
+eng = "I **ordered** a dog collar for my boyfriend online."
+
+[[definitions]]
+enumeration = "5"
+pos = "n"
+tok = "pana, kama"
+eng = "something delivered (usually food)"
+
+[[definitions.examples]]
+tok = "mi jo e **kama** mi pi ma Isijopija lon noka mi."
+eng = "I have my Ethiopian **order** in my lap."

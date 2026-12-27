@@ -1,0 +1,16 @@
+keyword = "of"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "∅, pi"
+eng = "relating to, made out of, etc"
+
+[[definitions.examples]]
+tok = "ni li jan **pi** alasa kala."
+eng = "This is the guy **of** hunting fish."
+
+[[definitions.examples]]
+tok = "o awen lon tomo kiwen."
+eng = "Stay in the house **of** stone."

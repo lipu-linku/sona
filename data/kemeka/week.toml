@@ -1,0 +1,16 @@
+keyword = "week"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = "n"
+tok = "(tenpo) suno luka tu, sike pali"
+eng = "seven-day cycle used for timekeeping, often consisting of 1 or 2 rest days between a group of work days"
+
+[[definitions.examples]]
+tok = "**suno luka tu** la mi pali lon suno luka."
+eng = "I work five days of the **week**."
+
+[[definitions.examples]]
+tok = "pali mi li pana e mani tu tawa mi lon **sike pali** ale."
+eng = "My work pays me two gold coins a **week**."

@@ -1,0 +1,16 @@
+keyword = "enjoy"
+notes = ""
+
+[[definitions]]
+enumeration = ""
+pos = ""
+tok = "pilin pona tan; pona, musi"
+eng = "feel pleasure or entertainment from"
+
+[[definitions.examples]]
+tok = "mi **pilin pona tan** suno."
+eng = "I'm **enjoying** the sun."
+
+[[definitions.examples]]
+tok = "lipu li **pona** ala tawa mi."
+eng = "I didn't **enjoy** that book."
