@@ -24,7 +24,7 @@ Your help is welcome! Feel free to submit pull requests if you find anything tha
 
 ### Translating and editing text
 
-All text, including definitions, etymologies, commentary, and glyph names, is edited in NocoDB. We are always open to translations in new languages, or anyone willing to help us review and edit existing translations! Ask a maintainer in the [Discord server](https://discord.gg/A3ZPqnHHsy) for access.
+All text, including definitions, etymologies, commentary, and glyph names, is edited in Grist. We are always open to translations in new languages, or anyone willing to help us review and edit existing translations! Ask a maintainer in the [Discord server](https://discord.gg/A3ZPqnHHsy) for access.
 
 More information on translating is in [TRANSLATING.md](docs/TRANSLATING.md).
 
@@ -55,7 +55,7 @@ Each object (words, glyphs, fonts, etc.) has a single metadata file. It holds da
 
 ### Automated
 
-- `data/translations/*.csv`: Translations from NocoDB for every language **except** English.
+- `data/translations/*.csv`: Translations from Grist for every language **except** English.
 - `api/generated/v2`: Generated JSON schemas for each TOML file in the repo.
 
 ## Development
@@ -72,12 +72,12 @@ Install dependencies:
 
 Validate all schemas and data with `./scripts/validate.sh`.
 
-### NocoDB sync
+### Grist sync
 
-Run scripts from the repository root using `uv run --locked scripts/<script>.py`. The NocoDB scripts require `NOCODB_URL`, `NOCODB_TOKEN`, and `NOCODB_BASE_ID`.
+Run scripts from the repository root using `uv run --locked scripts/<script>.py`. The Grist scripts require `GRIST_URL`, `GRIST_API_KEY`, and `GRIST_DOC_ID`.
 
-- `uv run --locked scripts/nocodb_push.py` adds and removes NocoDB rows and keeps usage categories in line without changing existing text.
-- `uv run --locked scripts/nocodb_pull.py` writes English and translations from NocoDB into the repo and marks translations of changed English as stale.
+- `uv run --locked scripts/grist_push.py` adds and removes Grist rows and keeps usage categories in line without changing existing text.
+- `uv run --locked scripts/grist_pull.py` writes English and translations from Grist into the repo and marks translations of changed English as stale.
 - `uv run --locked scripts/validate_english.py <base commit>` checks that existing English text has not changed.
 
 ## Changes

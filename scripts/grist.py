@@ -1,5 +1,8 @@
-"""Like NocoDB.
+"""Shared Grist code for grist_push.py and grist_pull.py.
 
+- each collection has one table with a row per object and language:
+  object_id | language | usage_category | source_<field> | <field> | <field>_status | ...
+- the Languages table has every language
 - the Translators table says who can edit which languages
 """
 
@@ -14,12 +17,21 @@ from itertools import groupby
 from typing import Any
 
 from constants import SOURCE_LANG
-from nocodb import APPROVED, STALE, TRANSLATED, UNTRANSLATED, RepoCollection
+from translations import (
+    APPROVED,
+    STALE,
+    STATUSES,
+    TRANSLATED,
+    UNTRANSLATED,
+    RepoCollection,
+)
 from utils import load_languages
 
 # Grist rejects request bodies over 1 MB
 MAX_BODY = 900_000
 MAX_ROWS = 1000
+
+USAGE_CATEGORIES = ["core", "common", "uncommon", "obscure", "sandbox"]
 
 LANGUAGES = "Languages"
 TRANSLATORS = "Translators"
@@ -37,6 +49,8 @@ CHOICE_COLORS = {
     STALE: {"fillColor": "#A35E14", "textColor": "#FFFFFF"},
     APPROVED: {"fillColor": "#318149", "textColor": "#FFFFFF"},
 }
+
+Key = tuple[str, str, str]  # (collection, object_id, language)
 
 
 class Grist:
@@ -85,8 +99,7 @@ class Grist:
         res = self.request("GET", "tables")
         return {t["id"].lower(): t["id"] for t in res["tables"]}
 
-    def create_table(self, title: str, fields: list[dict]) -> str:
-        columns = [to_column(f) for f in fields]
+    def create_table(self, title: str, columns: list[dict]) -> str:
         res = self.request(
             "POST", "tables", {"tables": [{"id": title, "columns": columns}]}
         )
@@ -109,15 +122,10 @@ class Grist:
         res = self.request("GET", f"tables/{table_id}/columns")
         return {c["id"]: c["fields"]["colRef"] for c in res["columns"]}
 
-    def fields(self, table_id: str) -> dict[str, str]:
-        return {id: id for id in self.columns(table_id)}
+    def create_columns(self, table_id: str, columns: list[dict]):
+        self.request("POST", f"tables/{table_id}/columns", {"columns": columns})
 
-    def create_field(self, table_id: str, field: dict):
-        self.request(
-            "POST", f"tables/{table_id}/columns", {"columns": [to_column(field)]}
-        )
-
-    # records, with language as its code like in NocoDB
+    # records, with language as its code instead of a row id
 
     def languages(self) -> dict[str, int]:
         """language code -> row id"""
@@ -134,7 +142,7 @@ class Grist:
             fields = record["fields"]
             fields["language"] = codes.get(fields["language"])
             for column, value in fields.items():
-                if value == "":  # NocoDB gives null for empty cells
+                if value == "":  # Grist has no null for text
                     fields[column] = None
         return out
 
@@ -178,25 +186,68 @@ def batches(records: Iterable[dict]) -> Iterator[list[dict]]:
         yield batch
 
 
-def to_column(field: dict) -> dict:
-    title = field["title"]
-    column: dict[str, Any] = {"label": title, "type": "Text"}
-    if title == "language":
-        column["type"] = f"Ref:{LANGUAGES}"
-    elif field["type"] == "SingleSelect":
-        choices = [c["title"] for c in field["options"]["choices"]]
-        column["type"] = "Choice"
-        column["widgetOptions"] = json.dumps(
-            {
-                "choices": choices,
-                "choiceOptions": {
-                    c: CHOICE_COLORS[c] for c in choices if c in CHOICE_COLORS
-                },
-            }
-        )
-    elif field["type"] == "LongText":
-        column["widgetOptions"] = json.dumps({"wrap": True})
-    return {"id": title, "fields": column}
+def column(title: str, type: str = "Text", **options) -> dict:
+    fields = {"label": title, "type": type}
+    if options:
+        fields["widgetOptions"] = json.dumps(options)
+    return {"id": title, "fields": fields}
+
+
+def choice(title: str, choices: list[str]) -> dict:
+    colors = {c: CHOICE_COLORS[c] for c in choices}
+    return column(title, "Choice", choices=choices, choiceOptions=colors)
+
+
+# collections
+
+
+def collection_columns(coll: RepoCollection) -> list[dict]:
+    """The table's columns in display order."""
+    columns = [column("object_id"), column("language", f"Ref:{LANGUAGES}")]
+    if coll.has_usage_category:
+        columns.append(choice("usage_category", USAGE_CATEGORIES))
+    for name in coll.columns().values():
+        columns += [
+            column(f"source_{name}", wrap=True),
+            column(name, wrap=True),
+            choice(f"{name}_status", STATUSES),
+        ]
+    return columns
+
+
+def ensure_collection_tables(
+    db: Grist, collections: list[RepoCollection]
+) -> dict[str, str]:
+    tables = db.tables()
+    for coll in collections:
+        columns = collection_columns(coll)
+        if coll.table not in tables:
+            print(f"Creating table {coll.table}")
+            tables[coll.table] = db.create_table(coll.table, columns)
+            continue
+        existing = db.columns(tables[coll.table])
+        missing = [c for c in columns if c["id"] not in existing]
+        if missing:
+            print(f"Adding columns {[c['id'] for c in missing]} to {coll.table}")
+            db.create_columns(tables[coll.table], missing)
+    return tables
+
+
+def remote_records(
+    db: Grist, collections: list[RepoCollection], table_ids: dict[str, str]
+) -> dict[Key, dict]:
+    out: dict[Key, dict] = {}
+    for coll in collections:
+        for record in db.records(table_ids[coll.table]):
+            f = record["fields"]
+            key = (coll.key, f.get("object_id") or "", f.get("language") or "")
+            if key in out:
+                sys.exit(
+                    f"Duplicate rows for {'/'.join(key)} in {coll.table}: "
+                    f"#{out[key]['id']} and #{record['id']}"
+                )
+            out[key] = record
+    return out
 
 
 # languages and translators

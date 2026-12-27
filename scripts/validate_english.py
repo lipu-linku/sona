@@ -1,4 +1,4 @@
-"""All text should be edited in NocoDB! A pull request may add English
+"""All text should be edited in Grist! A pull request may add English
 for new objects but not change the English of existing ones.
 
 Usage: python validate_english.py <base commit>
@@ -51,11 +51,11 @@ def main():
 
     for path, changed in errors:
         print(
-            f"::error file={path}::English is edited in NocoDB, not here. "
+            f"::error file={path}::English is edited in Grist, not here. "
             f"Revert the change to: {', '.join(changed)}"
         )
     if errors:
-        sys.exit(f"{len(errors)} file(s) change English that NocoDB owns")
+        sys.exit(f"{len(errors)} file(s) change English that Grist owns")
     print("No English changed in existing objects")
 
 
