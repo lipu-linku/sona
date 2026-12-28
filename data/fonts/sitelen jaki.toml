@@ -52,6 +52,6 @@ style = "handwritten"
 # style = "unspecified"
 
 [links]
-# fontfile = "https://suncatmc.github.io/sitelen-jaki/sitelen-jaki.ttf"
-# webpage  = "https://suncatmc.github.io/sitelen-jaki/sitelen-jaki.html"
-# repo     = "https://github.com/SunCatMC/sitelen-jaki"
+fontfile = "https://suncatmc.github.io/sitelen-jaki/sitelen-jaki.ttf"
+webpage  = "https://suncatmc.github.io/sitelen-jaki/sitelen-jaki.html"
+repo     = "https://github.com/SunCatMC/sitelen-jaki"
