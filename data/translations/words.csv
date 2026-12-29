@@ -5451,10 +5451,13 @@ hu,usawi,commentary,"Eredetileg az usawi jelentése magábafoglalta a ""olyan ö
 hu,yutu,definition,a ma pona pi toki pona Discord szerver #pona kulupu starboardján használt csillag emoji
 id,a,definition,"(penekanan, seruan atau konfirmasi)"
 id,akesi,definition,"binatang yang tidak imut; reptil, amfibi"
+id,akesi,etymology,"hagedis: Belanda, kadal"
 id,ala,definition,"tidak, bukan, nol; [~ ala ~] (dipakai untuk membentuk pertanyaan ya/tidak)"
 id,alasa,definition,"mencari, memburu | ALT (pv.) mencoba"
 id,ale,definition,"semua; melimpah, banyak, setiap, tak terhitung, tak hingga; kelimpahan, keseluruhan, kehidupan, semesta | ALT 100"
+id,ale,etymology,"alle: Belanda, semua"
 id,ali,definition,"[bentuk alternatif ""ale""]"
+id,ali,etymology,"alle: Belanda, semua"
 id,alu,definition,(di antara klausa utama dan klausa keterangan)
 id,anpa,definition,"menunduk, ke bawah, merendah, bergantung | ALT bawah; lantai"
 id,ante,definition,"berbeda, diubah, lain"
@@ -5463,6 +5466,7 @@ id,apeja,definition,"rasa bersalah, malu, cela, stigma, aib; menuduh, mengasingk
 id,awen,definition,"terlindung, aman, menunggu, tidak berubah; (pv.) tetap, terus-menerus"
 id,e,definition,(sebelum objek langsung)
 id,en,definition,(memisahkan lebih dari satu subjek)
+id,en,etymology,"en: Belanda, dan"
 id,epiku,definition,"epik, keren, hebat, menakjubkan"
 id,esun,definition,"pasar, toko, transaksi bisnis"
 id,ete,definition,"melebihi, melampaui, di luar dari, lebih dari"
@@ -5475,11 +5479,14 @@ id,ilo,definition,"alat, mesin"
 id,insa,definition,"pusat, isi, tengah, di dalam; organ dalam, perut"
 id,ipi,definition,"dia, mereka [bentuk lain dari ona]"
 id,isipin,definition,"berpikir, membayangkan, percaya, mengingat; pikiran, ide"
+id,isipin,etymology,"isipin: Tagalog, berpikir"
 id,itomi,definition,"senang lihat orang lain susah, ejekan tidak langsung,"
 id,jaki,definition,"jorok, menjijikkan, cabul, tidak bersih, tidak sehat"
+id,jaki,etymology,"yucky: Inggris, jijik"
 id,jaku,definition,seratus
 id,jalan,definition,kaki [bentuk lain dari noka]
 id,jami,definition,lezat
+id,jami,etymology,"yummy: Inggris, lezat"
 id,jan,definition,"manusia, orang"
 id,jasima,definition,"memantulkan, menggema, cermin, kebalikan"
 id,jelo,definition,"kuning, warna kekuningan"
@@ -5498,6 +5505,7 @@ id,ken,definition,"mampu, bisa, boleh; mungkin"
 id,kepeken,definition,"menggunakan, dengan, melalui"
 id,ki,definition,(penanda klausa relatif)
 id,kijetesantakalu,definition,"semua hewan dalam famili Procyonidae, seperti rakun, coati, dan kucing ekor cincin"
+id,kijetesantakalu,commentary,Dibuat sebagai lelucon pada tahun 2009.
 id,kiki,definition,"berduri, tajam, sudut, segitiga"
 id,kili,definition,"buah, sayur, jamur"
 id,kin,definition,"memang; juga, pun, pula; bahkan"
@@ -5510,6 +5518,7 @@ id,kokosila,definition,berbicara bahasa selain Toki Pona di lingkungan yang lebi
 id,kon,definition,"udara, uap, napas; esensi, roh; realitas tersembunyi, agen yang tak terlihat"
 id,konwe,definition,"animasi, kehidupan; makhluk hidup, organisme; hidup, teranimasi, dinamis; menganimasi, membuat hidup"
 id,ku,definition,berinteraksi dengan Kamus Toki Pona karya Sonja Lang
+id,ku,commentary,"Untuk cara membeli salinan dari buku ini, buka website resmi Toki Pona."
 id,kule,definition,"berwarna, berpigmen, dilukis | ALT dari atau berhubungan dengan komunitas LGBT+"
 id,kulijo,definition,boleh juga
 id,kulu,definition,(singkatan dari kata kulupu); enam (terutama dalam sistem bilangan basis enam)
@@ -5551,7 +5560,7 @@ id,mijomi,definition,"gay, lelaki yang cinta lelaki"
 id,misa,definition,"tikus, mencit, tupai, kelinci, hewan pengerat"
 id,misikeke,definition,"obat, kesehatan"
 id,moku,definition,"makan, minum, mengonsumsi, menelan"
-id,moli,definition,mati
+id,moli,definition,"mati, membunuh; pembunuhan"
 id,monsi,definition,"punggung, belakang"
 id,monsuta,definition,"rasa takut, segan; monster, predator; ancaman, bahaya"
 id,mu,definition,(suara binatang) | ALT (vokalisasi yang bukan bahasa)
@@ -5559,6 +5568,7 @@ id,mulapisu,definition,piza
 id,mun,definition,"bulan, benda langit malam hari, bintang | ALT binar, cahaya di dalam kegelapan"
 id,musi,definition,"artistik, jenaka, tidak serius, ceria, hiburan"
 id,mute,definition,"banyak, lebih, sangat; jumlah | ALT tiga (atau lebih), 20"
+id,n,definition,"(interjeksi) hm, uh, mm, er, umm, [mengindikasi pikiran atau jeda]"
 id,namako,definition,"hiasan, rempah; ekstra, tambahan"
 id,nanpa,definition,"nomor ke- (bilangan ordinal), bilangan"
 id,nasa,definition,"tidak biasa, aneh; konyol; mabuk"
@@ -5597,6 +5607,7 @@ id,penpo,definition,"(sama dengan ""(pi) toki pona taso"")"
 id,peta,definition,"hijau, kehijauan; segar, hidup; ramah lingkungan"
 id,peto,definition,"menangis, air mata; sedih"
 id,pi,definition,dari (digunakan untuk memisahkan kelompok nomina kedua yang menguraikan kelompok nomina pertama) | ALT (memasukkan nomina genitif)
+id,pika,definition,"elektrik, elektronik, konduktif, mekanikal, online; listrik, petir, jaringan"
 id,pilin,definition,"hati (emosional), jantung (fisik); perasaan (emosi, pengalaman langsung)"
 id,pimeja,definition,"hitam, gelap"
 id,pini,definition,"dahulu, sudah selesai, sudah berakhir, masa lalu"
@@ -5657,12 +5668,13 @@ id,tu,definition,"dua | ALT memisahkan, memotong"
 id,tuli,definition,tiga
 id,tuli,etymology,"three: English, tiga"
 id,unpa,definition,berhubungan seks dengan
-id,unu,definition,ungu
+id,unu,definition,"ungu, violet"
 id,unu,etymology,"ungu: Malay-Indonesian, ungu"
 id,usawi,definition,"sulap, sihir; ajaib, supernatural, kultus, tidak dapat dimengerti"
 id,uta,definition,"mulut, bibir, rahang"
 id,utala,definition,"bertarung, menantang, bersaing dengan, berjuang melawan"
 id,wa,definition,(mengungkapkan rasa takjub)
+id,wa,commentary,"Kadang-kadang, dianalisis sebagai variasi dari kata ""a""."
 id,waleja,definition,"konteks, topik, penting, tentang, relevan"
 id,walo,definition,"putih, keputihan; berwarna muda, pucat"
 id,wan,definition,"unik, bersatu; satu"
@@ -5676,6 +5688,7 @@ id,weka,definition,"tidak hadir, pergi, ditelantarkan"
 id,wekama,definition,"pulang pergi, pergi dengan niat akan kembali lagi"
 id,wi,definition,kami
 id,wile,definition,"harus, butuh, perlu, sebaiknya, ingin, berharap"
+id,wuwojiti,definition,"memakai satu atau lebih silabel yang ""diblokir"" wu, wo, ji, atau ti; merusak taktik fonologi toki pona"
 id,yupekosi,definition,berkelakuan seperti George Lucas dan merevisi karya kreatif lama dan malah membuatnya lebih buruk
 io,alu,definition,(inter la precipua frazo e la kuntexta frazo)
 io,apeja,definition,"kulpanta, kulpoza, shamoza, shamanta, pudoro; shamigar, humiligar, expozar, deshonorizar"
