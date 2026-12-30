@@ -5449,6 +5449,7 @@ hu,umesu,commentary,"Az Acrophobia (musi Ako) játékhoz készült, válaszul ar
 hu,unpa,commentary,"Úgy is definiálható, mint ""házassági kapcsolatban van"" a pu-ban; az esetleges zavarok miatt eltávolították."
 hu,usawi,commentary,"Eredetileg az usawi jelentése magábafoglalta a ""olyan összetett technológiát, amelyet lehetetlen megkülönböztetni a mágiától"" kijelentést, de ezt a jelentést az alkotó elvetette."
 hu,yutu,definition,a ma pona pi toki pona Discord szerver #pona kulupu starboardján használt csillag emoji
+id,Pingo,definition,mobil
 id,a,definition,"(penekanan, seruan atau konfirmasi)"
 id,akesi,definition,"binatang yang tidak imut; reptil, amfibi"
 id,akesi,etymology,"hagedis: Belanda, kadal"
@@ -5459,10 +5460,12 @@ id,ale,etymology,"alle: Belanda, semua"
 id,ali,definition,"[bentuk alternatif ""ale""]"
 id,ali,etymology,"alle: Belanda, semua"
 id,alu,definition,(di antara klausa utama dan klausa keterangan)
+id,an,definition,lokasi teratribusi
 id,anpa,definition,"menunduk, ke bawah, merendah, bergantung | ALT bawah; lantai"
 id,ante,definition,"berbeda, diubah, lain"
 id,anu,definition,atau | ALT pilih
 id,apeja,definition,"rasa bersalah, malu, cela, stigma, aib; menuduh, mengasingkan, mengekspos, mengejek, mempermalukan"
+id,api,definition,🐝; lebah
 id,awen,definition,"terlindung, aman, menunggu, tidak berubah; (pv.) tetap, terus-menerus"
 id,e,definition,(sebelum objek langsung)
 id,en,definition,(memisahkan lebih dari satu subjek)
@@ -5476,11 +5479,13 @@ id,ijo,definition,"barang, fenomena, benda, zat"
 id,ike,definition,"buruk, jelek, negatif; tidak penting, tidak relevan | ALT rumit, rancu"
 id,iki,definition,"dia, mereka [bentuk lain dari ona]"
 id,ilo,definition,"alat, mesin"
+id,inisa,definition,lupa
 id,insa,definition,"pusat, isi, tengah, di dalam; organ dalam, perut"
 id,ipi,definition,"dia, mereka [bentuk lain dari ona]"
 id,isipin,definition,"berpikir, membayangkan, percaya, mengingat; pikiran, ide"
 id,isipin,etymology,"isipin: Tagalog, berpikir"
 id,itomi,definition,"senang lihat orang lain susah, ejekan tidak langsung,"
+id,ja,definition,[mengindikasi kata sebelumnya sebagai satu preverba]
 id,jaki,definition,"jorok, menjijikkan, cabul, tidak bersih, tidak sehat"
 id,jaki,etymology,"yucky: Inggris, jijik"
 id,jaku,definition,seratus
@@ -5489,11 +5494,17 @@ id,jami,definition,lezat
 id,jami,etymology,"yummy: Inggris, lezat"
 id,jan,definition,"manusia, orang"
 id,jasima,definition,"memantulkan, menggema, cermin, kebalikan"
+id,jatu,definition,satu
 id,jelo,definition,"kuning, warna kekuningan"
 id,jelo,etymology,"yellow: Inggris, kuning"
 id,jo,definition,"memiliki, membawa, mengandung, memegang"
+id,jonke,definition,"hjönk, suara angsa, angsa"
+id,jume,definition,mimpi
+id,ka2,definition,"sesuatu yang hidup, makhluk hidup"
+id,kajo,definition,sembilan
 id,kala,definition,"ikan, binatang laut"
 id,kalama,definition,"menghasilkan bunyi; mengucapkan, menyuarakan"
+id,kalite,definition,"kategori, kualitas, tipe"
 id,kama,definition,"datang, masa depan, dipanggil; (pv.) menjadi, berhasil"
 id,kamalawala,definition,"anarki, revolusi, pemberontakan"
 id,kan,definition,"dengan, bersama"
@@ -5507,6 +5518,7 @@ id,ki,definition,(penanda klausa relatif)
 id,kijetesantakalu,definition,"semua hewan dalam famili Procyonidae, seperti rakun, coati, dan kucing ekor cincin"
 id,kijetesantakalu,commentary,Dibuat sebagai lelucon pada tahun 2009.
 id,kiki,definition,"berduri, tajam, sudut, segitiga"
+id,kikolo,definition,"tertawa, ketawa"
 id,kili,definition,"buah, sayur, jamur"
 id,kin,definition,"memang; juga, pun, pula; bahkan"
 id,kipisi,definition,"membagi, memotong, mengiris, memutus; tajam"
@@ -5515,7 +5527,9 @@ id,kisa,etymology,"ки́са (kísa): Russian, kucing"
 id,kiwen,definition,"benda keras, logam, batu"
 id,ko,definition,"liat, menggumpal, adonan, setengah padat, pasta, bubuk"
 id,kokosila,definition,berbicara bahasa selain Toki Pona di lingkungan yang lebih sesuai untuk Toki Pona
+id,kolo,definition,babi
 id,kon,definition,"udara, uap, napas; esensi, roh; realitas tersembunyi, agen yang tak terlihat"
+id,konsi,definition,menotifikasikan
 id,konwe,definition,"animasi, kehidupan; makhluk hidup, organisme; hidup, teranimasi, dinamis; menganimasi, membuat hidup"
 id,ku,definition,berinteraksi dengan Kamus Toki Pona karya Sonja Lang
 id,ku,commentary,"Untuk cara membeli salinan dari buku ini, buka website resmi Toki Pona."
@@ -5534,6 +5548,7 @@ id,laso,definition,"biru, hijau"
 id,lawa,definition,"kepala, benak; mengendalikan, mengarahkan, memandu, memimpin, memiliki, merencanakan, mengatur, memerintah"
 id,leko,definition,"tangga, persegi, balok, kubus"
 id,len,definition,"kain, baju, sandang, tekstil; penutup, lapisan privasi"
+id,lenke,definition,nol
 id,lete,definition,"dingin, sejuk; mentah, belum masak"
 id,li,definition,(di antara semua subjek kalimat kecuali mi saja atau sina saja dan verba; juga untuk memasukkan verba baru dengan subjek kalimat yang sama)
 id,likujo,definition,"koleksi, kumpulan, pameran hewan liar, susunan, setangan penuh, panen"
@@ -5542,8 +5557,9 @@ id,linja,definition,"barang yang panjang dan lentur; tali, rambut, benang | ALT 
 id,linluwi,definition,"jejaring, internet, koneksi; memintal, mengepang, menganyam"
 id,lipu,definition,"benda datar; buku, dokumen, kartu, kertas, catatan, situs web"
 id,loje,definition,"merah, kemerahan"
-id,lokon,definition,(kompromi antawa lukin & oko)
+id,lokon,definition,(kompromi antara lukin & oko)
 id,lon,definition,"berlokasi di, terletak di, riil, nyata, ada | ALT (balasan setuju)"
+id,lu1,definition,[variant dari kata lo]
 id,luka,definition,"tangan, lengan, organ meraba; lima | ALT menyentuh fisik, berinteraksi, menekan"
 id,lukin,definition,"mata; melihat, memperhatikan, mengamati, membaca, menonton; mencari; (pv.) mencoba"
 id,lupa,definition,"pintu, lubang, jendela"
@@ -5566,9 +5582,11 @@ id,monsuta,definition,"rasa takut, segan; monster, predator; ancaman, bahaya"
 id,mu,definition,(suara binatang) | ALT (vokalisasi yang bukan bahasa)
 id,mulapisu,definition,piza
 id,mun,definition,"bulan, benda langit malam hari, bintang | ALT binar, cahaya di dalam kegelapan"
+id,mun,etymology,"moon: Inggris, bulan"
 id,musi,definition,"artistik, jenaka, tidak serius, ceria, hiburan"
 id,mute,definition,"banyak, lebih, sangat; jumlah | ALT tiga (atau lebih), 20"
 id,n,definition,"(interjeksi) hm, uh, mm, er, umm, [mengindikasi pikiran atau jeda]"
+id,nalanja,definition,jingga
 id,namako,definition,"hiasan, rempah; ekstra, tambahan"
 id,nanpa,definition,"nomor ke- (bilangan ordinal), bilangan"
 id,nasa,definition,"tidak biasa, aneh; konyol; mabuk"
@@ -5583,12 +5601,15 @@ id,nimisin,definition,kata non-pu apa saja; kata baru apa saja; kata joke apa sa
 id,nimisin,etymology,"nimi sin: toki pona, kata baru"
 id,nja,definition,"meong, suara kucing"
 id,noka,definition,"kaki, tungkai, organ pergerakan; bagian bawah"
+id,nu1,definition,baru
+id,nuwa,definition,lebih baru
 id,o,definition,"hei! wahai! (vokatif, imperatif, atau optatif)"
 id,ojuta,definition,"adaptasi dari meme Inggris ""ligma"", (secara harfiah) ""o uta"" (menjilat)"
 id,oke,definition,(pengakuan atau penerimaan)
 id,okepuma,definition,"Baby Boomer, orang yang lahir pada masa ledakan kelahiran setelah Perang Dunia II, tetua yang tidak peduli orang lain"
 id,oki,definition,(pengakuan atau penerimaan)
 id,oko,definition,mata
+id,olala,definition,"sesuatu yang ""oh là là"""
 id,olin,definition,"cinta, mencintai, menghargai, memberi kasih sayang"
 id,omekapo,definition,"dah, selamat tinggal, sampai jumpa, makanlah ikan yang baik"
 id,omen,definition,"sarkasme, ironi"
@@ -5601,8 +5622,11 @@ id,pali,definition,"melakukan, bertindak pada, mengerjakan; membangun, membuat, 
 id,palisa,definition,"benda panjang dan keras; dahan, tongkat"
 id,pan,definition,"biji-bijian yang digunakan sebagai makanan; barli, jagung, haver/oat, beras, gandum; roti, pasta"
 id,pana,definition,"memberikan, mengirimkan, memancarkan, menyediakan, meletakkan, mengeluarkan"
+id,papa,definition,karakter Baba dari Baba is You
+id,papa2,definition,ayah
 id,pasila,definition,"baik, mudah; sederhana, santai, damai, tidak rumit"
 id,pata,definition,"adik, kakak, saudara, saudari"
+id,pela,definition,anjing
 id,penpo,definition,"(sama dengan ""(pi) toki pona taso"")"
 id,peta,definition,"hijau, kehijauan; segar, hidup; ramah lingkungan"
 id,peto,definition,"menangis, air mata; sedih"
@@ -5624,17 +5648,21 @@ id,pona,definition,"bagus, positif, berguna; ramah, damai; sederhana"
 id,powe,definition,"maya, palsu, tidak nyata; berpura-pura; berbohong, menipu"
 id,pu,definition,berinteraksi dengan buku resmi Toki Pona
 id,puwa,definition,"lembut, empuk"
+id,saja,definition,"pohon, kayu"
 id,sama,definition,"sama, mirip; masing-masing; saudara adik atau kakak, rekan, sesama (orang); seperti"
 id,samu,definition,ingin membuat kata baru
 id,san,definition,tiga
 id,san,etymology,"三 (san): Japanese, tiga; 三 (sāam): Cantonese, tiga; 叁 (sāam): Cantonese, tiga"
+id,se,definition,empat
 id,seli,definition,"api; elemen pemanas/memasak, reaksi kimia, sumber panas"
 id,selo,definition,"bentuk luar, lapisan luar; kulit, cangkang; batasan"
 id,seme,definition,apa? yang mana?
 id,sewi,definition,"wilayah atas, bagian tertinggi, sesuatu yang ditinggikan; membuat takjub, keramat, suci, supernatural"
 id,sijelo,definition,"tubuh (manusia atau binatang), bentuk fisik, torso"
+id,sikako,definition,siput
 id,sike,definition,"benda bulat atau bundar; bola, lingkaran, siklus, roda; dari satu tahun"
 id,sikomo,definition,"ada di tingkat yang lebih tinggi, tercerahkan; mencapai kehebatan"
+id,silapa,definition,jerapah
 id,sin,definition,"baru, segar; tambahan, lagi (jumlah)"
 id,sina,definition,"engkau, kau, Anda, kamu, kalian"
 id,sina,etymology,"sinä: Finnish, engkau, kau, Anda, kamu, kalian"
@@ -5650,12 +5678,15 @@ id,suno,definition,"matahari; cahaya, kecerahan, binar, kilau; sumber cahaya"
 id,supa,definition,"permukaan datar, tempat meletakkan sesuatu"
 id,sutopatikuna,definition,platipus
 id,suwi,definition,"manis, wangi; imut, polos, menggemaskan"
+id,take,definition,tujuh
 id,taki,definition,lengket; magnetik
 id,tan,definition,"oleh, dari, karena; asal, sebab"
+id,tankala,definition,tenggara
 id,taso,definition,"tetapi, namun; hanya, saja"
 id,tawa,definition,"gerakan, seperti: berjalan, bergetar, penerbangan; (preposisi) untuk, berjalan ke, dalam perspektif"
 id,te,definition,(partikel untuk mengawali kutipan)
 id,teje,definition,kanan
+id,teki,definition,situasi
 id,telo,definition,"air, cairan, fluida, zat basah; minuman"
 id,ten,definition,(singkatan dari kata tenpo)
 id,tenpo,definition,"waktu, durasi, peristiwa, periode, keadaan"
@@ -5664,6 +5695,7 @@ id,tokana,definition,"fokus, perhatian, konsentrasi, resolusi, ketelitian; terpu
 id,toki,definition,"menyampaikan, mengatakan, berbicara, menggunakan bahasa, berpikir; halo"
 id,tomo,definition,"ruang dalam; bangunan, rumah, ruangan"
 id,tonsi,definition,nonbiner; transgender
+id,towoki,definition,hawo
 id,tu,definition,"dua | ALT memisahkan, memotong"
 id,tuli,definition,tiga
 id,tuli,etymology,"three: English, tiga"
@@ -5688,8 +5720,10 @@ id,weka,definition,"tidak hadir, pergi, ditelantarkan"
 id,wekama,definition,"pulang pergi, pergi dengan niat akan kembali lagi"
 id,wi,definition,kami
 id,wile,definition,"harus, butuh, perlu, sebaiknya, ingin, berharap"
+id,wisa,definition,anjing
 id,wuwojiti,definition,"memakai satu atau lebih silabel yang ""diblokir"" wu, wo, ji, atau ti; merusak taktik fonologi toki pona"
 id,yupekosi,definition,berkelakuan seperti George Lucas dan merevisi karya kreatif lama dan malah membuatnya lebih buruk
+id,yutu,definition,emoji Bintang yang digunakan untuk starboard #pona-kulupu dalam server Discord ma pona pi toki pona
 io,alu,definition,(inter la precipua frazo e la kuntexta frazo)
 io,apeja,definition,"kulpanta, kulpoza, shamoza, shamanta, pudoro; shamigar, humiligar, expozar, deshonorizar"
 io,epiku,definition,"bona, astoneganta, extraordinara"
