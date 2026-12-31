@@ -1,0 +1,26 @@
+id = "kakope"
+author_verbatim = "kakope is a word used for small, squishy or round creatures such as rabbits, mice, or caterpillars. It describes properties and size rather than categorization."
+author_source = "https://discord.com/channels/301377942062366741/1181641057985908797/1581861399532019864"
+book = "none"
+coined_era = "post-ku"
+creation_date = "2026-12-13"
+author = ["soweli Wiken", "misa Pani"]
+see_also = ["soweli", "pipi"]
+source_language = "English"
+usage_category = "sandbox"
+word = "kakope"
+deprecated = false
+audio = []
+glyph_ids = []
+
+[representations]
+ligatures = []
+
+[usage]
+
+[resources]
+
+[translations]
+commentary = 'kakope is a nimisin created by myself (soweli Wiken) and misa Pani while talking about "gagobear" as a word in English and how it became completely divorced from its original meaning (that being a misspelling of "taco bell").'
+definition = "small, squishy or round creature"
+etymology = "Gagobear: English, meme, misspelling of Taco Bell"
